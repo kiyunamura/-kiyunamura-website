@@ -577,7 +577,15 @@
      file name repeated like a stamp, the DM's own "Are you sure you
      want to leave this page?" dialog copy, [ OK ] [ Cancel ]. */
   .cover-ui{display:none}
-  .hero[data-layout="cover"]{min-height:660px}
+  /* hero height tightening (artist, 2026-12-03): with the scene photo
+     width-fitted it ends well above the hero's bottom edge, and the
+     old 210px bottom padding left a tall empty dotted band under the
+     text column while the bottom row (barcode / cover lines) hugged
+     the hero's bottom. The padding now just clears that row — the
+     barcode needs bottom:20 + its ~70px height, so 120px leaves ~30px
+     of air under the FILE note — and the whole hero (and everything
+     below it) pulls up by the difference. */
+  .hero[data-layout="cover"]{min-height:600px}
   .hero[data-layout="cover"] .hero-grid{display:block}
   .hero[data-layout="cover"] .hero-right{
     position:absolute;inset:0;z-index:0;min-height:0;padding:0;overflow:hidden;background:var(--bg2);
@@ -609,7 +617,7 @@
   .hero[data-layout="cover"] .hero-badge-mobile{display:none}
   .hero[data-layout="cover"] .hero-left{
     position:relative;z-index:2;border-right:none;max-width:600px;
-    padding:78px 28px 210px 2px;
+    padding:78px 28px 120px 2px;
   }
   .hero[data-layout="cover"] .meta-table,.hero[data-layout="cover"] .typo-win{display:none}
   .hero[data-layout="cover"] h1.name{font-size:clamp(44px,5.1vw,66px);line-height:1.04;color:#2E3D47}
