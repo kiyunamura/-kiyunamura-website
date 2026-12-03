@@ -130,20 +130,29 @@
   "year": 2023
  },
  {
-  "note": "目視確認済み。1枚目=レシート風フライヤーの写真（タイトル・会期・会場iiieの住所等を印字した「お客様控え」デザイン）。2枚目=コラボフード（青いご飯）の写真。3枚目=作品（領収書クッション）の写真。フライヤーは1枚目で従来どおり正しい 【箔押しDM】この回のDM（レシート風フライヤー）も本人の自作箔押しDMと判断できる。1枚目の実物写真で、会期・営業時間の行、合計欄、バーコード部にホログラム箔特有の虹色のまだらな反射が確認できる（2021年「乱痴気外来爆破ツアー」、2022年「自発的対称性びりびり」の箔押しDMと同手法）。",
+  "note": "目視確認済み。1枚目=レシート風フライヤー（DM）の実物写真（本人の告知投稿2023-02-28）。このDMは本人の自作箔押しDM（会期・営業時間の行、合計欄、バーコード部にホログラム箔特有の虹色のまだらな反射が確認できる。2021年「乱痴気外来爆破ツアー」、2022年「自発的対称性びりびり」の箔押しDMと同手法）。2〜6枚目=会期中の展示風景・当日の様子、7〜11枚目=会場で提供したコラボフードの写真（いずれも本人のX投稿2023-03-04〜03-19からサルベージ、2026-12-03）。旧ギャラリーの2枚目（青い米のアップ）と3枚目（屋上で領収書クッションを抱えた写真）は告知投稿の宣材写真で会場の展示風景ではないため、本人の指摘（2026-12-03）を受けて差し替え。",
+  "source": "本人のX投稿（2023-02-28告知／2023-03-04〜19会期中）からサルベージ（2026-12-03）",
   "source_tweet_date": "2023-02-28",
   "title": "Nudge Nudge",
   "venue": "iiie",
   "verified": true,
-  "visual_url": "https://pbs.twimg.com/media/FqD4UMvakAA2kp3.jpg",
+  "visual_url": "data/nudgenudge-dm.jpg",
   "images": [
-   "https://pbs.twimg.com/media/FqD4UMvakAA2kp3.jpg",
-   "https://pbs.twimg.com/media/FqD4UMyaYAAMfJ4.jpg",
-   "https://pbs.twimg.com/media/FqD4UM2aUAEv9J-.jpg"
+   "data/nudgenudge-dm.jpg",
+   "data/nudgenudge-scene-1.jpg",
+   "data/nudgenudge-scene-2.jpg",
+   "data/nudgenudge-scene-3.jpg",
+   "data/nudgenudge-scene-4.jpg",
+   "data/nudgenudge-scene-5.jpg",
+   "data/nudgenudge-food-1.jpg",
+   "data/nudgenudge-food-2.jpg",
+   "data/nudgenudge-food-3.jpg",
+   "data/nudgenudge-food-4.jpg",
+   "data/nudgenudge-food-5.jpg"
   ],
   "year": 2023,
   "graphic_images": [
-   "https://pbs.twimg.com/media/FqD4UMvakAA2kp3.jpg"
+   "data/nudgenudge-dm.jpg"
   ],
   "graphic_note": "GRAPHICページ（GD-01）ではデザイン画像のみ表示する。会場風景・展示作品の写真などの展示アーカイブ画像は graphic_images に含めず、展示歴側のギャラリーでのみ表示する（2026-12-03 本人の指示で分離）。"
  },
