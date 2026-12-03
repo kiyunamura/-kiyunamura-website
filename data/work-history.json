@@ -146,7 +146,7 @@
    ]
   },
   {
-   "client": "テクノバーdfloor（@BARdfloor）",
+   "client": "テクノバーdfloor",
    "description": "テクノバーdfloorからの依頼で製作し納品したカセットテープスタンド。“Cassette Tape”と“Now Playing”の文字を全体にあしらったデザインで、1枚ものはもちろん2枚組・3枚組も置ける仕様。本人いわく受注での製作も受け付けている。",
    "photo_url": "data/job-dfloor-stand-full.jpg",
    "photos": [
@@ -189,16 +189,16 @@
    "title": "食品衛生責任者プレート製作（YaMaO）",
    "year": 2024,
    "date": "2024-06-06",
-   "client": "逆再生（本人確認中。当初dfloorと思われたが本人が訂正の可能性を示唆）",
+   "client": "逆再生",
    "role": "プレート製作（受注制作）",
-   "description": "食品衛生責任者の標識を模した黒アクリルのプレート。「YaMaO」「令和6年6月6日 第666号」等の文言入り。受注制作。依頼元は本人が「逆再生かも」と訂正中。",
+   "description": "食品衛生責任者の標識を模した黒アクリルのプレート。「YaMaO」「令和6年6月6日 第666号」等の文言入り。受注制作。",
    "photo_url": "data/job-dfloor-eisei-1.jpg",
    "photos": [
     "data/job-dfloor-eisei-1.jpg",
     "data/job-dfloor-eisei-2.jpg",
     "data/job-dfloor-eisei-3.jpg"
    ],
-   "source": "本人提供（写真3点、プレート記載の日付 令和6年6月6日）"
+   "source": "本人提供（プレート記載の日付 令和6年6月6日）。依頼元は逆再生と本人が確認（2026-12-04。当初dfloorと思われたが本人が訂正）。写真3点は逆再生から提供されたもの（2026-12-04差し替え）"
   },
   {
    "title": "OUOU廊 書籍商プレート製作",
@@ -207,8 +207,13 @@
    "client": "OUOU廊",
    "role": "プレート製作（受注制作）",
    "description": "大阪市阿倍野区松虫通のアートスペースOUOU廊（1Fギャラリー・カフェ、2F書店）の古物商許可標識を制作。古本屋の営業に必要な許認可番号入りの標識で、本人・OUOU廊ともに「書籍商プレート」と呼称。南村の普段のアクリル作品と雰囲気の似た仕上がりで、壁掛け・棚置きの2通りの設置が可能。2026年6月、同廊のプレオープンに先立って取り付けられ、書店エリア店頭に配置。",
-   "photo_url": null,
-   "source": "OUOU廊 Instagram投稿（2026-06-19、https://www.instagram.com/p/DZv__emkuQ7/）。本人のInstagramストーリーズでも「書籍商プレートを制作させていただきました」と告知"
+   "photo_url": "data/job-ouou-plate-1.jpg",
+   "photos": [
+    "data/job-ouou-plate-1.jpg",
+    "data/job-ouou-plate-2.jpg",
+    "data/job-ouou-plate-3.jpg"
+   ],
+   "source": "本人提供（写真3点、2026-12-04）。OUOU廊 Instagram投稿（2026-06-19、https://www.instagram.com/p/DZv__emkuQ7/）。本人のInstagramストーリーズでも「書籍商プレートを制作させていただきました」と告知"
   },
   {
    "title": "図面柄グッズ制作（図面アクリルキーホルダー）",
