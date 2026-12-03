@@ -575,12 +575,19 @@
      ("スマ電") notice design — it is NOT a work, and its dialog
      note says so (artist correction, 2026-12-03) */
   var EX_VISUAL_NOTES=window.__D.EX_VISUAL_NOTES;
+  /* GRAPHIC (GD-01) design-only image subsets + their dialog notes
+     (built in loader.js from exhibition-visuals.json graphic_images):
+     venue scenes / work photos stay in the exhibition history only */
+  var GD_VISUALS=window.__D.GD_VISUALS||{};
+  var GD_VISUAL_NOTES=window.__D.GD_VISUAL_NOTES||{};
   function exImgs(title){ return EX_VISUALS[title]||[]; }
   function exMain(title){ var a=EX_VISUALS[title]; return a&&a.length?a[0]:null; }
+  function gdImgs(title){ var a=GD_VISUALS[title]; return (a&&a.length)?a:exImgs(title); }
   var flyerDlg=document.getElementById("flyerDlg");
-  function openFlyer(title, sub, imgs, start, kindLabel){
+  function openFlyer(title, sub, imgs, start, kindLabel, notesMap){
     if(typeof imgs==="string") imgs=[imgs];
     if(!imgs || !imgs.length) return;
+    var effNotes=notesMap||EX_VISUAL_NOTES[title]||{};
     var imgEl=document.getElementById("flyerDlgImg");
     var kindEl=document.getElementById("flyerDlgKind");
     var thumbsEl=document.getElementById("flyerThumbs");
@@ -607,8 +614,7 @@
         ? "IMAGE "+(i+1)+" / "+imgs.length+(i===0?"（メイン：表面／キービジュアル）":"（追加画像）")
         : (kindLabel ? "COVER IMAGE" : "FLYER / KEY VISUAL"))));
       var noteEl=document.getElementById("flyerDlgNote");
-      var notes=EX_VISUAL_NOTES[title];
-      var note=notes?notes[i]:null;
+      var note=effNotes?effNotes[i]:null;
       if(noteEl){ noteEl.textContent=note||""; noteEl.style.display=note?"":"none"; }
       thumbsEl.querySelectorAll(".dt-thumb").forEach(function(b,j){ b.classList.toggle("on", j===i); });
       var galGridSync=document.getElementById("flyerGalleryGrid");
@@ -641,7 +647,7 @@
     if(galSec && galGrid && imgs.length>gStart){
       for(var gi=gStart; gi<imgs.length; gi++){
         (function(idx){
-          var note=(EX_VISUAL_NOTES[title]||{})[idx];
+          var note=effNotes[idx];
           var b=document.createElement("button");
           b.type="button"; b.className="fg-item"; b.dataset.idx=idx;
           b.setAttribute("aria-label","展示風景・詳細の写真 "+(idx+1)+" / "+imgs.length+" を大きく表示");
@@ -978,7 +984,10 @@
   }
 
   /* graphic design: own exhibition flyers — all self-designed; images are
-     the existing exhibition visuals (EX_VISUALS), newest first.
+     the existing exhibition visuals (EX_VISUALS), newest first. Titles
+     with a graphic_images subset in exhibition-visuals.json show design
+     images only here; venue scenes / work photos are exhibition-history
+     material and stay in the EX_VISUALS gallery (artist, 2026-12-03).
      「ローカルディスク(D:)」(2025) is NOT listed: its DM was not designed
      by the artist (design_credit: not_by_artist in design-work.json,
      confirmed by the artist 2026-12-03). Its visuals stay in EX_VISUALS
@@ -995,7 +1004,7 @@
       b.innerHTML='<span class="stage"><img src="'+exMain(o.t)+'" alt="「'+esc(o.t)+'」の'+kindLbl+'" loading="lazy"></span>'
         +'<span class="cap"><b>'+o.y+'</b><span class="tt">'+esc(o.t)+'</span>'
         +(o.kind? '<span class="kind">'+esc(o.kind)+'</span>': "")+'</span>';
-      b.addEventListener("click",function(){ openFlyer(o.t, o.y+"年／"+(o.kind? o.kind+"／": "")+"デザイン：南村杞憂", exImgs(o.t), 0); });
+      b.addEventListener("click",function(){ openFlyer(o.t, o.y+"年／"+(o.kind? o.kind+"／": "")+"デザイン：南村杞憂", gdImgs(o.t), 0, null, GD_VISUAL_NOTES[o.t]); });
       ownEl.appendChild(b);
     });
   }

@@ -11,7 +11,12 @@
    "https://pbs.twimg.com/media/DrehQkeU4AEyjcx.jpg",
    "https://pbs.twimg.com/media/DrehQkMU8AA8f5l.jpg"
   ],
-  "year": 2018
+  "year": 2018,
+  "graphic_images": [
+   "https://pbs.twimg.com/media/DrehQkKUcAAAVPD.jpg",
+   "https://pbs.twimg.com/media/DrehQkeU4AEyjcx.jpg"
+  ],
+  "graphic_note": "GRAPHICページ（GD-01）ではデザイン画像のみ表示する。会場風景・展示作品の写真などの展示アーカイブ画像は graphic_images に含めず、展示歴側のギャラリーでのみ表示する（2026-12-03 本人の指示で分離）。"
  },
  {
   "note": "目視確認済み。1枚目=キービジュアル表面（タイトル・会期2019.03.19-03.24表記、会場名なし）。2枚目=ポストカード裏面（会場・喫茶マチモの住所・地図・開場時間）。従来どおり正しい",
@@ -38,7 +43,12 @@
    "~/workspace/kiyunamura-website/data/statement-internet-sou-1.jpg",
    "~/workspace/kiyunamura-website/data/statement-internet-sou-2.jpg"
   ],
-  "year": 2020
+  "year": 2020,
+  "graphic_images": [
+   "https://pbs.twimg.com/media/EeO5xUHU4AE6QFb.jpg",
+   "~/workspace/kiyunamura-website/data/statement-internet-sou-2.jpg"
+  ],
+  "graphic_note": "GRAPHICページ（GD-01）ではデザイン画像のみ表示する。会場風景・展示作品の写真などの展示アーカイブ画像は graphic_images に含めず、展示歴側のギャラリーでのみ表示する（2026-12-03 本人の指示で分離）。"
  },
  {
   "note": "目視確認済み。1枚目=印刷フライヤーの写真（タイトル・会期2021/06/17-06/28・会場cafe Anamune・QRコード入り）。ただし情報量の多い面で、表面にあたるキービジュアル面は告知ツイート内に確認できなかったため、この写真をメインとした。2枚目=コラボメニュー表。3枚目=作品（アクリル）の写真 【箔押しDM】この回のDMは、本人が1枚ずつオーロラホログラムをまだらに箔押しして作った自作DM（1点もの）。本人の投稿（2021-05-28 https://x.com/kiyunamura/status/1398228988208635904 ※添付は動画）。静止画でも確認でき、1枚目の告知写真そのものが箔押しDMの実物で、タイトル・QRコード等に虹色の反射が見える。追加した最後の写真は2021-06-01の投稿（DMハガキ設置場所の告知）で、複数枚を並べると1枚ごとに箔の色味・のり方が異なることが分かる。ローカル保存：data/dm-ranchi-foil-1.jpg",
@@ -53,7 +63,13 @@
    "https://pbs.twimg.com/media/E2YgI3qVoAAzfXL.jpg",
    "/home/hatch/workspace/kiyunamura-website/data/dm-ranchi-foil-1.jpg"
   ],
-  "year": 2021
+  "year": 2021,
+  "graphic_images": [
+   "https://pbs.twimg.com/media/E2YgI3pVUAEby_n.jpg",
+   "https://pbs.twimg.com/media/E2YgI3qVgAEkjaH.jpg",
+   "/home/hatch/workspace/kiyunamura-website/data/dm-ranchi-foil-1.jpg"
+  ],
+  "graphic_note": "GRAPHICページ（GD-01）ではデザイン画像のみ表示する。会場風景・展示作品の写真などの展示アーカイブ画像は graphic_images に含めず、展示歴側のギャラリーでのみ表示する（2026-12-03 本人の指示で分離）。"
  },
  {
   "note": "目視確認済み。本文のみの告知ツイート（2022-10-25）には画像なし。初日ツイート（2022-10-27）の写真がフライヤー（ラベルシールシート）で、タイトル・会期2022.10.27-11.13・会場（前衛喫茶マチモ）が繰り返し印字されている。従来どおり正しい。この回のDMは、ラベルシール風DMに本人が1点ずつ直筆サインをホログラム箔押しした自作DM。「DMが既に1点もの」と本人が投稿（2022-10-25 https://x.com/kiyunamura/status/1584894616914243584 、写真4点が dm-nudgenudge-1〜2.jpg ほか）。来場者 @shirosk の写真（2022-10-30「個展DMもらった。手作り箔押しー」）が dm-nudgenudge-3〜4.jpg。（訂正：この回のDMに「nudgenudge」という愛称はない。「Nudge Nudge」は2023年の別個展のレシート風箔押しDMを指す。2026-12-03本人確認。ファイル名は当時の命名のまま不変）",
@@ -95,7 +111,11 @@
    "https://pbs.twimg.com/media/FqD4UMyaYAAMfJ4.jpg",
    "https://pbs.twimg.com/media/FqD4UM2aUAEv9J-.jpg"
   ],
-  "year": 2023
+  "year": 2023,
+  "graphic_images": [
+   "https://pbs.twimg.com/media/FqD4UMvakAA2kp3.jpg"
+  ],
+  "graphic_note": "GRAPHICページ（GD-01）ではデザイン画像のみ表示する。会場風景・展示作品の写真などの展示アーカイブ画像は graphic_images に含めず、展示歴側のギャラリーでのみ表示する（2026-12-03 本人の指示で分離）。"
  },
  {
   "note": "目視確認済み。1枚目=フライヤー表面（タイトル・会期2023/09/22-10/04・会場新宿眼科画廊）。2枚目=裏面（情報面・開廊時間・地図）。従来どおり正しい",
@@ -148,7 +168,12 @@
    "https://pbs.twimg.com/media/GJP1Yd9bkAAlXe7.jpg",
    "https://pbs.twimg.com/media/GJP1Yd-bcAAa5UR.jpg"
   ],
-  "year": 2024
+  "year": 2024,
+  "graphic_images": [
+   "https://pbs.twimg.com/media/GJP1Yd-bgAAsdNH.jpg",
+   "https://pbs.twimg.com/media/GJP1Yd9bkAAlXe7.jpg"
+  ],
+  "graphic_note": "GRAPHICページ（GD-01）ではデザイン画像のみ表示する。会場風景・展示作品の写真などの展示アーカイブ画像は graphic_images に含めず、展示歴側のギャラリーでのみ表示する（2026-12-03 本人の指示で分離）。"
  },
  {
   "note": "【順序を修正】従来メインだった2枚目はフライヤー裏面（情報面：タイトル・会期2024/08/10〜08/13・会場藤本生花店レンタルスペース・プロフィール・地図）だった。1枚目=タイトル入りパターン柄のキービジュアル（表面）を先頭に変更。3枚目=DMカード実物の写真（表面パターン柄と裏面情報面の両方） 【変形DM】この回のDMもフォルダ（ファイル）型の変形DM（本人がレーザーカットで制作）。3枚目の写真がその実物（表面パターン柄＋情報面カード、コンクリート床に置いた実物写真）。ローカル保存：data/dm-tksm-shaped-1.jpg",
@@ -213,7 +238,11 @@
    "https://pbs.twimg.com/media/GyXG57Ra4AER9Y0.jpg",
    "https://pbs.twimg.com/media/GyXG57Oa4AEUVef.jpg"
   ],
-  "year": 2025
+  "year": 2025,
+  "graphic_images": [
+   "https://pbs.twimg.com/media/GyXG57Ra4AER9Y0.jpg"
+  ],
+  "graphic_note": "GRAPHICページ（GD-01）ではデザイン画像のみ表示する。会場風景・展示作品の写真などの展示アーカイブ画像は graphic_images に含めず、展示歴側のギャラリーでのみ表示する（2026-12-03 本人の指示で分離）。"
  },
  {
   "note": "目視確認済み。1枚目=タイトル入りパターン柄キービジュアル（会期・会場の表記なし）。2枚目=会場風景。3枚目=作品写真。キービジュアルを確認したため verified を true に変更",
@@ -227,7 +256,11 @@
    "https://pbs.twimg.com/media/G3Y7U4EX0AARwgs.jpg",
    "https://pbs.twimg.com/media/G3Y7U3-WkAAbFQ1.jpg"
   ],
-  "year": 2025
+  "year": 2025,
+  "graphic_images": [
+   "https://pbs.twimg.com/media/G3Y7U39XAAAcqTg.jpg"
+  ],
+  "graphic_note": "GRAPHICページ（GD-01）ではデザイン画像のみ表示する。会場風景・展示作品の写真などの展示アーカイブ画像は graphic_images に含めず、展示歴側のギャラリーでのみ表示する（2026-12-03 本人の指示で分離）。"
  },
  {
   "note": "目視確認済み。1枚目=キービジュアル（タイトル表記あり、会期・会場の表記なし）。2枚目=コラボメニュー表（会期2025/11/20〜12/07の表記あり）。キービジュアルを確認したため verified を true に変更",
@@ -289,7 +322,12 @@
    "~/workspace/kiyunamura-website/data/sou-tokyo-tour-2.jpg",
    "~/workspace/kiyunamura-website/data/sou-tokyo-tour-3.jpg"
   ],
-  "note": "【キービジュアル発見】告知投稿（2020-08-17 https://x.com/kiyunamura/status/1295320997462081537 ）の添付は静止画ではなく、グリッチアニメーションの動くキービジュアルだった（X上はvideo形式・10.4秒・1066×720。本人の記憶通りGIF的なアニメーション形式）。デザインはネオン風「インターネット葬」タイトル＋「PLAY AGAIN? YES/NO」ダイアログ＋会期・会場情報で構成された正式な告知ビジュアル。サイト表示用にGIF化したもの（sou-tokyo-tour-visual.gif、640×432）を先頭に登録。原寸mp4は sou-tokyo-tour-visual.mp4、代表フレーム静止画は sou-tokyo-tour-visual-still.jpg。後続の3点は本人の在廊告知投稿（2020-09-08）添付の新作写真（食費ラベル風ぬいぐるみ／マチモ店内のネオン風作品）。紙のDM/フライヤー静止画は確認できず、このアニメーションビジュアルが実質のキービジュアル。"
+  "note": "【キービジュアル発見】告知投稿（2020-08-17 https://x.com/kiyunamura/status/1295320997462081537 ）の添付は静止画ではなく、グリッチアニメーションの動くキービジュアルだった（X上はvideo形式・10.4秒・1066×720。本人の記憶通りGIF的なアニメーション形式）。デザインはネオン風「インターネット葬」タイトル＋「PLAY AGAIN? YES/NO」ダイアログ＋会期・会場情報で構成された正式な告知ビジュアル。サイト表示用にGIF化したもの（sou-tokyo-tour-visual.gif、640×432）を先頭に登録。原寸mp4は sou-tokyo-tour-visual.mp4、代表フレーム静止画は sou-tokyo-tour-visual-still.jpg。後続の3点は本人の在廊告知投稿（2020-09-08）添付の新作写真（食費ラベル風ぬいぐるみ／マチモ店内のネオン風作品）。紙のDM/フライヤー静止画は確認できず、このアニメーションビジュアルが実質のキービジュアル。",
+  "graphic_images": [
+   "~/workspace/kiyunamura-website/data/sou-tokyo-tour-visual.gif",
+   "~/workspace/kiyunamura-website/data/sou-tokyo-tour-visual-still.jpg"
+  ],
+  "graphic_note": "GRAPHICページ（GD-01）ではデザイン画像のみ表示する。会場風景・展示作品の写真などの展示アーカイブ画像は graphic_images に含めず、展示歴側のギャラリーでのみ表示する（2026-12-03 本人の指示で分離）。"
  },
  {
   "title": "kiyunamura_tky.zip",

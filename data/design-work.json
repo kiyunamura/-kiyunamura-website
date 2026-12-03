@@ -252,7 +252,7 @@
     "year": 2026
    }
   ],
-  "note": "本人の個展・参加展示のフライヤー／DMは全て本人のデザイン。画像データは exhibition-visuals.json に収録済みのため、ここでは展示タイトルで参照するのみ（画像の複製はしない）。",
+  "note": "本人の個展・参加展示のフライヤー／DMは全て本人のデザイン。画像データは exhibition-visuals.json に収録済みのため、ここでは展示タイトルで参照するのみ（画像の複製はしない）。 GRAPHICページ（GD-01）の拡大表示ではデザイン画像（フライヤー表面・裏面、キービジュアル、DM実物の写真）のみを表示する。会場風景・展示作品の写真などの展示アーカイブ画像は exhibition-visuals.json の graphic_images から除外し、展示歴側のギャラリーでのみ表示する（2026-12-03 本人の指示で分離）。",
   "reference_file": "exhibition-visuals.json"
  },
  "unconfirmed": [
