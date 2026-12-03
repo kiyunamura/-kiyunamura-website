@@ -148,7 +148,7 @@
   "graphic_note": "GRAPHICページ（GD-01）ではデザイン画像のみ表示する。会場風景・展示作品の写真などの展示アーカイブ画像は graphic_images に含めず、展示歴側のギャラリーでのみ表示する（2026-12-03 本人の指示で分離）。"
  },
  {
-  "note": "目視確認済み。1枚目=フライヤー表面（タイトル・会期2023/09/22-10/04・会場新宿眼科画廊）。2枚目=裏面（情報面・開廊時間・地図）。従来どおり正しい",
+  "note": "目視確認済み。1枚目=フライヤー表面（タイトル・会期2023/09/22-10/04・会場新宿眼科画廊）。2枚目=裏面（情報面・開廊時間・地図）。従来どおり正しい 裏面のデザインはカフェギャラリーきのねのまことさんによる。DMはトレーシングペーパーに印刷した表面と情報面のカードを組み合わせたもので、トレーシングペーパーを使う発案もまことさんによる（2026-12-03本人確認）。3枚目=DMの実物写真（本人のX投稿 2023-09-17「DM配布中」より。トレーシングペーパー越しに下のカードが透けて見える）。",
   "source_tweet_date": "2023-09-09",
   "title": "インターネット・キッチュ",
   "venue": "新宿眼科画廊",
@@ -156,9 +156,15 @@
   "visual_url": "https://pbs.twimg.com/media/F5lNsi7aMAAzpaO.jpg",
   "images": [
    "https://pbs.twimg.com/media/F5lNsi7aMAAzpaO.jpg",
-   "https://pbs.twimg.com/media/F5lNsi8bQAAFHXk.jpg"
+   "https://pbs.twimg.com/media/F5lNsi8bQAAFHXk.jpg",
+   "data/internet-kitsch-dm-physical.jpg"
   ],
-  "year": 2023
+  "year": 2023,
+  "graphic_images": [
+   "https://pbs.twimg.com/media/F5lNsi7aMAAzpaO.jpg",
+   "https://pbs.twimg.com/media/F5lNsi8bQAAFHXk.jpg",
+   "data/internet-kitsch-dm-physical.jpg"
+  ]
  },
  {
   "note": "目視確認済み。1枚目=フライヤー表面（タイトル・会期2023/12/07〜12/17・会場Laugh & Peace Art Gallery）。2枚目=裏面（情報面・地図）。従来どおり正しい。裏面のデザインはカフェギャラリーきのねのまことさんによる（2026-12-03本人確認）。",
