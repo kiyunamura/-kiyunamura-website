@@ -1,5 +1,19 @@
 [
  {
+  "title": "メシベノ解剖学",
+  "venue": "金魚カフェ",
+  "year": 2015,
+  "visual_url": "data/meshibe-dm-1.jpg",
+  "images": [
+   "data/meshibe-dm-1.jpg"
+  ],
+  "graphic_images": [
+   "data/meshibe-dm-1.jpg"
+  ],
+  "source": "本人のFacebook投稿（2015-06-21）からサルベージ（2026-12-03）",
+  "note": "有志展「メシベノ解剖学」（2015-06-14〜06-21 12:00-18:00、金魚カフェ2F、大阪市阿倍野区阪南町1丁目52-5）のDM画像。本人のFacebook最終日告知投稿（2015-06-21）に添付されていたものをサルベージした。出展はウメノミキ＋キムラユウナ＋タニマコト＋ツジムラシホミ。本人の自作デザイン（2026-12-03本人確認）。これまで同展のビジュアルは未登録だった。"
+ },
+ {
   "note": "目視確認済み。1枚目=フライヤー表面（タイトル・会期2018/11/08-11/18・会場Guignol 2F表記）。2枚目=ポストカード裏面（情報面・地図）。3枚目=会場Guignol外観の写真。従来の1枚目が表面で正しい",
   "source_tweet_date": "2018-11-08",
   "title": "シールドコイル探査日誌",
@@ -95,7 +109,9 @@
   "verified": true,
   "visual_url": "~/workspace/kiyunamura-website/data/so2-visual.jpg",
   "images": [
-   "~/workspace/kiyunamura-website/data/so2-visual.jpg"
+   "~/workspace/kiyunamura-website/data/so2-visual.jpg",
+   "data/scene-internet-sou2-1.jpg",
+   "data/scene-internet-sou2-2.jpg"
   ],
   "year": 2023
  },
@@ -197,7 +213,9 @@
   "verified": true,
   "visual_url": "https://pbs.twimg.com/media/GbwPijfaEAApUpo.jpg",
   "images": [
-   "https://pbs.twimg.com/media/GbwPijfaEAApUpo.jpg"
+   "https://pbs.twimg.com/media/GbwPijfaEAApUpo.jpg",
+   "data/scene-kyt-zip-1.jpg",
+   "data/scene-kyt-zip-2.jpg"
   ],
   "year": 2024
  },
@@ -332,10 +350,22 @@
  {
   "title": "kiyunamura_tky.zip",
   "images": [
-   "~/workspace/kiyunamura-website/data/tky-zip-visual.jpg"
+   "~/workspace/kiyunamura-website/data/tky-zip-visual.jpg",
+   "data/scene-tky-zip-1.jpg"
   ],
   "visual_url": "~/workspace/kiyunamura-website/data/tky-zip-visual.jpg",
   "note": "【2026-12-03 本人が画像を提供】方眼紙の地に作品写真（カーソル、エラーウィンドウ、カセットテープ、MOTELタグ、領収書、QRコード、バーコード等）が散らばり「kiyunamura_tky.zip」の文字が繰り返し入った総柄デザインのキービジュアル。"
+ },
+ {
+  "title": "kiyunamura_nnymak.tmp",
+  "images": [
+   "data/nnymak-visual.jpg",
+   "data/nnymak-scene-1.jpg",
+   "data/nnymak-scene-2.jpg",
+   "data/nnymak-scene-3.jpg"
+  ],
+  "visual_url": "data/nnymak-visual.jpg",
+  "note": "【2026-12-03 本人が画像を提供】水色のギンガムチェックの地に作品（パソコンのぬいぐるみ、カーソル、位牌、領収書クッション、フォルダポーチ、QRコード、バーコード等）が散らばり「kiyunamura_nnymak.tmp」の文字が繰り返し入った総柄デザインのキービジュアル。会期・会場の表記なし"
  },
  {
   "title": "dope girl",
@@ -348,5 +378,298 @@
   ],
   "source": "イロリムラ公式サイト 2018年イベント案内ブログ（irorimura2018.sblo.jp/article/182720233.html）の先頭画像。原寸303×450をローカル保存：data/dope-girl-dm.jpg",
   "note": "目視確認済み。DM画像そのもの：ピンクの「dope girl」タイトル＋モデル本人の写真＋周囲に作品を配したメインビジュアルで、下部に「は ま や トモミキシ 共同主催グループ展」と明記。会場イロリムラ公式アーカイブ（89α 2018）にも同じ画像が使われている。本人のXアーカイブ・Facebookサルベージには告知画像は残っておらず、会場公式ブログが唯一の入手元（原寸が小さいのは元のアップロードサイズのため）。"
+ },
+ {
+  "title": "AFAF2024",
+  "venue": "福岡国際センター（E210 アトリエ三月）",
+  "year": 2024,
+  "visual_url": "data/scene-afaf2024-1.jpg",
+  "images": [
+   "data/scene-afaf2024-1.jpg",
+   "data/scene-afaf2024-2.jpg"
+  ],
+  "source": "本人のX投稿",
+  "note": "展示風景サルベージ（2026-12-03）で追加。本人のX投稿の写真・公式フライヤー画像をもとに登録。"
+ },
+ {
+  "title": "tagboat Art Fair 2024",
+  "venue": "東京都立産業貿易センター浜松町館",
+  "year": 2024,
+  "visual_url": "data/scene-tagboat2024-1.jpg",
+  "images": [
+   "data/scene-tagboat2024-1.jpg",
+   "data/scene-tagboat2024-2.jpg"
+  ],
+  "source": "本人のX投稿",
+  "note": "展示風景サルベージ（2026-12-03）で追加。本人のX投稿の写真・公式フライヤー画像をもとに登録。"
+ },
+ {
+  "title": "KOBE ART MARCHÉ 2025",
+  "venue": "神戸メリケンパークオリエンタルホテル 7F（732号室 アトリエ三月）",
+  "year": 2025,
+  "visual_url": "data/scene-kam2025-1.jpg",
+  "images": [
+   "data/scene-kam2025-1.jpg",
+   "data/scene-kam2025-2.jpg",
+   "data/scene-kam2025-3.jpg"
+  ],
+  "source": "本人のX投稿",
+  "note": "展示風景サルベージ（2026-12-03）で追加。本人のX投稿の写真・公式フライヤー画像をもとに登録。"
+ },
+ {
+  "title": "tagboat Art Fair 2025",
+  "venue": "東京都立産業貿易センター浜松町館",
+  "year": 2025,
+  "visual_url": "data/scene-tagboat2025-1.jpg",
+  "images": [
+   "data/scene-tagboat2025-1.jpg",
+   "data/scene-tagboat2025-2.jpg"
+  ],
+  "source": "本人のX投稿",
+  "note": "展示風景サルベージ（2026-12-03）で追加。本人のX投稿の写真・公式フライヤー画像をもとに登録。"
+ },
+ {
+  "title": "KOGEI Art Fair Kanazawa 2025",
+  "venue": "ハイアットセントリック金沢",
+  "year": 2025,
+  "visual_url": "data/scene-kogei2025-1.jpg",
+  "images": [
+   "data/scene-kogei2025-1.jpg"
+  ],
+  "source": "本人のX投稿",
+  "note": "展示風景サルベージ（2026-12-03）で追加。本人のX投稿の写真・公式フライヤー画像をもとに登録。"
+ },
+ {
+  "title": "Tokyo Contemporary / tagboat",
+  "venue": "東京都立産業貿易センター浜松町館 展示場2階（東京ポートシティ竹芝）",
+  "year": 2026,
+  "visual_url": "data/scene-tokyocontemp-1.jpg",
+  "images": [
+   "data/scene-tokyocontemp-1.jpg",
+   "data/scene-tokyocontemp-2.jpg",
+   "data/scene-tokyocontemp-3.jpg",
+   "data/scene-tokyocontemp-4.jpg"
+  ],
+  "source": "本人のX投稿",
+  "note": "展示風景サルベージ（2026-12-03）で追加。本人のX投稿の写真・公式フライヤー画像をもとに登録。"
+ },
+ {
+  "title": "KOBE ART MARCHÉ 2026",
+  "venue": "神戸メリケンパークオリエンタルホテル（750号室 アトリエ三月）",
+  "year": 2026,
+  "visual_url": "data/scene-kam2026-1.jpg",
+  "images": [
+   "data/scene-kam2026-1.jpg"
+  ],
+  "source": "本人のX投稿",
+  "note": "展示風景サルベージ（2026-12-03）で追加。本人のX投稿の写真・公式フライヤー画像をもとに登録。"
+ },
+ {
+  "title": "メタセコイア・キョウマチボリ・アートフェア2023",
+  "venue": "JIKAN<space>（京町堀エリア内）",
+  "year": 2023,
+  "visual_url": "data/metasequoia2023-visual.jpg",
+  "images": [
+   "data/metasequoia2023-visual.jpg",
+   "data/scene-metasequoia2023-1.jpg",
+   "data/scene-metasequoia2023-2.jpg"
+  ],
+  "source": "本人のX投稿",
+  "note": "展示風景サルベージ（2026-12-03）で追加。本人のX投稿の写真・公式フライヤー画像をもとに登録。"
+ },
+ {
+  "title": "404チャイナ展",
+  "venue": "元映画館",
+  "year": 2024,
+  "visual_url": "data/scene-404china-1.jpg",
+  "images": [
+   "data/scene-404china-1.jpg",
+   "data/scene-404china-2.jpg",
+   "data/scene-404china-3.jpg",
+   "data/scene-404china-4.jpg"
+  ],
+  "source": "本人のX投稿",
+  "note": "展示風景サルベージ（2026-12-03）で追加。本人のX投稿の写真・公式フライヤー画像をもとに登録。"
+ },
+ {
+  "title": "Tangled Dimensions（下村悠天、南村杞憂、ももえ）",
+  "venue": "YOD TOKYO",
+  "year": 2025,
+  "visual_url": "data/tangled-dimensions-visual.jpg",
+  "images": [
+   "data/tangled-dimensions-visual.jpg",
+   "data/scene-tangled-1.jpg"
+  ],
+  "source": "本人のX投稿",
+  "note": "展示風景サルベージ（2026-12-03）で追加。本人のX投稿の写真・公式フライヤー画像をもとに登録。"
+ },
+ {
+  "title": "Plastics（手島領、南村杞憂、フルフォード素馨）",
+  "venue": "tagboat（タグボートギャラリー）",
+  "year": 2025,
+  "visual_url": "data/plastics-visual.jpg",
+  "images": [
+   "data/plastics-visual.jpg",
+   "data/scene-plastics-1.jpg"
+  ],
+  "source": "本人のX投稿",
+  "note": "展示風景サルベージ（2026-12-03）で追加。本人のX投稿の写真・公式フライヤー画像をもとに登録。"
+ },
+ {
+  "title": "リミナル（南村杞憂 + 中山大成）",
+  "venue": "DJURGARDEN",
+  "year": 2026,
+  "visual_url": "data/liminal-visual.jpg",
+  "images": [
+   "data/liminal-visual.jpg"
+  ],
+  "source": "本人のX投稿",
+  "note": "展示風景サルベージ（2026-12-03）で追加。本人のX投稿の写真・公式フライヤー画像をもとに登録。"
+ },
+ {
+  "title": "ザ・画廊9",
+  "venue": "LAUGH & PEACE ART GALLERY OSAKA",
+  "year": 2024,
+  "visual_url": "data/garou9-flyer-1.jpg",
+  "images": [
+   "data/garou9-flyer-1.jpg",
+   "data/garou9-flyer-2.jpg"
+  ],
+  "source": "本人のX投稿／LAUGH & PEACE ART公式ページ",
+  "note": "展示風景サルベージ（2026-12-03）で追加。本人のX投稿の写真・公式フライヤー画像をもとに登録。公式ページ（https://laugh-peace-art.com/exhibition/thegallery9/）にも同一のフライヤー表裏が掲載されていることを確認（2026-12-03）。登録済みのローカル画像の方が高解像度のため差し替えなし。同ページの残りの画像は出演者・出展アーティストの宣材写真のみで、展示風景・会場写真はなかった。"
+ },
+ {
+  "title": "電脳EXHIBITION -Pixel.Art.-",
+  "venue": "奈良 蔦屋書店（2F特設会場）",
+  "year": 2024,
+  "visual_url": "data/scene-denno-1.jpg",
+  "images": [
+   "data/scene-denno-1.jpg",
+   "data/scene-denno-2.jpg"
+  ],
+  "source": "本人のX投稿",
+  "note": "展示風景サルベージ（2026-12-03）で追加。本人のX投稿の写真・公式フライヤー画像をもとに登録。"
+ },
+ {
+  "title": "デザインフェスタvol.60",
+  "venue": "東京ビッグサイト 西館 L135",
+  "year": 2024,
+  "visual_url": "data/scene-desafes60-1.jpg",
+  "images": [
+   "data/scene-desafes60-1.jpg",
+   "data/scene-desafes60-2.jpg",
+   "data/scene-desafes60-3.jpg"
+  ],
+  "source": "本人のX投稿",
+  "note": "展示風景サルベージ（2026-12-03）で追加。本人のX投稿の写真・公式フライヤー画像をもとに登録。"
+ },
+ {
+  "title": "デザインフェスタvol.61",
+  "venue": "東京ビッグサイト 西館3階（合同出展ブース「迷光夜市」）",
+  "year": 2025,
+  "visual_url": "data/scene-desafes61-1.jpg",
+  "images": [
+   "data/scene-desafes61-1.jpg",
+   "data/scene-desafes61-2.jpg"
+  ],
+  "source": "本人のX投稿",
+  "note": "展示風景サルベージ（2026-12-03）で追加。本人のX投稿の写真・公式フライヤー画像をもとに登録。"
+ },
+ {
+  "title": "norm Art & Design Festival 2022",
+  "venue": "W大阪（906号室）",
+  "year": 2022,
+  "visual_url": "data/norm2022-visual.jpg",
+  "images": [
+   "data/norm2022-visual.jpg"
+  ],
+  "source": "本人のX投稿",
+  "note": "展示風景サルベージ（2026-12-03）で追加。本人のX投稿の写真・公式フライヤー画像をもとに登録。"
+ },
+ {
+  "title": "アートストリーム2019",
+  "venue": "大丸心斎橋店 北館14階",
+  "year": 2019,
+  "visual_url": "data/artstream2019-visual.jpg",
+  "images": [
+   "data/artstream2019-visual.jpg"
+  ],
+  "source": "本人のX投稿",
+  "note": "展示風景サルベージ（2026-12-03）で追加。本人のX投稿の写真・公式フライヤー画像をもとに登録。"
+ },
+ {
+  "title": "Whereabouts Art fair \"Many Many\"",
+  "venue": "BEM",
+  "year": 2021,
+  "visual_url": "data/whereabouts-flyer-1.jpg",
+  "images": [
+   "data/whereabouts-flyer-1.jpg",
+   "data/whereabouts-flyer-2.jpg"
+  ],
+  "source": "本人のX投稿",
+  "note": "展示風景サルベージ（2026-12-03）で追加。本人のX投稿の写真・公式フライヤー画像をもとに登録。"
+ },
+ {
+  "title": "熱視線 vol.3",
+  "venue": "中崎町ホール",
+  "year": 2025,
+  "visual_url": "data/nesshisen-vol3-flyer.jpg",
+  "images": [
+   "data/nesshisen-vol3-flyer.jpg",
+   "data/nesshisen-vol3-card.jpg"
+  ],
+  "source": "本人のX投稿",
+  "note": "展示風景サルベージ（2026-12-03）で追加。本人のX投稿の写真・公式フライヤー画像をもとに登録。"
+ },
+ {
+  "title": "熱視線",
+  "venue": "中崎町ホール",
+  "year": 2024,
+  "visual_url": "data/nesshisen2024-flyer.jpg",
+  "images": [
+   "data/nesshisen2024-flyer.jpg",
+   "data/nesshisen2024-map.jpg"
+  ],
+  "source": "本人のX投稿",
+  "note": "展示風景サルベージ（2026-12-03）で追加。本人のX投稿の写真・公式フライヤー画像をもとに登録。"
+ },
+ {
+  "title": "404 Not found",
+  "venue": "rental gallery space albino",
+  "year": 2025,
+  "visual_url": "data/scene-404notfound-1.jpg",
+  "images": [
+   "data/scene-404notfound-1.jpg",
+   "data/scene-404notfound-2.jpg"
+  ],
+  "source": "本人のX投稿",
+  "note": "展示風景サルベージ（2026-12-03）で追加。本人のX投稿の写真・公式フライヤー画像をもとに登録。"
+ },
+ {
+  "title": "OSAKA ART MARKET",
+  "venue": "グランフロント大阪 北館1階 ナレッジプラザ",
+  "year": 2024,
+  "visual_url": "data/scene-oam2024-1.jpg",
+  "images": [
+   "data/scene-oam2024-1.jpg"
+  ],
+  "source": "本人のX投稿",
+  "note": "展示風景サルベージ（2026-12-03）で追加。本人のX投稿の写真・公式フライヤー画像をもとに登録。"
+ },
+ {
+  "title": "テレパシー英会話教室",
+  "venue": "DESIGN FESTA GALLERY WEST 2-C",
+  "year": 2019,
+  "visual_url": "data/telepathy-dm-1.jpg",
+  "images": [
+   "data/telepathy-dm-1.jpg",
+   "data/telepathy-dm-2.jpg"
+  ],
+  "graphic_images": [
+   "data/telepathy-dm-1.jpg",
+   "data/telepathy-dm-2.jpg"
+  ],
+  "source": "本人がDM画像を提供（2026-12-03）",
+  "note": "木村友南・谷崎壮太朗の2人展「テレパシー英会話教室」（2019-12-05〜11、DESIGN FESTA GALLERY原宿 WEST 2-C）のDM表面・裏面。本人が自作デザインであることを確認（2026-12-03）。これまで同展のビジュアルは未登録だった。"
  }
 ]

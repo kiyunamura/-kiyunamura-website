@@ -575,6 +575,11 @@
      ("スマ電") notice design — it is NOT a work, and its dialog
      note says so (artist correction, 2026-12-03) */
   var EX_VISUAL_NOTES=window.__D.EX_VISUAL_NOTES;
+  /* per-exhibition statement texts (exhibitions.json `statement`, via
+     loader's st field): shown in the flyer/detail dialog under a
+     「ステートメント」 heading when the exhibition has one */
+  var EX_STATEMENTS={};
+  EXHIBITIONS_ALL.forEach(function(x){ if(x.st) EX_STATEMENTS[x.t]=x.st; });
   /* GRAPHIC (GD-01) design-only image subsets + their dialog notes
      (built in loader.js from exhibition-visuals.json graphic_images):
      venue scenes / work photos stay in the exhibition history only */
@@ -665,6 +670,19 @@
     }else if(galSec){ galSec.style.display="none"; }
     document.getElementById("flyerDlgTitle").textContent=title;
     document.getElementById("flyerDlgSub").textContent=sub;
+    /* statement section: full text, only when this exhibition has one */
+    var stmtSec=document.getElementById("flyerStmt");
+    var stmtBody=document.getElementById("flyerStmtBody");
+    if(stmtSec&&stmtBody){
+      var stmt=EX_STATEMENTS[title];
+      if(stmt){
+        stmtBody.innerHTML=stmt.split(/\n\n+/).map(function(p){ return "<p>"+esc(p)+"</p>"; }).join("");
+        stmtSec.style.display="";
+      }else{
+        stmtBody.innerHTML="";
+        stmtSec.style.display="none";
+      }
+    }
     show(start||0);
     if(flyerDlg.showModal) flyerDlg.showModal();
   }
@@ -991,10 +1009,14 @@
      「ローカルディスク(D:)」(2025) is NOT listed: its DM was not designed
      by the artist (design_credit: not_by_artist in design-work.json,
      confirmed by the artist 2026-12-03). Its visuals stay in EX_VISUALS
-     for the exhibition history only. */
+     for the exhibition history only. GD-01 is split into two subsections
+     (artist, 2026-12-03): solo shows go to #gdOwnFlyersSolo, group /
+     two-person shows (section: "group" in design-work.json) go to
+     #gdOwnFlyersGroup. */
   var OWN_FLYERS=window.__D.OWN_FLYERS;
-  var ownEl=document.getElementById("gdOwnFlyers");
-  if(ownEl){
+  var ownSoloEl=document.getElementById("gdOwnFlyersSolo");
+  var ownGroupEl=document.getElementById("gdOwnFlyersGroup");
+  if(ownSoloEl&&ownGroupEl){
     OWN_FLYERS.forEach(function(o){
       if(!exMain(o.t)) return;
       var b=document.createElement("button");
@@ -1005,7 +1027,7 @@
         +'<span class="cap"><b>'+o.y+'</b><span class="tt">'+esc(o.t)+'</span>'
         +(o.kind? '<span class="kind">'+esc(o.kind)+'</span>': "")+'</span>';
       b.addEventListener("click",function(){ openFlyer(o.t, o.y+"年／"+(o.kind? o.kind+"／": "")+"デザイン：南村杞憂", gdImgs(o.t), 0, null, GD_VISUAL_NOTES[o.t]); });
-      ownEl.appendChild(b);
+      (o.sec==="group"? ownGroupEl: ownSoloEl).appendChild(b);
     });
   }
   /* graphic design: own workshop flyers — the HONJO FACTOR workshop

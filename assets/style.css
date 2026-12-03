@@ -1454,6 +1454,10 @@
   .gd-sub h4{margin:0;font-family:var(--font-display);font-weight:400;font-size:19px;letter-spacing:.03em}
   .gd-sub .ln{flex:1;border-top:1.5px solid var(--line-soft);transform:translateY(-4px)}
   .gd-sub .c{font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--ink-dim);white-space:nowrap}
+  .gd-sub2{display:flex;align-items:baseline;gap:10px;margin:22px 0 12px}
+  .gd-sub2 h5{margin:0;font-family:var(--font-display);font-weight:400;font-size:15.5px;letter-spacing:.03em}
+  .gd-sub2 .ln{flex:1;border-top:1px dashed var(--line-soft);transform:translateY(-3px)}
+  .gd-sub2 .c{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--ink-dim);white-space:nowrap}
   .gd-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:6px}
   .gd-card{border:2px solid var(--line);background:var(--panel-grad);display:flex;flex-direction:column}
   .gd-stage{background:var(--bg2);border-bottom:2px solid var(--line);display:flex;align-items:center;justify-content:center;height:300px;overflow:hidden;padding:10px}
@@ -1650,6 +1654,11 @@
      menu, back side) laid out as a proper gallery under the key visual;
      clicking one swaps it into the large viewer above */
   .flyer-gallery{margin-top:20px;border-top:1.5px solid var(--line-soft);padding-top:14px}
+  /* flyer dialog: exhibition statement (full text) under its own heading,
+     same band style as the venue & details gallery */
+  .flyer-stmt{margin-top:20px;border-top:1.5px solid var(--line-soft);padding-top:14px}
+  .flyer-stmt-body p{font-size:14.5px;line-height:1.95;margin:0 0 1em;text-align:justify}
+  .flyer-stmt-body p:last-child{margin-bottom:0}
   .fg-title{margin:0 0 10px;font-family:var(--font-display-en);font-weight:700;font-size:15px;letter-spacing:.03em}
   .fg-title .mono{display:block;font-size:10.5px;color:var(--blue);letter-spacing:.22em;font-weight:600;margin-bottom:2px}
   .fg-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
