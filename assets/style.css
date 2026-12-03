@@ -611,17 +611,18 @@
   .hero[data-layout="cover"] .name-jp .rd{font-weight:500}
   .hero[data-layout="cover"] .hero-state{
     background:rgba(244,249,252,.93);color:#2E3D47;
-    border:2px solid var(--line);padding:14px 18px;max-width:30em;
+    border:2px solid var(--line);padding:13px 16px;max-width:27em;font-size:15px;
     /* face clearance (artist's correction, 2026-12-03): the cover
-       photo stays full-bleed; only this box moves — down and slightly
-       narrower — so its top-right corner no longer covers her face
-       in the scene photo. In the ~901-1250px band the masthead fits
-       on one line and the box rides ~90px higher, so it gets a
+       photo stays full-bleed; only this box moves — down and smaller —
+       so its top-right corner no longer covers her face in the scene
+       photo. She asked for a further step down/smaller after seeing
+       the first adjustment live. In the ~901-1250px band the masthead
+       fits on one line and the box rides ~90px higher, so it gets a
        larger push down there. */
-    margin-top:52px;
+    margin-top:76px;
   }
   @media (min-width:901px) and (max-width:1250px){
-    .hero[data-layout="cover"] .hero-state{margin-top:104px}
+    .hero[data-layout="cover"] .hero-state{margin-top:128px}
   }
   .hero[data-layout="cover"] .hero-state b{background:#2E3D47;color:#F4F9FC}
   .hero[data-layout="cover"] .hero-note{
