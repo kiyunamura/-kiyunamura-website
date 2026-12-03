@@ -1,0 +1,183 @@
+{
+ "note": "仕事履歴（展示・作品とは別枠）。出典つき。本人確認前の候補を含む。方針：仕事履歴も作品も展示も、画像が取得できるものは画像付きで載せる（本人の意向 2026-12-03）。",
+ "work_history": [
+  {
+   "client": "京都大学サークルクラッシュ同好会（現・サークルクラッシュ研究所）",
+   "description": "京大NFで発行される会誌の表紙を毎年担当。少なくとも2018年のVol.6.5から2025年まで継続。本人いわく年に1回のほぼ唯一の平面作品（デジタルコラージュ）で、vaporwaveやモンティ・パイソン風、レシート柄など毎年作風が変わる。2021年時点で『ここ3年くらい』担当と述べており、開始は2018年頃。",
+   "role": "会誌表紙デザイン（毎年）",
+   "source": "本人のX投稿 2018-08〜2025-11（毎年の担当告知）",
+   "title": "サークルクラッシュ同好会 会誌表紙デザイン",
+   "year": 2018,
+   "year_end": 2026,
+   "covers": [
+    {
+     "year": 2018,
+     "issue": "Vol.6.5",
+     "photo_url": "https://pbs.twimg.com/media/DnE1u54VAAAQYL7.jpg",
+     "note": "2018年夏コミ発行。本人の表紙イラスト・デザイン（本人のX投稿 2018-08-13／09-14で確認）。2018年は6.5号とvol.7の2冊"
+    },
+    {
+     "year": 2026,
+     "issue": "Vol.15",
+     "photo_url": "https://www.instagram.com/p/DgAbrvjEmWt/",
+     "note": "Instagram告知（2026-11-21）1枚目が表紙。Vol.15、京大NF（11/20〜23）で販売",
+     "full_image_note": "本人が高解像度の見開き全体図を提供（2026-12-03アップロード）"
+    },
+    {
+     "year": 2018,
+     "issue": "vol.7",
+     "photo_url": "https://pbs.twimg.com/media/FFCqM0JaMAIGPAR.jpg",
+     "note": "表紙画像を実物で確認して差し替え（2026-12-03）"
+    },
+    {
+     "year": 2019,
+     "issue": "vol.8",
+     "photo_url": "https://pbs.twimg.com/media/EJ5lXpxU0AAKDGY.jpg",
+     "note": "vaporwave風"
+    },
+    {
+     "year": 2020,
+     "issue": "vol.09",
+     "photo_url": "https://pbs.twimg.com/media/EomT5MuUUAAfzKE.jpg"
+    },
+    {
+     "year": 2021,
+     "issue": "vol.10",
+     "photo_url": "https://pbs.twimg.com/media/FFCqM3gaUAUK3zh.jpg",
+     "note": "表紙画像を実物で確認して差し替え（2026-12-03）"
+    },
+    {
+     "year": 2022,
+     "issue": "研究所 Vol.1",
+     "photo_url": "https://pbs.twimg.com/media/FiGA8J9agAAF21U.jpg"
+    },
+    {
+     "year": 2023,
+     "issue": "Vol.12",
+     "photo_url": "https://pbs.twimg.com/media/F-H4k1sbwAA93Gh.jpg"
+    },
+    {
+     "year": 2024,
+     "issue": "Vol.13",
+     "photo_url": "https://pbs.twimg.com/media/GcuT293bcAAJRs-.jpg"
+    },
+    {
+     "year": 2025,
+     "issue": "Vol.14",
+     "photo_url": "https://pbs.twimg.com/media/G6V_Ex9bQAA_peq.jpg",
+     "note": "自分の作品写真をコラージュ素材に使用"
+    }
+   ]
+  },
+  {
+   "client": "映像作家100人（@eizo100jp）",
+   "description": "青いカーソルをモチーフにした立体トロフィー。シルバーカラーで受賞者ごとに名入れ。サンプルでは文字化けの仮名を仮刻印。デザイン・デジタルファブリケーションを担当。映像作家100人は2026年で20年目のアーカイブプロジェクト。",
+   "photo_url": "https://pbs.twimg.com/media/HIDC97QbwAAVVXL.jpg",
+   "role": "トロフィー製作（デザイン・制作）",
+   "source": "本人のX投稿 2026-05-11、および @eizo100jp 公式投稿",
+   "title": "「映像作家100人2026」受賞トロフィー製作",
+   "year": 2026
+  },
+  {
+   "client": "アトリエ「空白」",
+   "description": "公募企画展「氷晶ノ国のAlice 〜誰も知らない物語〜」への美術協力。",
+   "role": "美術協力",
+   "source": "本人の旧メモ（2015-2018）",
+   "title": "「氷晶ノ国のAlice 〜誰も知らない物語〜」美術協力",
+   "year": 2018
+  },
+  {
+   "client": "青本舎",
+   "description": "文芸誌への寄稿。",
+   "role": "寄稿",
+   "source": "本人の旧メモ（2015-2018）",
+   "title": "インターネット大倫理文学第2巻『問題のある子』寄稿",
+   "year": 2018
+  },
+  {
+   "client": "舞妓アンティークス（京都祇園）",
+   "description": "店舗看板の製作協力。",
+   "role": "看板製作協力",
+   "source": "本人の旧メモ（2015-2018）",
+   "title": "舞妓アンティークス 看板製作協力",
+   "year": 2015
+  },
+  {
+   "title": "エッセイ「変わっていたいと不健全を夢見ることはとっても健全だ」寄稿",
+   "year": 2019,
+   "role": "寄稿",
+   "client": null,
+   "description": "南村杞憂名義で短いエッセイを寄稿。2019年5月6日の文学フリマで販売された冊子に収録（誌名は未確認）。",
+   "source": "本人のX投稿 2019-05-01"
+  },
+  {
+   "title": "インターネット大倫理文学 新刊寄稿",
+   "year": 2018,
+   "role": "寄稿",
+   "client": null,
+   "description": "インターネット大倫理文学の新刊に寄稿。2018年9月9日の文学フリマ大阪で販売（第2巻『問題のある子』とは別の寄稿として本人が告知）。",
+   "source": "本人のX投稿 2018-08-21／2018-09-09"
+  },
+  {
+   "client": "カフェギャラリーきのね",
+   "description": "カフェギャラリーきのね新店舗の看板制作に携わった。レーザー加工でロゴを抜き加工したシンプルな看板で、塗装のカラーリングはオーナーに任せた。切り抜いてできたパーツも玄関口に置かれている。",
+   "photo_url": "https://pbs.twimg.com/media/FkLjGkraEAICbyn.jpg",
+   "role": "看板制作",
+   "source": "本人のX投稿 2022-12-17",
+   "title": "カフェギャラリーきのね 新店舗看板制作",
+   "year": 2022
+  },
+  {
+   "client": "テクノバーdfloor（@BARdfloor）",
+   "description": "テクノバーdfloorからの依頼で製作し納品したカセットテープスタンド。“Cassette Tape”と“Now Playing”の文字を全体にあしらったデザインで、1枚ものはもちろん2枚組・3枚組も置ける仕様。本人いわく受注での製作も受け付けている。",
+   "photo_url": "https://pbs.twimg.com/media/Fx6svPWakAAEf9C.jpg",
+   "role": "スタンド製作（受注制作）",
+   "source": "本人のX投稿 2023-06-06",
+   "title": "テクノバーdfloor カセットテープスタンド製作",
+   "year": 2023
+  },
+  {
+   "client": "カフェギャラリーきのね",
+   "description": "カフェギャラリーきのねの新店舗改装クラウドファンディングの返礼品として提供されたコラボグッズ。きのねのロゴをあしらったソックスで、パッケージの発行ラベルには2023年9月と記載。本人は同クラファンで文字オーダーのワンポイントソックス制作も実施した（2023-02〜03告知）。",
+   "photo_url": "https://pbs.twimg.com/media/F7fDf1MacAAEbIT.jpg",
+   "role": "コラボグッズ制作（クラウドファンディング返礼品）",
+   "source": "X投稿 2023-10-03（@716on の投稿を本人がRT、返礼品一式の写真に「きのねロゴソックス」のパッケージを確認）および本人のX投稿 2023-02-09",
+   "title": "きのねロゴソックス",
+   "year": 2023
+  },
+  {
+   "client": "岡本健作（画家）",
+   "description": "画家・岡本健作のレシピ本ZINE『絵描きメシ』（2024-05-18発行）の編集および装丁監修を担当。岡本健作による13レシピを収録。本人が「絵画作品とZINEのちょうど真ん中くらいの少し特別感のあるプロダクトに仕上がりました」と述べている。",
+   "photo_url": "https://pbs.twimg.com/media/GN2IaRMWgAEYzZ_.jpg",
+   "role": "編集・装丁監修",
+   "source": "本人のX投稿 2024-05-18（「【ZINEを編集しました】画家によるレシピ本、岡本健作著『絵描きメシ』の編集&装丁監修をしました」）。画像3点とも目視確認済み（1枚目＝パッケージ状態の実物、発行日ラベルに2024年5月18日と記載。2枚目＝中面）",
+   "title": "レシピ本ZINE『絵描きメシ』編集・装丁監修",
+   "year": 2024
+  },
+  {
+   "title": "食品衛生責任者プレート製作（YaMaO）",
+   "year": 2024,
+   "date": "2024-06-06",
+   "client": "逆再生（本人確認中。当初dfloorと思われたが本人が訂正の可能性を示唆）",
+   "role": "プレート製作（受注制作）",
+   "description": "食品衛生責任者の標識を模した黒アクリルのプレート。「YaMaO」「令和6年6月6日 第666号」等の文言入り。受注制作。依頼元は本人が「逆再生かも」と訂正中。",
+   "photo_url": "data/job-dfloor-eisei-1.jpg",
+   "photos": [
+    "data/job-dfloor-eisei-1.jpg",
+    "data/job-dfloor-eisei-2.jpg",
+    "data/job-dfloor-eisei-3.jpg"
+   ],
+   "source": "本人提供（写真3点、プレート記載の日付 令和6年6月6日）"
+  },
+  {
+   "title": "OUOU廊 書籍商プレート製作",
+   "year": 2026,
+   "date": "2026-06",
+   "client": "OUOU廊",
+   "role": "プレート製作（受注制作）",
+   "description": "大阪市阿倍野区松虫通のアートスペースOUOU廊（1Fギャラリー・カフェ、2F書店）の古物商許可標識を制作。古本屋の営業に必要な許認可番号入りの標識で、本人・OUOU廊ともに「書籍商プレート」と呼称。南村の普段のアクリル作品と雰囲気の似た仕上がりで、壁掛け・棚置きの2通りの設置が可能。2026年6月、同廊のプレオープンに先立って取り付けられ、書店エリア店頭に配置。",
+   "photo_url": null,
+   "source": "OUOU廊 Instagram投稿（2026-06-19、https://www.instagram.com/p/DZv__emkuQ7/）。本人のInstagramストーリーズでも「書籍商プレートを制作させていただきました」と告知"
+  }
+ ]
+}

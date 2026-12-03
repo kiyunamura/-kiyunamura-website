@@ -1,0 +1,219 @@
+{
+ "circle_crash_covers": {
+  "client": "京都大学サークルクラッシュ同好会（現・サークルクラッシュ研究所）",
+  "note": "サークルクラッシュ同好会 会誌表紙デザイン（2018年Vol.6.5〜2026年Vol.15、全号の表紙画像つき）は work-history.json に収録済みのため、ここでは参照のみ（複製しない）。本人の平面グラフィック仕事の中心のひとつ。",
+  "reference_entry_title": "サークルクラッシュ同好会 会誌表紙デザイン",
+  "reference_file": "work-history.json"
+ },
+ "commissions": [
+  {
+   "client": "アトリエ三月",
+   "date": "2026-09-11",
+   "description": "アトリエ三月恒例コンペ「FLAG2026」（2026-09-11〜09-27）のメインビジュアル／DMデザインを担当。ドット文字のタイトルと幾何学立体・星のモチーフは、自身がデザインしたSwimmy 2025／FLAG2025と対になるシリーズのデザイン言語。",
+   "image_urls": [
+    "https://flag2026.netlify.app/FLAG2026_1_web.jpg"
+   ],
+   "source": "FLAG2026公式サイト（flag2026.netlify.app）のメインビジュアルを目視確認。本人のデザイン担当は本人が2026-12-03に確認（本人のX／Instagramでは担当を明言した投稿は見つかっていない）",
+   "title": "アトリエ三月 art competition「FLAG2026」メインビジュアル／DM",
+   "year": 2026
+  },
+  {
+   "client": "梅田スタンディング呼び掛け人（フライヤーに「特定の団体や政党とは関係のない、平和を願う個人の集まり」と記載）",
+   "date": "2026-04-19",
+   "description": "2026年4月19日（日）14:00〜15:00、ヨドバシカメラ梅田前でのスタンディング（国会正門前大行動に連帯）のフライヤーデザイン作成を担当。通常版と「やさしい日本語」版の2種がある。朱文字のロゴ的な「デモに意味はある」の文字は、呼び掛け人が作字したデザインを使用したと本人が述べている。",
+   "image_urls": [
+    "https://pbs.twimg.com/media/HGGUwc9asAA0coe.jpg",
+    "https://pbs.twimg.com/media/HGGUwczaAAA2iue.jpg"
+   ],
+   "source": "本人のX投稿 2026-04-17（「4/19の梅田スタンディングのフライヤーデザイン作成担当しました」）。画像2点とも目視確認済み（1枚目＝通常版、2枚目＝やさしい日本語版）",
+   "title": "「平和憲法を守る0419 in大阪梅田」フライヤー",
+   "year": 2026
+  },
+  {
+   "client": "アトリエ三月",
+   "date": "2025-12-19",
+   "description": "アトリエ三月年末展KOBO2025（2025-12-19〜12-28）のDMデザインを担当。本人も作品を出展。今回はBlenderで簡単な3Dアニメーション動画仕様のDMも制作し、Instagram用のタテ型動画も作ったと本人が述べている。",
+   "image_urls": [
+    "https://pbs.twimg.com/amplify_video_thumb/2001244209647583232/img/odtthwKU704wVKKP.jpg"
+   ],
+   "note": "紙DM自体の静止画は未取得。画像は本人が投稿した3Dアニメーション版のサムネイル",
+   "source": "本人のX投稿 2025-12-17（「『アトリエ三月年末展KOBO2025』のDM(？)デザイン担当しました」）／Instagramリール（2025-12-17、DMデザインも担当と記録）。画像は動画サムネイル（KOBO 2025の3D文字デザインのフレーム）を目視確認",
+   "title": "アトリエ三月年末展KOBO2025 DM",
+   "year": 2025
+  },
+  {
+   "client": "アトリエ三月",
+   "date": "2025-08-29",
+   "description": "アトリエ三月恒例コンペ「FLAG2025」（2025-08-29〜09-14）のDMデザインを担当。表面は一部メタリック印刷を使用。小作品コンペ「Swimmy」（2025）と対になるイメージのデザイン。本人はFLAG2025の審査員も務めた。",
+   "image_urls": [
+    "https://pbs.twimg.com/media/G0JKTJgb0AAsvNB.jpg",
+    "https://pbs.twimg.com/media/G0JLYH-bEAASfsB.jpg",
+    "https://pbs.twimg.com/media/G0JLYH4bUAM2tqr.jpg"
+   ],
+   "source": "本人のX投稿 2025-09-06（「アトリエ三月さんのDMをまたデザインさしてもらいました。今回はFLAG2025のDM」）。画像3点とも目視確認済み（DM実物の写真／表面／裏面）",
+   "title": "アトリエ三月 art competition「FLAG2025」DM",
+   "year": 2025
+  },
+  {
+   "client": "アトリエ三月",
+   "date": "2025-07-04",
+   "description": "アトリエ三月10周年企画の最後の企画としての小作品展「Swimmy Born after 2000」（2025-07-04〜07-15）のDMを1からデザイン。グラフィック社のメタリック印刷（シルバー系）を使用した。本人が「思ったよりコストかからないのに色数いっぱい使えてたのしい」と述べている。",
+   "image_urls": [
+    "https://pbs.twimg.com/media/GucRYRQboAE3tLU.jpg",
+    "https://pbs.twimg.com/media/GucRYRabgAABydm.jpg",
+    "https://pbs.twimg.com/media/GuXqsCvaMAAXWIK.jpg"
+   ],
+   "note": "表面・裏面は本人のX投稿（2025-06-27「この展示のDMです」）の画像で目視確認済み（1枚目=表面キービジュアル／2枚目=裏面・開催概要）。3枚目は2025-06-26投稿のDM実物写真（裏面）。",
+   "source": "本人のX投稿 2025-06-26（DM実物写真・動画つき）および2025-06-27（「この展示のDMです かわいいね」、表面・裏面の画像つき）",
+   "title": "小作品コンペ「Swimmy」2025 DM（Swimmy Born after 2000）",
+   "year": 2025
+  },
+  {
+   "client": "アトリエ三月",
+   "date": "2023-04-21",
+   "description": "アトリエ三月の小作品コンペ「Swimmy」（2023-04-21〜05-07）の告知ビジュアル。本人は招待作家として出展もした。画像2点は本人の出展告知投稿に添付されたもの（表面のキービジュアル／裏面の開催概要）。",
+   "design_credit_confirmed": false,
+   "image_urls": [
+    "https://pbs.twimg.com/media/FuCOtOqaUAIsImw.jpg",
+    "https://pbs.twimg.com/media/FuCOtPDaMAECm_b.jpg"
+   ],
+   "note": "要確認：2023年版について本人がデザイン担当と明言した投稿は見つかっていない。FLAG2025投稿の「前回の小作品コンペSwimmy」は時期的に2025年版を指すとみられるため、2023年版のデザイン担当は本人確認待ち",
+   "source": "本人のX投稿 2023-04-18（出展告知、画像2点とも目視確認済み）",
+   "title": "小作品コンペ「Swimmy」2023 キービジュアル",
+   "year": 2023
+  },
+  {
+   "client": "関西学院大学絵画部弦月会",
+   "date": "2018-12-18",
+   "description": "第95回弦月会展（2018-12-18〜12-23、原田の森ギャラリー東館1・2階展示室）のフライヤーデザイン。本人が2019年の投稿で「これまでに作成したパンフやDMデザイン」の1点として紹介した。",
+   "image_urls": [
+    "https://pbs.twimg.com/media/DzxHV03UcAALLbT.jpg"
+   ],
+   "source": "本人のX投稿 2019-02-19。画像は目視確認済み（会期・会場はフライヤー記載から）",
+   "title": "第95回弦月会展 フライヤー",
+   "year": 2018
+  },
+  {
+   "client": "合同野外展（大阪市立大学・神戸大学・大阪府立大学・関西学院大学）",
+   "date": "2018-08-30",
+   "description": "4大学合同の野外展（2018-08-30〜09-03、神戸・東遊園地、入場無料）のフライヤーデザイン。本人が2019年の投稿で「これまでに作成したパンフやDMデザイン」の1点として紹介した。本人は関西学院大学絵画部弦月会として参加。",
+   "image_urls": [
+    "https://pbs.twimg.com/media/DzxHV04UcAAHU_W.jpg"
+   ],
+   "source": "本人のX投稿 2019-02-19。画像は目視確認済み（会期・会場はフライヤー記載から）",
+   "title": "合同野外展 フライヤー",
+   "year": 2018
+  },
+  {
+   "client": "はまや（主催）",
+   "date": "2018-01-17",
+   "description": "グループ展「赤信号の真ん中で」（2018-01-17〜22、大阪・イロリムラ）のフライヤー。本人も出展作家として参加。本人が2019年の投稿で「これまでに作成したパンフやDMデザイン」の1点として紹介した。",
+   "image_urls": [
+    "https://pbs.twimg.com/media/DzxHV05UwAAayPL.jpg"
+   ],
+   "source": "本人のX投稿 2019-02-19（デザインまとめ）。展示自体は本人の活動メモ（2018.01 はまや主催グループ展、イロリムラ）でも確認。画像は目視確認済み",
+   "title": "グループ展「赤信号の真ん中で」フライヤー",
+   "year": 2018
+  },
+  {
+   "client": "関西学院大学混声合唱団エゴラド",
+   "date": null,
+   "description": "関西学院大学混声合唱団エゴラドの創立60周年記念・第53回定期演奏会のパンフレット／ポスターのデザイン。本人が2019年の投稿で「これまでに作成したパンフやDMデザイン」の1点として紹介した。",
+   "image_urls": [
+    "https://pbs.twimg.com/media/DzxHV03UcAEvY-j.jpg"
+   ],
+   "note": "演奏会の開催年は画像・投稿から特定できなかったため日付は空欄",
+   "source": "本人のX投稿 2019-02-19（作成したパンフやDMデザインのまとめ画像）。画像は目視確認済み",
+   "title": "関西学院大学混声合唱団エゴラド 創立六十周年記念 第五十三回定期演奏会 パンフレット",
+   "year": null
+  }
+ ],
+ "note": "グラフィックデザインの仕事履歴（2026-12-03 本人の希望で新設）。区分：commissions＝他者・他団体のためのDM／フライヤー等のデザイン、own_exhibition_flyers＝本人の展示フライヤー（全て自作。画像は exhibition-visuals.json を参照し、ここには複製しない）、circle_crash_covers＝サークルクラッシュ同好会 会誌表紙（work-history.json に画像つきで収録済みのため参照のみ）。説明文は出典で確認できる事実のみ。日付・クライアントが確認できない項目は空欄にし、noteに理由を書いた。",
+ "own_exhibition_flyers": {
+  "exhibitions": [
+   {
+    "title": "シールドコイル探査日誌",
+    "year": 2018
+   },
+   {
+    "title": "ERROR302",
+    "year": 2019
+   },
+   {
+    "title": "インターネット葬",
+    "year": 2020
+   },
+   {
+    "title": "第42回全国オンライン乱痴気外来爆破ツアー",
+    "year": 2021
+   },
+   {
+    "title": "自発的対称性びりびり",
+    "year": 2022
+   },
+   {
+    "title": "Nudge Nudge",
+    "year": 2023
+   },
+   {
+    "title": "インターネット・キッチュ",
+    "year": 2023
+   },
+   {
+    "title": "ちくわ大明神",
+    "year": 2023
+   },
+   {
+    "title": "kiyunamura_ngy.zip",
+    "year": 2024
+   },
+   {
+    "title": "kiyunamura_osk.zip",
+    "year": 2024
+   },
+   {
+    "title": "kiyunamura_tksm.zip",
+    "year": 2024
+   },
+   {
+    "title": "kiyunamura_kyt.zip",
+    "year": 2024
+   },
+   {
+    "title": "kiyunamura_fuk.zip",
+    "year": 2025
+   },
+   {
+    "title": "ローカルディスク(D:)",
+    "year": 2025
+   },
+   {
+    "title": "kiyunamura_yrgkt.zip",
+    "year": 2025
+   },
+   {
+    "title": "kiyunamura_ytr.zip",
+    "year": 2025
+   },
+   {
+    "title": "kiyunamura_anmn.zip",
+    "year": 2025
+   },
+   {
+    "title": "kiyunamura_anmn_2026.zip",
+    "year": 2026
+   },
+   {
+    "title": "インターネットやめろ",
+    "year": 2026
+   }
+  ],
+  "note": "本人の個展・参加展示のフライヤー／DMは全て本人のデザイン。画像データは exhibition-visuals.json に収録済みのため、ここでは展示タイトルで参照するのみ（画像の複製はしない）。",
+  "reference_file": "exhibition-visuals.json"
+ },
+ "unconfirmed": [
+  "Swimmy 2023のキービジュアル：デザイン担当の明言がなく本人確認待ち（commissions内に design_credit_confirmed: false で収録）",
+  "2018-10-26の本人の投稿「DMデザイン担当させていただきました。12月も気がつくと展示予定が沢山あります」は画像なし・対象の展示名なしのため、どの展示のDMか特定できず未収録",
+  "関西学院大学混声合唱団エゴラド定期演奏会パンフレット：開催年が特定できず日付は空欄"
+ ]
+}
