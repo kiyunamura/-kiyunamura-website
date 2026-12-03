@@ -649,10 +649,14 @@
   "year": 2022,
   "visual_url": "data/norm2022-visual.jpg",
   "images": [
-   "data/norm2022-visual.jpg"
+   "data/norm2022-visual.jpg",
+   "data/scene-norm2022-1.jpg",
+   "data/scene-norm2022-2.jpg",
+   "data/scene-norm2022-3.jpg",
+   "data/scene-norm2022-4.jpg"
   ],
   "source": "本人のX投稿",
-  "note": "展示風景サルベージ（2026-12-03）で追加。本人のX投稿の写真・公式フライヤー画像をもとに登録。"
+  "note": "展示風景サルベージ（2026-12-03）で追加。本人のX投稿の写真・公式フライヤー画像をもとに登録。2026-12-04、展示風景4点を追加（本人のX投稿2022-08-07の展示写真2点、2022-08-12の最終日の写真、2022-08-05の公式招待状の写真）。来場者撮影の展示写真7点（本人がRTした@dotmelt・@7010Kanzakeの投稿）は出典ルールのため未登録（staging/norm2022-rt/に保管）。"
  },
  {
   "title": "Whereabouts Art fair \"Many Many\"",
