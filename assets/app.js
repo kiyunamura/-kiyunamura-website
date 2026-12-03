@@ -802,8 +802,9 @@
   /* media page: full coverage list (78 records — media.json (79 records)
      minus the 1 omit:true record, ガジェット通信 2021-07-14, which was not
      her own coverage), grouped by year, newest first. Types are MECE by
-     medium — Web / YouTube / テレビ / ラジオ / ポッドキャスト / 雑誌 / 書籍
-     (reclassified 2026-12-04; the interview/article nature of an item is
+     medium — Web / YouTube / テレビ / ラジオ / ポッドキャスト / 新聞 / 雑誌 / 書籍
+     (reclassified 2026-12-04, with 新聞 split out from Web later the same
+     day; the interview/article nature of an item is
      carried in its title/topic instead). The 2 undated records (both
      profile:true: となりのカインズさん著者ページ / OIL by 美術手帖) are
      author-introduction pages, not dated coverage, so they are kept out
@@ -814,7 +815,7 @@
   var mdCountEl=document.getElementById("mdCount");
   var mdEmptyEl=document.getElementById("mdEmpty");
   var mdFEl=document.getElementById("mdFilters");
-  ["all","Web","YouTube","テレビ","ラジオ","ポッドキャスト","雑誌","書籍"].forEach(function(ty,i){
+  ["all","Web","YouTube","テレビ","ラジオ","ポッドキャスト","新聞","雑誌","書籍"].forEach(function(ty,i){
     var b=document.createElement("button");
     b.type="button"; b.textContent=ty==="all"?"ALL / すべて":ty; b.dataset.ty=ty;
     b.setAttribute("aria-pressed", i===0?"true":"false");
