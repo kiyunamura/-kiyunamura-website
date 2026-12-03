@@ -587,6 +587,16 @@
     border:none;background:none;box-shadow:none;
   }
   .hero[data-layout="cover"] .fig-main img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:0% 50%;max-height:none}
+  /* width-fit for the landscape scene photo (artist, 2026-12-03):
+     filling the whole hero with object-fit:cover scaled the 1206px
+     photo up ~1.3x and it looked rough. Show its full width at its
+     natural aspect instead; the hero's own background fills any
+     remainder below it. The portrait popup photo (.cover-alt) keeps
+     the cover fill — it is a large file, already downscaled, and a
+     width fit would make the hero ~1900px tall. */
+  .hero[data-layout="cover"]:not(.cover-alt) .hero-right{background:transparent}
+  .hero[data-layout="cover"]:not(.cover-alt) .fig-main{bottom:auto}
+  .hero[data-layout="cover"]:not(.cover-alt) .fig-main img{height:auto}
   /* cover-alt: the portrait close-up of ポップアップ_win won this
      load's random pick — centre the crop on the work itself (the
      acrylic sheet runs diagonally, "Hello World" just above the
@@ -602,7 +612,7 @@
     padding:78px 28px 210px 2px;
   }
   .hero[data-layout="cover"] .meta-table,.hero[data-layout="cover"] .typo-win{display:none}
-  .hero[data-layout="cover"] h1.name{font-size:clamp(44px,5.1vw,74px);line-height:1.04;color:#2E3D47}
+  .hero[data-layout="cover"] h1.name{font-size:clamp(44px,5.1vw,66px);line-height:1.04;color:#2E3D47}
   .hero[data-layout="cover"] h1.name .thin{color:transparent;-webkit-text-stroke:2px #2E3D47}
   .hero[data-layout="cover"] .name-jp{
     color:#2E3D47;font-weight:700;display:inline-block;
@@ -700,6 +710,12 @@
     .hero[data-layout="cover"] .hero-right{position:relative;inset:auto;display:block;height:330px;flex:none;order:-1}
     .hero[data-layout="cover"] .fig-main{position:relative;inset:auto;width:100%;height:100%}
     .hero[data-layout="cover"] .fig-main img{width:100%;height:100%;object-fit:cover;object-position:38% 30%}
+    /* phone width-fit for the scene photo: the band height follows
+       the photo's aspect so the full width shows with no crop; the
+       portrait popup photo keeps the 330px cover band (.cover-alt) */
+    .hero[data-layout="cover"]:not(.cover-alt) .hero-right{height:auto}
+    .hero[data-layout="cover"]:not(.cover-alt) .fig-main{height:auto}
+    .hero[data-layout="cover"]:not(.cover-alt) .fig-main img{height:auto}
     .hero[data-layout="cover"] .hero-left{max-width:none;padding:24px 2px 30px}
     .hero[data-layout="cover"] h1.name{font-size:clamp(42px,13.5vw,64px)}
     .hero[data-layout="cover"] h1.name .thin{-webkit-text-stroke:1.5px #2E3D47}
