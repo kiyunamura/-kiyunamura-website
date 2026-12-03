@@ -102,13 +102,18 @@ return o;
 /* video work from works-additions.json */
 (additionsJ.additions || []).forEach(function (a) {
 if (!a.youtube_url) return;
-out.push({
+var ao = {
 t: a.title, y: a.year,
 d: "YouTubeで公開されている映像作品。初めて作品として制作した動画作品で、2020-05-05の whereabouts online interview（アトリエ三月YouTubeチャンネル）で公開。旧名義キムラユウナ時代の作品",
 m: a.medium || "ビデオ",
 src: ["youtube"],
 yt: a.youtube_url, ytt: a.youtube_title || "", ych: a.youtube_channel || ""
-});
+};
+var aimgs = [];
+if (a.image_local) aimgs.push(norm(a.image_local));
+aimgs = normAll(aimgs.concat(a.images || []));
+if (aimgs.length) ao.im = aimgs;
+out.push(ao);
 });
 /* CAMPFIRE project record from projects.json */
 (projectsJ.projects || []).forEach(function (p) {

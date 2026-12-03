@@ -1050,7 +1050,7 @@
     if(idx<0){ go("#/works"); return; }
     var w=WORKS_ALL[idx];
     var ph;
-    if(w.im && w.im.length){
+    if(w.im && w.im.length && !((w.src||[]).indexOf("youtube")>=0 && w.yt)){
       var thumbs = w.im.length>1
         ? '<div class="dt-thumbs">'+w.im.map(function(u,i){ return '<button type="button" class="dt-thumb'+(i===0?" on":"")+'" data-src="'+u+'" aria-label="写真'+(i+1)+'を表示"><img src="'+u+'" alt="" loading="lazy"></button>'; }).join("")+'</div>'
         : '';
