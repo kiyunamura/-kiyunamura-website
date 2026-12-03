@@ -564,7 +564,7 @@
   /* per-image notes shown in the flyer dialog: the handmade DMs whose
      real-object photos sit among the visuals — the folder-shaped
      laser-cut DMs of ngy.zip / tksm.zip (she cuts them herself with a
-     laser cutter), the foil-stamped DM "nudgenudge" of
+     laser cutter), the foil-stamped DM of
      自発的対称性びりびり (label-seal-style DM, her handwritten
      signature pressed in holographic foil, one by one), the
      foil-stamped DMs of 乱痴気外来爆破ツアー (2021) and Nudge Nudge
@@ -990,10 +990,12 @@
       if(!exMain(o.t)) return;
       var b=document.createElement("button");
       b.type="button"; b.className="gd-flyer";
-      b.setAttribute("aria-label","「"+o.t+"」のフライヤーを拡大表示");
-      b.innerHTML='<span class="stage"><img src="'+exMain(o.t)+'" alt="「'+esc(o.t)+'」のフライヤー" loading="lazy"></span>'
-        +'<span class="cap"><b>'+o.y+'</b><span class="tt">'+esc(o.t)+'</span></span>';
-      b.addEventListener("click",function(){ openFlyer(o.t, o.y+"年／デザイン：南村杞憂", exImgs(o.t), 0); });
+      var kindLbl=o.kind? o.kind: "フライヤー";
+      b.setAttribute("aria-label","「"+o.t+"」の"+kindLbl+"を拡大表示");
+      b.innerHTML='<span class="stage"><img src="'+exMain(o.t)+'" alt="「'+esc(o.t)+'」の'+kindLbl+'" loading="lazy"></span>'
+        +'<span class="cap"><b>'+o.y+'</b><span class="tt">'+esc(o.t)+'</span>'
+        +(o.kind? '<span class="kind">'+esc(o.kind)+'</span>': "")+'</span>';
+      b.addEventListener("click",function(){ openFlyer(o.t, o.y+"年／"+(o.kind? o.kind+"／": "")+"デザイン：南村杞憂", exImgs(o.t), 0); });
       ownEl.appendChild(b);
     });
   }
@@ -1160,6 +1162,22 @@
   var VIEWS=["view-home","view-works","view-exhibitions","view-jobs","view-graphic","view-media","view-viral","view-work"];
   function showView(id){
     VIEWS.forEach(function(v){ document.getElementById(v).classList.toggle("active", v===id); });
+    /* iOS Safari may never start loading loading="lazy" images that
+       sat inside a display:none view (the artist reported photos not
+       appearing on her phone, 2026-12-03). Once a view is active, its
+       near-viewport lazy images are promoted to eager; images further
+       down keep lazy loading, which works normally once the view is
+       visible. Runs in rAF so route()'s scrollTo has settled. */
+    var act=document.getElementById(id);
+    if(act && window.requestAnimationFrame){
+      requestAnimationFrame(function(){
+        var lim=window.innerHeight*2.5;
+        act.querySelectorAll('img[loading="lazy"]').forEach(function(im){
+          var r=im.getBoundingClientRect();
+          if(r.top<lim && r.bottom>-100) im.loading="eager";
+        });
+      });
+    }
   }
   function route(h){
     if(typeof h!=="string") h=location.hash||"";
