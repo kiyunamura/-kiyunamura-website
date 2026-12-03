@@ -2,7 +2,7 @@
  "version": 2,
  "note": "作品アーカイブ v2（2026-12-03構築）。BASE全商品クロール（289件取得）＋tagboat 49点＋ポートフォリオ2025（9点）＋CAMPFIREリターン作品3点をタイトル正規化で統合。BASE作品タイトルの《題名》(年)表記から年を抽出。不明な項目はnull（捏造なし）。imagesは出典ページで確認できた画像URL。photo_candidatesはXアーカイブの本人の投稿写真のうちツイート文に作品名が明記されたもので、未確定候補として分離してある。 2026-12-03重複監査：404位牌のカラーバリエーション2件を1件に統合、お気持ちソックスの再出品2件を1件に統合（委託商品3件は別途 work-history へ移動済み）。",
  "generated_at": "2026-12-03",
- "count": 263,
+ "count": 264,
  "works": [
   {
    "title": "《うにお願いします_02》(2026)",
@@ -14,7 +14,7 @@
    "sold_out": false,
    "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/e5050fda81afaa01d453fb207ca0bc49.jpg",
-    "http://www.tagboat.com/upload/save_image/09150756_6aa87b83582fc.jpg"
+    "https://www.tagboat.com/upload/save_image/09150756_6aa87b83582fc.jpg"
    ],
    "sources": [
     "base",
@@ -39,7 +39,7 @@
    "sold_out": false,
    "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/ce71a1cd1004ccfece51fa4378c07d06.jpg",
-    "http://www.tagboat.com/upload/save_image/09142225_6aa7f5da3c22c.jpg"
+    "https://www.tagboat.com/upload/save_image/09142225_6aa7f5da3c22c.jpg"
    ],
    "sources": [
     "base",
@@ -87,7 +87,7 @@
    "sold_out": false,
    "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/7651ae8696c3ccc257f718d3783cc397.jpg",
-    "http://www.tagboat.com/upload/save_image/09142233_6aa7f7b5ace68.jpg"
+    "https://www.tagboat.com/upload/save_image/09142233_6aa7f7b5ace68.jpg"
    ],
    "sources": [
     "base",
@@ -112,7 +112,7 @@
    "sold_out": false,
    "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/e6812b2bd286c484b352bb419462cb2a.jpg",
-    "http://www.tagboat.com/upload/save_image/09150327_6aa83c9fa10e1.jpg"
+    "https://www.tagboat.com/upload/save_image/09150327_6aa83c9fa10e1.jpg"
    ],
    "sources": [
     "base",
@@ -160,7 +160,7 @@
    "sold_out": false,
    "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/899dbf410a5e1e9eeab05238fbb5a1df.jpg",
-    "http://www.tagboat.com/upload/save_image/09142239_6aa7f90782316.jpg"
+    "https://www.tagboat.com/upload/save_image/09142239_6aa7f90782316.jpg"
    ],
    "sources": [
     "base",
@@ -185,7 +185,7 @@
    "sold_out": false,
    "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/74a533e1b25de07137837cfa092f162b.jpg",
-    "http://www.tagboat.com/upload/save_image/09142242_6aa7f9a8360d1.jpg"
+    "https://www.tagboat.com/upload/save_image/09142242_6aa7f9a8360d1.jpg"
    ],
    "sources": [
     "base",
@@ -210,7 +210,7 @@
    "sold_out": false,
    "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/b922f7b474f0fec060687ce2406c8a12.jpg",
-    "http://www.tagboat.com/upload/save_image/09142240_6aa7f955f0b03.jpg"
+    "https://www.tagboat.com/upload/save_image/09142240_6aa7f955f0b03.jpg"
    ],
    "sources": [
     "base",
@@ -235,7 +235,7 @@
    "sold_out": false,
    "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/7da66de2f6562ea82214dbe7d6ebe57b.jpg",
-    "http://www.tagboat.com/upload/save_image/09150733_6aa87627667a7.jpg"
+    "https://www.tagboat.com/upload/save_image/09150733_6aa87627667a7.jpg"
    ],
    "sources": [
     "base",
@@ -259,7 +259,7 @@
    "price": 23980,
    "sold_out": false,
    "images": [
-    "http://www.tagboat.com/upload/save_image/09101459_6aa24727e89d7.jpg"
+    "https://www.tagboat.com/upload/save_image/09101459_6aa24727e89d7.jpg"
    ],
    "sources": [
     "tagboat"
@@ -308,7 +308,7 @@
    "sold_out": false,
    "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/4bd75600e0ab2503f976351d602cfd68.jpg",
-    "http://www.tagboat.com/upload/save_image/04021634_69ce1bea0d8ff.jpg"
+    "https://www.tagboat.com/upload/save_image/04021634_69ce1bea0d8ff.jpg"
    ],
    "sources": [
     "base",
@@ -333,7 +333,7 @@
    "sold_out": false,
    "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/58dd84e583140772ca943debf30baece.jpg",
-    "http://www.tagboat.com/upload/save_image/04021634_69ce1c04dc24b.jpg"
+    "https://www.tagboat.com/upload/save_image/04021634_69ce1c04dc24b.jpg"
    ],
    "sources": [
     "base",
@@ -357,7 +357,7 @@
    "price": 44000,
    "sold_out": false,
    "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/895133abbcdd7ff8e19b47bd299ca7f9.jpg"
+    "https://baseec-img-mng.akamaized.net/images/item/origin/895133abbcdd7ff8e19b47bd299ca7f9.jpg?im=Resize,width=1600"
    ],
    "sources": [
     "base"
@@ -428,7 +428,7 @@
    "price": 66000,
    "sold_out": true,
    "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/e92362dd91641ddc7b47ae7a6ee2cad6.jpg"
+    "https://baseec-img-mng.akamaized.net/images/item/origin/e92362dd91641ddc7b47ae7a6ee2cad6.jpg?im=Resize,width=1600"
    ],
    "sources": [
     "base"
@@ -452,7 +452,7 @@
    "sold_out": false,
    "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/1145eb6e374ae35be5992afd5aaef26d.jpg",
-    "http://www.tagboat.com/upload/save_image/09101502_6aa247d8f1b7d.jpg"
+    "https://www.tagboat.com/upload/save_image/09101502_6aa247d8f1b7d.jpg"
    ],
    "sources": [
     "base",
@@ -700,7 +700,7 @@
    "price": null,
    "sold_out": true,
    "images": [
-    "http://www.tagboat.com/upload/save_image/04250904_66299e0b54267.png"
+    "https://www.tagboat.com/upload/save_image/04250904_66299e0b54267.png"
    ],
    "sources": [
     "tagboat"
@@ -723,7 +723,7 @@
    "price": null,
    "sold_out": true,
    "images": [
-    "http://www.tagboat.com/upload/save_image/04250906_66299e9d5e3b2.png"
+    "https://www.tagboat.com/upload/save_image/04250906_66299e9d5e3b2.png"
    ],
    "sources": [
     "tagboat"
@@ -746,7 +746,7 @@
    "price": null,
    "sold_out": true,
    "images": [
-    "http://www.tagboat.com/upload/save_image/04250908_66299f060b698.png"
+    "https://www.tagboat.com/upload/save_image/04250908_66299f060b698.png"
    ],
    "sources": [
     "tagboat"
@@ -769,7 +769,7 @@
    "price": null,
    "sold_out": true,
    "images": [
-    "http://www.tagboat.com/upload/save_image/04250910_66299f6a72d9a.png"
+    "https://www.tagboat.com/upload/save_image/04250910_66299f6a72d9a.png"
    ],
    "sources": [
     "tagboat"
@@ -792,7 +792,7 @@
    "price": null,
    "sold_out": true,
    "images": [
-    "http://www.tagboat.com/upload/save_image/04250911_66299fba4dc01.png"
+    "https://www.tagboat.com/upload/save_image/04250911_66299fba4dc01.png"
    ],
    "sources": [
     "tagboat"
@@ -933,7 +933,7 @@
    "sold_out": false,
    "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/e80df8f90e3c9bb17fa4ce358f338d51.jpg",
-    "http://www.tagboat.com/upload/save_image/02221044_67b92c02a5350.jpg"
+    "https://www.tagboat.com/upload/save_image/02221044_67b92c02a5350.jpg"
    ],
    "sources": [
     "base",
@@ -958,7 +958,7 @@
    "sold_out": true,
    "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/7144a17563f1641c085fc12c42e31510.jpg",
-    "http://www.tagboat.com/upload/save_image/12251457_658919d22e432.png"
+    "https://www.tagboat.com/upload/save_image/12251457_658919d22e432.png"
    ],
    "sources": [
     "base",
@@ -1059,7 +1059,7 @@
    "sold_out": true,
    "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/6b7905e433d9602e2788240eb65df483.jpg",
-    "http://www.tagboat.com/upload/save_image/12152247_657c58e81134b.jpg"
+    "https://www.tagboat.com/upload/save_image/12152247_657c58e81134b.jpg"
    ],
    "sources": [
     "base",
@@ -1087,7 +1087,7 @@
     "https://baseec-img-mng.akamaized.net/images/item/origin/3f6d166e29e0cbf830d9867977cc2057.jpg",
     "https://baseec-img-mng.akamaized.net/images/item/origin/3feb4a255d1bbffc0601442d779d94c4.jpg",
     "https://baseec-img-mng.akamaized.net/images/item/origin/bede3d84bdbb627353fc1fd668056622.jpg",
-    "http://www.tagboat.com/upload/save_image/02211051_67b7dc395be0c.jpg"
+    "https://www.tagboat.com/upload/save_image/02211051_67b7dc395be0c.jpg"
    ],
    "sources": [
     "base",
@@ -1136,7 +1136,7 @@
    "sold_out": true,
    "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/d7e4f1a4478b425579f94fc0c2d38dd0.jpg",
-    "http://www.tagboat.com/upload/save_image/04012234_660ab7eec5ae5.png"
+    "https://www.tagboat.com/upload/save_image/04012234_660ab7eec5ae5.png"
    ],
    "sources": [
     "base",
@@ -1362,7 +1362,7 @@
    "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/73d0527d6f6ff7ec423a9150895a4ba1.jpg",
     "https://baseec-img-mng.akamaized.net/images/item/origin/0d9004ae58674ec004dbefef983dd9dc.jpg",
-    "http://www.tagboat.com/upload/save_image/02221114_67b932f41949a.jpg"
+    "https://www.tagboat.com/upload/save_image/02221114_67b932f41949a.jpg"
    ],
    "sources": [
     "base",
@@ -1412,7 +1412,7 @@
    "price": 124960,
    "sold_out": false,
    "images": [
-    "http://www.tagboat.com/upload/save_image/12251501_65891aa0227f1.png"
+    "https://www.tagboat.com/upload/save_image/12251501_65891aa0227f1.png"
    ],
    "sources": [
     "tagboat",
@@ -2005,7 +2005,7 @@
     "https://baseec-img-mng.akamaized.net/images/item/origin/aed3fb60a97f6f726b88e07137b0accf.jpg",
     "https://baseec-img-mng.akamaized.net/images/item/origin/7f90b4aff75e163fdb462293a21eb475.jpg",
     "https://baseec-img-mng.akamaized.net/images/item/origin/84aa7c632a21e0a4b49dcbe2ecc28a63.jpg",
-    "http://www.tagboat.com/upload/save_image/02211701_67b832d9beac3.png"
+    "https://www.tagboat.com/upload/save_image/02211701_67b832d9beac3.png"
    ],
    "sources": [
     "base",
@@ -2441,7 +2441,7 @@
   },
   {
    "title": "#NOWARブローチ／ヘアピン",
-   "year": null,
+   "year": 2026,
    "description": "長辺：約93mm\n素材：PLA\n\nブローチとヘアピンクリップのバリエーションからお選びいただけます\nカバンにつけてもよし、髪留めにしてもよし\nご注文後制作の受注生産となります",
    "material": "PLA",
    "size": null,
@@ -2462,11 +2462,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2026-05-06 https://x.com/kiyunamura/status/2051826047348523024"
   },
   {
    "title": "34℃のネックレス",
-   "year": null,
+   "year": 2021,
    "description": "素材:アクリル材、ニッケルチェーン\n\n夏用。\n\n※長さは今の所約90cmチェーンを使用してユニセックス使用していただける具合のペンダント仕様にしています。",
    "material": "アクリル材、ニッケルチェーン",
    "size": null,
@@ -2485,11 +2487,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2021-08-26 https://x.com/kiyunamura/status/1430844507432493057"
   },
   {
    "title": "403モーテルキー/404モーテルキー",
-   "year": null,
+   "year": 2025,
    "description": "素材:アクリル材、金具、塗料他",
    "material": "アクリル材、金具、塗料他",
    "size": null,
@@ -2512,11 +2516,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2025-10-07 https://x.com/kiyunamura/status/1975560885935743415"
   },
   {
    "title": "4℃のネックレス_2.0",
-   "year": null,
+   "year": 2025,
    "description": "素材:アクリル材、塗料、チェーン\n\n過去に作った「4℃のネックレス」を最近の製法で再制作しました\n今回はアクリルの積層に加え、墨入れで文字を表現しています",
    "material": "アクリル材、塗料、チェーン",
    "size": null,
@@ -2536,18 +2542,20 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2025-12-05 https://x.com/kiyunamura/status/1996945638215590005"
   },
   {
    "title": "A Shape of Violence That Is Mine Alone",
-   "year": null,
+   "year": 2026,
    "description": null,
    "material": null,
    "size": "W250×H200×D100mm",
    "price": 221980,
    "sold_out": false,
    "images": [
-    "http://www.tagboat.com/upload/save_image/09150554_6aa85f0deb8e5.jpg"
+    "https://www.tagboat.com/upload/save_image/09150554_6aa85f0deb8e5.jpg"
    ],
    "sources": [
     "tagboat"
@@ -2563,37 +2571,40 @@
   },
   {
    "title": "ADSLの位牌",
-   "year": null,
-   "description": null,
-   "material": null,
-   "size": "W100×H60×D200mm",
-   "price": 49720,
+   "year": 2023,
+   "description": "素材：アクリル材、ねじ、フィルム\nサイズ：約60x100x220mm",
+   "material": "アクリル材、ねじ、フィルム",
+   "size": "約60x100x220mm",
+   "price": 44000,
    "sold_out": false,
    "images": [
-    "http://www.tagboat.com/upload/save_image/04012254_660abca7d058d.png"
+    "data/work-adsl-ihai-base-1.jpg",
+    "https://www.tagboat.com/upload/save_image/04012254_660abca7d058d.png"
    ],
    "sources": [
+    "base",
     "tagboat"
    ],
-   "source": "tagboat",
-   "source_url": "https://www.tagboat.com/products/detail.php?product_id=72999",
-   "base_item_id": null,
+   "source": "base",
+   "source_url": "https://kiyunamura.thebase.in/items/84112713",
+   "base_item_id": 84112713,
    "tagboat_product_id": 72999,
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=72999",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "note": "tagboat掲載時は価格¥49,720・サイズ表記W100×H60×D200mm。BASE（杞憂代理店）では¥44,000で販売（2026-12-03公開確認）。"
   },
   {
    "title": "BSoD_02",
-   "year": null,
+   "year": 2025,
    "description": null,
    "material": null,
    "size": "W370×H250×D100mm",
    "price": null,
    "sold_out": true,
    "images": [
-    "http://www.tagboat.com/upload/save_image/02151748_67b054f99254d.jpg"
+    "https://www.tagboat.com/upload/save_image/02151748_67b054f99254d.jpg"
    ],
    "sources": [
     "tagboat"
@@ -2609,53 +2620,60 @@
   },
   {
    "title": "BSoD_04",
-   "year": null,
-   "description": null,
-   "material": null,
+   "year": 2025,
+   "description": "素材:アクリル材、塗料",
+   "material": "アクリル材、塗料",
    "size": "W300×H200×D150mm",
-   "price": 51876,
+   "price": 44000,
    "sold_out": false,
    "images": [
-    "http://www.tagboat.com/upload/save_image/04021701_69ce22562ed38.jpg"
+    "data/work-bsod-04-base-1.jpg",
+    "data/work-bsod-04-base-2.jpg",
+    "https://www.tagboat.com/upload/save_image/04021701_69ce22562ed38.jpg"
    ],
    "sources": [
+    "base",
     "tagboat"
    ],
-   "source": "tagboat",
-   "source_url": "https://www.tagboat.com/products/detail.php?product_id=79224",
-   "base_item_id": null,
+   "source": "base",
+   "source_url": "https://kiyunamura.thebase.in/items/131593819",
+   "base_item_id": 131593819,
    "tagboat_product_id": 79224,
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=79224",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "note": "tagboat掲載時の価格は¥51,876。BASE（杞憂代理店）では¥44,000で販売（2026-12-03公開確認）。"
   },
   {
    "title": "BSoD_05",
-   "year": null,
-   "description": null,
-   "material": null,
+   "year": 2025,
+   "description": "素材:アクリル材、塗料\n※壁掛け穴なし",
+   "material": "アクリル材、塗料",
    "size": "W430×H350×D100mm",
-   "price": 51876,
+   "price": 44000,
    "sold_out": false,
    "images": [
-    "http://www.tagboat.com/upload/save_image/04021659_69ce21ea658c5.jpg"
+    "data/work-bsod-05-base-1.jpg",
+    "https://www.tagboat.com/upload/save_image/04021659_69ce21ea658c5.jpg"
    ],
    "sources": [
+    "base",
     "tagboat"
    ],
-   "source": "tagboat",
-   "source_url": "https://www.tagboat.com/products/detail.php?product_id=79223",
-   "base_item_id": null,
+   "source": "base",
+   "source_url": "https://kiyunamura.thebase.in/items/131593873",
+   "base_item_id": 131593873,
    "tagboat_product_id": 79223,
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=79223",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "note": "tagboat掲載時の価格は¥51,876。BASE（杞憂代理店）では¥44,000で販売（2026-12-03公開確認）。"
   },
   {
    "title": "Bouba/kiki_ring(ブーバとキキの指輪)",
-   "year": null,
+   "year": 2026,
    "description": "受注販売品\n素材:PLA\nサイズ:S/M/L\n\n音象徴でおなじみ「ブーバとキキ」をかわいい指輪にしてみました\n\nちなみにご存知「ブーバ・キキ効果」とは、「丸い曲線からなる図形と角張ったギザギザした図形のどちらがブーバでどちらがキキでしょう？」と提示すると大体の人が同じ答え方をする、という言語音と視覚的印象の連想についての心理現象です\n\nモチーフの大きさは2種類あり、控えめで比較的邪魔になりにくいちびブーバキキと、お目立ちサイズのでかブーバキキがございます",
    "material": "PLA",
    "size": "S/M/L",
@@ -2681,11 +2699,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2026-01-28 https://x.com/kiyunamura/status/2016515717286580629"
   },
   {
    "title": "HTMLタグアクセサリー",
-   "year": null,
+   "year": 2025,
    "description": "サイズ:長辺約5cm程度\n素材:アクリル材、金具\n\n1セット2個セットの販売となります\nセット内容は下記をご確認ください\n(ヘアピン用金属クリップは髪留め以外の用途でもお使いいただけます)\n\n&lt;html&gt;セット\nヘアピンクリップ×1,ブローチ×1\n\n&lt;head&gt;セット\nヘアピンクリップ×2\n\n&lt;body&gt;セット\nブローチ×2",
    "material": "アクリル材、金具",
    "size": "長辺約5cm程度",
@@ -2711,11 +2731,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2025-09-13 https://x.com/kiyunamura/status/1966873033144234237"
   },
   {
    "title": "OFFLINE Mirror",
-   "year": null,
+   "year": 2026,
    "description": "サイズ:70×100×8mm\n素材:アクリル材\n\n私が欲しかったので作りました",
    "material": "アクリル材",
    "size": "70×100×8mm",
@@ -2735,18 +2757,20 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "user-confirmed",
+   "year_source": "本人確認（2026-12-03）"
   },
   {
    "title": "Skypeの位牌",
-   "year": null,
+   "year": 2025,
    "description": null,
    "material": null,
    "size": "W90×H50×D210mm",
    "price": null,
    "sold_out": true,
    "images": [
-    "http://www.tagboat.com/upload/save_image/04161105_67ff10739ef10.png"
+    "https://www.tagboat.com/upload/save_image/04161105_67ff10739ef10.png"
    ],
    "sources": [
     "tagboat"
@@ -2762,14 +2786,14 @@
   },
   {
    "title": "anarchy-flag_transparent_01.png",
-   "year": null,
+   "year": 2026,
    "description": null,
    "material": null,
    "size": "W430×H300×D80mm",
    "price": 46376,
    "sold_out": false,
    "images": [
-    "http://www.tagboat.com/upload/save_image/09101504_6aa2486cd4392.png"
+    "https://www.tagboat.com/upload/save_image/09101504_6aa2486cd4392.png"
    ],
    "sources": [
     "tagboat"
@@ -2785,14 +2809,14 @@
   },
   {
    "title": "anonymous post",
-   "year": null,
+   "year": 2024,
    "description": null,
    "material": null,
    "size": "W220×H273×D15mm",
    "price": null,
    "sold_out": true,
    "images": [
-    "http://www.tagboat.com/upload/save_image/04250145_6629371532d13.png"
+    "https://www.tagboat.com/upload/save_image/04250145_6629371532d13.png"
    ],
    "sources": [
     "tagboat"
@@ -2808,7 +2832,7 @@
   },
   {
    "title": "kiyunamura_portforio_fragments.zip",
-   "year": null,
+   "year": 2025,
    "description": "制作過程で生まれた断片をひとつにまとめたZINEです。\nポートフォリオとしての作品記録(ステートメント等8ページ程度)に加え、制作途中に出た端材やB品など、通常であれば流通しない要素も収録しました。\n「断片＝fragments」を圧縮してアーカイブするイメージで構成しています。\nアート作品と制作の痕跡を同時に手に取れる、１点もの要素のある遊び心ZINEです。\n端材の内容物はランダムです。",
    "material": null,
    "size": null,
@@ -2828,11 +2852,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2025-09-04 https://x.com/kiyunamura/status/1963565590603354541"
   },
   {
    "title": "《Internet Debris_[Unit_404]》(1点ものパスケース)",
-   "year": null,
+   "year": 2025,
    "description": "サイズ:115×75×17mm\n素材:アクリル材\nワイヤーチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケース\n制作中に出たエラー品から着想を得たデザインです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
    "material": "アクリル材",
    "size": "115×75×17mm",
@@ -3694,7 +3720,7 @@
       "https://baseec-img-mng.akamaized.net/images/item/origin/4f18ce81db5f9cfdb88fa173b696774a.jpg",
       "https://baseec-img-mng.akamaized.net/images/item/origin/d03639f9d9a54c2a3b386aaba703908e.jpg",
       "https://baseec-img-mng.akamaized.net/images/item/origin/bb0f49af6dcbf27ef33bd77b1e6a6da0.jpg",
-      "https://baseec-img-mng.akamaized.net/images/item/origin/052de7474b2fd080b35a0e1c98d02539.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/052de7474b2fd080b35a0e1c98d02539.jpg?im=Resize,width=1600",
       "https://baseec-img-mng.akamaized.net/images/item/origin/38c7f334dd56e3849a54ad4c719f3775.jpg"
      ],
      "price": 9900,
@@ -3993,11 +4019,13 @@
      "base_item_id": 141852571
     }
    ],
-   "note": "BASEで1点ものとして個別販売されていた全70バリエーションを1エントリに集約（2026-12-03）。価格は66点が¥9,900、4点が¥8,800。全点SOLD OUT。素材は63点がアクリル材、7点がアクリル材・レーザーディスク。各バリエーションの写真・価格・販売元は variations 内に保持。"
+   "note": "BASEで1点ものとして個別販売されていた全70バリエーションを1エントリに集約（2026-12-03）。価格は66点が¥9,900、4点が¥8,800。全点SOLD OUT。素材は63点がアクリル材、7点がアクリル材・レーザーディスク。各バリエーションの写真・価格・販売元は variations 内に保持。",
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2025-05-25 https://x.com/kiyunamura/status/1926616051887804611"
   },
   {
    "title": "《今日のペンライト》(2025〜)",
-   "year": null,
+   "year": 2025,
    "description": "素材：アクリル材、塗料、ペンライト\n各1点もの\nサイン入り\n\n“今日を過ごして思ったこと”を無駄に振りかざせる作品「今日のペンライト」を作りました\n日替わりのお気持ちを日記に綴る代わりにペンライトにしました なぜ\n全て日付とサイン入りの各1点もの\n気まぐれに増やすシリーズものです\n\nペンライトのライトカラーは大体8色くらい切り替えられます",
    "material": "アクリル材、塗料、ペンライト",
    "size": null,
@@ -4024,7 +4052,7 @@
   },
   {
    "title": "《刺繍57577_01.doc》(202X)",
-   "year": null,
+   "year": 2022,
    "description": "引き出しから半ギレの刺繍短歌が出てきたので額装しました。\n啖呵切ってます。\n置いても可、吊っても可。",
    "material": null,
    "size": null,
@@ -4044,11 +4072,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2022-05-12 https://x.com/kiyunamura/status/1524634861134565376"
   },
   {
    "title": "「銅鑼を持つ人」ビッグステッカー",
-   "year": null,
+   "year": 2021,
    "description": "サイズ:画像参照\n\nなんで銅鑼持ってるんやろ",
    "material": null,
    "size": "画像参照",
@@ -4068,11 +4098,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2021-07-12 https://x.com/kiyunamura/status/1414579317246361603"
   },
   {
    "title": "【オーダー品】バグった位牌_dots_order",
-   "year": null,
+   "year": 2026,
    "description": "素材:アクリル材、塗料（戒名部分にシルバーカラーで墨入れ）、ねじ\nサイズ:約50×90×210mm\n\n本来は整然とした形式をもつ位牌に、デジタル上の「バグ」が入り込んだ姿を立体化した作品です。\n位牌の輪郭や文字の一部をドット状に分解し、欠損したデータのような形として再構成しています。\n複数のアクリルパーツを重ねることで、平面上の表示の乱れを立体へと置き換えています。\n\nお好きなカラー（色見本参照）と戒名を指定してご注文いただけます。（フォームには文字数制限がございますので、必要に応じて備考欄もご活用ください。）\n\n1枚目画像はガラスカラーのものとなります。\n\n任意の文字列を文字化け変換させることで仮の戒名を生成する「文字化け戒名」で位牌をお作りすることもできます\nオーダー指定方法は2枚目画像をご参考に",
    "material": "アクリル材、塗料（戒名部分にシルバーカラーで墨入れ）、ねじ",
    "size": "約50×90×210mm",
@@ -4095,11 +4127,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2026-09-20 https://x.com/kiyunamura/status/2101542267622408247"
   },
   {
    "title": "【オーダー品】バグった位牌_pixel_order",
-   "year": null,
+   "year": 2026,
    "description": "素材:アクリル材、塗料（戒名部分にシルバーカラーで墨入れ）、ねじ\nサイズ:約50×90×210mm\n\nバグった画面のように、輪郭やパーツがずれた位牌をアクリルで制作しました。\nピクセルのずれや欠損、重なりを、複数のアクリルパーツの積層によって再構成しています。\n本来は整然とした形式をもつ位牌に、デジタル上の「バグ」が入り込んだ姿を立体化した作品です。\n\nお好きなカラーと戒名を指定してご注文いただけます。（フォームには文字数制限がございますので、必要に応じて備考欄もご活用ください。）\n\n※形状はネオングリーンカラーの商品画像と同一です。\n\n任意の文字列を文字化け変換させることで仮の戒名を生成する「文字化け戒名」で位牌をお作りすることもできます\nオーダー指定方法は2枚目画像をご参考に",
    "material": "アクリル材、塗料（戒名部分にシルバーカラーで墨入れ）、ねじ",
    "size": "約50×90×210mm",
@@ -4124,11 +4158,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2026-09-20 https://x.com/kiyunamura/status/2101542267622408247"
   },
   {
    "title": "【ノベルティ配布のお知らせ】",
-   "year": null,
+   "year": 2022,
    "description": "【ノベルティ配布のお知らせ】\n国連UNHCR協会のリンクQRが載っているシールを作りました\nUNHCRからはウクライナ、シリア、アフガニスタンなどの紛争地帯へ寄付ができます\n寄付金は税控除（税制優遇）の対象になるそうです\n通販にてご購入の皆様全員に、当面こちらのシールをノベルティにおつけします\n\n素材:感熱紙(シール)\n\n［取り扱い上の注意］\n・簡易のシールなので耐水等の性能はございません、ご了承ください。\n・アイロンなどの強い熱に触れると黒くなります。\n・直射日光は避けてください。インクが薄くなる恐れがあります。\n・アルコール成分に触れると黒くなる場合がございます。",
    "material": "感熱紙(シール)",
    "size": null,
@@ -4149,11 +4185,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2022-03-03 https://x.com/kiyunamura/status/1499236772806807554"
   },
   {
    "title": "【一部在庫あり】般若心経バングル2.0",
-   "year": null,
+   "year": 2023,
    "description": "素材:アクリル材\nサイズ:S/M/L\n\nS(内周=約140mm/口径約30mm) \nM (内周=約145mm/口径約35mm) \nL (内周=約160mm/口径約40mm) \n\n写真はMサイズ相当\n\n人気の般若心経バングルの新カラーが出ました\n従来のクリアカラーはこちら\nhttps://kiyunamura.thebase.in/items/51966706\n\nおそろいのリングもございます\nネオングリーン https://kiyunamura.thebase.in/items/74005932\nガラスカラー  https://kiyunamura.thebase.in/items/77178136\n\nクリアブルーは比較的明るいクリアの水色\nミュートブルーは比較的少し鈍いクリアの水色です\n\n※サイズセミオーダーとなるため制作に半月〜1ヶ月ほどお時間をいただくことがございます。\n受注数によっては発送のタイミングは前後する可能性がございます、ご了承ください。",
    "material": "アクリル材",
    "size": "S/M/L",
@@ -4185,7 +4223,9 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2023-04-24 https://x.com/kiyunamura/status/1650352204895899648"
   },
   {
    "title": "【制作・発送についてのお知らせ】",
@@ -4212,7 +4252,7 @@
   },
   {
    "title": "【在庫戻り／１点のみ】フリーハンドミラー(曲線)",
-   "year": null,
+   "year": 2021,
    "description": "サイズ:約120×120mm\n素材:アクリル材\n\nフリーハンドで描いた曲線をミラーにしました\n持ち歩ける手鏡サイズのウェーブミラー\nバーコードのワンポイントとチープで可愛い吊り下げ穴付き\nアクリル製なので割れない丈夫なミラーですがキズにご注意ください\nネジにもアクリル製クリアネジを使用しています",
    "material": "アクリル材",
    "size": "約120×120mm",
@@ -4233,7 +4273,9 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2021-06-29 https://x.com/kiyunamura/status/1409838847765061639"
   },
   {
    "title": "【在庫限り】SECURITY ERROR スウェット",
@@ -4288,7 +4330,7 @@
   },
   {
    "title": "お気持ちバングル",
-   "year": null,
+   "year": 2022,
    "description": "素材:アクリル材\n\n\n※サイズセミオーダーとなるため制作に半月〜1ヶ月ほどお時間をいただくことがございます。\n受注数によっては発送のタイミングは前後する可能性がございます、ご了承ください。",
    "material": "アクリル材",
    "size": null,
@@ -4309,11 +4351,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2022-10-14 https://x.com/kiyunamura/status/1580919540149780483"
   },
   {
    "title": "ごめんなさいメリケンサック(通常版)",
-   "year": null,
+   "year": 2023,
    "description": "素材:アクリル材\n\n「この度は大変申し訳ございませんでした。」の文字列が押せるスタンプです。\nたまたまメリケンサックの形をしているスタンプです。\nボールチェーン付き",
    "material": "アクリル材",
    "size": "W90×H60×D10mm",
@@ -4323,7 +4367,7 @@
     "https://baseec-img-mng.akamaized.net/images/item/origin/82baf79e86bec06d5fa38e7aa7aefe36.jpg",
     "https://baseec-img-mng.akamaized.net/images/item/origin/f6d152807ded90179d2d8d8fd2723ac9.jpg",
     "https://baseec-img-mng.akamaized.net/images/item/origin/c363150a2bda6d5d8fc297063db0c31d.jpg",
-    "http://www.tagboat.com/upload/save_image/04250706_66298248749b2.png"
+    "https://www.tagboat.com/upload/save_image/04250706_66298248749b2.png"
    ],
    "sources": [
     "base",
@@ -4341,7 +4385,7 @@
   },
   {
    "title": "しねどすリング",
-   "year": null,
+   "year": 2022,
    "description": "サイズ:6〜20号\n素材:アクリル材（3mm厚予定）\n\nサイズセミオーダーとなるため半月〜1ヶ月ほどお時間をいただくことがございます。\n\nお揃いのバングルはこちらからどうぞ\nhttps://kiyunamura.thebase.in/items/67974020\n\n※指輪サイズについて\nこちらの指輪の曲げ加工に関しましては手作業での作業となるため、厳密なサイズにならないことがございます。\nオーダー時にいただいたサイズを目安として制作するため、精密なサイズ合わせをお約束するものではないことをあらかじめご了承ください。",
    "material": "アクリル材（3mm厚予定）",
    "size": "6〜20号",
@@ -4362,11 +4406,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2022-11-24 https://x.com/kiyunamura/status/1595749100808704000"
   },
   {
    "title": "ちび卒塔婆",
-   "year": null,
+   "year": 2021,
    "description": "アクリル製ミニチャームになっています。\n色々加工してみてください。\n\n素材:アクリル材",
    "material": "アクリル材",
    "size": null,
@@ -4385,11 +4431,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2021-03-09 https://x.com/kiyunamura/status/1369278070536822788"
   },
   {
    "title": "ちび透過位牌",
-   "year": null,
+   "year": 2022,
    "description": "ちび位牌。\nデフォルトの文字化け戒名は作者 南村杞憂の戒名。\n戒名記入オーダーは別途有料オプション。\n\n素材:アクリル材、ねじ\nサイズ:約3×5×11cm\n\n\nでかい方もございます\nhttps://kiyunamura.thebase.in/items/39415132",
    "material": "アクリル材、ねじ",
    "size": "約3×5×11cm",
@@ -4410,11 +4458,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2022-03-28 https://x.com/kiyunamura/status/1508428334820397057"
   },
   {
    "title": "ぽちょむきん&amp;わんやんあぐだ_アクリルスタンド",
-   "year": null,
+   "year": 2023,
    "description": "サイズ:全体横幅150mm、5mm厚\n素材:アクリル材、UVプリント\n\n普段の機材でアクスタ作れるなと思って作った南村お手製アクスタです。\n南村宅の愛はむちゃんであるぽちょむきんとわんやんあぐだの原寸大アクスタです。\n5mm厚のアクリルで作っているので存外しっかりしています。",
    "material": "アクリル材、UVプリント",
    "size": "全体横幅150mm、5mm厚",
@@ -4434,11 +4484,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2023-09-08 https://x.com/kiyunamura/status/1700105774759026978"
   },
   {
    "title": "インターネットの墓標",
-   "year": null,
+   "year": 2026,
    "description": "サイズ: 約60×40×135mm\n素材: アクリル材、塗料\nカラー: クリア/ミュートブルー\n\n「インターネット最終回」という言葉を聞いて、作らざるを得なくなった“インターネットの墓標”。\n\nインターネットを表すアイコンと「INTERNET」の文字を刻んだ、アクリル製の小さな墓標。\n\nいつか終わるのか、もう何かが終わり始めているのか、そもそも終わりというものがあるのか分からないインターネットのための墓標です。\nデスクや棚の上など、お好きな場所に設置してください。",
    "material": "アクリル材、塗料",
    "size": "約60×40×135mm",
@@ -4458,11 +4510,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2026-10-22 https://x.com/kiyunamura/status/2113268597883842849"
   },
   {
    "title": "エビデンサック",
-   "year": null,
+   "year": 2020,
    "description": "素材:アクリル材\n\nいつでも誰でもどこでもエビデンスで殴れるメリケンサックです。\n透明性は高いけど脆いので実戦には向きません。\n観賞用推奨。\n女性の手ですとSの方がフィットしました(作者の手サイズ)\n\n［アップデート情報］\n仕様をエビデンサック2.0にアップデートしました。\n・厚みを5mm板2枚で10mm厚に変更し厚みを2mm増やしました。\n・アクリル透明ネジ3点と一部アクリル接着剤を使用し、少し頑丈になりました。\n(最終アップデート:2022/05/04)",
    "material": "アクリル材",
    "size": null,
@@ -4489,18 +4543,20 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2020-02-29 https://x.com/kiyunamura/status/1233411016895021057"
   },
   {
    "title": "エラー_chrome_01",
-   "year": null,
+   "year": 2023,
    "description": null,
    "material": "アクリル材、塗料",
    "size": "W700×H500×D150mm",
    "price": 124960,
    "sold_out": false,
    "images": [
-    "http://www.tagboat.com/upload/save_image/04012236_660ab846749c2.png"
+    "https://www.tagboat.com/upload/save_image/04012236_660ab846749c2.png"
    ],
    "sources": [
     "tagboat",
@@ -4517,7 +4573,7 @@
   },
   {
    "title": "エラーバングル",
-   "year": null,
+   "year": 2024,
    "description": "素材:アクリル材、塗料\nサイズ:S/M/L\n\nS(内周=約140mm/口径約30mm) \nM (内周=約145mm/口径約35mm) \nL (内周=約160mm/口径約40mm) \n\n※サイズセミオーダーとなるため制作に半月〜1ヶ月ほどお時間をいただくことがございます。\n受注数によっては発送のタイミングは前後する可能性がございます、ご了承ください。\n\n※画像はサンプルのため、その時調達できる材料の色合いなどが微妙に異なることがございます。ご了承ください。",
    "material": "アクリル材、塗料",
    "size": "S/M/L",
@@ -4539,11 +4595,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2024-07-27 https://x.com/kiyunamura/status/1817075644460843053"
   },
   {
    "title": "エラーミラー",
-   "year": null,
+   "year": 2021,
    "description": "素材:アクリル材、アクリルネジ、UVプリント\n\n※エラーのプリント位置等はランダムの一点ものです。",
    "material": "アクリル材、アクリルネジ、UVプリント",
    "size": null,
@@ -4564,11 +4622,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2021-11-03 https://x.com/kiyunamura/status/1455805676786098177"
   },
   {
    "title": "エラーリング",
-   "year": null,
+   "year": 2024,
    "description": "サイズ:6〜20号\n素材:アクリル材\n\n発送時期はあくまで目安となります。\nサイズセミオーダーとなるため半月〜1ヶ月ほどお時間をいただくことがございます。\n\n※指輪サイズについて\nこちらの指輪の曲げ加工に関しましては手作業での作業となるため、厳密なサイズにならないことがございます。\nオーダー時にいただいたサイズを目安として制作するため、精密なサイズ合わせをお約束するものではないことをあらかじめご了承ください。\n\n※画像はサンプルのため、その時調達できる材料の色合いなどが微妙に異なることがございます。ご了承ください。",
    "material": "アクリル材",
    "size": "6〜20号",
@@ -4590,11 +4650,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2024-07-27 https://x.com/kiyunamura/status/1817075757698678863"
   },
   {
    "title": "エラー消しゴム",
-   "year": null,
+   "year": 2021,
    "description": "アナログエラーにも対応できる「エラー表示」ができました\nなおデジタルからアナログに変換する際に互換性の問題で文字化けしたようです\nプリントは結構頑丈で物理的に印刷面が削れない限り大丈夫そう\n※デザインのポップアップの数はランダムになります。\n\nサイズ:約15×50×10mm",
    "material": null,
    "size": "約15×50×10mm",
@@ -4617,11 +4679,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2021-07-12 https://x.com/kiyunamura/status/1414589783679016962"
   },
   {
    "title": "エラー表示のぬいぐるみ",
-   "year": null,
+   "year": 2021,
    "description": "素材:布、糸、綿\nサイズ:約100×200×40mm\n\nエラー表示の刺繍ぬいぐるみです。\n\n※受注生産のため制作に1ヶ月ほどお時間をいただきます。ご了承ください。",
    "material": "布、糸、綿",
    "size": "約100×200×40mm",
@@ -4646,11 +4710,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2021-01-01 https://x.com/kiyunamura/status/1344660253825060866"
   },
   {
    "title": "キリトリ線ヘアゴム",
-   "year": null,
+   "year": 2022,
    "description": "素材:アクリル材、ヘアゴム\n\nキリトリ線のヘアゴムです\n毛束を三角形の輪の中に通してセットします\n\n\n※半月〜1ヶ月ほどお時間をいただくことがございます。\n受注数によっては発送のタイミングは前後する可能性がございます、ご了承ください。",
    "material": "アクリル材、ヘアゴム",
    "size": null,
@@ -4671,11 +4737,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2022-09-27 https://x.com/kiyunamura/status/1574670053458739200"
   },
   {
    "title": "スクエアリング",
-   "year": null,
+   "year": 2021,
    "description": "金属アレルギー持ちの方でもお使いいただけるアクセサリーです。\n\n素材:アクリル材\n穴サイズ:約17×17mm",
    "material": "アクリル材",
    "size": null,
@@ -4696,11 +4764,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2021-01-25 https://x.com/kiyunamura/status/1353614318802067456"
   },
   {
    "title": "スクエアリング2.0",
-   "year": null,
+   "year": 2022,
    "description": "サイズ:30×21×5mm(穴サイズ:15×15mm)/(穴サイズ18×18mm)\n素材:アクリル材、フィルム\n\nスクエアリングをアップデートしました。",
    "material": "アクリル材、フィルム",
    "size": "30×21×5mm(穴サイズ:15×15mm)/(穴サイズ18×18mm)",
@@ -4721,11 +4791,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2022-09-07 https://x.com/kiyunamura/status/1567430347939512321"
   },
   {
    "title": "チラ裏の鍵アカZINE",
-   "year": null,
+   "year": 2025,
    "description": "サイズ:約70×100×10mm\n素材:アクリル材、金具、塗料、サーマルプリントシール、結束バンド、チラシ等\nサイン入り\n\nチラ裏の落書きみたいなガチの鍵アカのツイートを実際のチラシを使ってZINEにしました\n結束バンドを取ると中身が読めます",
    "material": "アクリル材、金具、塗料、サーマルプリントシール、結束バンド、チラシ等",
    "size": "約70×100×10mm",
@@ -4748,11 +4820,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2025-06-15 https://x.com/kiyunamura/status/1934212471201710126"
   },
   {
    "title": "デスクトップヘアピン",
-   "year": null,
+   "year": 2025,
    "description": "あたまをデスクトップにするアクセサリーを作りました\n\n素材:アクリル材、金属製クリップ\n\n※クリップ部分は強い力を加えると曲がる場合がございます。お取り扱いの際はご注意ください。",
    "material": "アクリル材、金属製クリップ",
    "size": null,
@@ -4774,11 +4848,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2025-09-05 https://x.com/kiyunamura/status/1963949000828268948"
   },
   {
    "title": "データリング16GB・32GB",
-   "year": null,
+   "year": 2021,
    "description": "限りなくSDカードに近いアクリル製クリアリング\n誰かに贈ると記憶に残るプレゼントになるらしいです\n\n素材:アクリル材\nリング穴サイズ:16GB=16×16mm／32GB=18×18mm",
    "material": "アクリル材",
    "size": null,
@@ -4800,11 +4876,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2021-01-26 https://x.com/kiyunamura/status/1354073897172422656"
   },
   {
    "title": "データ守",
-   "year": null,
+   "year": 2022,
    "description": "素材:アクリル材、UVプリント、ボールチェーン\n\n紛失・破損・ウイルス等のあらゆる災難からデータを守る厄除けの御守りができました\n\nファイル拡張子はdoc・psd・ai・mp3からお選びいただけます。",
    "material": "アクリル材、UVプリント、ボールチェーン",
    "size": null,
@@ -4825,11 +4903,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2022-02-18 https://x.com/kiyunamura/status/1494662392432959491"
   },
   {
    "title": "データ守2.0",
-   "year": null,
+   "year": 2024,
    "description": "素材:アクリル材、UVプリント、ボールチェーン\n\n紛失・破損・ウイルス等のあらゆる災難からデータを守る厄除けの御守り「データ守」がアップデートされました\n\nファイル拡張子は従来のdoc、psd、ai、mp3に加え、pdf、html、csv、zipの8種類からお選びいただけます。",
    "material": "アクリル材、UVプリント、ボールチェーン",
    "size": null,
@@ -4853,7 +4933,9 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2024-01-02 https://x.com/kiyunamura/status/1742192263755976807"
   },
   {
    "title": "ドネーション",
@@ -4880,7 +4962,7 @@
   },
   {
    "title": "ネットミームソックス",
-   "year": null,
+   "year": 2023,
    "description": "サイズ:約23〜25cm/約25〜27cm\n文言バリエーション一覧:インターネットやめろ/くぁwせdrftgyふじこlp/ゆっくりしていってね！！！/猫ミーム(チピチピチャパチャパ)\nソックス本体カラー:black/white\n\n\nネットミームをワンポイントにした刺繍ソックスです。\nソックス本体のカラーは白と黒がございます。\n(刺繍部分のカラーは各文言それぞれに合わせたカラーです。「ゆっくりしていってね！！！」は左が黄色、右が赤刺繍となります。)\n\n\n※こちらの製品は受注を受けてから製作されるため半月〜1ヶ月ほど製作にお時間をいただきます。ご了承ください。",
    "material": null,
    "size": "約23〜25cm/約25〜27cm",
@@ -4905,11 +4987,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2023-06-23 https://x.com/kiyunamura/status/1672257103850012673"
   },
   {
    "title": "バグったにくづき湯呑み",
-   "year": null,
+   "year": 2022,
    "description": "にくづき湯呑みのバグったバージョンです。\nグリッチがかかっています。\n柄の個体差が大きいので少しお安くお求めいただけるようにしました。\n\n\n※制作に半月〜1ヶ月ほどお時間をいただくことがございます。\n受注数によっては発送のタイミングは前後する可能性がございます、ご了承ください。",
    "material": null,
    "size": null,
@@ -4929,11 +5013,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2022-03-10 https://x.com/kiyunamura/status/1501794684532047873"
   },
   {
    "title": "バーコードリング",
-   "year": null,
+   "year": 2022,
    "description": "サイズ:6〜20号\n素材:アクリル材（3mm厚予定）\n\nサイズセミオーダーとなるため半月〜1ヶ月ほどお時間をいただくことがございます。\n\n※指輪サイズについて\nこちらの指輪の曲げ加工に関しましては手作業での作業となるため、厳密なサイズにならないことがございます。\nオーダー時にいただいたサイズを目安として制作するため、精密なサイズ合わせをお約束するものではないことをあらかじめご了承ください。\n\n※クリアオーロラカラーのアクリルはフィルムを使用してカラーを表現しているため、使用状況によってはフィルムの特性が現れることがございます。お届けした商品が万が一使用に差し支える状態になっていた場合はご相談ください。",
    "material": "アクリル材（3mm厚予定）",
    "size": "6〜20号",
@@ -4956,11 +5042,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2022-11-25 https://x.com/kiyunamura/status/1596133020549140482"
   },
   {
    "title": "パソコンリング",
-   "year": null,
+   "year": 2026,
    "description": "素材:アクリル材、PLA\nサイズ:S/M/L\n\nほしかったからつくりました",
    "material": "アクリル材、PLA",
    "size": "S/M/L",
@@ -4984,11 +5072,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2026-09-25 https://x.com/kiyunamura/status/2103137795225338107"
   },
   {
    "title": "パワー湯呑み",
-   "year": null,
+   "year": 2022,
    "description": "サイズ:直径80mm、高さ110mm\n\n漢字の湯呑みシリーズ第2弾「パワー湯呑み」ができました\n「力」の部首の漢字+力の単位(ニュートン、重量キログラム、重量トン、パウンダル、etc...)をあしらっています\nエナジードリンクとかを飲むといいと思います\nプロテインもおすすめ\n\n\n※制作に半月〜1ヶ月ほどお時間をいただくことがございます。\n受注数によっては発送のタイミングは前後する可能性がございます、ご了承ください。",
    "material": null,
    "size": "直径80mm、高さ110mm",
@@ -5010,11 +5100,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2022-08-23 https://x.com/kiyunamura/status/1562024976542478336"
   },
   {
    "title": "ピクセルドット霊符",
-   "year": null,
+   "year": 2022,
    "description": "素材:塩ビシート、金具\n\nサイバーキョンシーのためのお札をつくりました",
    "material": "塩ビシート、金具",
    "size": null,
@@ -5039,11 +5131,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2022-10-28 https://x.com/kiyunamura/status/1586001010459570176"
   },
   {
    "title": "フォルダリング",
-   "year": null,
+   "year": 2025,
    "description": "素材：アクリル材\nサイズ:穴φ17mm程度",
    "material": "アクリル材",
    "size": "穴φ17mm程度",
@@ -5064,18 +5158,20 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2025-02-11 https://x.com/kiyunamura/status/1889107074279469507"
   },
   {
    "title": "ブラウザ_01",
-   "year": null,
+   "year": 2025,
    "description": null,
    "material": null,
    "size": "W850×H600×D150mm",
    "price": 191620,
    "sold_out": false,
    "images": [
-    "http://www.tagboat.com/upload/save_image/04161046_67ff0be439f40.jpg"
+    "https://www.tagboat.com/upload/save_image/04161046_67ff0be439f40.jpg"
    ],
    "sources": [
     "tagboat"
@@ -5091,7 +5187,7 @@
   },
   {
    "title": "ペンライトアクセサリー（NOWARBUNNY）",
-   "year": null,
+   "year": 2026,
    "description": "素材：PLA\n\n径28mmの筒に装着できるペンライト用アクセサリーです\nダイソーの筒型ペンライトに装着可能なサイズです\nそのまま飾ってもかわいいです",
    "material": "PLA",
    "size": null,
@@ -5111,11 +5207,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2026-04-09 https://x.com/kiyunamura/status/2041917601757196547"
   },
   {
    "title": "ペンライトアクセサリー（NOWARFLOWER）",
-   "year": null,
+   "year": 2026,
    "description": "素材：PLA\n\n径28mmの筒に装着できるペンライト用アクセサリーです\nペンライトの先から花が咲きます\nダイソーの筒型ペンライトに装着可能なサイズです",
    "material": "PLA",
    "size": null,
@@ -5137,11 +5235,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2026-04-09 https://x.com/kiyunamura/status/2041917601757196547"
   },
   {
    "title": "ペンライトアクセサリー（NOWARSTAR）",
-   "year": null,
+   "year": 2026,
    "description": "素材：PLA\n\n径28mmの筒に装着できるペンライト用アクセサリーです\nペンライトの先端に装飾的な星をつけられます\nダイソーの筒型ペンライト(FAN!FUN!BLADE ストレート 8色ライト/15色ライト)に装着可能なサイズです\n\n※お届けする現物は、パープルカラーの部分が画像のサンプルより少し厚みのある設計となる予定です。",
    "material": "PLA",
    "size": null,
@@ -5161,11 +5261,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2026-04-09 https://x.com/kiyunamura/status/2041917601757196547"
   },
   {
    "title": "ボコボコにしてやんよ二連リング",
-   "year": null,
+   "year": 2026,
    "description": "素材：アクリル材、塗料\nフリーサイズ\n\n１点のみ生産したサンプルセール品\n今後の生産予定はないため１点ものとなります\nごつめの二連リングです、ちっちゃめのカーソルチャームがついています\nこれで殴られると痛いと思います",
    "material": "アクリル材、塗料",
    "size": null,
@@ -5186,11 +5288,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2026-09-21 https://x.com/kiyunamura/status/2101997416782364754"
   },
   {
    "title": "ポップアップ+カーソルキーホルダー",
-   "year": null,
+   "year": 2025,
    "description": "素材:アクリル材、塗料\n\nカーソルが動くシャカシャカキーホルダーです",
    "material": "アクリル材、塗料",
    "size": null,
@@ -5210,18 +5314,20 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2025-05-25 https://x.com/kiyunamura/status/1926604780715016641"
   },
   {
    "title": "ポップアップ_iOS_02",
-   "year": null,
+   "year": 2023,
    "description": null,
    "material": null,
    "size": "W470×H320×D80mm",
    "price": null,
    "sold_out": true,
    "images": [
-    "http://www.tagboat.com/upload/save_image/12081613_6572c210acfae.jpg"
+    "https://www.tagboat.com/upload/save_image/12081613_6572c210acfae.jpg"
    ],
    "sources": [
     "tagboat"
@@ -5237,14 +5343,14 @@
   },
   {
    "title": "ポップアップ_win_03",
-   "year": null,
+   "year": 2024,
    "description": null,
    "material": null,
    "size": "W760×H460×D150mm",
    "price": 149160,
    "sold_out": false,
    "images": [
-    "http://www.tagboat.com/upload/save_image/04012201_660ab044d1d02.png"
+    "https://www.tagboat.com/upload/save_image/04012201_660ab044d1d02.png"
    ],
    "sources": [
     "tagboat"
@@ -5260,14 +5366,14 @@
   },
   {
    "title": "ポップアップ_win_04",
-   "year": null,
+   "year": 2024,
    "description": null,
    "material": null,
    "size": "W600×H330×D150mm",
    "price": null,
    "sold_out": true,
    "images": [
-    "http://www.tagboat.com/upload/save_image/04012205_660ab133e6a3f.png"
+    "https://www.tagboat.com/upload/save_image/04012205_660ab133e6a3f.png"
    ],
    "sources": [
     "tagboat"
@@ -5283,76 +5389,85 @@
   },
   {
    "title": "ポップアップ_win_10(アップサイクル_02)",
-   "year": null,
-   "description": null,
-   "material": null,
+   "year": 2025,
+   "description": "素材: アクリル材（アクリルパーテーションアップサイクル材）、塗料",
+   "material": "アクリル材（アクリルパーテーションアップサイクル材）、塗料",
    "size": "W300×H150×D100mm",
-   "price": 56980,
+   "price": 44000,
    "sold_out": false,
    "images": [
-    "http://www.tagboat.com/upload/save_image/04021657_69ce215418594.jpg"
+    "data/work-popup-win10-upcycle02-base-1.jpg",
+    "https://www.tagboat.com/upload/save_image/04021657_69ce215418594.jpg"
    ],
    "sources": [
+    "base",
     "tagboat"
    ],
-   "source": "tagboat",
-   "source_url": "https://www.tagboat.com/products/detail.php?product_id=79222",
-   "base_item_id": null,
+   "source": "base",
+   "source_url": "https://kiyunamura.thebase.in/items/128292607",
+   "base_item_id": 128292607,
    "tagboat_product_id": 79222,
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=79222",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "note": "tagboat掲載時の価格は¥56,980。BASE（杞憂代理店）では¥44,000で販売（2026-12-03公開確認）。"
   },
   {
    "title": "マウスカーソル_mini_prototype02.cur",
-   "year": null,
-   "description": null,
-   "material": null,
+   "year": 2022,
+   "description": "サイズ:手のひらサイズ\n素材:アクリル材\n\n日常生活にマウスカーソルを追加するモジュール。\n真ん中がクリアで輪郭がクリアオーロラになっているタイプです。\nプロトタイプモデル（厚みの薄いオブジェ）です。",
+   "material": "アクリル材",
    "size": "W100×H150×D30mm",
-   "price": 29480,
+   "price": 22000,
    "sold_out": false,
    "images": [
-    "http://www.tagboat.com/upload/save_image/04021630_69ce1b2f086eb.jpg"
+    "data/work-cursor-prototype02-base-1.jpg",
+    "https://www.tagboat.com/upload/save_image/04021630_69ce1b2f086eb.jpg"
    ],
    "sources": [
+    "base",
     "tagboat"
    ],
-   "source": "tagboat",
-   "source_url": "https://www.tagboat.com/products/detail.php?product_id=79216",
-   "base_item_id": null,
+   "source": "base",
+   "source_url": "https://kiyunamura.thebase.in/items/67328766",
+   "base_item_id": 67328766,
    "tagboat_product_id": 79216,
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=79216",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "note": "BASE（杞憂代理店）では「マウスカーソル_prototype02.cur」の名称で販売（¥22,000）。tagboatの「マウスカーソル_mini_prototype02.cur」と同一作品として統合（本人承認 2026-12-03）。tagboat価格は¥29,480。"
   },
   {
    "title": "マウスカーソル_mini_prototype04.cur",
-   "year": null,
-   "description": null,
-   "material": null,
+   "year": 2022,
+   "description": "サイズ:てのひらサイズ\n素材:アクリル材\n\n日常生活にマウスカーソルを追加するモジュール。\n真ん中がクリアオーロラアクリル、輪郭がミラーアクリルになっています。\nプロトタイプモデル（厚みの薄いオブジェ）です。",
+   "material": "アクリル材",
    "size": "W100×H150×D30mm",
-   "price": 29480,
+   "price": 22000,
    "sold_out": false,
    "images": [
-    "http://www.tagboat.com/upload/save_image/04021635_69ce1c5f5e7b2.jpg"
+    "data/work-cursor-prototype04-base-1.jpg",
+    "https://www.tagboat.com/upload/save_image/04021635_69ce1c5f5e7b2.jpg"
    ],
    "sources": [
+    "base",
     "tagboat"
    ],
-   "source": "tagboat",
-   "source_url": "https://www.tagboat.com/products/detail.php?product_id=79218",
-   "base_item_id": null,
+   "source": "base",
+   "source_url": "https://kiyunamura.thebase.in/items/67329054",
+   "base_item_id": 67329054,
    "tagboat_product_id": 79218,
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=79218",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "note": "BASE（杞憂代理店）では「マウスカーソル_prototype04.cur」の名称で販売（¥22,000）。tagboatの「マウスカーソル_mini_prototype04.cur」と同一作品として統合（本人承認 2026-12-03）。tagboat価格は¥29,480。"
   },
   {
    "title": "マウスカーソルの赤ちゃん",
-   "year": null,
+   "year": 2023,
    "description": "サイズ:約25×15×7mm\n素材:アクリル材\n選択可能パーツ:イヤリング/ピアス(金属)/ピアス(樹脂)/ボールチェーン/ネックレス(約70cm)/カニカン\n\nマウスカーソルの赤ちゃんができました\nちっちゃくてかわいいです\n\n※カラーの在庫状況によっては受注生産となり、半月〜製作期間をいただきます、ご了承ください。",
    "material": "アクリル材",
    "size": "約25×15×7mm",
@@ -5372,11 +5487,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2023-07-28 https://x.com/kiyunamura/status/1684906922435330048"
   },
   {
    "title": "マジカルプリティ左翼ステッキ_02",
-   "year": null,
+   "year": 2026,
    "description": "サイズ：50x120x440mm\n素材：アクリル材、PLA、他\n\n実際に路上デモで使用したペンライトステッキ",
    "material": "アクリル材、PLA、他",
    "size": "50x120x440mm",
@@ -5385,7 +5502,7 @@
    "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/8d6b7a9e6f31876150719789de90abf5.jpg",
     "https://baseec-img-mng.akamaized.net/images/item/origin/2b276d957154279a0de4e231b6193a90.jpg",
-    "http://www.tagboat.com/upload/save_image/09142258_6aa7fd7171cdf.jpg"
+    "https://www.tagboat.com/upload/save_image/09142258_6aa7fd7171cdf.jpg"
    ],
    "sources": [
     "base",
@@ -5448,14 +5565,14 @@
   },
   {
    "title": "メリケンサックのぬいぐるみ_バズった現物",
-   "year": null,
+   "year": 2024,
    "description": null,
    "material": null,
    "size": "W130×H70×D40mm",
    "price": null,
    "sold_out": true,
    "images": [
-    "http://www.tagboat.com/upload/save_image/04161044_67ff0b95001aa.jpg"
+    "https://www.tagboat.com/upload/save_image/04161044_67ff0b95001aa.jpg"
    ],
    "sources": [
     "tagboat"
@@ -5471,7 +5588,7 @@
   },
   {
    "title": "レシートキーホルダー(L)",
-   "year": null,
+   "year": 2023,
    "description": "サイズ:長辺約250mm\n素材:塩ビシート\n\n※画像はクリアオーロラです\nメタリックオーロラについてはレシートキーホルダー(M) ( https://kiyunamura.thebase.in/items/58000278 ) をご覧ください。",
    "material": "塩ビシート",
    "size": "長辺約250mm",
@@ -5493,11 +5610,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2023-03-29 https://x.com/kiyunamura/status/1641045181305847808"
   },
   {
    "title": "レシートキーホルダー(M)",
-   "year": null,
+   "year": 2022,
    "description": "素材:UVプリント、ハトメ金具、ボールチェーン\nクリアオーロラ…PVC(0.1mm厚)\nメタリックオーロラ…特殊合皮\n\nバグったゲーミングレシートです。\nハトメとボールチェーンのキーホルダータイプです。\nボールチェーンを付け替えてアクセサリーや栞としてもお使いいただけるかと思います。",
    "material": "UVプリント、ハトメ金具、ボールチェーン",
    "size": null,
@@ -5520,11 +5639,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2022-01-20 https://x.com/kiyunamura/status/1483827637168795648"
   },
   {
    "title": "レシートバングル",
-   "year": null,
+   "year": 2023,
    "description": "素材:アクリル材、塗料など\nサイズ:S/M/L\n\nレシートがそのままバングルになったようなアクセサリーです\n\n不透明ホワイトの文字部分はプリントではなくスミ入れです\n\n\n※サイズセミオーダーとなるため制作に半月〜1ヶ月ほどお時間をいただくことがございます。\n受注数によっては発送のタイミングは前後する可能性がございます、ご了承ください。",
    "material": "アクリル材、塗料など",
    "size": "S/M/L",
@@ -5551,11 +5672,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2023-04-03 https://x.com/kiyunamura/status/1642837764537462786"
   },
   {
    "title": "レシートリング",
-   "year": null,
+   "year": 2024,
    "description": "サイズ:6〜20号\n素材:アクリル材\nカラー:クリア/ガラスカラー/クリアオーロラ/ネオングリーン\n\n透明な絆創膏の指輪が欲しくなったので作りました\n\n発送時期はあくまで目安となります。\nサイズセミオーダーとなるため半月〜1ヶ月ほどお時間をいただくことがございます。\n\n※指輪サイズについて\nこちらの指輪の曲げ加工に関しましては手作業での作業となるため、厳密なサイズにならないことがございます。\nオーダー時にいただいたサイズを目安として制作するため、精密なサイズ合わせをお約束するものではないことをあらかじめご了承ください。",
    "material": "アクリル材",
    "size": "6〜20号",
@@ -5576,7 +5699,9 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2024-07-20 https://x.com/kiyunamura/status/1814621836019441835"
   },
   {
    "title": "レシート柄クリアマルチケース",
@@ -5603,7 +5728,7 @@
   },
   {
    "title": "仕事用ペンライト",
-   "year": null,
+   "year": 2025,
    "description": "素材:アクリル材、塗料",
    "material": "アクリル材、塗料",
    "size": null,
@@ -5623,11 +5748,13 @@
    "campfire_url": null,
    "series": null,
    "photo_candidates": [],
-   "note": "「作家用ペンライト」とは別作品（本人確認 2026-12-03）。"
+   "note": "「作家用ペンライト」とは別作品（本人確認 2026-12-03）。",
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2025-05-25 https://x.com/kiyunamura/status/1926649459049423294"
   },
   {
    "title": "作品集「#これでフォロワー減りました」",
-   "year": null,
+   "year": 2023,
    "description": "とうとう変な色の飯の写真集が出ました。\nひたすら変な色の飯が載っています。",
    "material": null,
    "size": null,
@@ -5647,11 +5774,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (RT of shop account) 2023-03-22 https://x.com/kiyunamura/status/1638421421553758211"
   },
   {
    "title": "作品集「あした何作る？」",
-   "year": null,
+   "year": 2021,
    "description": "2020年夏頃から2021年夏頃までの作品をまとめています。\n文庫サイズ、96ページ、フルカラー。\n\n前回の作品集はこちら\nhttps://kiyunamura.thebase.in/items/38077039",
    "material": null,
    "size": null,
@@ -5672,11 +5801,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2021-09-06 https://x.com/kiyunamura/status/1434886239774142467"
   },
   {
    "title": "作品集『404 Not Found』",
-   "year": null,
+   "year": 2020,
    "description": "フルカラー作品写真集\n文庫本サイズ\nページ数忘れました\n\n希望があれば増刷します",
    "material": null,
    "size": null,
@@ -5698,18 +5829,20 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2020-08-08 https://x.com/kiyunamura/status/1291957006136303621"
   },
   {
    "title": "作家用ペンライト_3本セット",
-   "year": null,
+   "year": 2025,
    "description": null,
    "material": null,
    "size": "W30×H300×D30mm",
    "price": 18480,
    "sold_out": false,
    "images": [
-    "http://www.tagboat.com/upload/save_image/04021646_69ce1edccca23.jpg"
+    "https://www.tagboat.com/upload/save_image/04021646_69ce1edccca23.jpg"
    ],
    "sources": [
     "tagboat"
@@ -5725,7 +5858,7 @@
   },
   {
    "title": "値札アクリルキーホルダー",
-   "year": null,
+   "year": 2021,
    "description": "種類:white/clear\n素材:アクリル材\nサイズ:40×65mm\n\n文字化けしています\n\n\n※半月〜1ヶ月ほど制作にお時間をいただくことがございます。\n受注数によっては発送のタイミングは前後する可能性がございます、ご了承ください。",
    "material": "アクリル材",
    "size": "40×65mm",
@@ -5744,11 +5877,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2021-06-26 https://x.com/kiyunamura/status/1408450816030265351"
   },
   {
    "title": "入力切替アクセサリー",
-   "year": null,
+   "year": 2025,
    "description": "素材: アクリル材、塗料、金具\nカラー: クリアスモーク/クリア\n\nビデオ２に繋げたい時にどうぞ\nブローチとヘアピンクリップと２連リングがございます(リング穴径約17mmφ)",
    "material": "アクリル材、塗料、金具",
    "size": null,
@@ -5771,11 +5906,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2025-09-15 https://x.com/kiyunamura/status/1967539108743684202"
   },
   {
    "title": "入院患者識別番号バングル",
-   "year": null,
+   "year": 2022,
    "description": "素材:アクリル材\n\n\n入院した時につけさせられるアレをアクリル素材で作りました。\n大学院に入学した人にオススメです。\n\n\n※サイズセミオーダーとなるため制作に半月〜1ヶ月ほどお時間をいただくことがございます。\n受注数によっては発送のタイミングは前後する可能性がございます、ご了承ください。",
    "material": "アクリル材",
    "size": null,
@@ -5800,11 +5937,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2022-08-15 https://x.com/kiyunamura/status/1559130803980075008"
   },
   {
    "title": "冬毛のパソコン_01",
-   "year": null,
+   "year": 2025,
    "description": "ぬいぐるみ作品は受注生産(完全前金制)にて承っております。\n以下詳細をご覧ください。\n\n[作品詳細]\n※受注品は受付を終了しました\n\n【制作期間について】\nご注文いただいた商品は、振込確認後に制作を開始いたします。制作には約1ヶ月半のお時間をいただいております。ただし、受注状況や材料の供給状況により、予定より前後する場合がございます。あらかじめご了承ください。\n【振込後のフォーム入力について】\n下記項目に記載の口座へ銀行振込が完了しましたら、本フォームにて必要事項をご入力ください。振込確認後に正式な制作受付となります。\n【材料および個体差について】\n商品はすべて受注生産でお作りしており、使用する材料の入荷状況により、仕上がりにやや個体差が生じる場合がございます。この点についてあらかじめご了承くださいますようお願い申し上げます。\n\n【返品・キャンセルについて】\n受注生産品のため、入金後のキャンセルや返品は原則お受けできません。初期不良については到着後7日以内にご連絡ください。\n【特記事項】\n現在、SNSで注目を浴びた冬毛のパソコンの「バズった現物」については現在（2025/2/1~3/2）、福岡のArtist Cafe Fukuokaにて開催中の南村杞憂 福岡個展「kiyunamura_fuk.zip」にて展示販売中です。\nこちらの「バズった現物」に関してのみ、SNSでの反響を受けて、アート作品としての価値を意図的に高める実験的な試みとして、受注生産品よりも若干高い価格設定（税込38,500円）となっています。（※こちらのフォームからご注文いただける受注品の価格は税込19,800円となっております。）\nSNSという新たな視点をアート市場に取り入れる実験的アプローチであるため、予めご理解いただけますようお願い申し上げます。\n「バズった現物」のご購入をご希望の方は、現在3月2日まで展示中のArtist Cafe Fukuokaまでお問い合わせください。\n【お問い合わせ】\n制作に関する質問やその他のお問い合わせは、以下のメールアドレスまでお気軽にご連絡ください。\nメールアドレス：kiyunamura@outlook.jp",
    "material": null,
    "size": null,
@@ -5825,11 +5964,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2025-02-03 https://x.com/kiyunamura/status/1886410653772263510"
   },
   {
    "title": "助数詞湯呑み",
-   "year": null,
+   "year": 2025,
    "description": "サイズ:直径80mm、高さ110mm\n素材:陶器\n\n助数詞の漢字湯呑みを作りました",
    "material": "陶器",
    "size": "直径80mm、高さ110mm",
@@ -5848,11 +5989,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2025-04-11 https://x.com/kiyunamura/status/1910705154669896029"
   },
   {
    "title": "卒塔婆アクリルキーホルダー",
-   "year": null,
+   "year": 2021,
    "description": "素材:アクリル材、ボールチェーン\n\n[アップデート情報(2023/06/18)]\n・クリアオーロラカラー(+¥770)に対応しました。\n・戒名部分を有料カスタムオーダーできるようになりました。\n\n\n※「n回忌追善」部分の変更を希望する場合（三回忌、七回忌など）はお手数ですが備考欄にお書きください。",
    "material": "アクリル材、ボールチェーン",
    "size": null,
@@ -5877,7 +6020,9 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2021-03-23 https://x.com/kiyunamura/status/1374292597762449415"
   },
   {
    "title": "卒塔婆アクリルキーホルダー2.0",
@@ -5906,14 +6051,14 @@
   },
   {
    "title": "左翼ステッキ_01",
-   "year": null,
+   "year": 2026,
    "description": null,
    "material": null,
    "size": "W150×H300×D100mm",
    "price": 45980,
    "sold_out": false,
    "images": [
-    "http://www.tagboat.com/upload/save_image/04021643_69ce1e2045867.jpg"
+    "https://www.tagboat.com/upload/save_image/04021643_69ce1e2045867.jpg"
    ],
    "sources": [
     "tagboat"
@@ -5929,7 +6074,7 @@
   },
   {
    "title": "幽霊文字湯呑み",
-   "year": null,
+   "year": 2023,
    "description": "サイズ:直径80mm、高さ110mm\n素材:陶器\n\n“実在しない漢字”でおなじみ「幽霊文字」の漢字湯呑みを作りました",
    "material": "陶器",
    "size": "直径80mm、高さ110mm",
@@ -5950,34 +6095,42 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2023-10-31 https://x.com/kiyunamura/status/1719336478797680802"
   },
   {
    "title": "強制終了コマンドコマンドクッションセット",
-   "year": null,
-   "description": null,
-   "material": null,
+   "year": 2024,
+   "description": "強制終了したくなる日に。\n刺繍で仕上げた command / esc / option クッションセット。\n抱きしめても、飾っても。\n\nサイズ: 約45×45cm\n素材: 綿 100％ キャンバス\nカラー: グレー\n3点セット",
+   "material": "綿 100％ キャンバス",
    "size": "W450×H450×D150mm",
-   "price": 69036,
+   "price": 55000,
    "sold_out": false,
    "images": [
-    "http://www.tagboat.com/upload/save_image/04021649_69ce1f8ed43c4.jpg"
+    "data/work-shuryo-cushion-base-1.jpg",
+    "data/work-shuryo-cushion-base-2.jpg",
+    "data/work-shuryo-cushion-base-3.jpg",
+    "data/work-shuryo-cushion-base-4.jpg",
+    "https://www.tagboat.com/upload/save_image/04021649_69ce1f8ed43c4.jpg"
    ],
    "sources": [
+    "base",
     "tagboat"
    ],
-   "source": "tagboat",
-   "source_url": "https://www.tagboat.com/products/detail.php?product_id=79221",
-   "base_item_id": null,
+   "source": "base",
+   "source_url": "https://kiyunamura.thebase.in/items/117796005",
+   "base_item_id": 117796005,
    "tagboat_product_id": 79221,
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=79221",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "note": "BASE（杞憂代理店）では「強制終了コマンドクッションセット」の名称で販売（¥55,000）。tagboatの「強制終了コマンドコマンドクッションセット」と同一作品として統合（本人承認 2026-12-03）。tagboat価格は¥69,036。"
   },
   {
    "title": "成分表示スマホケース",
-   "year": null,
+   "year": 2022,
    "description": "素材:TPU(クリア素材)、箔(ホログラムシルバー)\n\nクリア素材にホログラム箔でデザインをあしらったスマホケースです。\n\nサイズセミオーダーにて承ります。\nご購入から約1ヶ月ほど制作期間をいただきます。\nスマートフォンの機種がはっきりと分かるように機種をご記入ください。\n\n※TPU素材のスマホケースはバンパー付きのソフトな素材です。この素材は使用しているうちに紫外線の影響で黄色く変色することがございます、ご了承ください。",
    "material": "TPU(クリア素材)、箔(ホログラムシルバー)",
    "size": null,
@@ -5997,11 +6150,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2022-12-11 https://x.com/kiyunamura/status/1601763818933489664"
   },
   {
    "title": "成分表示バングル",
-   "year": null,
+   "year": 2022,
    "description": "素材:アクリル材、転写箔\n\nランダムに成分表示が箔押しされたバングル\nオーロラホログラム箔を使用しており七色に輝きます\n水濡れ等にも強いみたいです\n\n\n※サイズセミオーダーとなるため制作に半月〜1ヶ月ほどお時間をいただくことがございます。\n受注数によっては発送のタイミングは前後する可能性がございます、ご了承ください。",
    "material": "アクリル材、転写箔",
    "size": null,
@@ -6023,11 +6178,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2022-09-30 https://x.com/kiyunamura/status/1575842693309034496"
   },
   {
    "title": "成分表示パウチ",
-   "year": null,
+   "year": 2022,
    "description": "素材:アクリル材、UVプリント、塩ビケース、ハトメ、ネックレスチェーン/ボールチェーン\nパウチサイズ:約7×5cm(厚み5mm)\n\n8bitのハートをパウチにしました。\nヒトの心臓の栄養成分(概算)を表示しています。\n\n・ネックレス(約70cm予定)orキーホルダーボールチェーン\n・無地ハートor柄ハート(画像参照)\nからお選びいただけます。",
    "material": "アクリル材、UVプリント、塩ビケース、ハトメ、ネックレスチェーン/ボールチェーン",
    "size": null,
@@ -6049,7 +6206,9 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2022-02-05 https://x.com/kiyunamura/status/1489955987641757698"
   },
   {
    "title": "成分表示記載済み円筒ケース",
@@ -6077,7 +6236,7 @@
   },
   {
    "title": "手当てブローチ（ばんそうこう)",
-   "year": null,
+   "year": 2026,
    "description": "素材:アクリル材、ブローチ金具\n\n人気なのでブローチも作りました\n\nクリップ仕様のものはこちら\nhttps://kiyunamura.thebase.in/items/116136291",
    "material": "アクリル材、ブローチ金具",
    "size": null,
@@ -6100,11 +6259,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2026-09-21 https://x.com/kiyunamura/status/2101890202679828833"
   },
   {
    "title": "手当てヘアピン（ばんそうこう)",
-   "year": null,
+   "year": 2025,
    "description": "素材:アクリル材、金属製クリップ\n\n普通にクリップとしてお使いいただけますので必ずしも頭用のばんそうこうとも限らないみたいです",
    "material": "アクリル材、金属製クリップ",
    "size": null,
@@ -6130,11 +6291,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2025-08-16 https://x.com/kiyunamura/status/1956702539258462604"
   },
   {
    "title": "手当てヘアピン／ブローチ_2.0(ばんそうこう)",
-   "year": null,
+   "year": 2026,
    "description": "素材:PLA、金具\n\nばんそうこうヘアピンの新バージョンが早くも登場\nカラーは\n・アイスブルー(薄いブルー)\n・クリアパープル\n・クリアグリーン\n・ボンダイブルー(濃いターコイズブルー)\nの4色展開です\nヘアピンクリップとブローチからお選びいただけます",
    "material": "PLA、金具",
    "size": null,
@@ -6156,11 +6319,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2026-04-07 https://x.com/kiyunamura/status/2041469630599110878"
   },
   {
    "title": "手当てリング",
-   "year": null,
+   "year": 2023,
    "description": "サイズ:6〜20号\n素材:アクリル材\nカラー:クリア/ガラスカラー/クリアオーロラ/ネオングリーン/ホログラムオーロラ（一部オプション）\n\n透明な絆創膏の指輪が欲しくなったので作りました\n\n発送時期はあくまで目安となります。\nサイズセミオーダーとなるため半月〜1ヶ月ほどお時間をいただくことがございます。\n\n※指輪サイズについて\nこちらの指輪の曲げ加工に関しましては手作業での作業となるため、厳密なサイズにならないことがございます。\nオーダー時にいただいたサイズを目安として制作するため、精密なサイズ合わせをお約束するものではないことをあらかじめご了承ください。",
    "material": "アクリル材",
    "size": "6〜20号",
@@ -6184,11 +6349,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2023-09-15 https://x.com/kiyunamura/status/1702665574508273853"
   },
   {
    "title": "手当てリング2.0(ばんそうこう)",
-   "year": null,
+   "year": 2026,
    "description": "素材:PLA\nサイズ：S/M/L\nカラーは\n・アイスブルー(薄いブルー)\n・クリアパープル\n・クリアグリーン\n・ボンダイブルー(濃いターコイズブルー)\nの4色展開です",
    "material": "PLA",
    "size": "S/M/L",
@@ -6209,11 +6376,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2026-09-21 https://x.com/kiyunamura/status/2101995605518422201"
   },
   {
    "title": "指乗りひらがなリング",
-   "year": null,
+   "year": 2021,
    "description": "ひらがなを懐かせることができる指輪です。\n\n素材:アクリル材\n穴サイズ:直径17mm程度",
    "material": "アクリル材",
    "size": null,
@@ -6237,7 +6406,9 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2021-03-22 https://x.com/kiyunamura/status/1373825820272197633"
   },
   {
    "title": "救急リング",
@@ -6266,7 +6437,7 @@
   },
   {
    "title": "文字化けソックス",
-   "year": null,
+   "year": 2022,
    "description": "サイズ:メンズ(ユニセックス)/レディース\nカラー:黒地×白刺繍/白地×黒刺繍\n\n意味を持たないワンポイントソックスを探究しました。\n\n※こちらの製品は受注を受けてから製作されるため半月〜1ヶ月ほど製作にお時間をいただくことがあります。ご了承ください。",
    "material": null,
    "size": "メンズ(ユニセックス)/レディース",
@@ -6287,18 +6458,20 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2022-04-29 https://x.com/kiyunamura/status/1520044008063799296"
   },
   {
    "title": "暮らしのペンライト",
-   "year": null,
+   "year": 2026,
    "description": "【※こちらの商品は受注生産(2週間納期目安)となります、ご了承ください。】\n\n政治は私たちの生活そのものだ、という気持ちがあります。\nそんな思いを持って「暮らしのペンライト」と名づけました。\n昨今の情勢を鑑みて、少しでも作品で寄与したいと思いこれを作りました。\nいつか必要のなくなるその日までお役立ていただけますと幸いです。\n\n素材:アクリル材、市販ペンライト部品(※電池は付属しません)\n全長:約208mm\nライト自体は全て8色に光るタイプのものになります(単4電池2本使用)\n\n※使用したいデモ等の日程が決まっている場合は備考欄にてお知らせください。なるべく努力納期とします。",
    "material": "アクリル材、市販ペンライト部品(※電池は付属しません)",
    "size": null,
    "price": 3300,
    "sold_out": false,
    "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/967fe62e5639d160beaa33eeb751717b.jpg",
+    "https://baseec-img-mng.akamaized.net/images/item/origin/967fe62e5639d160beaa33eeb751717b.jpg?im=Resize,width=1600",
     "https://baseec-img-mng.akamaized.net/images/item/origin/d769d7bd50bc342ba43af648d5a6125b.jpg",
     "https://baseec-img-mng.akamaized.net/images/item/origin/3d81e387c66b2feb0bd5b95e8faf2d96.jpg"
    ],
@@ -6312,11 +6485,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2026-03-02 https://x.com/kiyunamura/status/2028457296402288860"
   },
   {
    "title": "有象無象パウチ",
-   "year": null,
+   "year": 2026,
    "description": "何が入っているかわからない、期間限定の福袋的なパウチです。\n\n中には、通常価格で合計¥15,000＋α程度のグッズをランダムに詰めています。\n\nキーホルダーやアクセサリー、小物など、そのときある有象無象をいろいろ入れます。\n何が来るかは届いてからのお楽しみです。\nめっちゃレア物が入ってる可能性もあります。\n\nイヤリング／ピアス、リング、バングルなどを中身に選ぶ場合がありますので、下の選択欄よりご希望・サイズ等を参考までにお答えください。\n\n※選択いただいたアイテムが必ず封入されることを確約するものではありません。\n中身を選ぶ際の参考としてお聞きしています。ご了承ください。\n\nまた、すでに南村杞憂のグッズをお持ちで、「これは持っているので被らないでほしい」というものがありましたら、備考欄にご記入ください。\n可能な範囲で内容が重複しないようにお選びします。\n\n何が入るかはかなりこちらに委ねられています。\n有象無象なので。\n\nなお、「洗濯機買い替えたいですセール」期間中の販売商品のため、こちらを1点ご購入いただくだけで税込11,000円以上となり、限定ノベルティの対象になります。\n\n数量限定・期間限定です。",
    "material": null,
    "size": null,
@@ -6341,11 +6516,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2026-10-25 https://x.com/kiyunamura/status/2114316633372242427"
   },
   {
    "title": "環境音_01.wav",
-   "year": null,
+   "year": 2020,
    "description": "10分間の環境音をカセットテープで切り売りしています。\n受注生産のため制作に半月〜1ヶ月ほどお時間をいただきます。\n\n※ ケース穴&amp;ボールチェーン付き仕様になりました。",
    "material": null,
    "size": null,
@@ -6369,11 +6546,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2020-11-21 https://x.com/kiyunamura/status/1330050127516606465"
   },
   {
    "title": "環境音_02.wav",
-   "year": null,
+   "year": 2022,
    "description": "n分間の環境音を採取した環境音シリーズに新たにMDディスクが登場しました。\n暮らしのサンプリングを手元に置いておきたい方に。\n\n※柄配置はそれとなくランダムです。クリアな本体ににUVプリントが施されていますが、素材を扱う特性上、細部が個別に異なっている場合がございます。ご了承ください。\n\nカセットテープタイプの環境音はこちら\nhttps://kiyunamura.thebase.in/items/39004185",
    "material": null,
    "size": null,
@@ -6395,11 +6574,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2022-09-28 https://x.com/kiyunamura/status/1574924522255691776"
   },
   {
    "title": "異素材本「南村式」",
-   "year": null,
+   "year": 2024,
    "description": "【20部限定】\nサイズ:A5相当\n素材:アクリル材、オーロラフィルム、紙、金具、他\n\n\n異素材遊び紙を挟みながらいくつかの作品について制作ソフトとざっくりした作り方を公開しています\n表紙のアクリル板はクリアカラーです\n\n※封入素材はランダムとなり、組み合わせ等全て1点ものとなるため写真とは厳密には異なります。ご了承ください。",
    "material": "アクリル材、オーロラフィルム、紙、金具、他",
    "size": "A5相当",
@@ -6422,11 +6603,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2024-06-22 https://x.com/kiyunamura/status/1804494782720598223"
   },
   {
    "title": "短歌のアクキー_custom_order_x1",
-   "year": null,
+   "year": 2026,
    "description": "素材：アクリル材（5mm厚）、ワイヤーチェーン\nサイズ：約15mm × 120〜180mm程度（短歌の長さにより変動します）\n\nお好きな短歌1首で、オーダーメイドのアクリルキーホルダーをお作りします。\n\n5mm厚の透明なアクリルに文字を刻み、短歌そのものをシンプルなかたちの物体にします。\n透明なアクリルの厚みや断面、光の透け方と、文字だけで構成された素朴な造形をお楽しみください。\n\nオプションで、文字部分への墨入れの有無をお選びいただけます。\n\n・文字部分の墨入れ\nシルバー／ホワイト／ブラック、また墨入れなしのクリアからお選びいただけます。\n墨入れなしでご注文いただき、ご自身でお好きな色に墨入れして仕上げていただくこともできます。\n\n※墨入れなし（クリア）でのご注文も可能ですが、クリアの状態では、見る角度や光の当たり方によって文字が見えにくくなることがあります。透明なアクリルの中で文字の見え方が変化する質感としてそのままお楽しみいただくこともできますが、ご自身でアクリル絵の具でお好きなカラーに墨入れして仕上げたい方にもおすすめです。\n\n制作期間\n墨入れなし：ご注文から発送まで約2週間\n墨入れあり：ご注文から発送まで約3週間\n\n※制作期間は目安です。ご注文の集中など、制作状況により前後する場合がございます。\n\nイベントや贈り物など、ご使用予定の日程が決まっている場合は、備考欄にご希望の納期をご記入ください。制作スケジュールの参考とし、可能な限りご希望の日程に間に合うよう制作いたします。\n\n※短歌をご記入いただく欄は、システムの仕様上30文字までしか入力できません。31文字以上になる場合は、短歌記入欄に「備考欄参照」等とご記入のうえ、全文を備考欄へご記入ください。\n\n※ご注文いただく短歌は、ご自身が著作権を有する作品、著作権の保護期間が終了している作品、または著作権者から利用許諾を得ている作品に限ります。第三者の著作物をご使用の場合は、必要な許諾をご自身でご確認のうえご注文ください。",
    "material": "アクリル材（5mm厚）、ワイヤーチェーン",
    "size": "約15mm × 120〜180mm程度（短歌の長さにより変動します）",
@@ -6450,11 +6633,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2026-09-20 https://x.com/kiyunamura/status/2101585457222123831"
   },
   {
    "title": "短歌のアクキー_custom_order_x15",
-   "year": null,
+   "year": 2026,
    "description": "素材：アクリル材（5mm厚）、ワイヤーチェーン\nサイズ：約15mm × 120〜180mm程度（短歌の長さにより変動します）\n\nオリジナル短歌1首を、同一デザインで15個制作するオーダーメイドのアクリルキーホルダーです。\n5mm厚の透明なアクリルに文字を刻み、短歌そのものをシンプルなかたちに物体化します。\n透明なアクリルの厚みや断面、光の透け方と、文字だけで構成された素朴な造形をお楽しみください。\n\nこちらは15個セットの商品です。\nグッズ制作や物販などにぜひご利用ください。\n\n※本商品は「1首につき15個」のセット商品です。15首を1個ずつ制作する商品ではありません。\n\n有料オプションで、文字部分への墨入れと個包装の有無をお選びいただけます。\n\n・文字部分の墨入れ\nシルバー／ホワイト／ブラック／からお選びいただけます。\n※墨入れなし（クリア）でのご注文も可能です。クリアの状態では、見る角度や光の当たり方によって文字が見えにくくなることがあります。透明なアクリルの中で文字の見え方が変化する質感としてそのままお楽しみいただくこともできますが、ご自身でアクリル絵の具でお好きなカラーに墨入れして仕上げたい方にもおすすめです。\n\n・個包装\nそのまま販売・頒布いただけるよう、1点ずつ個別に袋へ入れてお届けします。\n\n制作期間\n墨入れなし：ご注文から発送まで約2週間\n墨入れあり：ご注文から発送まで約4週間\n\n※制作期間は目安です。ご注文の集中など、制作状況により前後する場合がございます。\n\nイベントへの出展など、ご使用予定の日程が決まっている場合は、備考欄にイベント開催日やご希望の納期をご記入ください。制作スケジュールの参考とし、可能な限りご希望の日程に間に合うよう制作いたします。\n\n※短歌をご記入いただく欄は、システムの仕様上30文字までしか入力できません。31文字以上になる場合は、短歌記入欄に「備考欄参照」等とご記入のうえ、全文を備考欄へご記入ください。\n\n※ご注文いただく短歌は、ご自身が著作権を有する作品、著作権の保護期間が終了している作品、または著作権者から利用許諾を得ている作品に限ります。第三者の著作物をご使用の場合は、必要な許諾をご自身でご確認のうえご注文ください。",
    "material": "アクリル材（5mm厚）、ワイヤーチェーン",
    "size": "約15mm × 120〜180mm程度（短歌の長さにより変動します）",
@@ -6479,11 +6664,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2026-09-20 https://x.com/kiyunamura/status/2101585457222123831"
   },
   {
    "title": "短歌のアクキー_kiyunamura_01",
-   "year": null,
+   "year": 2025,
    "description": "素材:アクリル材、塗料(シルバー)、ワイヤーチェーン\n\n南村が詠んだ短歌のアクキー\n分厚めシンプルクリアにシルバーの墨入れです",
    "material": "アクリル材、塗料(シルバー)、ワイヤーチェーン",
    "size": null,
@@ -6502,11 +6689,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2025-11-02 https://x.com/kiyunamura/status/1984913238757351444"
   },
   {
    "title": "確定申告応援ペンライト",
-   "year": null,
+   "year": 2024,
    "description": "カラー:青/白\nボタン電池(LR44)×3付き\n\n確定申告を応援するペンライトを作りました\n青と白がございます",
    "material": null,
    "size": null,
@@ -6527,11 +6716,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2024-03-08 https://x.com/kiyunamura/status/1766097132233380330"
   },
   {
    "title": "緊急事態宣言発令ケース",
-   "year": null,
+   "year": 2021,
    "description": "サイズ:19×12cm\n素材:塩ビ\n\nマスクケースとしても使えるマルチケースです\n何もなくても日常的に緊急事態が発生してしまうパニック映画みたいな人におすすめ",
    "material": "塩ビ",
    "size": "19×12cm",
@@ -6551,11 +6742,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2021-02-28 https://x.com/kiyunamura/status/1366029860041154561"
   },
   {
    "title": "脆弱性厄除守",
-   "year": null,
+   "year": 2026,
    "description": "PHPの重大脆弱性をきっかけに制作した、「脆弱性厄除」のお守りです。\n\n透明なアクリルのお守りの表面には「脆弱性厄除」、背面には今回の脆弱性に関連する\n\nCVE-2026-109618  \nCVE-2026-109619  \nCVSS v4.0 9.2 / Critical  \n\nの文字を彫刻しています。\n\n内部には、マウスカーソルと絆創膏型の「パッチ」を封入したシャカシャカ仕様。\n\n「patch」は、ソフトウェアの不具合や脆弱性を修正するための更新・修正を指す言葉です。システムに見つかった“傷”を塞ぐものとして、絆創膏の形にしました。\n\n大規模障害、重大な脆弱性、予期せぬエラー。\n人間にはどうしようもないインターネット上の厄から、どうか守ってくれますように。\n\n【COLOR】\n\nconfig_A\nカーソル：クリアスモーク  \nパッチ：クリアブルー\n\nconfig_B\nカーソル：ガラスカラー  \nパッチ：ネオングリーン",
    "material": null,
    "size": null,
@@ -6575,11 +6768,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2026-10-22 https://x.com/kiyunamura/status/2113139688408236110"
   },
   {
    "title": "般若心経スクエアリング",
-   "year": null,
+   "year": 2021,
    "description": "般若心経が彫刻されたリング\nどの部分かはランダム\n\n素材:アクリル材\n\n大きめサイズも増やしました",
    "material": "アクリル材",
    "size": null,
@@ -6599,11 +6794,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2021-09-11 https://x.com/kiyunamura/status/1436629340490330116"
   },
   {
    "title": "般若心経スクエアリング2.0",
-   "year": null,
+   "year": 2022,
    "description": "穴サイズ:約15×15mm/約18×18mm\n素材:アクリル材\n\n人気の般若心経スクエアリングにクリアオーロラカラーが登場しました\nサイズもご希望に応えて2サイズ展開になりました",
    "material": "アクリル材",
    "size": null,
@@ -6624,11 +6821,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2022-11-01 https://x.com/kiyunamura/status/1587443150947512320"
   },
   {
    "title": "般若心経バングル",
-   "year": null,
+   "year": 2021,
    "description": "素材:アクリル材\nサイズ:S/M/L\n\n般若心経をバングルにしました\n法事の時カンペになります\n是非般若心経リングとセットでどうぞ\nhttps://kiyunamura.thebase.in/items/39003905\n\n\n※サイズセミオーダーとなるため制作に半月〜1ヶ月ほどお時間をいただくことがございます。\n受注数によっては発送のタイミングは前後する可能性がございます、ご了承ください。",
    "material": "アクリル材",
    "size": "S/M/L",
@@ -6652,11 +6851,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2021-09-10 https://x.com/kiyunamura/status/1436328548441092109"
   },
   {
    "title": "般若心経リング",
-   "year": null,
+   "year": 2019,
    "description": "サイズ:6〜20号\n素材:アクリル材\n\nよく見ると般若心経が全文書いてある禍々しいリング。\n般若心経バングルもご一緒にどうぞ。\nhttps://kiyunamura.thebase.in/items/51966706\n\n\nサイズセミオーダーとなるため半月〜1ヶ月ほどお時間をいただくことがございます。\n\n※指輪サイズについて\nこちらの指輪の曲げ加工に関しましては手作業での作業となるため、厳密なサイズにならないことがございます。\nオーダー時にいただいたサイズを目安として制作するため、精密なサイズ合わせをお約束するものではないことをあらかじめご了承ください。",
    "material": "アクリル材",
    "size": "6〜20号",
@@ -6678,11 +6879,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2019-05-27 https://x.com/kiyunamura/status/1132909746720165888"
   },
   {
    "title": "般若心経リング2.0 (ガラスカラー)",
-   "year": null,
+   "year": 2023,
    "description": "サイズ:6〜20号\n素材:アクリル材\n\nクリアカラーはこちら\nhttps://kiyunamura.thebase.in/items/73450884\n\nサイズセミオーダーとなるため半月〜1ヶ月ほどお時間をいただくことがございます。\n\n※指輪サイズについて\nこちらの指輪の曲げ加工に関しましては手作業での作業となるため、厳密なサイズにならないことがございます。\nオーダー時にいただいたサイズを目安として制作するため、精密なサイズ合わせをお約束するものではないことをあらかじめご了承ください。",
    "material": "アクリル材",
    "size": "6〜20号",
@@ -6704,11 +6907,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2023-08-04 https://x.com/kiyunamura/status/1687131531561861120"
   },
   {
    "title": "般若心経リング2.0 (クリアオーロラ)",
-   "year": null,
+   "year": 2023,
    "description": "サイズ:6〜20号\n素材:アクリル材、フィルム\n\n「ゲーミング般若心経」って言われました\n\nクリアもございます。\nhttps://kiyunamura.thebase.in/items/73450884\n\nサイズセミオーダーとなるため半月〜1ヶ月ほどお時間をいただくことがございます。\n\n※指輪サイズについて\nこちらの指輪の曲げ加工に関しましては手作業での作業となるため、厳密なサイズにならないことがございます。\nオーダー時にいただいたサイズを目安として制作するため、精密なサイズ合わせをお約束するものではないことをあらかじめご了承ください。",
    "material": "アクリル材、フィルム",
    "size": "6〜20号",
@@ -6729,11 +6934,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2023-04-10 https://x.com/kiyunamura/status/1645428061045927942"
   },
   {
    "title": "般若心経リング2.0 (ネオングリーン)",
-   "year": null,
+   "year": 2023,
    "description": "サイズ:6〜20号\n素材:アクリル材\n\nサイバー感強めでかなり激アツなリングができました\n\nクリアもございます。\nhttps://kiyunamura.thebase.in/items/73450884\n\nサイズセミオーダーとなるため半月〜1ヶ月ほどお時間をいただくことがございます。\n\n※指輪サイズについて\nこちらの指輪の曲げ加工に関しましては手作業での作業となるため、厳密なサイズにならないことがございます。\nオーダー時にいただいたサイズを目安として制作するため、精密なサイズ合わせをお約束するものではないことをあらかじめご了承ください。",
    "material": "アクリル材",
    "size": "6〜20号",
@@ -6755,11 +6962,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2023-04-24 https://x.com/kiyunamura/status/1650347276630659072"
   },
   {
    "title": "言葉の端々イヤリング&amp;ピアス",
-   "year": null,
+   "year": 2021,
    "description": "素材:アクリル材、金属パーツ(カラーはシルバー)\n※両耳セットではなく片耳1個となります。\n※柄&amp;形はランダムです、ご了承ください。\n\n言葉の切り売りからイヤリングを作りました\n耳元で囁くように言葉のかけらが揺れます",
    "material": "アクリル材、金属パーツ(カラーはシルバー)",
    "size": null,
@@ -6780,11 +6989,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2021-05-08 https://x.com/kiyunamura/status/1390688720207024131"
   },
   {
    "title": "言葉の端々キーホルダー",
-   "year": null,
+   "year": 2021,
    "description": "素材:アクリル材、金属パーツ\n※形、柄は完全ランダムの一点ものです。\n\n言葉の切り売りをキーホルダーにしてみました。",
    "material": "アクリル材、金属パーツ",
    "size": null,
@@ -6804,11 +7015,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2021-05-11 https://x.com/kiyunamura/status/1392107455069388800"
   },
   {
    "title": "言葉の端々ネックレス",
-   "year": null,
+   "year": 2020,
    "description": "チェーン長さ:約70cm\n素材:アクリル材、金属チェーン\n※形、柄は完全ランダムの一点ものです。\n\n言葉の切り売りのかけらをネックレスにしました。",
    "material": "アクリル材、金属チェーン",
    "size": null,
@@ -6831,11 +7044,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2020-11-21 https://x.com/kiyunamura/status/1330050127516606465"
   },
   {
    "title": "言葉の端々ヘアゴム",
-   "year": null,
+   "year": 2022,
    "description": "素材:アクリル材、スプリングゴム\n\nゴム部分がクリアとオーロラカラーの2種類ございます。\nアクリル製モチーフの柄と形はランダムです。\nヘアゴムとして使ってもブレスレットとして使っても良し。",
    "material": "アクリル材、スプリングゴム",
    "size": null,
@@ -6858,11 +7073,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2022-12-09 https://x.com/kiyunamura/status/1601207054722797569"
   },
   {
    "title": "透過パスケース",
-   "year": null,
+   "year": 2021,
    "description": "アクリル製のゴツめのパスケース\n時々ボルトとナットを締め直してあげながらご使用ください\n\n素材:アクリル材、ねじ\nカラー:クリアカラー・ガラスカラー(青緑系クリアカラー)・ミックスカラー(裏表でクリア×ガラスカラー)",
    "material": "アクリル材、ねじ",
    "size": null,
@@ -6886,11 +7103,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2021-01-31 https://x.com/kiyunamura/status/1355536916846759940"
   },
   {
    "title": "透過パスケース2.0",
-   "year": null,
+   "year": 2022,
    "description": "サイズ:約75×115×11mm(ボルトの厚みを除く)\n素材:アクリル材、フィルム等\n\n［アップデート情報］\n人気の透過パスケースに軽微な修正を加えました。\n・カードが取り出しやすいように裏面に穴のある仕様にしました。\n・ボルトも全てクリア素材になり、また外れにくい仕様になりました。\n・オーロラカラーのオプション(¥300)が新登場しました。\n\n［追加アップデート情報］\n・オプションにネオングリーンとガラスカラーのバリエーションが新登場しました。\n\n画像はクリアオーロラ×新柄「エラーポップアップ」の透過パスケースです。\n\n※柄:ノーマルは従来の透過パスケース( https://kiyunamura.thebase.in/items/39004059 ) の柄を指します。\n※カラー:クリアは無色透明となります。",
    "material": "アクリル材、フィルム等",
    "size": "約75×115×11mm(ボルトの厚みを除く)",
@@ -6917,11 +7136,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2022-09-17 https://x.com/kiyunamura/status/1570789741788037126"
   },
   {
    "title": "透過ボタン",
-   "year": null,
+   "year": 2021,
    "description": "素材:アクリル材\nサイズ:厚さ約3mm\n直径11.5mm×20個/20mm×10個/30mm×5個セット\n柄はランダムです\n\n何にでも使えます\nクリア素材なのでボタンの柄が映える黒や紺など濃い無地の生地と合わせたご使用がおすすめです\n11.5mmはシャツのボタンに、20mmはセーターや上着などのボタンに、30mmはヘアゴムにすることが多いです",
    "material": "アクリル材",
    "size": "厚さ約3mm",
@@ -6942,7 +7163,9 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2021-09-12 https://x.com/kiyunamura/status/1436937500178595841"
   },
   {
    "title": "透過位牌2.0",
@@ -6997,7 +7220,7 @@
   },
   {
    "title": "透過銃",
-   "year": null,
+   "year": 2020,
    "description": "素材:アクリル材、ねじ\n\n種類\n・My gun is set on you.(画像1,2枚目) \nTinderで会った男の記録を11ヶ国語に地球時計回りと反時計回り向きの2方向に再翻訳し、最終的に日本語に戻ってきた支離滅裂な文章を加工して柄に仕立てたもの。何を言っているのかよく分からないかと思いますがそういう柄です。\n\n・verbal communication(画像3枚目) \nパスケースやスクエアリングなどにも使っているおなじみのデザイン。\n日常的な口語のやりとりを中心とした言葉のやりとりの柄。\n\n・無地(画像4枚目) \nバーコードのワンポイントのみ。",
    "material": "アクリル材、ねじ",
    "size": null,
@@ -7020,11 +7243,13 @@
    "campfire_url": null,
    "series": null,
    "photo_candidates": [],
-   "note": "CAMPFIRE特別エディションの「透過銃 whereabouts_of_me形式」とは別作品（本人確認 2026-12-03）。"
+   "note": "CAMPFIRE特別エディションの「透過銃 whereabouts_of_me形式」とは別作品（本人確認 2026-12-03）。",
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2020-11-21 https://x.com/kiyunamura/status/1330050127516606465"
   },
   {
    "title": "過去ノベルティ《laundry_debris: prototype》",
-   "year": null,
+   "year": 2026,
    "description": "【終了しています】「洗濯機買い替えたいですセール」\n---\n\n先日ツイッターで「すみません、洗濯機が壊れて40分でできてた洗濯が丸1日かかるようになってしまって気が狂いそうなので通販で“洗濯機買い替えたいですセール”やってもいいですか？」と書いたのですが、本当にやります。\n\n「洗濯機買い替えたいですセール」\n2026年10月17日（土）〜10月25日（日）まで、オンラインストアにて開催します。\n\n洗濯機が壊れて以来、これまで40分ほどで終わっていた洗濯に丸1日かかるようになりました。\n洗う、止まる、様子を見る、また動かす、また止まる、ということを繰り返しながら、一日が洗濯に侵食されています。\n気が狂いそうです。\nなので、せっかくならこの生活上の不具合もそのまま通販企画にしてしまおうということで、期間限定のセールを開催することにしました。\n\n【税込11,000円以上で限定ノベルティ《laundry_debris: prototype》プレゼント】\nさらに、この状況を無駄にしないために、今回のための「洗濯物・衣類」をテーマにしたノベルティまでつくりました。\n期間中、税込11,000円以上のご注文につき、《laundry_debris: prototype》を1セットお付けします。\n\nノベルティは、\n・人間の「品質表示」\n・くしゃくしゃの「レシート」\n・透明な「物差し」\nの3つをひとまとめにしたキーホルダーです。\n\n品質表示には、服の素材ではなく人間の組成を書きました。\n水分61.6％、たんぱく質17.0％、脂肪13.8％、無機質6.1％、炭水化物1.5％。\n人間にも服みたいに品質表示が付いていた方がいいので、作りました。\n\nレシートは、洗濯しようとしてポケットを探ったときに出てくる、くしゃくしゃのあれです。\nいつ入れたのかもよく覚えていないまま何日か服と一緒に持ち歩かれて、最終的に洗濯機に入る直前で発見される紙のゴミです。\nそのイメージでアクリル製モチーフにしました。\n\n服は着丈とか身幅とか袖丈とか、かなり細かく数値にされて売られていて、着る側の身体にもサイズがあります。\nでも実際には、着れば伸びるし、洗えば縮むし、身体の方もそんなにきれいに規格には収まりません。\nそういう、衣類と身体のあいだを行ったり来たりする「寸法」を、透明な物差しにしました。\n\n品質表示が付いていて、\nポケットにはゴミが入っていて、\n寸法がある。\nそういう、服そのものというより「服とか洗濯物のまわりにあるもの」を3つ集めたキーホルダーです。\nまた、今回のノベルティはそれぞれ少しずつ形の違う一点ものです。\n特にレシートは、ひとつずつ実際にくしゃくしゃにした形をもとに作っているので、くしゃくしゃ具合が全部違います。\nそこも含めてお楽しみください。\n\n※「11,000円ごとに1セット」ではなく、1回のご注文が税込11,000円以上で1セットです。\nたとえば22,000円のご注文には1セット、11,000円以上のご注文を2回していただいた場合には、それぞれに1セットずつお付けします。\n\n\n【一部作品をご乱心価格で放出します】\n期間中、一部の作品・アパレルを10〜40％OFFで販売しています。\n最大40％OFFです。\n洗濯機を買い替えたい一心で、普段ならたぶん付けない価格になっているものもあります。\n以前から気になっていた作品などありましたら、この機会にぜひご覧ください。\n\n\n【期間限定「有象無象パウチ」もあります】\n何が入っているかわからない、期間限定の福袋的な「有象無象パウチ」も販売します。\n価格は¥11,111（税込）。\n通常価格で合計¥15,000＋α程度のグッズを、そのときある有象無象からランダムに詰めています。\nキーホルダーやアクセサリー、小物など、何が入るかはこちらにかなり委ねられています。\n有象無象なので。\nこちらも数量限定です。\nなお、1点で税込11,000円以上になりますので、《laundry_debris: prototype》も付きます。\n\n\n【期間中のお買い物は合算できます】\n一度のご注文が税込11,000円に届かなくても大丈夫です。\n期間中に複数回ご注文いただいた場合、ご注文金額を合算し、合計税込11,000円以上になればノベルティを1セットお付けします。\n「これを買ったけど、あとからもうひとつ欲しくなった」という場合もぜひどうぞ。\nなお、一度のご注文金額にかかわらず、ノベルティは「11,000円ごと」に増える仕組みではありません。\n一方、税込11,000円以上のご注文を複数回していただいた場合は、それぞれのご注文が対象となります。\n\n\n【複数注文の同梱について】\n複数回に分けてご注文いただいた場合、クレジットカード決済または後払い決済のご注文で、かつ未発送のものであれば、送料をこちらで調整したうえで同梱発送することも可能です。\n同梱をご希望の場合は、発送前にご連絡ください。\n\n\n【開催期間】\n2026年10月17日（土）〜10月25日（日）23:59\n\n【キャンペーン内容】\n・税込11,000円以上のご注文につき限定ノベルティ《laundry_debris: prototype》を1セットプレゼント\n・一部作品・アパレルを10〜40％OFFの「ご乱心価格」で販売\n・期間限定「有象無象パウチ」¥11,111を販売\n・税込11,000円以上のご注文が複数回ある場合は、それぞれのご注文に1セットずつプレゼント\n・11,000円未満のご注文も、期間中のお買い物は合算可能\n・クレジットカード決済or後払い決済かつ未発送の場合、送料を調整して同梱発送可能\n\n※ノベルティは「11,000円ごとに1セット」ではありません。\n※ノベルティは数量限定のため、予定数に達し次第終了となります。\n※同梱をご希望の場合は、発送前にご連絡ください。\n\n皆さまのお買い物が洗濯機になります。\nなんかクラファンみたいだ。\n何卒よろしくお願いいたします。",
    "material": null,
    "size": null,
@@ -7045,11 +7270,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2026-10-23 https://x.com/kiyunamura/status/2113560449442877463"
   },
   {
    "title": "過去ノベルティ《recycled-debris_cursor》",
-   "year": null,
+   "year": 2026,
    "description": "【このノベルティ配布は終了しています】\n---\n\n9月27日まで、送料を除く商品合計が税込11,000円以上の方に、《recycled-debris_cursor》(キーホルダー)を1点プレゼントします。\n\n《recycled-debris_cursor》は、一点もののパスケース《Internet Debris_[Unit_404]》をミニチュア化したようなキーホルダーです。\n\n3Dプリンターの出力時に生じたPLAの廃材を板状に再成形し、そこからマウスカーソルを切り出して使用しています。素材の色や混ざり方が一つずつ異なるため、すべて一点ものです。\n\nカラーや柄はランダムでお届けします。ご希望がある場合は、備考欄にご記入ください。可能な範囲で参考にいたしますが、内容の確約はできかねますのでご了承ください。\n\n※送料を除く商品合計が税込11,000円以上のご注文が対象です\n※なくなり次第終了します",
    "material": null,
    "size": null,
@@ -7070,11 +7297,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2026-09-20 https://x.com/kiyunamura/status/2101514468887056752"
   },
   {
    "title": "青い鳥用の位牌",
-   "year": null,
+   "year": 2023,
    "description": "サイズ:約30×50×110mm\n素材:アクリル材(クリア)\n\nたまたま飼ってる青い鳥が死んだ人のための位牌です\nミニサイズ",
    "material": "アクリル材(クリア)",
    "size": "約30×50×110mm",
@@ -7096,11 +7325,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2023-07-24 https://x.com/kiyunamura/status/1683434293987770371"
   },
   {
    "title": "非実在モーテルキー",
-   "year": null,
+   "year": 2021,
    "description": "不在の部屋「3.14号室」をイメージしたモーテルキー風クリアキーホルダー\n\n素材:アクリル材、キーホルダーパーツ",
    "material": "アクリル材、キーホルダーパーツ",
    "size": null,
@@ -7120,11 +7351,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2021-02-16 https://x.com/kiyunamura/status/1361575560086913027"
   },
   {
    "title": "非実在モーテルキー(オーロラカラー)",
-   "year": null,
+   "year": 2021,
    "description": "素材:アクリル材\n\n人気のモーテルキーにオーロラカラーが登場しました\n偏光タイプでキラキラと輝くモーテルキーです\n在庫僅少",
    "material": "アクリル材",
    "size": null,
@@ -7143,11 +7376,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2021-07-12 https://x.com/kiyunamura/status/1414239475350204416"
   },
   {
    "title": "非実在モーテルキー2.0（クリアオーロラ）",
-   "year": null,
+   "year": 2022,
    "description": "素材:アクリル材、フィルム、金具\n\n人気のモーテルキーがクリアオーロラカラーになりました\n\n非実在モーテルキー\nhttps://kiyunamura.thebase.in/items/40226654",
    "material": "アクリル材、フィルム、金具",
    "size": null,
@@ -7168,11 +7403,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2022-10-27 https://x.com/kiyunamura/status/1585611289526964224"
   },
   {
    "title": "非実在モーテルキー2.0（ホログラム）",
-   "year": null,
+   "year": 2023,
    "description": "素材:アクリル材、フィルム、金具\n\n人気のモーテルキーのホログラムカラーができました\nホログラムの特性を活かすため、他のモーテルキーより少し分厚い仕様になっています\n\n非実在モーテルキー\nhttps://kiyunamura.thebase.in/items/40226654\n\n非実在モーテルキー2.0（クリアオーロラ）\nhttps://kiyunamura.thebase.in/items/68398796",
    "material": "アクリル材、フィルム、金具",
    "size": null,
@@ -7193,11 +7430,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2023-02-10 https://x.com/kiyunamura/status/1624013887485136898"
   },
   {
    "title": "領収書のぬいぐるみ",
-   "year": null,
+   "year": 2021,
    "description": "サイズ:約120×220×30mm\n素材:布、刺繍糸、綿\n\n領収書の刺繍ぬいぐるみです\n一つ一つ手作りでやや個性があります\n不恰好とも言います\n\n※受注生産のため制作に1ヶ月ほどお時間をいただきます。ご了承ください。",
    "material": "布、刺繍糸、綿",
    "size": "約120×220×30mm",
@@ -7218,11 +7457,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2021-07-30 https://x.com/kiyunamura/status/1421070963249061890"
   },
   {
    "title": "領収書の抱き枕",
-   "year": null,
+   "year": 2022,
    "description": "サイズ:約500×1000×200mm\n素材:布、綿、刺繍糸\n\nリクエストをいただき領収書の抱き枕が受注生産版で登場。\n1ヶ月ほど制作期間をいただきます。\n\n作る時珍しくガチで腰が重い作品なのでこの値段です。",
    "material": "布、綿、刺繍糸",
    "size": "約500×1000×200mm",
@@ -7249,11 +7490,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2022-05-06 https://x.com/kiyunamura/status/1522568846565330944"
   },
   {
    "title": "食品ラベルのぬいぐるみ",
-   "year": null,
+   "year": 2020,
    "description": "サイズ:画像参照\n素材:布、刺繍糸、綿\n\n食品ラベルのぬいぐるみです\n文字化けしています\n白と黒があります\n一つ一つ手作りでやや個性があります\n\n※受注生産のため制作に1ヶ月ほどお時間をいただきます。ご了承ください。",
    "material": "布、刺繍糸、綿",
    "size": "画像参照",
@@ -7275,11 +7518,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2020-06-27 https://x.com/kiyunamura/status/1276532627885834240"
   },
   {
    "title": "鳥居バングル",
-   "year": null,
+   "year": 2021,
    "description": "素材:アクリル材",
    "material": "アクリル材",
    "size": null,
@@ -7301,11 +7546,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2021-10-15 https://x.com/kiyunamura/status/1448966079754113027"
   },
   {
    "title": "鳥居バングル2.0",
-   "year": null,
+   "year": 2022,
    "description": "素材:アクリル材、フィルム\n\n身に付けるタイプの鳥居\nn本付けるとn本鳥居にもできる\n\nクリアタイプはこちら\nhttps://kiyunamura.thebase.in/items/53770913",
    "material": "アクリル材、フィルム",
    "size": null,
@@ -7326,11 +7573,13 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2022-10-16 https://x.com/kiyunamura/status/1581653756135211008"
   },
   {
    "title": "鳥居リング2.0",
-   "year": null,
+   "year": 2023,
    "description": "素材:アクリル材\nサイズ:直径17mm\n\nちっちゃなちっちゃな指先神社を建立できるゆびわです",
    "material": "アクリル材",
    "size": "直径17mm",
@@ -7353,31 +7602,36 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post (BASE listing announcement) 2023-05-13 https://x.com/kiyunamura/status/1657386107586371585"
   },
   {
    "title": "作家用ペンライト",
-   "year": null,
-   "description": null,
-   "material": null,
+   "year": 2025,
+   "description": "素材：アクリル材、塗料、ペンライト\n\n作家があらゆるアピールに実用できるアホくさペンライト\n各1点もの\nサイン入り\nペンライトのライトカラーは大体8色くらい切り替えられます",
+   "material": "アクリル材、塗料、ペンライト",
    "size": null,
    "price": 5500,
    "sold_out": false,
    "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/75b19440024d2d252b7c230cd934b00b.jpg"
+    "data/work-sakka-penlight-base-1.jpg",
+    "data/work-sakka-penlight-base-2.jpg",
+    "data/work-sakka-penlight-base-3.jpg"
    ],
    "sources": [
+    "base",
     "sangatsu"
    ],
-   "source": "sangatsu",
-   "source_url": "https://www.sangatsu.net/items/127186952",
-   "base_item_id": null,
+   "source": "base",
+   "source_url": "https://kiyunamura.thebase.in/items/134524974",
+   "base_item_id": 134524974,
    "tagboat_product_id": null,
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
    "photo_candidates": [],
-   "note": "「仕事用ペンライト」とは別作品（本人確認 2026-12-03）。",
+   "note": "「仕事用ペンライト」とは別作品（本人確認 2026-12-03）。 BASE（杞憂代理店）でも販売（¥5,500、2026-12-03公開確認）。",
    "image_local": "data/work-sangatsu-penlight-sakka.jpg",
    "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/127186952）掲載の商品写真。CDN原寸が削除されていたため、同一ファイルのWayback Machine保存コピー（2026-01-24カテゴリページスナップショット経由）から取得"
   },
@@ -7390,7 +7644,7 @@
    "price": 5500,
    "sold_out": false,
    "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/cd8e47d65ea55aee86d15d963ba5cd07.jpg"
+    "https://baseec-img-mng.akamaized.net/images/item/origin/cd8e47d65ea55aee86d15d963ba5cd07.jpg?im=Resize,width=1600"
    ],
    "sources": [
     "sangatsu"
@@ -7403,7 +7657,6 @@
    "campfire_url": null,
    "series": null,
    "photo_candidates": [],
-   "image_local": "data/work-sangatsu-penlight-20250927.jpg",
    "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/127187065）掲載の商品写真"
   },
   {
@@ -7415,7 +7668,7 @@
    "price": 5500,
    "sold_out": true,
    "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/07e08e0ed941edef2268b94205be4af1.jpg"
+    "https://baseec-img-mng.akamaized.net/images/item/origin/07e08e0ed941edef2268b94205be4af1.jpg?im=Resize,width=1600"
    ],
    "sources": [
     "sangatsu"
@@ -7428,7 +7681,6 @@
    "campfire_url": null,
    "series": null,
    "photo_candidates": [],
-   "image_local": "data/work-sangatsu-penlight-20251004.jpg",
    "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/127186772）掲載の商品写真"
   },
   {
@@ -7439,9 +7691,7 @@
    "size": "直径80mm、高さ110mm",
    "price": 11000,
    "sold_out": false,
-   "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/a27cedf95259b5e1a58e1a3ec35a2e2c.jpg"
-   ],
+   "images": [],
    "sources": [
     "sangatsu"
    ],
@@ -7458,15 +7708,13 @@
   },
   {
    "title": "冬毛のパソコン02(BSoD)",
-   "year": null,
+   "year": 2025,
    "description": null,
    "material": null,
    "size": null,
    "price": 66000,
    "sold_out": false,
-   "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/24fbee71abcba41a6dd9c6154d14849e.jpg"
-   ],
+   "images": [],
    "sources": [
     "sangatsu"
    ],
@@ -7479,18 +7727,20 @@
    "series": null,
    "photo_candidates": [],
    "image_local": "data/work-sangatsu-fuyuge-pc-02.jpg",
-   "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/126707802）掲載の商品写真。CDN原寸が削除されていたため、同一ファイルのWayback Machine保存コピー（2026-01-24カテゴリページスナップショット経由）から取得"
+   "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/126707802）掲載の商品写真。CDN原寸が削除されていたため、同一ファイルのWayback Machine保存コピー（2026-01-24カテゴリページスナップショット経由）から取得",
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2025-02-20 https://x.com/kiyunamura/status/1892550466204033433"
   },
   {
    "title": "Windows10の位牌",
-   "year": null,
+   "year": 2025,
    "description": null,
    "material": null,
    "size": null,
    "price": 44000,
    "sold_out": true,
    "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/23c8d100c0b88e33d1647df6e6b86fe0.jpg"
+    "https://baseec-img-mng.akamaized.net/images/item/origin/23c8d100c0b88e33d1647df6e6b86fe0.jpg?im=Resize,width=1600"
    ],
    "sources": [
     "sangatsu"
@@ -7503,8 +7753,9 @@
    "campfire_url": null,
    "series": null,
    "photo_candidates": [],
-   "image_local": "data/work-sangatsu-windows10-ihai.jpg",
-   "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/126707806）掲載の商品写真"
+   "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/126707806）掲載の商品写真",
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2025-10-14 https://x.com/kiyunamura/status/1978069030016581798"
   },
   {
    "title": "マウスカーソル_mini_prototype01.cur",
@@ -7515,7 +7766,7 @@
    "price": 22000,
    "sold_out": true,
    "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/815da978d242d178f91dcdc219a19a93.jpg"
+    "https://baseec-img-mng.akamaized.net/images/item/origin/815da978d242d178f91dcdc219a19a93.jpg?im=Resize,width=1600"
    ],
    "sources": [
     "sangatsu"
@@ -7528,7 +7779,6 @@
    "campfire_url": null,
    "series": null,
    "photo_candidates": [],
-   "image_local": "data/work-sangatsu-cursor-mini-prototype01.jpg",
    "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/107941152）掲載の商品写真"
   },
   {
@@ -7558,38 +7808,44 @@
   },
   {
    "title": "《エラーで表示されない位牌(404 Not Found)》",
-   "year": null,
-   "description": null,
-   "material": null,
-   "size": null,
+   "year": 2025,
+   "description": "素材：アクリル材、ネジ\t\nサイズ：約60x100x220mm\t\n制作：2025年\nカラー：エッジバイオレット／ガラスカラー／クリアスモーク／クリアブルー\n\n存在しないページを示すエラーメッセージを、位牌のフォルムに重ね合わせた立体作品。\n情報が消失し、記録が途切れた瞬間に現れる「404 Not Found」を、忘却と追悼のシンボルとして立ち上げています。",
+   "material": "アクリル材、ネジ",
+   "size": "約60x100x220mm",
    "price": 44000,
    "sold_out": false,
    "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/0e4cfaaf1da1c4010261d389d64be339.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/5a7af85b8eb87e9087c2e29721a9a93f.jpg"
+    "data/work-404-ihai-base-1.jpg",
+    "data/work-404-ihai-base-2.jpg",
+    "data/work-404-ihai-base-3.jpg",
+    "https://baseec-img-mng.akamaized.net/images/item/origin/0e4cfaaf1da1c4010261d389d64be339.jpg?im=Resize,width=1600",
+    "data/work-sangatsu-404-glass-color.jpg",
+    "data/work-sangatsu-404-mute-blue.jpg"
    ],
    "sources": [
+    "base",
     "sangatsu"
    ],
-   "source": "sangatsu",
-   "source_url": "https://sangatsu.shopselect.net/categories/3056901",
-   "base_item_id": null,
+   "source": "base",
+   "source_url": "https://kiyunamura.thebase.in/items/117797553",
+   "base_item_id": 117797553,
    "tagboat_product_id": null,
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
    "photo_candidates": [],
    "variants": [
-    "mute-blue",
-    "glass-color"
+    "エッジバイオレット",
+    "ガラスカラー",
+    "クリアスモーク",
+    "クリアブルー"
    ],
-   "variant_note": "カラーバリエーション全4色（本人確認）。自家通販（BASE）では4色を1つの商品ページで販売していたが、その商品ページは今回のBASEクロール（289件取得分）には含まれておらず統合できなかった。アトリエ三月通販で名称を確認できたのは mute-blue / glass-color の2色のみで、残り2色の名称は出典未確認のため未記載。",
-   "image_local": "data/work-sangatsu-404-mute-blue.jpg",
-   "image_source": "アトリエ三月通販の各色商品ページ掲載写真：mute-blue（items/126707808、data/work-sangatsu-404-mute-blue.jpg）／glass-color（items/126707807、data/work-sangatsu-404-glass-color.jpg。CDN原寸が削除されていたため同一ファイルのWayback Machine保存コピーから取得）。本人のBASE（杞憂代理店）の4色バリエーション商品ページは現行ショップ・クロール289件のいずれでも確認できなかったため、三月側の2色写真で代替した"
+   "variant_note": "カラーバリエーション全4色。色名は自家通販BASE（杞憂代理店）の商品ページ（items/117797553、2026-12-03公開確認）による：エッジバイオレット／ガラスカラー／クリアスモーク／クリアブルー。アトリエ三月通販では英語名で2色のみ確認できていた（glass-color＝ガラスカラー、mute-blue）。mute-blue がBASEの4色のどれに当たるかは名称からは断定できないため、三月掲載時の名称のまま記録する。",
+   "image_source": "BASE（杞憂代理店）商品ページ（items/117797553）掲載写真3点（data/work-404-ihai-base-1〜3.jpg）。アトリエ三月通販の各色商品ページ掲載写真：mute-blue（items/126707808、data/work-sangatsu-404-mute-blue.jpg）／glass-color（items/126707807、data/work-sangatsu-404-glass-color.jpg。CDN原寸が削除されていたため同一ファイルのWayback Machine保存コピーから取得）。"
   },
   {
    "title": "お気持ちソックス",
-   "year": null,
+   "year": 2020,
    "description": "サイズ:23~25cm/25~27cm\n文言バリエーション一覧:帰りたい/あとで殴る/いや限界/しばくぞ/結構キてる/分かってんのか/ふざけるな/どけ/しらんけど/知らんがな\nカラー:黒地×白刺繍/白地×黒刺繍\n\n足元からお気持ちを表明できる靴下を作りました\nチクチク言葉です 刺繍だけに\n靴下って滑りやすいからいやですね\n\n2023/03/17 アップデート情報:文言ラインナップに「しらんけど」「知らんがな」を追加しました。\n\n※こちらの製品は受注を受けてから製作されるため半月〜1ヶ月ほど製作にお時間をいただきます。ご了承ください。",
    "material": null,
    "size": "23~25cm/25~27cm",
@@ -7619,11 +7875,13 @@
    "campfire_url": null,
    "series": null,
    "photo_candidates": [],
-   "note": "通常版。TV番組「イキスギさん」で作ったデザインの「例のお気持ちソックス」とは別商品（本人確認 2026-12-03）"
+   "note": "通常版。TV番組「イキスギさん」で作ったデザインの「例のお気持ちソックス」とは別商品（本人確認 2026-12-03）",
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2020-10-12 https://x.com/kiyunamura/status/1315601449364021249"
   },
   {
    "title": "例のお気持ちソックス",
-   "year": null,
+   "year": 2023,
    "description": "サイズ:約23〜25cm/約25〜27cm\nカラー:黒地×白刺繍/白地×黒刺繍\n\n例のお気持ちソックスです。\n\n※こちらの製品は受注を受けてから製作されるため半月〜1ヶ月ほど製作にお時間をいただきます。ご了承ください。",
    "material": null,
    "size": "約23〜25cm/約25〜27cm",
@@ -7644,33 +7902,40 @@
    "campfire_url": null,
    "series": null,
    "photo_candidates": [],
-   "note": "イキスギさん（TV番組）で作ったデザインのもの。通常版のお気持ちソックスとは別商品（本人確認 2026-12-03）"
+   "note": "イキスギさん（TV番組）で作ったデザインのもの。通常版のお気持ちソックスとは別商品（本人確認 2026-12-03）",
+   "year_basis": "first_appearance",
+   "year_source": "初出：X post 2023-04-27 https://x.com/kiyunamura/status/1651475845431824384"
   },
   {
    "title": "《あわせ鏡：Tinderで会った男の顔写真から作成したモーフィング》",
    "year": 2020,
    "description": "Tinderで会った男の顔写真から作成したモーフィング（平均顔）を鏡にプリントした作品。鏡なので正面から見ると男の顔は見えない代わりに、鑑賞者が幾多の男たちと重なって見える。",
-   "material": "鏡、UVプリント",
-   "size": null,
-   "price": null,
-   "sold_out": null,
+   "material": "鏡、額、UVプリント",
+   "size": "約500×500mm",
+   "price": 38500,
+   "sold_out": false,
    "images": [
     "data/work-awase-kagami-1.jpg",
     "data/work-awase-kagami-2.jpg",
-    "data/work-awase-kagami-pad.jpg"
+    "data/work-awase-kagami-pad.jpg",
+    "data/work-awase-kagami-base-1.jpg",
+    "data/work-awase-kagami-base-2.jpg",
+    "data/work-awase-kagami-base-3.jpg",
+    "data/work-awase-kagami-base-4.jpg"
    ],
    "sources": [
+    "base",
     "x"
    ],
-   "source": "x",
-   "source_url": "https://x.com/kiyunamura/status/1215651681611894785",
-   "base_item_id": null,
+   "source": "base",
+   "source_url": "https://kiyunamura.thebase.in/items/38100503",
+   "base_item_id": 38100503,
    "tagboat_product_id": null,
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
    "photo_candidates": [],
-   "note": "第2回大阪アンデパンダン（2020-01、サロンモザイク）出品作。2020-02-18〜21の大阪のアートフェスイベント（名称・会場未確認、exhibitions-pending参照）でも《Tinderで会った男に買ってもらった本とその記録》を添えて展示。素材表記は出品時のレビュー（ACINOLI）より。 画像：1枚目は本人の告知投稿（2020-01-10、第2回大阪アンデパンダン）掲載の作品自体（額装されたモーフィングの鏡プリント）。2枚目は2020-03-08の投稿のモーフィング顔写真プリントの接写。3枚目はArt Fest P.A.D.『SS ATELIER』（2020-02-18告知）の展示風景で、《買ってもらった本とその記録》とともに写る。"
+   "note": "第2回大阪アンデパンダン（2020-01、サロンモザイク）出品作。2020-02-18〜21の大阪のアートフェスイベント（名称・会場未確認、exhibitions-pending参照）でも《Tinderで会った男に買ってもらった本とその記録》を添えて展示。素材表記は出品時のレビュー（ACINOLI）より。 画像：1枚目は本人の告知投稿（2020-01-10、第2回大阪アンデパンダン）掲載の作品自体（額装されたモーフィングの鏡プリント）。2枚目は2020-03-08の投稿のモーフィング顔写真プリントの接写。3枚目はArt Fest P.A.D.『SS ATELIER』（2020-02-18告知）の展示風景で、《買ってもらった本とその記録》とともに写る。 2026-12-03にBASE（杞憂代理店）で販売開始（¥38,500、商品ページの写真4点を追加）。素材・サイズはBASE商品ページ表記による（額を含む）。統合前の出典：X告知投稿 https://x.com/kiyunamura/status/1215651681611894785"
   },
   {
    "title": "《Tinderで会った男に買ってもらった本とその記録》",
@@ -7842,6 +8107,32 @@
    "note": "正式な作品タイトルは未確認のため、内容を表す仮題。本人のツイート（2019-12-04）で「空間演出家monadとのコラボでインスタレーション展示」と明記。展示は2019-12-04、会場内マップ12番。詳細（素材・サイズ等）は未確認のため空欄。",
    "hidden": true,
    "hidden_reason": "本人の指示（2026-12-03）：一旦出さないでおく。再開指示があるまで非表示。"
+  },
+  {
+   "title": "《Welcome to The Cutter mat》(2020)",
+   "year": 2020,
+   "description": "サイズ:A4程度(A4サイズカッターマット使用)\n素材:カッターマット、UVプリント\n\n5chにスレ立てされた記念にスレをカッターマットにプリントしました",
+   "material": "カッターマット、UVプリント",
+   "size": "A4程度(A4サイズカッターマット使用)",
+   "price": 37564,
+   "sold_out": false,
+   "images": [
+    "data/work-cutter-mat-1.jpg",
+    "data/work-cutter-mat-2.jpg",
+    "data/work-cutter-mat-3.jpg"
+   ],
+   "image_local": "data/work-cutter-mat-1.jpg",
+   "sources": [
+    "base"
+   ],
+   "source": "base",
+   "source_url": "https://kiyunamura.thebase.in/items/43545564",
+   "base_item_id": 43545564,
+   "tagboat_product_id": null,
+   "tagboat_url": null,
+   "campfire_url": null,
+   "series": null,
+   "photo_candidates": []
   }
  ]
 }
