@@ -957,14 +957,16 @@
      under data/dw-* (crowdfunding goods under data/cf-goods-*).
      The Swimmy 2023 key visual is NOT listed: the artist's design
      credit for it is unconfirmed (design_credit_confirmed: false).
-     Three entries are listed with the client's name withheld at the
+     Two entries are listed with the client's name withheld at the
      artist's request (client_display_hidden: true in the data): the
-     2020 crowdfunding goods, the 2018 「赤信号の真ん中で」 flyer
-     and the 2026 「平和憲法を守る0419」 flyer — all three carry no
-     client line at all (the generic stand-ins 市民グループの集会 /
-     グループ展主催者 were also dropped at the artist's request,
-     2026-12-03). Both flyers' design credits are confirmed by the
-     artist (2026-12-03); only the names are withheld. */
+     2020 crowdfunding goods and the 2026 「平和憲法を守る0419」
+     flyer — both carry no client line at all (the generic stand-ins
+     市民グループの集会 / グループ展主催者 were also dropped at the
+     artist's request, 2026-12-03). The flyer's design credit is
+     confirmed by the artist (2026-12-03); only the name is withheld.
+     (The 2018 「赤信号の真ん中で」 flyer was removed from GD-04 at
+     the artist's request, 2026-12-04; it remains in GD-01's group
+     subsection, since she exhibited in it.) */
   var DESIGN_COMMISSIONS=window.__D.DESIGN_COMMISSIONS;
   var gdEl=document.getElementById("gdCommissions");
   if(gdEl){
