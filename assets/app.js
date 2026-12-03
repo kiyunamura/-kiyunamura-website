@@ -799,7 +799,7 @@
   });
   renderExFull();
 
-  /* media page: full coverage list (78 records — media.json (79 records)
+  /* media page: full coverage list (80 records — media.json (81 records)
      minus the 1 omit:true record, ガジェット通信 2021-07-14, which was not
      her own coverage), grouped by year, newest first. Types are MECE by
      medium — Web / YouTube / テレビ / ラジオ / ポッドキャスト / 新聞 / 雑誌 / 書籍
