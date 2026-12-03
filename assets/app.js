@@ -815,7 +815,7 @@
   var mdCountEl=document.getElementById("mdCount");
   var mdEmptyEl=document.getElementById("mdEmpty");
   var mdFEl=document.getElementById("mdFilters");
-  ["all","インタビュー","トーク","記事","テレビ","ラジオ","ポッドキャスト","書籍","雑誌","Web掲載","プレスリリース","プロフィール掲載"].forEach(function(ty,i){
+  ["all","インタビュー","記事","テレビ","ラジオ","ポッドキャスト","書籍","雑誌","Web掲載","プレスリリース","プロフィール掲載"].forEach(function(ty,i){
     var b=document.createElement("button");
     b.type="button"; b.textContent=ty==="all"?"ALL / すべて":ty; b.dataset.ty=ty;
     b.setAttribute("aria-pressed", i===0?"true":"false");
