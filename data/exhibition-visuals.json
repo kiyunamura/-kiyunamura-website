@@ -829,9 +829,58 @@
   "year": 2019,
   "visual_url": "data/gd-matsunaga-tenma-flyer.jpg",
   "images": [
-   "data/gd-matsunaga-tenma-flyer.jpg"
+   "data/gd-matsunaga-tenma-flyer.jpg",
+   "data/scene-matsunaga-tenma-1.jpg",
+   "data/scene-matsunaga-tenma-2.jpg",
+   "data/scene-matsunaga-tenma-3.jpg"
   ],
   "source": "本人のX投稿（2019-01-25）から取得（2026-12-04）",
-  "note": "イベントフライヤー画像。本人の自作デザイン（2026-12-04本人申告）。同じ画像をGRAPHICのGD-04（受注デザイン）にも掲載。"
+  "note": "イベントフライヤー画像。本人の自作デザイン（2026-12-04本人申告）。同じ画像をGRAPHICのGD-04（受注デザイン）にも掲載。当日の様子の写真3点（ステージ写真）は本人が2026-12-04に提供。"
+ },
+ {
+  "title": "しとちゃんきゆちゃんごきげんトーク",
+  "venue": "ロフトプラスワンウエスト",
+  "year": 2021,
+  "visual_url": "https://pbs.twimg.com/media/FEVJ11IaUAEXVqD.jpg",
+  "images": [
+   "https://pbs.twimg.com/media/FEVJ11IaUAEXVqD.jpg"
+  ],
+  "source": "本人のX投稿（2021-11-16、status 1460654848311906306）",
+  "note": "開催当日に本人が投稿したお礼ポストに添付されていた写真。"
+ },
+ {
+  "title": "映画『バッファロー’66』公開記念／男の視点・女の視点で作品を読み解くオンライントーク",
+  "venue": "元町映画館",
+  "year": 2021,
+  "visual_url": "https://pbs.twimg.com/media/EwcXoM2UcAQho0W.jpg",
+  "images": [
+   "https://pbs.twimg.com/media/EwcXoM2UcAQho0W.jpg",
+   "https://pbs.twimg.com/media/EwcXoM2U8AA8M3B.jpg"
+  ],
+  "source": "本人のX投稿（2021-03-14、告知）",
+  "note": "本人の告知投稿に添付されていた画像。"
+ },
+ {
+  "title": "南村杞憂トークイベント（仮）",
+  "venue": "梅田Lateral",
+  "year": 2022,
+  "visual_url": "https://pbs.twimg.com/media/Fj85mF3aEAEOBao.jpg",
+  "images": [
+   "https://pbs.twimg.com/media/Fj85mF3aEAEOBao.jpg"
+  ],
+  "source": "本人のX投稿（2022-12-14、終演後）",
+  "note": "終演後に本人が投稿した楽屋での写真。"
+ },
+ {
+  "title": "Co-create! Another Campus in YOKOHAMA～ネイキッドロフトをもうひとつのキャンパスにする実験集会～",
+  "venue": "Naked Loft Yokohama",
+  "year": 2023,
+  "visual_url": "https://pbs.twimg.com/media/F4Bk62na4AIY9dc.jpg",
+  "images": [
+   "https://pbs.twimg.com/media/F4Bk62na4AIY9dc.jpg",
+   "https://pbs.twimg.com/media/F4DBFkIbAAAhPRU.jpg"
+  ],
+  "source": "本人のX投稿（2023-08-21、当日）",
+  "note": "1枚目は参加者全員プレゼントのキーホルダー、2枚目は当日の物販の写真。"
  }
 ]
