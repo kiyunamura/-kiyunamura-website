@@ -12,14 +12,7 @@ var CURATION = {"HOME_PICKS":["バグった位牌_dots_01","4℃のネックレ�
 
 /* CC cover caption curation (short display notes; the long provenance
 notes stay in work-history.json). Keyed by issue. */
-var CC_NOTES = {
-"Vol.15": "表紙＋裏表紙の見開き全体図",
-"Vol.14": "表紙に自分の作品写真を使用",
-"vol.10": "レシート柄",
-"vol.8": "vaporwave風",
-"vol.7": "表紙イラスト・デザイン担当",
-"Vol.6.5": "夏コミ発行"
-};
+var CC_NOTES = {};
 
 function norm(u) {
 if (!u) return u;
