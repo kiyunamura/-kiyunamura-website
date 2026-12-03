@@ -447,6 +447,21 @@
   "note": "展示風景サルベージ（2026-12-03）で追加。本人のX投稿の写真・公式フライヤー画像をもとに登録。"
  },
  {
+  "title": "KOBE ART MARCHÉ 2024",
+  "venue": "神戸メリケンパークオリエンタルホテル 9F（907号室 アトリエ三月）",
+  "year": 2024,
+  "visual_url": "data/scene-kam2024-1.jpg",
+  "images": [
+   "data/scene-kam2024-1.jpg",
+   "data/scene-kam2024-2.jpg",
+   "data/scene-kam2024-3.jpg",
+   "data/scene-kam2024-4.jpg",
+   "data/scene-kam2024-5.jpg"
+  ],
+  "source": "本人のX投稿",
+  "note": "展示風景サルベージ追加分（2026-12-04）。本人のX投稿（2024-04-19告知投稿のストーリーズ画像1点、在廊投稿の写真4点）をもとに登録。告知画像はストーリーズのスクリーンショットで、文字入れあり。洗面スペースの展示は本人のインスタレーション（アトリエ三月公式の紹介文でも言及）。"
+ },
+ {
   "title": "KOBE ART MARCHÉ 2025",
   "venue": "神戸メリケンパークオリエンタルホテル 7F（732号室 アトリエ三月）",
   "year": 2025,
@@ -519,10 +534,15 @@
   "images": [
    "data/metasequoia2023-visual.jpg",
    "data/scene-metasequoia2023-1.jpg",
-   "data/scene-metasequoia2023-2.jpg"
+   "data/scene-metasequoia2023-2.jpg",
+   "data/scene-metasequoia2023-3.jpg",
+   "data/scene-metasequoia2023-4.jpg",
+   "data/scene-metasequoia2023-5.jpg",
+   "data/scene-metasequoia2023-6.jpg",
+   "data/scene-metasequoia2023-7.jpg"
   ],
-  "source": "本人のX投稿",
-  "note": "展示風景サルベージ（2026-12-03）で追加。本人のX投稿の写真・公式フライヤー画像をもとに登録。"
+  "source": "本人提供",
+  "note": "2026-12-04、本人提供の写真8点に差し替え（先頭は公式キービジュアル、残り7点は当日の写真・展示風景）。"
  },
  {
   "title": "404チャイナ展",
