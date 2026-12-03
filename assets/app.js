@@ -578,7 +578,7 @@
   function exImgs(title){ return EX_VISUALS[title]||[]; }
   function exMain(title){ var a=EX_VISUALS[title]; return a&&a.length?a[0]:null; }
   var flyerDlg=document.getElementById("flyerDlg");
-  function openFlyer(title, sub, imgs, start){
+  function openFlyer(title, sub, imgs, start, kindLabel){
     if(typeof imgs==="string") imgs=[imgs];
     if(!imgs || !imgs.length) return;
     var imgEl=document.getElementById("flyerDlgImg");
@@ -598,14 +598,14 @@
           if(!imgEl.complete || !imgEl.naturalWidth){ imgEl.onerror=null; imgEl.src=fb; }
         },6000);
       }
-      imgEl.alt=(EX_VISUAL_KIND[title]?"「"+title+"」":"個展「"+title+"」")+((isPhoto&&!isKv)?"の展示写真 ":(isKv?"のキービジュアル ":"のビジュアル "))+(i+1)+" / "+imgs.length;
-      kindEl.textContent=(EX_VISUAL_KIND[title]||"SOLO EXHIBITION")+" — "+(isKv
+      imgEl.alt=((kindLabel||EX_VISUAL_KIND[title])?"「"+title+"」":"個展「"+title+"」")+((isPhoto&&!isKv)?"の展示写真 ":(isKv?"のキービジュアル ":"のビジュアル "))+(i+1)+" / "+imgs.length;
+      kindEl.textContent=(kindLabel||EX_VISUAL_KIND[title]||"SOLO EXHIBITION")+" — "+(isKv
         ? "KEY VISUAL "+(i+1)+" / "+imgs.length+(i===0?"（グリッチアニメーション／GIF）":"（静止画フレーム）")
         : (isPhoto
         ? "PHOTO "+(i+1)+" / "+imgs.length+"（展示風景・作品写真／フライヤーではありません）"
         : (imgs.length>1
         ? "IMAGE "+(i+1)+" / "+imgs.length+(i===0?"（メイン：表面／キービジュアル）":"（追加画像）")
-        : "FLYER / KEY VISUAL")));
+        : (kindLabel ? "COVER IMAGE" : "FLYER / KEY VISUAL"))));
       var noteEl=document.getElementById("flyerDlgNote");
       var notes=EX_VISUAL_NOTES[title];
       var note=notes?notes[i]:null;
@@ -910,10 +910,20 @@
     CC_COVERS.forEach(function(c){
       var f=document.createElement("figure");
       f.className="cover"+(c.wide?" wide":"");
-      f.innerHTML='<div class="stage">'+(c.img
-        ? '<img src="'+c.img+'" alt="サークルクラッシュ同好会 会誌 '+c.y+'年 '+(c.issue||'')+'の表紙'+(c.wide?'（見開き全体図）':'')+'" loading="lazy">'
-        : '<span class="nophoto">'+c.y+'<br><small>表紙画像なし</small></span>')+'</div>'
-        +'<figcaption><b>'+c.y+'</b>'+(c.issue?' '+esc(c.issue):'')+(c.note?'<span>'+esc(c.note)+'</span>':'')+'</figcaption>';
+      var altTxt="サークルクラッシュ同好会 会誌 "+c.y+"年 "+(c.issue||"")+"の表紙"+(c.wide?"（見開き全体図）":"");
+      f.innerHTML=(c.img
+        ? '<button type="button" class="stage cover-open" aria-label="'+altTxt+'を拡大表示"><img src="'+c.img+'" alt="'+altTxt+'" loading="lazy"></button>'
+        : '<div class="stage"><span class="nophoto">'+c.y+'<br><small>表紙画像なし</small></span></div>')
+        +'<figcaption><b>'+c.y+'</b>'+(c.issue?' '+esc(c.issue):'')+(c.note?'<span>'+esc(c.note)+'</span>':'')+(c.img?'<span class="chint">クリックで拡大 ↗</span>':'')+'</figcaption>';
+      if(c.img){
+        /* same enlarge dialog as the GD-01 flyers (openFlyer / flyerDlg);
+           the cover's short note is registered so the dialog shows it */
+        var dlgTitle="サークルクラッシュ同好会 会誌 "+(c.issue||"");
+        if(c.note) EX_VISUAL_NOTES[dlgTitle]={"0":c.note};
+        f.querySelector(".cover-open").addEventListener("click",function(){
+          openFlyer(dlgTitle, c.y+"年／表紙デザイン：南村杞憂", [c.img], 0, "MAGAZINE COVER");
+        });
+      }
       ccEl.appendChild(f);
     });
   });

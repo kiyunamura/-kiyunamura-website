@@ -207,7 +207,7 @@ return o;
 function buildCovers(whJ) {
 var entry = (whJ.work_history || []).filter(function (w) { return w.covers;})[0];
 if (!entry) return [];
-return entry.covers.map(function (c) {
+var out = entry.covers.map(function (c) {
 var o = { y: c.year, issue: c.issue};
 if (c.issue === "Vol.15") {
 o.img = "data/job-cc-2026-spread.jpg";
@@ -218,6 +218,18 @@ o.img = c.photo_url;
 o.note = CC_NOTES[c.issue] || "";
 return o;
 });
+/* display order: newest first (2026 Vol.15 → 2018 Vol.6.5), as the
+artist expects (confirmed 2026-12-03). work-history.json keeps its
+own archival order, so the descending sort lives here: year desc,
+then volume number desc (vol.7 before Vol.6.5 within 2018). */
+function vol(issue) {
+var m = String(issue || "").match(/[\d.]+/);
+return m ? parseFloat(m[0]) : 0;
+}
+out.sort(function (a, b) {
+return (b.y - a.y) || (vol(b.issue) - vol(a.issue));
+});
+return out;
 }
 
 function buildOwnFlyers(dwJ) {
