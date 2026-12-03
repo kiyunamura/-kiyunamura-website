@@ -301,8 +301,8 @@ var list = ((dwJ.own_exhibition_flyers || {}).exhibitions || [])
 .filter(function (e) { return e.design_credit!== "not_by_artist";})
 .map(function (e) { var o = { y: e.year, t: e.title}; if (e.kind) o.kind = e.kind; if (e.section) o.sec = e.section; return o;});
 /* the data array is stored in display order, newest first (the
-artist's chosen order: インターネットやめろ (Fukuoka) before
-kiyunamura_anmn_2026.zip (Osaka)); no reordering here. */
+artist's chosen order: kiyunamura_anmn_2026.zip (Osaka) before
+インターネットやめろ (Fukuoka)); no reordering here. */
 return list;
 }
 
