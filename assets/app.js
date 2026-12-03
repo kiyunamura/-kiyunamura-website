@@ -589,7 +589,7 @@
   function exMain(title){ var a=EX_VISUALS[title]; return a&&a.length?a[0]:null; }
   function gdImgs(title){ var a=GD_VISUALS[title]; return (a&&a.length)?a:exImgs(title); }
   var flyerDlg=document.getElementById("flyerDlg");
-  function openFlyer(title, sub, imgs, start, kindLabel, notesMap){
+  function openFlyer(title, sub, imgs, start, kindLabel, notesMap, galHead){
     if(typeof imgs==="string") imgs=[imgs];
     if(!imgs || !imgs.length) return;
     var effNotes=notesMap||EX_VISUAL_NOTES[title]||{};
@@ -647,6 +647,8 @@
        (GIF + still), so only the venue photos are listed. */
     var galSec=document.getElementById("flyerGallery");
     var galGrid=document.getElementById("flyerGalleryGrid");
+    var fgTitleEl=flyerDlg.querySelector("#flyerGallery .fg-title");
+    if(fgTitleEl) fgTitleEl.innerHTML = galHead || '<span class="mono">展示風景・詳細</span>VENUE &amp; DETAILS';
     var gStart=EX_VISUAL_KV_COUNT[title]||1;
     if(galGrid) galGrid.innerHTML="";
     if(galSec && galGrid && imgs.length>gStart){
@@ -688,6 +690,34 @@
   }
   document.getElementById("flyerDlgClose").addEventListener("click",function(){ flyerDlg.close(); });
   flyerDlg.addEventListener("click",function(e){ if(e.target===flyerDlg) flyerDlg.close(); });
+  /* CLIENT WORK: every photo in the job cards opens the same enlarge
+     dialog (flyerDlg / openFlyer), grouped per card in DOM order.
+     notesMap is {} so no per-photo captions appear. */
+  (function(){
+    var jobsView=document.getElementById("view-jobs");
+    if(!jobsView) return;
+    jobsView.querySelectorAll("article.job, article.job-card").forEach(function(card){
+      var imgs=Array.prototype.slice.call(card.querySelectorAll(".job-ph > img, .job-ph-row img, img.job-card-ph, .consign figure img"));
+      if(!imgs.length) return;
+      var h3=card.querySelector("h3");
+      var title=h3?h3.textContent.trim():"CLIENT WORK";
+      var topSpans=card.querySelectorAll(".job-top span");
+      var yrEl=card.querySelector(".yr"), roleEl=card.querySelector(".role");
+      var sub="";
+      if(topSpans.length>=2) sub=topSpans[0].textContent.trim()+"／"+topSpans[1].textContent.trim();
+      else if(yrEl) sub=yrEl.textContent.trim()+(roleEl?"／"+roleEl.textContent.trim():"");
+      var srcs=imgs.map(function(im){ return im.getAttribute("src"); });
+      imgs.forEach(function(im,i){
+        im.classList.add("zoomable");
+        im.setAttribute("role","button");
+        im.setAttribute("tabindex","0");
+        im.setAttribute("aria-label", title+" の写真"+(srcs.length>1?" "+(i+1)+" / "+srcs.length:"")+"を拡大表示");
+        function open(){ openFlyer(title, sub, srcs, i, "CLIENT WORK", {}, '<span class="mono">写真</span>PHOTOS'); }
+        im.addEventListener("click",open);
+        im.addEventListener("keydown",function(e){ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); open(); } });
+      });
+    });
+  })();
   /* NOW section: current exhibition flyer (main) + collabo menu (2nd image) */
   var nowSub="2026.11.26 — 12.13／cafe Anamune（大阪）";
   var nowFlyerBtn=document.getElementById("nowFlyerBtn");

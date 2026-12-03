@@ -1866,3 +1866,8 @@
     html{scroll-behavior:auto}
     .btn:hover{transform:none}
   }
+
+  /* ---------- client work: click-to-enlarge photos ---------- */
+  #view-jobs img.zoomable{cursor:zoom-in}
+  #view-jobs img.zoomable:hover{outline:2px solid var(--line);outline-offset:-2px}
+  #view-jobs img.zoomable:focus-visible{outline:2px solid var(--line);outline-offset:2px}
