@@ -127,25 +127,36 @@
   {
    "client": "カフェギャラリーきのね",
    "description": "カフェギャラリーきのね新店舗の看板制作に携わった。レーザー加工でロゴを抜き加工したシンプルな看板で、塗装のカラーリングはオーナーに任せた。切り抜いてできたパーツも玄関口に置かれている。",
-   "photo_url": "https://pbs.twimg.com/media/FkLjGkraEAICbyn.jpg",
+   "photo_url": "data/job-kinone-sign-full.jpg",
    "role": "看板制作",
-   "source": "本人のX投稿 2022-12-17",
+   "source": "本人のX投稿 2022-12-17（写真3点のうち2点を使用。看板を取り付けている様子と、設置後の店頭（玄関口の切り抜きパーツも写っている）。以前サイトで使っていた斜めの写真も同投稿の写真）",
    "title": "カフェギャラリーきのね 新店舗看板制作",
-   "year": 2022
+   "year": 2022,
+   "photos": [
+    "data/job-kinone-sign-full.jpg",
+    "data/job-kinone-sign-storefront.jpg"
+   ]
   },
   {
    "client": "テクノバーdfloor（@BARdfloor）",
    "description": "テクノバーdfloorからの依頼で製作し納品したカセットテープスタンド。“Cassette Tape”と“Now Playing”の文字を全体にあしらったデザインで、1枚ものはもちろん2枚組・3枚組も置ける仕様。本人いわく受注での製作も受け付けている。",
-   "photo_url": "https://pbs.twimg.com/media/Fx6svPWakAAEf9C.jpg",
+   "photo_url": "data/job-dfloor-stand-full.jpg",
+   "photos": [
+    "data/job-dfloor-stand-full.jpg",
+    "data/job-dfloor-stand-empty.jpg"
+   ],
    "role": "スタンド製作（受注制作）",
-   "source": "本人のX投稿 2023-06-06",
+   "source": "本人のX投稿 2023-06-06（写真3点のうち2点を使用。1点目＝3枚組のケースを置いた状態、2点目＝スタンド本体のみ。以前使っていた写真はスタンドの下部が見切れていたため差し替え）",
    "title": "テクノバーdfloor カセットテープスタンド製作",
    "year": 2023
   },
   {
    "client": "カフェギャラリーきのね",
    "description": "カフェギャラリーきのねの新店舗改装クラウドファンディングの返礼品として提供されたコラボグッズ。きのねのロゴをあしらったソックスで、パッケージの発行ラベルには2023年9月と記載。本人は同クラファンで文字オーダーのワンポイントソックス制作も実施した（2023-02〜03告知）。",
-   "photo_url": "https://pbs.twimg.com/media/F7fDf1MacAAEbIT.jpg",
+   "photo_url": "data/job-kinone-socks.jpg",
+   "photos": [
+    "data/job-kinone-socks.jpg"
+   ],
    "role": "コラボグッズ制作（クラウドファンディング返礼品）",
    "source": "X投稿 2023-10-03（@716on の投稿を本人がRT、返礼品一式の写真に「きのねロゴソックス」のパッケージを確認）および本人のX投稿 2023-02-09",
    "title": "きのねロゴソックス",
