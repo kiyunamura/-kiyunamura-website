@@ -876,14 +876,18 @@
     if(x.t && x.tp) main += '<span class="topic"> ― '+esc(x.tp)+'</span>';
     if(x.th){
       li.className="has-thumb"+(isProfile?" is-profile":"");
-      var thumb = x.u
-        ? '<a class="md-thumb" href="'+x.u+'" target="_blank" rel="noopener"><img src="'+x.th+'" alt="'+esc(x.o)+' の掲載記事サムネイル" loading="lazy"></a>'
-        : '<span class="md-thumb"><img src="'+x.th+'" alt="'+esc(x.o)+' の掲載記事サムネイル" loading="lazy"></span>';
+      var thumb = '<span class="md-thumb zoomable" role="button" tabindex="0" aria-label="'+esc(x.o)+' の掲載記事サムネイルを拡大表示"><img src="'+x.th+'" alt="'+esc(x.o)+' の掲載記事サムネイル" loading="lazy"></span>';
       if(isProfile){
         li.innerHTML=thumb+'<span class="md-main">'+main+'</span><span class="tp">'+esc(x.ty)+'</span>';
       }else{
         li.innerHTML=thumb+'<span class="md-main"><span class="dt-in">'+dateDisp+'</span>'+main+'</span><span class="tp">'+esc(x.ty)+'</span>';
       }
+      /* click / Enter / Space opens the shared enlarge dialog (notesMap={} → no captions) */
+      var mdThumbEl=li.querySelector(".md-thumb");
+      var mdSub=(dateDisp?dateDisp+"／":"")+(x.o||"")+"／"+(x.ty||"");
+      function openMd(){ openFlyer(title, mdSub, [x.th], 0, "MEDIA", {}); }
+      mdThumbEl.addEventListener("click",openMd);
+      mdThumbEl.addEventListener("keydown",function(e){ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); openMd(); } });
     }else if(isProfile){
       li.className="is-profile";
       li.innerHTML='<span>'+main+'</span><span class="tp">'+esc(x.ty)+'</span>';
