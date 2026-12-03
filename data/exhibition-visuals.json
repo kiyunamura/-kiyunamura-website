@@ -74,7 +74,7 @@
   "year": 2019
  },
  {
-  "note": "目視確認済み。告知ツイートの画像は1枚のみでDM画像そのもの（ネオン風タイトル・会期2020/07/31-08/11・会場アトリエ三月）。従来どおり正しい／圧着ハガキ型作品ステートメント（投げ銭配布）の写真2点を末尾に追加（2020-08-07・08の本人投稿より原寸取得）。",
+  "note": "目視確認済み。告知ツイートの画像は1枚のみでDM画像そのもの（ネオン風タイトル・会期2020/07/31-08/11・会場アトリエ三月）。従来どおり正しい／圧着ハガキ型作品ステートメント（投げ銭配布）の写真2点を末尾に追加（2020-08-07・08の本人投稿より原寸取得）。／2026-12-04、本人提供の展示風景写真10点を末尾に追加（data/scene-internet-sou-1〜10.jpg）。",
   "source_tweet_date": "2020-07-31",
   "title": "インターネット葬",
   "venue": "アトリエ三月",
@@ -83,7 +83,17 @@
   "images": [
    "https://pbs.twimg.com/media/EeO5xUHU4AE6QFb.jpg",
    "~/workspace/kiyunamura-website/data/statement-internet-sou-1.jpg",
-   "~/workspace/kiyunamura-website/data/statement-internet-sou-2.jpg"
+   "~/workspace/kiyunamura-website/data/statement-internet-sou-2.jpg",
+   "data/scene-internet-sou-1.jpg",
+   "data/scene-internet-sou-2.jpg",
+   "data/scene-internet-sou-3.jpg",
+   "data/scene-internet-sou-4.jpg",
+   "data/scene-internet-sou-5.jpg",
+   "data/scene-internet-sou-6.jpg",
+   "data/scene-internet-sou-7.jpg",
+   "data/scene-internet-sou-8.jpg",
+   "data/scene-internet-sou-9.jpg",
+   "data/scene-internet-sou-10.jpg"
   ],
   "year": 2020,
   "graphic_images": [
