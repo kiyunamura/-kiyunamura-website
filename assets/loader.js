@@ -229,6 +229,7 @@ if (m.date) o.d = m.date;
 if (m.url) o.u = m.url;
 if (m.topic) o.tp = m.topic;
 if (m.thumbnail_url) o.th = norm(m.thumbnail_url);
+if (m.images) o.imgs = normAll(m.images);
 return o;
 });
 }

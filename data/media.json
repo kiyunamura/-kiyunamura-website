@@ -34,7 +34,16 @@
   "source": "本人プロフィール資料",
   "verified": true,
   "thumbnail_url": "https://pbs.twimg.com/media/DsCCrToUUAAeT3A.jpg",
-  "note": "2018年4月〜2019年3月、FM MOOVの番組『シネマルネサンス』にアシスタントパーソナリティとしてレギュラー出演。本人プロフィール資料に記載。サムネイルは本人のX投稿（2018-11-15、スタジオでの収録風景）の写真"
+  "images": [
+   "data/media-cinema-renaissance-1.jpg",
+   "data/media-cinema-renaissance-2.jpg",
+   "data/media-cinema-renaissance-3.jpg",
+   "data/media-cinema-renaissance-4.jpg",
+   "data/media-cinema-renaissance-5.jpg",
+   "data/media-cinema-renaissance-6.jpg",
+   "data/media-cinema-renaissance-7.jpg"
+  ],
+  "note": "2018年4月〜2019年3月、FM MOOVの番組『シネマルネサンス』にアシスタントパーソナリティとしてレギュラー出演。本人プロフィール資料に記載。サムネイルは本人のX投稿（2018-11-15、スタジオでの収録風景）の写真。拡大表示の写真7枚は本人がアップロードしたスタジオ写真（2026-12-04）"
  },
  {
   "date": "2019-10",

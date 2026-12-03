@@ -885,7 +885,8 @@
       /* click / Enter / Space opens the shared enlarge dialog (notesMap={} → no captions) */
       var mdThumbEl=li.querySelector(".md-thumb");
       var mdSub=(dateDisp?dateDisp+"／":"")+(x.o||"")+"／"+(x.ty||"");
-      function openMd(){ openFlyer(title, mdSub, [x.th], 0, "MEDIA", {}); }
+      var mdImgs=(x.imgs&&x.imgs.length)? x.imgs : [x.th];
+      function openMd(){ openFlyer(title, mdSub, mdImgs, 0, "MEDIA", {}); }
       mdThumbEl.addEventListener("click",openMd);
       mdThumbEl.addEventListener("keydown",function(e){ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); openMd(); } });
     }else if(isProfile){
