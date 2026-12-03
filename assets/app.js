@@ -614,7 +614,7 @@
       kindEl.textContent=(kindLabel||EX_VISUAL_KIND[title]||"SOLO EXHIBITION")+" — "+(isKv
         ? "KEY VISUAL "+(i+1)+" / "+imgs.length+(i===0?"（グリッチアニメーション／GIF）":"（静止画フレーム）")
         : (isPhoto
-        ? "PHOTO "+(i+1)+" / "+imgs.length+"（展示風景・作品写真／フライヤーではありません）"
+        ? "PHOTO "+(i+1)+" / "+imgs.length+"（展示風景・作品写真）"
         : (imgs.length>1
         ? "IMAGE "+(i+1)+" / "+imgs.length
         : (kindLabel ? "COVER IMAGE" : "FLYER / KEY VISUAL"))));
