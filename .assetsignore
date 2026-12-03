@@ -1,0 +1,8 @@
+README.md
+SETUP.md
+AI_UPDATE.md
+wrangler.toml
+.assetsignore
+data/salvage
+data/*.backup-*.json
+v1-backup
