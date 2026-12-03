@@ -577,16 +577,16 @@
      file name repeated like a stamp, the DM's own "Are you sure you
      want to leave this page?" dialog copy, [ OK ] [ Cancel ]. */
   .cover-ui{display:none}
-  .hero[data-layout="cover"]{min-height:660px;display:flex;flex-direction:column}
-  .hero[data-layout="cover"] .hero-grid{display:grid;grid-template-columns:minmax(0,44%) minmax(0,56%);flex:1;width:100%}
+  .hero[data-layout="cover"]{min-height:660px}
+  .hero[data-layout="cover"] .hero-grid{display:block}
   .hero[data-layout="cover"] .hero-right{
-    position:relative;inset:auto;z-index:0;min-height:0;padding:0;overflow:hidden;background:var(--bg2);
+    position:absolute;inset:0;z-index:0;min-height:0;padding:0;overflow:hidden;background:var(--bg2);
   }
   .hero[data-layout="cover"] .fig-main{
     position:absolute;inset:0;width:auto;margin:0;transform:none;
     border:none;background:none;box-shadow:none;
   }
-  .hero[data-layout="cover"] .fig-main img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:48% 50%;max-height:none}
+  .hero[data-layout="cover"] .fig-main img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:0% 50%;max-height:none}
   /* cover-alt: the portrait close-up of ポップアップ_win won this
      load's random pick — centre the crop on the work itself (the
      acrylic sheet runs diagonally, "Hello World" just above the
@@ -598,8 +598,8 @@
   .hero[data-layout="cover"] .v-text,.hero[data-layout="cover"] .win-task,.hero[data-layout="cover"] .hero-cap,
   .hero[data-layout="cover"] .hero-badge-mobile{display:none}
   .hero[data-layout="cover"] .hero-left{
-    position:relative;z-index:2;border-right:none;max-width:none;
-    padding:56px 34px 120px 2px;
+    position:relative;z-index:2;border-right:none;max-width:600px;
+    padding:78px 28px 210px 2px;
   }
   .hero[data-layout="cover"] .meta-table,.hero[data-layout="cover"] .typo-win{display:none}
   .hero[data-layout="cover"] h1.name{font-size:clamp(44px,5.1vw,74px);line-height:1.04;color:#2E3D47}
@@ -611,7 +611,17 @@
   .hero[data-layout="cover"] .name-jp .rd{font-weight:500}
   .hero[data-layout="cover"] .hero-state{
     background:rgba(244,249,252,.93);color:#2E3D47;
-    border:2px solid var(--line);padding:14px 18px;max-width:32em;
+    border:2px solid var(--line);padding:14px 18px;max-width:30em;
+    /* face clearance (artist's correction, 2026-12-03): the cover
+       photo stays full-bleed; only this box moves — down and slightly
+       narrower — so its top-right corner no longer covers her face
+       in the scene photo. In the ~901-1250px band the masthead fits
+       on one line and the box rides ~90px higher, so it gets a
+       larger push down there. */
+    margin-top:52px;
+  }
+  @media (min-width:901px) and (max-width:1250px){
+    .hero[data-layout="cover"] .hero-state{margin-top:104px}
   }
   .hero[data-layout="cover"] .hero-state b{background:#2E3D47;color:#F4F9FC}
   .hero[data-layout="cover"] .hero-note{
@@ -659,54 +669,36 @@
      the masthead, since they sit on the photograph. */
   .hero[data-layout="cover"] .cover-anno{position:absolute;inset:0;color:#2E3D47}
   .hero[data-layout="cover"] .anno-t{
-    position:absolute;left:47%;top:64px;font-size:10px;font-weight:600;
+    position:absolute;left:45%;top:58px;font-size:10px;font-weight:600;
     letter-spacing:.34em;white-space:nowrap;opacity:.82;transform:rotate(-2deg);
   }
   .hero[data-layout="cover"] .anno-v{
-    position:absolute;left:49.5%;top:110px;font-size:10px;letter-spacing:.22em;
+    position:absolute;left:46%;top:118px;font-size:10px;letter-spacing:.22em;
     writing-mode:vertical-rl;white-space:nowrap;opacity:.75;
   }
   .hero[data-layout="cover"] .anno-b{
-    position:absolute;left:47%;bottom:30px;max-width:225px;
+    position:absolute;left:45%;bottom:34px;max-width:225px;
     display:flex;flex-direction:column;gap:2px;
     font-size:10px;line-height:1.9;letter-spacing:.06em;opacity:.85;
   }
   .hero[data-layout="cover"] .anno-b-h{font-weight:700;letter-spacing:.2em;transform:rotate(-4deg);transform-origin:left bottom}
   .hero[data-layout="cover"] .anno-b-f{opacity:.75}
-  /* FACE RULE, 2026-12-03 second revision: on desktop the cover is
-     no longer full-bleed. The hero is a flex column — the issue strip
-     is a band in flow at the very top, then a two-column grid: the
-     text column (masthead / statement / buttons, on the plain page
-     ground, no photo underneath) and the photo panel on the right.
-     No text element overlays the photo except the cover lines and
-     barcode at the very bottom and the small annotations re-placed
-     into the panel's face-free zones (top-left wall area and lower
-     left), so neither her face (x 33-41% / y 21-38% of the scene
-     photo) nor its mirror reflection (x 58-63% / y 0-15%) can be
-     crossed at any width. The scene crop (object-position 48%) keeps
-     both faces inside the panel's window at desktop widths. */
-  @media (min-width:901px){
-    .hero[data-layout="cover"] .cover-ui{display:contents}
-    .hero[data-layout="cover"] .cover-top{position:static;order:-1;flex:none}
-    .hero[data-layout="cover"] .cover-lines,.hero[data-layout="cover"] .cover-barcode,.hero[data-layout="cover"] .cover-anno{pointer-events:none}
-    .hero[data-layout="cover"] a.cl{pointer-events:auto}
-  }
   @media (max-width:1180px){
     .hero[data-layout="cover"] .cover-anno{display:none}
   }
   @media (max-width:900px){
-    .hero[data-layout="cover"]{min-height:0;display:block}
-    /* phone: the photo is a top band in flow and every piece of type
-       flows below it, so the face can never be covered */
+    .hero[data-layout="cover"]{min-height:0}
+    /* phone: full-bleed photo band at the top, every piece of type
+       below it. The band is an in-flow box with a definite height and
+       the figure/img fill it with plain percentage heights — the
+       earlier version stacked absolutely-positioned inset boxes
+       (hero-right absolute + fig-main inset:0 + img height:100%),
+       and on the artist's iPhone the photo did not paint at all:
+       the band rendered as its empty pale background (2026-12-03). */
     .hero[data-layout="cover"] .hero-grid{display:flex;flex-direction:column}
-    .hero[data-layout="cover"] .hero-right{position:relative;height:auto;flex:none;order:-1}
-    /* iOS Safari can paint an img at height:100% inside inset-sized
-       absolutely-positioned boxes at zero height — on the artist's
-       iPhone the band rendered as its empty pale background with no
-       photo at all (2026-12-03). The phone hero therefore keeps the
-       figure and the img fully in normal flow at auto height. */
-    .hero[data-layout="cover"] .fig-main{position:relative;inset:auto;width:100%}
-    .hero[data-layout="cover"] .fig-main img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;object-position:38% 30%;max-height:none}
+    .hero[data-layout="cover"] .hero-right{position:relative;inset:auto;display:block;height:330px;flex:none;order:-1}
+    .hero[data-layout="cover"] .fig-main{position:relative;inset:auto;width:100%;height:100%}
+    .hero[data-layout="cover"] .fig-main img{width:100%;height:100%;object-fit:cover;object-position:38% 30%}
     .hero[data-layout="cover"] .hero-left{max-width:none;padding:24px 2px 30px}
     .hero[data-layout="cover"] h1.name{font-size:clamp(42px,13.5vw,64px)}
     .hero[data-layout="cover"] h1.name .thin{-webkit-text-stroke:1.5px #2E3D47}
@@ -1462,9 +1454,9 @@
   .gd-flyer .stage{height:210px;background:var(--bg2);display:flex;align-items:center;justify-content:center;overflow:hidden}
   .gd-flyer .stage img{width:100%;height:100%;object-fit:contain}
   .gd-flyer .cap{display:block;padding:8px 11px 10px;border-top:1.5px solid var(--line);font-family:"IBM Plex Mono",monospace;font-size:12px;line-height:1.7}
+  .gd-flyer .cap .kind{display:block;font-size:11px;color:var(--blue);letter-spacing:.05em}
   .gd-flyer .cap b{font-size:13.5px}
   .gd-flyer .cap .tt{display:block;color:var(--ink-dim);font-family:"Zen Kaku Gothic New",sans-serif;font-size:12.5px}
-  .gd-flyer .cap .kind{display:block;font-size:11px;color:var(--blue);letter-spacing:.05em}
   .gd-flyer:hover{box-shadow:4px 4px 0 #8FA6B3,4px 4px 0 2px var(--line)}
   .gd-ref{border:2px solid var(--line);background:var(--panel-grad);padding:18px 20px;display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;margin-bottom:6px}
   .gd-ref p{margin:0;font-size:14px;line-height:1.85;flex:1 1 320px;min-width:min(320px,100%)}
