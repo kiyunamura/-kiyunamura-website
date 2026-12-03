@@ -799,23 +799,22 @@
   });
   renderExFull();
 
-  /* media page: full coverage list (71 records — media.json (72 records
-     incl. the 4 Facebook-salvage additions of 2026-12-03: 関西テレビ
-     『桃色つるべ』2018-09-14 / grape Japan英語版インタビュー 2019-04-10 /
-     シンクロニシティラヂオ 2020-01-15 / トゥギャッチ 2020-03-05) minus
-     the 1 omit:true record, ガジェット通信 2021-07-14, which was not her
-     own coverage; the 8 records without a URL stay listed as plain text),
-     grouped by year, newest first. The 2 undated records (both
-     ty=プロフィール掲載: となりのカインズさん著者ページ / OIL by 美術手帖)
-     are author-introduction pages, not dated coverage, so they are kept
-     out of the dated list and shown as a separate
+  /* media page: full coverage list (78 records — media.json (79 records)
+     minus the 1 omit:true record, ガジェット通信 2021-07-14, which was not
+     her own coverage), grouped by year, newest first. Types are MECE by
+     medium — Web / YouTube / テレビ / ラジオ / ポッドキャスト / 雑誌 / 書籍
+     (reclassified 2026-12-04; the interview/article nature of an item is
+     carried in its title/topic instead). The 2 undated records (both
+     profile:true: となりのカインズさん著者ページ / OIL by 美術手帖) are
+     author-introduction pages, not dated coverage, so they are kept out
+     of the dated list and shown as a separate
      「プロフィール・著者紹介」 group at the very end, without dates. */
   var mdType="all", mdQuery="";
   var mdYearsEl=document.getElementById("mdYears");
   var mdCountEl=document.getElementById("mdCount");
   var mdEmptyEl=document.getElementById("mdEmpty");
   var mdFEl=document.getElementById("mdFilters");
-  ["all","インタビュー","記事","テレビ","ラジオ","ポッドキャスト","書籍","雑誌","Web掲載","プレスリリース","プロフィール掲載"].forEach(function(ty,i){
+  ["all","Web","YouTube","テレビ","ラジオ","ポッドキャスト","雑誌","書籍"].forEach(function(ty,i){
     var b=document.createElement("button");
     b.type="button"; b.textContent=ty==="all"?"ALL / すべて":ty; b.dataset.ty=ty;
     b.setAttribute("aria-pressed", i===0?"true":"false");
@@ -831,7 +830,7 @@
     if(da!==db) return da<db?1:-1;
     return 0;
   });
-  function mdIsProfile(x){ return !x.d && x.ty==="プロフィール掲載"; }
+  function mdIsProfile(x){ return !!x.pf; }
   function mdRow(x){
     var li=document.createElement("li");
     var isProfile = mdIsProfile(x);

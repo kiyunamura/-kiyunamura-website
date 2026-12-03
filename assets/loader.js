@@ -231,6 +231,7 @@ return V;
 function buildMedia(mediaJ) {
 return mediaJ.filter(function (m) { return!m.omit;}).map(function (m) {
 var o = { o: m.outlet, t: m.title, ty: m.type};
+if (m.profile) o.pf = true;
 if (m.date) o.d = m.date;
 if (m.url) o.u = m.url;
 if (m.topic) o.tp = m.topic;
