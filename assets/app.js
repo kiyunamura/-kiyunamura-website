@@ -514,7 +514,7 @@
     arcGrid.innerHTML="";
     arcGrid.appendChild(frag);
     arcCount.textContent = list.length===WORKS_ALL.length
-      ? list.length+" 点を表示（作品260点 ＋ 記録2件）"
+      ? list.length+" 点を表示"
       : list.length+" / "+WORKS_ALL.length+" 点を表示";
     arcEmpty.style.display=list.length?"none":"block";
   }
