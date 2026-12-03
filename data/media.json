@@ -104,6 +104,18 @@
   "thumbnail_url": null
  },
  {
+  "date": "2020-05-05",
+  "outlet": "アトリエ三月（YouTube）",
+  "title": "キムラユウナ・アーティスト【whereabouts online interview.】",
+  "url": "https://youtu.be/3u5qrulCc2A",
+  "type": "インタビュー",
+  "topic": "アーティストインタビュー（オンライン）",
+  "source": "Xアーカイブ（本人の投稿 2020-05-05）",
+  "verified": true,
+  "note": "アトリエ三月のYouTubeチャンネルで配信された約30分のオンラインインタビュー（本人の告知投稿で「アーティストインタビュー」と明記）。この配信で初の動画作品《n本分の喪失》も公開された",
+  "thumbnail_url": "https://i.ytimg.com/vi/3u5qrulCc2A/hqdefault.jpg"
+ },
+ {
   "date": "2020-12",
   "outlet": "まいどなニュース",
   "title": "領収書のぬいぐるみが話題に",
@@ -453,6 +465,18 @@
   "thumbnail_url": null
  },
  {
+  "date": "2023-01-26",
+  "outlet": "ふじりんご放送局（YouTube）",
+  "title": "【ゲスト：南村杞憂】「日々けったいなものを作って暮らしています」アーティストの南村杞憂さん！ #ふじりんご放送局",
+  "url": "https://youtu.be/nlzrDhnSQmE",
+  "type": "インタビュー",
+  "topic": "ゲストインタビュー配信（藤林檎のインタビュー企画）",
+  "source": "Xアーカイブ（@fujiringoapple の告知を本人がRT、2023-01-26）",
+  "verified": true,
+  "note": "配信日は告知投稿の日付（2023-01-26）に基づく",
+  "thumbnail_url": "https://i.ytimg.com/vi/nlzrDhnSQmE/hqdefault.jpg"
+ },
+ {
   "date": "2023-03-02",
   "outlet": "TBSテレビ",
   "title": "『DEEPな店の常連さんに密着 イキスギさんについてった』出演",
@@ -487,6 +511,17 @@
   "verified": true,
   "note": "foriioではYahoo!ニュース『インターネット葬』記事として登録されているURLだが、実際はお気持ちソックスの記事",
   "thumbnail_url": null
+ },
+ {
+  "date": "2023-06-15",
+  "outlet": "サロンモザイクのトークサロン（YouTube）",
+  "title": "サロンモザイクのトークサロン vol.42／南村 杞憂さん（アーティスト）",
+  "url": "https://www.youtube.com/live/3QNSasuMnDU",
+  "type": "インタビュー",
+  "topic": "トークサロン出演（聞き手：飯野マサリ、コタニカオリ、中島麦）",
+  "source": "Xアーカイブ（@salon_mosaic_ の告知を本人がRT、2023-06-15）",
+  "verified": true,
+  "thumbnail_url": "https://i.ytimg.com/vi/3QNSasuMnDU/hqdefault.jpg"
  },
  {
   "date": "2023-06-25",
