@@ -2,7 +2,7 @@
  "version": 2,
  "note": "作品アーカイブ v2（2026-12-03構築）。BASE全商品クロール（289件取得）＋tagboat 49点＋ポートフォリオ2025（9点）＋CAMPFIREリターン作品3点をタイトル正規化で統合。BASE作品タイトルの《題名》(年)表記から年を抽出。不明な項目はnull（捏造なし）。imagesは出典ページで確認できた画像URL。photo_candidatesはXアーカイブの本人の投稿写真のうちツイート文に作品名が明記されたもので、未確定候補として分離してある。 2026-12-03重複監査：404位牌のカラーバリエーション2件を1件に統合、お気持ちソックスの再出品2件を1件に統合（委託商品3件は別途 work-history へ移動済み）。",
  "generated_at": "2026-12-03",
- "count": 264,
+ "count": 262,
  "works": [
   {
    "title": "《うにお願いします_02》(2026)",
@@ -27,7 +27,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=80747",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "《バグった位牌_dots_01》(2026)",
@@ -52,7 +53,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=80735",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《バグった位牌_pixel_01》(2026)",
@@ -75,7 +77,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《バグった位牌_pixel_02》(2026)",
@@ -100,7 +103,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=80734",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《ポップアップ_win_13》(2026)",
@@ -125,7 +129,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=80746",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《マウスカーソル_mini_shaker_01.cur》(2026)",
@@ -148,7 +153,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《マウスカーソル_mini_shaker_02.cur》(2026)",
@@ -173,7 +179,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=80741",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《マウスカーソル_mini_shaker_03.cur》(2026)",
@@ -198,7 +205,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=80742",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《マウスカーソル_mini_shaker_04.cur》(2026)",
@@ -223,7 +231,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=80743",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《毒パソコン》(2026)",
@@ -248,7 +257,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=80733",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "しなやかフォルダ",
@@ -271,7 +281,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=80732",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《BSoD_03》(2025)",
@@ -296,7 +307,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《Paint_01》(2025)",
@@ -321,7 +333,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=79119",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《Paint_02》(2025)",
@@ -346,7 +359,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=79120",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《now loading...》(2025)",
@@ -369,7 +383,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《ふかふかのシステムダイアログ》(2025)",
@@ -392,7 +407,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《ふわふわの領収書の赤ちゃん》(2025)",
@@ -417,7 +433,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《エラーで表示されない位牌(位牌_BSoD_en)》(2025)",
@@ -440,7 +457,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《エラーで表示されない位牌(位牌_BSoD_ja)》(2025)",
@@ -465,7 +483,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=80731",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《ツールバー_01》(2025)",
@@ -488,7 +507,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "《404チャイナ展_南村杞憂×1:09コラボeye_blue》(2024)",
@@ -518,7 +538,8 @@
    "photo_candidates": [],
    "collaboration": true,
    "collaborator": "1:09",
-   "note": "404チャイナ展（2024-04-30〜、日暮里・元映画館）出品の1:09とのコラボ作品。"
+   "note": "404チャイナ展（2024-04-30〜、日暮里・元映画館）出品の1:09とのコラボ作品。",
+   "form": "造形"
   },
   {
    "title": "《404チャイナ展_南村杞憂×1:09コラボeye_green》(2024)",
@@ -546,7 +567,8 @@
    "photo_candidates": [],
    "collaboration": true,
    "collaborator": "1:09",
-   "note": "404チャイナ展（2024-04-30〜、日暮里・元映画館）出品の1:09とのコラボ作品。"
+   "note": "404チャイナ展（2024-04-30〜、日暮里・元映画館）出品の1:09とのコラボ作品。",
+   "form": "造形"
   },
   {
    "title": "《BSoD_01》(2024)",
@@ -572,7 +594,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": "BSoD / エラー",
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《icon_PC_01》(2024)",
@@ -595,7 +618,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《カーソルの化石》(2024)",
@@ -618,7 +642,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《ポップアップ_iOS_06》(2024)",
@@ -643,7 +668,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": "ポップアップ",
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《無い実家》(2024)",
@@ -666,7 +692,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "ネオひらがな",
@@ -689,7 +716,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=73001",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "ネオひらがな_prototype_01",
@@ -712,7 +740,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=73428",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "ネオひらがな_prototype_02",
@@ -735,7 +764,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=73429",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "ネオひらがな_prototype_03",
@@ -758,7 +788,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=73430",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "ネオひらがな_prototype_04",
@@ -781,7 +812,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=73431",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "ネオひらがな_prototype_05",
@@ -804,7 +836,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=73432",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "《#NowPlaying : Cassette Stand_00》(2023)",
@@ -827,7 +860,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《#RIPTwitter》(2023)",
@@ -851,7 +885,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《Internet Explorer 7.0》(2023)",
@@ -874,7 +909,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《Internet Explorerの位牌2.0》(2023)",
@@ -897,7 +933,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《Twitterが終わる時に出るやつ》(2023)",
@@ -921,7 +958,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "《くぁwせdrftgyふじこlp》(2023)",
@@ -946,7 +984,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=75232",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "《ごみ箱》(2023)",
@@ -971,7 +1010,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=71693",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《インターネットやめろ_02》(2023)",
@@ -996,7 +1036,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "《インターネットやめろ_03》(2023)",
@@ -1024,7 +1065,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "《インターネットやめろ_04》(2023)",
@@ -1047,7 +1089,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "《インターネットやめろ_05》(2023)",
@@ -1072,7 +1115,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=71553",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "《インターネットやめろ_06》(2023)",
@@ -1100,7 +1144,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=75214",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "《インターネットやめろ_07》(2023)",
@@ -1124,7 +1169,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "《ポップアップ_iOS_04》(2023)",
@@ -1149,7 +1195,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=72997",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《ポップアップ_iOS_05》(2023)",
@@ -1175,7 +1222,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": "ポップアップ",
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《マウスカーソル_mini_XX.cur》(2023)",
@@ -1202,7 +1250,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《名称未設定フォル ダ》(2023)",
@@ -1226,7 +1275,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《指カーソル_mini_01.cur》(2023)",
@@ -1249,7 +1299,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《無病息災》(2023)",
@@ -1275,7 +1326,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "《牛乳パック_500ml_20230512.png》(2023)",
@@ -1301,7 +1353,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《牛乳パック_500ml_20230607.png》(2023)",
@@ -1324,7 +1377,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《砂時計_mini_01.cur》(2023)",
@@ -1349,7 +1403,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《詳細は固定ツイートまで》(2023)",
@@ -1375,7 +1430,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=75233",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "にくづき湯呑み",
@@ -1401,7 +1457,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "グッズ"
   },
   {
    "title": "ポップアップ_win_02",
@@ -1425,7 +1482,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=71688",
    "campfire_url": null,
    "series": "ポップアップ",
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "Internet Explorerの位牌",
@@ -1462,7 +1520,8 @@
    "aliases": [
     "Internet Explorerの位牌1.0"
    ],
-   "note": "tagboat出品名「Internet Explorerの位牌1.0」と同一作品（本人が同一と確認 2026-12-03）。 メイン画像はtagboat商品写真（product_id 71444）に差し替え（本人が2026-12-03に指定）。バズった現物の写真は2枚目に保持。"
+   "note": "tagboat出品名「Internet Explorerの位牌1.0」と同一作品（本人が同一と確認 2026-12-03）。 メイン画像はtagboat商品写真（product_id 71444）に差し替え（本人が2026-12-03に指定）。バズった現物の写真は2枚目に保持。",
+   "form": "造形"
   },
   {
    "title": "《TOKYO_ASMR_02.wav》(2022)",
@@ -1485,7 +1544,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "《インターネットやめろ》(2022)",
@@ -1513,7 +1573,8 @@
    "base_item_ids": [
     69523992,
     135325498
-   ]
+   ],
+   "form": "平面"
   },
   {
    "title": "《クソデカいレシート》(2022)",
@@ -1536,7 +1597,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《ブログをやめろ》(2022)",
@@ -1560,7 +1622,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "《マウスカーソル_prototype01.cur》(2022)",
@@ -1585,7 +1648,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《マウスカーソル_prototype03.cur》(2022)",
@@ -1608,7 +1672,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《僕らの武器は》(2022）",
@@ -1632,7 +1697,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《彁》(2022)",
@@ -1658,7 +1724,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "《投票用紙のぬいぐるみ》(2022)",
@@ -1684,7 +1751,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《箱式02》(2022)",
@@ -1707,7 +1775,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《豸ｼ螳ｮ繝上Ν繝の憂鬱》(2022)",
@@ -1732,7 +1801,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "《Dive into Sugar and Spice_2.rtf》(2021)",
@@ -1757,7 +1827,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "《In a puzzle》(2021)",
@@ -1783,7 +1854,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "《Instant OOPARTS_2.wav》(2021)",
@@ -1808,7 +1880,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《Wunderkammer_2021.zip》(2021)",
@@ -1837,7 +1910,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《n角守》(2021) ",
@@ -1864,7 +1938,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "グッズ"
   },
   {
    "title": "《あの子の魔法は、》(2021)",
@@ -1890,7 +1965,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "《いてまうど》(2021)",
@@ -1916,7 +1992,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "《しねどす》(2021)",
@@ -1940,7 +2017,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "《レシートのSSR_01》(2021)",
@@ -1965,7 +2043,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "《家事按分》(2021)",
@@ -1990,7 +2069,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "《短歌のプラモデル》(2021)",
@@ -2018,7 +2098,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=75230",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《第3回緊急事態宣言期間延長措置給付券(〜8/22)》(2021)",
@@ -2042,7 +2123,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "《箱式mini_01》(2021)",
@@ -2065,7 +2147,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《簡易詩情発生装置》(2021)",
@@ -2092,7 +2175,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "《逆に人としてどうかと思う》(2021)",
@@ -2117,7 +2201,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "4℃のネックレス",
@@ -2143,7 +2228,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "グッズ"
   },
   {
    "title": "whereabouts_of_me",
@@ -2179,7 +2265,8 @@
     }
    ],
    "image_local": "data/work-campfire-poster.jpg",
-   "image_source": "CAMPFIREプロジェクトページ（https://camp-fire.jp/projects/351345/view）掲載のポスター作品現物写真（レシートを1枚にした塩ビ製ポスターを手に持った写真）。プロジェクトのポスター画像を作品画像として使用（本人指示 2026-12-03）。"
+   "image_source": "CAMPFIREプロジェクトページ（https://camp-fire.jp/projects/351345/view）掲載のポスター作品現物写真（レシートを1枚にした塩ビ製ポスターを手に持った写真）。プロジェクトのポスター画像を作品画像として使用（本人指示 2026-12-03）。",
+   "form": "平面"
   },
   {
    "title": "《エラーが発生した時のお前》(2020)",
@@ -2203,7 +2290,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "《乱痴気ゲバルト梅毒インターネット》(2020)",
@@ -2227,7 +2315,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "《緊急事態宣言下の環境音A》(2020)",
@@ -2253,7 +2342,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《緊急事態宣言下の環境音B》(2020)",
@@ -2278,7 +2368,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《透過機関銃》(2020)",
@@ -2308,7 +2399,8 @@
    "aliases": [
     "16220-2575141式透過機関銃"
    ],
-   "note": "CAMPFIRE「南村杞憂制作生活支援」のリターン「16220-2575141式透過機関銃」と同一作品（本人が同一と確認 2026-12-03）。"
+   "note": "CAMPFIRE「南村杞憂制作生活支援」のリターン「16220-2575141式透過機関銃」と同一作品（本人が同一と確認 2026-12-03）。",
+   "form": "造形"
   },
   {
    "title": "透過銃 whereabouts_of_me形式",
@@ -2332,7 +2424,8 @@
    "campfire_url": "https://camp-fire.jp/projects/351345/view",
    "series": null,
    "photo_candidates": [],
-   "note": "CAMPFIREの特別エディションとして制作されたもので、BASEの通常版「透過銃」とは別作品（本人確認 2026-12-03）。 写真は本人の投稿（2020-12-12、CAMPFIREリターン紹介）で手に持っている透明な拳銃型のもの。同投稿のもう1枚は《透過機関銃》のため登録していない。"
+   "note": "CAMPFIREの特別エディションとして制作されたもので、BASEの通常版「透過銃」とは別作品（本人確認 2026-12-03）。 写真は本人の投稿（2020-12-12、CAMPFIREリターン紹介）で手に持っている透明な拳銃型のもの。同投稿のもう1枚は《透過機関銃》のため登録していない。",
+   "form": "造形"
   },
   {
    "title": "《デザイン》(2019)",
@@ -2362,7 +2455,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "《無いアルファベット表》(2019)",
@@ -2385,7 +2479,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "《このよにかたちをもちたくないぼくらは》(2018)",
@@ -2411,7 +2506,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "《文字採集》(2018)",
@@ -2437,7 +2533,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "#NOWARブローチ／ヘアピン",
@@ -2464,7 +2561,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2026-05-06 https://x.com/kiyunamura/status/2051826047348523024"
+   "year_source": "初出：X post 2026-05-06 https://x.com/kiyunamura/status/2051826047348523024",
+   "form": "グッズ"
   },
   {
    "title": "34℃のネックレス",
@@ -2489,7 +2587,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2021-08-26 https://x.com/kiyunamura/status/1430844507432493057"
+   "year_source": "初出：X post 2021-08-26 https://x.com/kiyunamura/status/1430844507432493057",
+   "form": "グッズ"
   },
   {
    "title": "403モーテルキー/404モーテルキー",
@@ -2518,7 +2617,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2025-10-07 https://x.com/kiyunamura/status/1975560885935743415"
+   "year_source": "初出：X post (BASE listing announcement) 2025-10-07 https://x.com/kiyunamura/status/1975560885935743415",
+   "form": "グッズ"
   },
   {
    "title": "4℃のネックレス_2.0",
@@ -2544,7 +2644,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2025-12-05 https://x.com/kiyunamura/status/1996945638215590005"
+   "year_source": "初出：X post (BASE listing announcement) 2025-12-05 https://x.com/kiyunamura/status/1996945638215590005",
+   "form": "グッズ"
   },
   {
    "title": "A Shape of Violence That Is Mine Alone",
@@ -2567,7 +2668,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=80744",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "ADSLの位牌",
@@ -2593,7 +2695,8 @@
    "campfire_url": null,
    "series": null,
    "photo_candidates": [],
-   "note": "tagboat掲載時は価格¥49,720・サイズ表記W100×H60×D200mm。BASE（杞憂代理店）では¥44,000で販売（2026-12-03公開確認）。"
+   "note": "tagboat掲載時は価格¥49,720・サイズ表記W100×H60×D200mm。BASE（杞憂代理店）では¥44,000で販売（2026-12-03公開確認）。",
+   "form": "造形"
   },
   {
    "title": "BSoD_02",
@@ -2616,7 +2719,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=75176",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "BSoD_04",
@@ -2643,7 +2747,8 @@
    "campfire_url": null,
    "series": null,
    "photo_candidates": [],
-   "note": "tagboat掲載時の価格は¥51,876。BASE（杞憂代理店）では¥44,000で販売（2026-12-03公開確認）。"
+   "note": "tagboat掲載時の価格は¥51,876。BASE（杞憂代理店）では¥44,000で販売（2026-12-03公開確認）。",
+   "form": "造形"
   },
   {
    "title": "BSoD_05",
@@ -2669,7 +2774,8 @@
    "campfire_url": null,
    "series": null,
    "photo_candidates": [],
-   "note": "tagboat掲載時の価格は¥51,876。BASE（杞憂代理店）では¥44,000で販売（2026-12-03公開確認）。"
+   "note": "tagboat掲載時の価格は¥51,876。BASE（杞憂代理店）では¥44,000で販売（2026-12-03公開確認）。",
+   "form": "造形"
   },
   {
    "title": "Bouba/kiki_ring(ブーバとキキの指輪)",
@@ -2701,7 +2807,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2026-01-28 https://x.com/kiyunamura/status/2016515717286580629"
+   "year_source": "初出：X post (BASE listing announcement) 2026-01-28 https://x.com/kiyunamura/status/2016515717286580629",
+   "form": "グッズ"
   },
   {
    "title": "HTMLタグアクセサリー",
@@ -2733,7 +2840,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2025-09-13 https://x.com/kiyunamura/status/1966873033144234237"
+   "year_source": "初出：X post (BASE listing announcement) 2025-09-13 https://x.com/kiyunamura/status/1966873033144234237",
+   "form": "グッズ"
   },
   {
    "title": "OFFLINE Mirror",
@@ -2759,7 +2867,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "user-confirmed",
-   "year_source": "本人確認（2026-12-03）"
+   "year_source": "本人確認（2026-12-03）",
+   "form": "平面"
   },
   {
    "title": "Skypeの位牌",
@@ -2782,7 +2891,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=75998",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "anarchy-flag_transparent_01.png",
@@ -2805,7 +2915,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=80730",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "anonymous post",
@@ -2828,7 +2939,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=73423",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   },
   {
    "title": "kiyunamura_portforio_fragments.zip",
@@ -2854,7 +2966,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2025-09-04 https://x.com/kiyunamura/status/1963565590603354541"
+   "year_source": "初出：X post 2025-09-04 https://x.com/kiyunamura/status/1963565590603354541",
+   "form": "グッズ"
   },
   {
    "title": "《Internet Debris_[Unit_404]》(1点ものパスケース)",
@@ -4021,7 +4134,8 @@
    ],
    "note": "BASEで1点ものとして個別販売されていた全70バリエーションを1エントリに集約（2026-12-03）。価格は66点が¥9,900、4点が¥8,800。全点SOLD OUT。素材は63点がアクリル材、7点がアクリル材・レーザーディスク。各バリエーションの写真・価格・販売元は variations 内に保持。",
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2025-05-25 https://x.com/kiyunamura/status/1926616051887804611"
+   "year_source": "初出：X post 2025-05-25 https://x.com/kiyunamura/status/1926616051887804611",
+   "form": "グッズ"
   },
   {
    "title": "《今日のペンライト》(2025〜)",
@@ -4048,7 +4162,8 @@
    "campfire_url": null,
    "series": null,
    "photo_candidates": [],
-   "note": "日付別の「今日のペンライト」はそれぞれ別作品（本人確認 2026-12-03）。"
+   "note": "日付別の「今日のペンライト」はそれぞれ別作品（本人確認 2026-12-03）。",
+   "form": "グッズ"
   },
   {
    "title": "《刺繍57577_01.doc》(202X)",
@@ -4074,7 +4189,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2022-05-12 https://x.com/kiyunamura/status/1524634861134565376"
+   "year_source": "初出：X post (BASE listing announcement) 2022-05-12 https://x.com/kiyunamura/status/1524634861134565376",
+   "form": "平面"
   },
   {
    "title": "「銅鑼を持つ人」ビッグステッカー",
@@ -4100,10 +4216,11 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2021-07-12 https://x.com/kiyunamura/status/1414579317246361603"
+   "year_source": "初出：X post 2021-07-12 https://x.com/kiyunamura/status/1414579317246361603",
+   "form": "グッズ"
   },
   {
-   "title": "【オーダー品】バグった位牌_dots_order",
+   "title": "バグった位牌_dots_order",
    "year": 2026,
    "description": "素材:アクリル材、塗料（戒名部分にシルバーカラーで墨入れ）、ねじ\nサイズ:約50×90×210mm\n\n本来は整然とした形式をもつ位牌に、デジタル上の「バグ」が入り込んだ姿を立体化した作品です。\n位牌の輪郭や文字の一部をドット状に分解し、欠損したデータのような形として再構成しています。\n複数のアクリルパーツを重ねることで、平面上の表示の乱れを立体へと置き換えています。\n\nお好きなカラー（色見本参照）と戒名を指定してご注文いただけます。（フォームには文字数制限がございますので、必要に応じて備考欄もご活用ください。）\n\n1枚目画像はガラスカラーのものとなります。\n\n任意の文字列を文字化け変換させることで仮の戒名を生成する「文字化け戒名」で位牌をお作りすることもできます\nオーダー指定方法は2枚目画像をご参考に",
    "material": "アクリル材、塗料（戒名部分にシルバーカラーで墨入れ）、ねじ",
@@ -4129,10 +4246,12 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2026-09-20 https://x.com/kiyunamura/status/2101542267622408247"
+   "year_source": "初出：X post 2026-09-20 https://x.com/kiyunamura/status/2101542267622408247",
+   "note": "旧題：「【オーダー品】バグった位牌_dots_order」（BASE掲載時の表記）",
+   "form": "造形"
   },
   {
-   "title": "【オーダー品】バグった位牌_pixel_order",
+   "title": "バグった位牌_pixel_order",
    "year": 2026,
    "description": "素材:アクリル材、塗料（戒名部分にシルバーカラーで墨入れ）、ねじ\nサイズ:約50×90×210mm\n\nバグった画面のように、輪郭やパーツがずれた位牌をアクリルで制作しました。\nピクセルのずれや欠損、重なりを、複数のアクリルパーツの積層によって再構成しています。\n本来は整然とした形式をもつ位牌に、デジタル上の「バグ」が入り込んだ姿を立体化した作品です。\n\nお好きなカラーと戒名を指定してご注文いただけます。（フォームには文字数制限がございますので、必要に応じて備考欄もご活用ください。）\n\n※形状はネオングリーンカラーの商品画像と同一です。\n\n任意の文字列を文字化け変換させることで仮の戒名を生成する「文字化け戒名」で位牌をお作りすることもできます\nオーダー指定方法は2枚目画像をご参考に",
    "material": "アクリル材、塗料（戒名部分にシルバーカラーで墨入れ）、ねじ",
@@ -4160,7 +4279,9 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2026-09-20 https://x.com/kiyunamura/status/2101542267622408247"
+   "year_source": "初出：X post 2026-09-20 https://x.com/kiyunamura/status/2101542267622408247",
+   "note": "旧題：「【オーダー品】バグった位牌_pixel_order」（BASE掲載時の表記）",
+   "form": "造形"
   },
   {
    "title": "【ノベルティ配布のお知らせ】",
@@ -4187,10 +4308,11 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2022-03-03 https://x.com/kiyunamura/status/1499236772806807554"
+   "year_source": "初出：X post 2022-03-03 https://x.com/kiyunamura/status/1499236772806807554",
+   "form": "グッズ"
   },
   {
-   "title": "【一部在庫あり】般若心経バングル2.0",
+   "title": "般若心経バングル2.0",
    "year": 2023,
    "description": "素材:アクリル材\nサイズ:S/M/L\n\nS(内周=約140mm/口径約30mm) \nM (内周=約145mm/口径約35mm) \nL (内周=約160mm/口径約40mm) \n\n写真はMサイズ相当\n\n人気の般若心経バングルの新カラーが出ました\n従来のクリアカラーはこちら\nhttps://kiyunamura.thebase.in/items/51966706\n\nおそろいのリングもございます\nネオングリーン https://kiyunamura.thebase.in/items/74005932\nガラスカラー  https://kiyunamura.thebase.in/items/77178136\n\nクリアブルーは比較的明るいクリアの水色\nミュートブルーは比較的少し鈍いクリアの水色です\n\n※サイズセミオーダーとなるため制作に半月〜1ヶ月ほどお時間をいただくことがございます。\n受注数によっては発送のタイミングは前後する可能性がございます、ご了承ください。",
    "material": "アクリル材",
@@ -4225,33 +4347,12 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2023-04-24 https://x.com/kiyunamura/status/1650352204895899648"
+   "year_source": "初出：X post (BASE listing announcement) 2023-04-24 https://x.com/kiyunamura/status/1650352204895899648",
+   "note": "旧題：「【一部在庫あり】般若心経バングル2.0」（BASE掲載時の表記）",
+   "form": "グッズ"
   },
   {
-   "title": "【制作・発送についてのお知らせ】",
-   "year": null,
-   "description": "現在、作品制作とあわせて多数のご注文への対応を進めております。\nまた、家族の都合により制作・作業の頻度が一時的に落ちており、発送やお問い合わせへのご返信に、通常よりお時間をいただく場合がございます。\n\nご注文いただいた作品につきましては、順次確認・制作・発送を行っており、状況が確定次第、個別に発送予定のご案内を差し上げます。\n\nひとつひとつ責任をもって対応しておりますので、恐れ入りますが、あらかじめご理解いただけますと幸いです。",
-   "material": null,
-   "size": null,
-   "price": 99999,
-   "sold_out": true,
-   "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/575a6417f62338989946299df54aafc2.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/129019569",
-   "base_item_id": 129019569,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "【在庫戻り／１点のみ】フリーハンドミラー(曲線)",
+   "title": "フリーハンドミラー(曲線)",
    "year": 2021,
    "description": "サイズ:約120×120mm\n素材:アクリル材\n\nフリーハンドで描いた曲線をミラーにしました\n持ち歩ける手鏡サイズのウェーブミラー\nバーコードのワンポイントとチープで可愛い吊り下げ穴付き\nアクリル製なので割れない丈夫なミラーですがキズにご注意ください\nネジにもアクリル製クリアネジを使用しています",
    "material": "アクリル材",
@@ -4275,10 +4376,12 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2021-06-29 https://x.com/kiyunamura/status/1409838847765061639"
+   "year_source": "初出：X post (BASE listing announcement) 2021-06-29 https://x.com/kiyunamura/status/1409838847765061639",
+   "note": "旧題：「【在庫戻り／１点のみ】フリーハンドミラー(曲線)」（BASE掲載時の表記）",
+   "form": "平面"
   },
   {
-   "title": "【在庫限り】SECURITY ERROR スウェット",
+   "title": "SECURITY ERROR スウェット",
    "year": null,
    "description": "使い捨てられるはずのエラーメッセージを、纏える作品として残しました。\nスクリーンの中でしか現れない警告を、布に刻んだ一枚です。\n南村杞憂によるオリジナル作品をモチーフに、シルクスクリーン印刷で一点ずつ手作業で仕上げています。\nすべてのスウェットには作家直筆のサインを添え、量産では得られない固有の存在感を宿しています。\n\nシステムのエラーを、日常のレイヤーに重ねてください。\n\nサイズ:\nM（身丈：67 身幅：55 肩幅：48 袖丈：59）\nL（身丈：71 身幅：58 肩幅：52 袖丈：60）\nXL（身丈：76 身幅：63 肩幅：55 袖丈：61）\n素材:\t綿 100％ 裏パイル\nカラー: アシッドブルー／ホワイト＆シルバーインク\n原産国\t中国＆ベトナム＆ミャンマー",
    "material": "綿 100％ 裏パイル",
@@ -4303,10 +4406,12 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "note": "旧題：「【在庫限り】SECURITY ERROR スウェット」（BASE掲載時の表記）",
+   "form": "グッズ"
   },
   {
-   "title": "【在庫限り】アプデスウェット",
+   "title": "アプデスウェット",
    "year": null,
    "description": "南村杞憂によるオリジナル作品をモチーフに、シルクスクリーン印刷で一点ずつ手作業で仕上げています。\n\nカラー：ブラック（生地）／ホワイト、ターコイズ、シルバー混色（インク）",
    "material": null,
@@ -4326,7 +4431,9 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "note": "旧題：「【在庫限り】アプデスウェット」（BASE掲載時の表記）",
+   "form": "グッズ"
   },
   {
    "title": "お気持ちバングル",
@@ -4353,7 +4460,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2022-10-14 https://x.com/kiyunamura/status/1580919540149780483"
+   "year_source": "初出：X post (BASE listing announcement) 2022-10-14 https://x.com/kiyunamura/status/1580919540149780483",
+   "form": "グッズ"
   },
   {
    "title": "ごめんなさいメリケンサック(通常版)",
@@ -4381,7 +4489,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=73426",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "しねどすリング",
@@ -4408,7 +4517,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2022-11-24 https://x.com/kiyunamura/status/1595749100808704000"
+   "year_source": "初出：X post 2022-11-24 https://x.com/kiyunamura/status/1595749100808704000",
+   "form": "グッズ"
   },
   {
    "title": "ちび卒塔婆",
@@ -4433,7 +4543,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2021-03-09 https://x.com/kiyunamura/status/1369278070536822788"
+   "year_source": "初出：X post 2021-03-09 https://x.com/kiyunamura/status/1369278070536822788",
+   "form": "造形"
   },
   {
    "title": "ちび透過位牌",
@@ -4460,7 +4571,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2022-03-28 https://x.com/kiyunamura/status/1508428334820397057"
+   "year_source": "初出：X post 2022-03-28 https://x.com/kiyunamura/status/1508428334820397057",
+   "form": "造形"
   },
   {
    "title": "ぽちょむきん&amp;わんやんあぐだ_アクリルスタンド",
@@ -4486,7 +4598,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2023-09-08 https://x.com/kiyunamura/status/1700105774759026978"
+   "year_source": "初出：X post (BASE listing announcement) 2023-09-08 https://x.com/kiyunamura/status/1700105774759026978",
+   "form": "グッズ"
   },
   {
    "title": "インターネットの墓標",
@@ -4512,7 +4625,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2026-10-22 https://x.com/kiyunamura/status/2113268597883842849"
+   "year_source": "初出：X post 2026-10-22 https://x.com/kiyunamura/status/2113268597883842849",
+   "form": "造形"
   },
   {
    "title": "エビデンサック",
@@ -4545,7 +4659,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2020-02-29 https://x.com/kiyunamura/status/1233411016895021057"
+   "year_source": "初出：X post 2020-02-29 https://x.com/kiyunamura/status/1233411016895021057",
+   "form": "造形"
   },
   {
    "title": "エラー_chrome_01",
@@ -4569,7 +4684,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=72998",
    "campfire_url": null,
    "series": "BSoD / エラー",
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "エラーバングル",
@@ -4597,7 +4713,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2024-07-27 https://x.com/kiyunamura/status/1817075644460843053"
+   "year_source": "初出：X post (BASE listing announcement) 2024-07-27 https://x.com/kiyunamura/status/1817075644460843053",
+   "form": "グッズ"
   },
   {
    "title": "エラーミラー",
@@ -4624,7 +4741,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2021-11-03 https://x.com/kiyunamura/status/1455805676786098177"
+   "year_source": "初出：X post 2021-11-03 https://x.com/kiyunamura/status/1455805676786098177",
+   "form": "平面"
   },
   {
    "title": "エラーリング",
@@ -4652,7 +4770,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2024-07-27 https://x.com/kiyunamura/status/1817075757698678863"
+   "year_source": "初出：X post (BASE listing announcement) 2024-07-27 https://x.com/kiyunamura/status/1817075757698678863",
+   "form": "グッズ"
   },
   {
    "title": "エラー消しゴム",
@@ -4681,7 +4800,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2021-07-12 https://x.com/kiyunamura/status/1414589783679016962"
+   "year_source": "初出：X post 2021-07-12 https://x.com/kiyunamura/status/1414589783679016962",
+   "form": "グッズ"
   },
   {
    "title": "エラー表示のぬいぐるみ",
@@ -4712,7 +4832,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2021-01-01 https://x.com/kiyunamura/status/1344660253825060866"
+   "year_source": "初出：X post 2021-01-01 https://x.com/kiyunamura/status/1344660253825060866",
+   "form": "造形"
   },
   {
    "title": "キリトリ線ヘアゴム",
@@ -4739,7 +4860,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2022-09-27 https://x.com/kiyunamura/status/1574670053458739200"
+   "year_source": "初出：X post 2022-09-27 https://x.com/kiyunamura/status/1574670053458739200",
+   "form": "グッズ"
   },
   {
    "title": "スクエアリング",
@@ -4766,7 +4888,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2021-01-25 https://x.com/kiyunamura/status/1353614318802067456"
+   "year_source": "初出：X post 2021-01-25 https://x.com/kiyunamura/status/1353614318802067456",
+   "form": "グッズ"
   },
   {
    "title": "スクエアリング2.0",
@@ -4793,7 +4916,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2022-09-07 https://x.com/kiyunamura/status/1567430347939512321"
+   "year_source": "初出：X post (BASE listing announcement) 2022-09-07 https://x.com/kiyunamura/status/1567430347939512321",
+   "form": "グッズ"
   },
   {
    "title": "チラ裏の鍵アカZINE",
@@ -4822,7 +4946,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2025-06-15 https://x.com/kiyunamura/status/1934212471201710126"
+   "year_source": "初出：X post 2025-06-15 https://x.com/kiyunamura/status/1934212471201710126",
+   "form": "グッズ"
   },
   {
    "title": "デスクトップヘアピン",
@@ -4850,7 +4975,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2025-09-05 https://x.com/kiyunamura/status/1963949000828268948"
+   "year_source": "初出：X post (BASE listing announcement) 2025-09-05 https://x.com/kiyunamura/status/1963949000828268948",
+   "form": "グッズ"
   },
   {
    "title": "データリング16GB・32GB",
@@ -4878,7 +5004,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2021-01-26 https://x.com/kiyunamura/status/1354073897172422656"
+   "year_source": "初出：X post 2021-01-26 https://x.com/kiyunamura/status/1354073897172422656",
+   "form": "グッズ"
   },
   {
    "title": "データ守",
@@ -4905,7 +5032,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2022-02-18 https://x.com/kiyunamura/status/1494662392432959491"
+   "year_source": "初出：X post 2022-02-18 https://x.com/kiyunamura/status/1494662392432959491",
+   "form": "グッズ"
   },
   {
    "title": "データ守2.0",
@@ -4935,30 +5063,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2024-01-02 https://x.com/kiyunamura/status/1742192263755976807"
-  },
-  {
-   "title": "ドネーション",
-   "year": null,
-   "description": "500円単位でドネーションができます。\nツイッターが面白かった時とかにご利用ください。",
-   "material": null,
-   "size": null,
-   "price": 500,
-   "sold_out": false,
-   "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/00fb19fe7293bf97289cce68e7baa9e8.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/38097243",
-   "base_item_id": 38097243,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
+   "year_source": "初出：X post (BASE listing announcement) 2024-01-02 https://x.com/kiyunamura/status/1742192263755976807",
+   "form": "グッズ"
   },
   {
    "title": "ネットミームソックス",
@@ -4989,7 +5095,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2023-06-23 https://x.com/kiyunamura/status/1672257103850012673"
+   "year_source": "初出：X post 2023-06-23 https://x.com/kiyunamura/status/1672257103850012673",
+   "form": "グッズ"
   },
   {
    "title": "バグったにくづき湯呑み",
@@ -5015,7 +5122,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2022-03-10 https://x.com/kiyunamura/status/1501794684532047873"
+   "year_source": "初出：X post 2022-03-10 https://x.com/kiyunamura/status/1501794684532047873",
+   "form": "グッズ"
   },
   {
    "title": "バーコードリング",
@@ -5044,7 +5152,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2022-11-25 https://x.com/kiyunamura/status/1596133020549140482"
+   "year_source": "初出：X post 2022-11-25 https://x.com/kiyunamura/status/1596133020549140482",
+   "form": "グッズ"
   },
   {
    "title": "パソコンリング",
@@ -5074,7 +5183,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2026-09-25 https://x.com/kiyunamura/status/2103137795225338107"
+   "year_source": "初出：X post (BASE listing announcement) 2026-09-25 https://x.com/kiyunamura/status/2103137795225338107",
+   "form": "グッズ"
   },
   {
    "title": "パワー湯呑み",
@@ -5102,7 +5212,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2022-08-23 https://x.com/kiyunamura/status/1562024976542478336"
+   "year_source": "初出：X post 2022-08-23 https://x.com/kiyunamura/status/1562024976542478336",
+   "form": "グッズ"
   },
   {
    "title": "ピクセルドット霊符",
@@ -5133,7 +5244,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2022-10-28 https://x.com/kiyunamura/status/1586001010459570176"
+   "year_source": "初出：X post (BASE listing announcement) 2022-10-28 https://x.com/kiyunamura/status/1586001010459570176",
+   "form": "グッズ"
   },
   {
    "title": "フォルダリング",
@@ -5160,7 +5272,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2025-02-11 https://x.com/kiyunamura/status/1889107074279469507"
+   "year_source": "初出：X post (BASE listing announcement) 2025-02-11 https://x.com/kiyunamura/status/1889107074279469507",
+   "form": "グッズ"
   },
   {
    "title": "ブラウザ_01",
@@ -5183,7 +5296,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=75997",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "ペンライトアクセサリー（NOWARBUNNY）",
@@ -5209,7 +5323,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2026-04-09 https://x.com/kiyunamura/status/2041917601757196547"
+   "year_source": "初出：X post 2026-04-09 https://x.com/kiyunamura/status/2041917601757196547",
+   "form": "グッズ"
   },
   {
    "title": "ペンライトアクセサリー（NOWARFLOWER）",
@@ -5237,7 +5352,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2026-04-09 https://x.com/kiyunamura/status/2041917601757196547"
+   "year_source": "初出：X post 2026-04-09 https://x.com/kiyunamura/status/2041917601757196547",
+   "form": "グッズ"
   },
   {
    "title": "ペンライトアクセサリー（NOWARSTAR）",
@@ -5263,7 +5379,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2026-04-09 https://x.com/kiyunamura/status/2041917601757196547"
+   "year_source": "初出：X post (BASE listing announcement) 2026-04-09 https://x.com/kiyunamura/status/2041917601757196547",
+   "form": "グッズ"
   },
   {
    "title": "ボコボコにしてやんよ二連リング",
@@ -5290,7 +5407,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2026-09-21 https://x.com/kiyunamura/status/2101997416782364754"
+   "year_source": "初出：X post (BASE listing announcement) 2026-09-21 https://x.com/kiyunamura/status/2101997416782364754",
+   "form": "グッズ"
   },
   {
    "title": "ポップアップ+カーソルキーホルダー",
@@ -5316,7 +5434,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2025-05-25 https://x.com/kiyunamura/status/1926604780715016641"
+   "year_source": "初出：X post (BASE listing announcement) 2025-05-25 https://x.com/kiyunamura/status/1926604780715016641",
+   "form": "グッズ"
   },
   {
    "title": "ポップアップ_iOS_02",
@@ -5339,7 +5458,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=71442",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "ポップアップ_win_03",
@@ -5362,7 +5482,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=72508",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "ポップアップ_win_04",
@@ -5385,7 +5506,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=71445",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "ポップアップ_win_10(アップサイクル_02)",
@@ -5411,7 +5533,8 @@
    "campfire_url": null,
    "series": null,
    "photo_candidates": [],
-   "note": "tagboat掲載時の価格は¥56,980。BASE（杞憂代理店）では¥44,000で販売（2026-12-03公開確認）。"
+   "note": "tagboat掲載時の価格は¥56,980。BASE（杞憂代理店）では¥44,000で販売（2026-12-03公開確認）。",
+   "form": "造形"
   },
   {
    "title": "マウスカーソル_mini_prototype02.cur",
@@ -5437,7 +5560,8 @@
    "campfire_url": null,
    "series": null,
    "photo_candidates": [],
-   "note": "BASE（杞憂代理店）では「マウスカーソル_prototype02.cur」の名称で販売（¥22,000）。tagboatの「マウスカーソル_mini_prototype02.cur」と同一作品として統合（本人承認 2026-12-03）。tagboat価格は¥29,480。"
+   "note": "BASE（杞憂代理店）では「マウスカーソル_prototype02.cur」の名称で販売（¥22,000）。tagboatの「マウスカーソル_mini_prototype02.cur」と同一作品として統合（本人承認 2026-12-03）。tagboat価格は¥29,480。",
+   "form": "造形"
   },
   {
    "title": "マウスカーソル_mini_prototype04.cur",
@@ -5463,7 +5587,8 @@
    "campfire_url": null,
    "series": null,
    "photo_candidates": [],
-   "note": "BASE（杞憂代理店）では「マウスカーソル_prototype04.cur」の名称で販売（¥22,000）。tagboatの「マウスカーソル_mini_prototype04.cur」と同一作品として統合（本人承認 2026-12-03）。tagboat価格は¥29,480。"
+   "note": "BASE（杞憂代理店）では「マウスカーソル_prototype04.cur」の名称で販売（¥22,000）。tagboatの「マウスカーソル_mini_prototype04.cur」と同一作品として統合（本人承認 2026-12-03）。tagboat価格は¥29,480。",
+   "form": "造形"
   },
   {
    "title": "マウスカーソルの赤ちゃん",
@@ -5489,7 +5614,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2023-07-28 https://x.com/kiyunamura/status/1684906922435330048"
+   "year_source": "初出：X post 2023-07-28 https://x.com/kiyunamura/status/1684906922435330048",
+   "form": "造形"
   },
   {
    "title": "マジカルプリティ左翼ステッキ_02",
@@ -5515,7 +5641,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=80745",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "マルチクリアケース_kiyunamura.zip",
@@ -5538,7 +5665,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "グッズ"
   },
   {
    "title": "マルチクリアケース_kiyunamura_tksm",
@@ -5561,7 +5689,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "グッズ"
   },
   {
    "title": "メリケンサックのぬいぐるみ_バズった現物",
@@ -5584,7 +5713,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=75995",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "レシートキーホルダー(L)",
@@ -5612,7 +5742,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2023-03-29 https://x.com/kiyunamura/status/1641045181305847808"
+   "year_source": "初出：X post (BASE listing announcement) 2023-03-29 https://x.com/kiyunamura/status/1641045181305847808",
+   "form": "グッズ"
   },
   {
    "title": "レシートキーホルダー(M)",
@@ -5641,7 +5772,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2022-01-20 https://x.com/kiyunamura/status/1483827637168795648"
+   "year_source": "初出：X post 2022-01-20 https://x.com/kiyunamura/status/1483827637168795648",
+   "form": "グッズ"
   },
   {
    "title": "レシートバングル",
@@ -5674,7 +5806,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2023-04-03 https://x.com/kiyunamura/status/1642837764537462786"
+   "year_source": "初出：X post 2023-04-03 https://x.com/kiyunamura/status/1642837764537462786",
+   "form": "グッズ"
   },
   {
    "title": "レシートリング",
@@ -5701,7 +5834,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2024-07-20 https://x.com/kiyunamura/status/1814621836019441835"
+   "year_source": "初出：X post (BASE listing announcement) 2024-07-20 https://x.com/kiyunamura/status/1814621836019441835",
+   "form": "グッズ"
   },
   {
    "title": "レシート柄クリアマルチケース",
@@ -5724,7 +5858,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "グッズ"
   },
   {
    "title": "仕事用ペンライト",
@@ -5750,7 +5885,8 @@
    "photo_candidates": [],
    "note": "「作家用ペンライト」とは別作品（本人確認 2026-12-03）。",
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2025-05-25 https://x.com/kiyunamura/status/1926649459049423294"
+   "year_source": "初出：X post (BASE listing announcement) 2025-05-25 https://x.com/kiyunamura/status/1926649459049423294",
+   "form": "グッズ"
   },
   {
    "title": "作品集「#これでフォロワー減りました」",
@@ -5776,7 +5912,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (RT of shop account) 2023-03-22 https://x.com/kiyunamura/status/1638421421553758211"
+   "year_source": "初出：X post (RT of shop account) 2023-03-22 https://x.com/kiyunamura/status/1638421421553758211",
+   "form": "グッズ"
   },
   {
    "title": "作品集「あした何作る？」",
@@ -5803,7 +5940,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2021-09-06 https://x.com/kiyunamura/status/1434886239774142467"
+   "year_source": "初出：X post (BASE listing announcement) 2021-09-06 https://x.com/kiyunamura/status/1434886239774142467",
+   "form": "グッズ"
   },
   {
    "title": "作品集『404 Not Found』",
@@ -5831,7 +5969,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2020-08-08 https://x.com/kiyunamura/status/1291957006136303621"
+   "year_source": "初出：X post 2020-08-08 https://x.com/kiyunamura/status/1291957006136303621",
+   "form": "グッズ"
   },
   {
    "title": "作家用ペンライト_3本セット",
@@ -5854,7 +5993,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=79220",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "グッズ"
   },
   {
    "title": "値札アクリルキーホルダー",
@@ -5879,7 +6019,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2021-06-26 https://x.com/kiyunamura/status/1408450816030265351"
+   "year_source": "初出：X post 2021-06-26 https://x.com/kiyunamura/status/1408450816030265351",
+   "form": "グッズ"
   },
   {
    "title": "入力切替アクセサリー",
@@ -5908,7 +6049,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2025-09-15 https://x.com/kiyunamura/status/1967539108743684202"
+   "year_source": "初出：X post (BASE listing announcement) 2025-09-15 https://x.com/kiyunamura/status/1967539108743684202",
+   "form": "グッズ"
   },
   {
    "title": "入院患者識別番号バングル",
@@ -5939,7 +6081,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2022-08-15 https://x.com/kiyunamura/status/1559130803980075008"
+   "year_source": "初出：X post (BASE listing announcement) 2022-08-15 https://x.com/kiyunamura/status/1559130803980075008",
+   "form": "グッズ"
   },
   {
    "title": "冬毛のパソコン_01",
@@ -5966,7 +6109,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2025-02-03 https://x.com/kiyunamura/status/1886410653772263510"
+   "year_source": "初出：X post 2025-02-03 https://x.com/kiyunamura/status/1886410653772263510",
+   "form": "造形"
   },
   {
    "title": "助数詞湯呑み",
@@ -5991,7 +6135,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2025-04-11 https://x.com/kiyunamura/status/1910705154669896029"
+   "year_source": "初出：X post 2025-04-11 https://x.com/kiyunamura/status/1910705154669896029",
+   "form": "グッズ"
   },
   {
    "title": "卒塔婆アクリルキーホルダー",
@@ -6022,7 +6167,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2021-03-23 https://x.com/kiyunamura/status/1374292597762449415"
+   "year_source": "初出：X post 2021-03-23 https://x.com/kiyunamura/status/1374292597762449415",
+   "form": "グッズ"
   },
   {
    "title": "卒塔婆アクリルキーホルダー2.0",
@@ -6047,7 +6193,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "グッズ"
   },
   {
    "title": "左翼ステッキ_01",
@@ -6070,7 +6217,8 @@
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=79219",
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "幽霊文字湯呑み",
@@ -6097,7 +6245,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2023-10-31 https://x.com/kiyunamura/status/1719336478797680802"
+   "year_source": "初出：X post (BASE listing announcement) 2023-10-31 https://x.com/kiyunamura/status/1719336478797680802",
+   "form": "グッズ"
   },
   {
    "title": "強制終了コマンドコマンドクッションセット",
@@ -6126,7 +6275,8 @@
    "campfire_url": null,
    "series": null,
    "photo_candidates": [],
-   "note": "BASE（杞憂代理店）では「強制終了コマンドクッションセット」の名称で販売（¥55,000）。tagboatの「強制終了コマンドコマンドクッションセット」と同一作品として統合（本人承認 2026-12-03）。tagboat価格は¥69,036。"
+   "note": "BASE（杞憂代理店）では「強制終了コマンドクッションセット」の名称で販売（¥55,000）。tagboatの「強制終了コマンドコマンドクッションセット」と同一作品として統合（本人承認 2026-12-03）。tagboat価格は¥69,036。",
+   "form": "造形"
   },
   {
    "title": "成分表示スマホケース",
@@ -6152,7 +6302,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2022-12-11 https://x.com/kiyunamura/status/1601763818933489664"
+   "year_source": "初出：X post (BASE listing announcement) 2022-12-11 https://x.com/kiyunamura/status/1601763818933489664",
+   "form": "グッズ"
   },
   {
    "title": "成分表示バングル",
@@ -6180,7 +6331,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2022-09-30 https://x.com/kiyunamura/status/1575842693309034496"
+   "year_source": "初出：X post (BASE listing announcement) 2022-09-30 https://x.com/kiyunamura/status/1575842693309034496",
+   "form": "グッズ"
   },
   {
    "title": "成分表示パウチ",
@@ -6208,7 +6360,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2022-02-05 https://x.com/kiyunamura/status/1489955987641757698"
+   "year_source": "初出：X post (BASE listing announcement) 2022-02-05 https://x.com/kiyunamura/status/1489955987641757698",
+   "form": "グッズ"
   },
   {
    "title": "成分表示記載済み円筒ケース",
@@ -6232,7 +6385,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "グッズ"
   },
   {
    "title": "手当てブローチ（ばんそうこう)",
@@ -6261,7 +6415,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2026-09-21 https://x.com/kiyunamura/status/2101890202679828833"
+   "year_source": "初出：X post 2026-09-21 https://x.com/kiyunamura/status/2101890202679828833",
+   "form": "グッズ"
   },
   {
    "title": "手当てヘアピン（ばんそうこう)",
@@ -6293,7 +6448,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2025-08-16 https://x.com/kiyunamura/status/1956702539258462604"
+   "year_source": "初出：X post (BASE listing announcement) 2025-08-16 https://x.com/kiyunamura/status/1956702539258462604",
+   "form": "グッズ"
   },
   {
    "title": "手当てヘアピン／ブローチ_2.0(ばんそうこう)",
@@ -6321,7 +6477,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2026-04-07 https://x.com/kiyunamura/status/2041469630599110878"
+   "year_source": "初出：X post 2026-04-07 https://x.com/kiyunamura/status/2041469630599110878",
+   "form": "グッズ"
   },
   {
    "title": "手当てリング",
@@ -6351,7 +6508,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2023-09-15 https://x.com/kiyunamura/status/1702665574508273853"
+   "year_source": "初出：X post (BASE listing announcement) 2023-09-15 https://x.com/kiyunamura/status/1702665574508273853",
+   "form": "グッズ"
   },
   {
    "title": "手当てリング2.0(ばんそうこう)",
@@ -6378,7 +6536,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2026-09-21 https://x.com/kiyunamura/status/2101995605518422201"
+   "year_source": "初出：X post 2026-09-21 https://x.com/kiyunamura/status/2101995605518422201",
+   "form": "グッズ"
   },
   {
    "title": "指乗りひらがなリング",
@@ -6408,7 +6567,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2021-03-22 https://x.com/kiyunamura/status/1373825820272197633"
+   "year_source": "初出：X post 2021-03-22 https://x.com/kiyunamura/status/1373825820272197633",
+   "form": "グッズ"
   },
   {
    "title": "救急リング",
@@ -6433,7 +6593,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "グッズ"
   },
   {
    "title": "文字化けソックス",
@@ -6460,7 +6621,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2022-04-29 https://x.com/kiyunamura/status/1520044008063799296"
+   "year_source": "初出：X post 2022-04-29 https://x.com/kiyunamura/status/1520044008063799296",
+   "form": "グッズ"
   },
   {
    "title": "暮らしのペンライト",
@@ -6487,7 +6649,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2026-03-02 https://x.com/kiyunamura/status/2028457296402288860"
+   "year_source": "初出：X post (BASE listing announcement) 2026-03-02 https://x.com/kiyunamura/status/2028457296402288860",
+   "form": "グッズ"
   },
   {
    "title": "有象無象パウチ",
@@ -6518,7 +6681,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2026-10-25 https://x.com/kiyunamura/status/2114316633372242427"
+   "year_source": "初出：X post (BASE listing announcement) 2026-10-25 https://x.com/kiyunamura/status/2114316633372242427",
+   "form": "グッズ"
   },
   {
    "title": "環境音_01.wav",
@@ -6548,7 +6712,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2020-11-21 https://x.com/kiyunamura/status/1330050127516606465"
+   "year_source": "初出：X post 2020-11-21 https://x.com/kiyunamura/status/1330050127516606465",
+   "form": "グッズ"
   },
   {
    "title": "環境音_02.wav",
@@ -6576,7 +6741,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2022-09-28 https://x.com/kiyunamura/status/1574924522255691776"
+   "year_source": "初出：X post (BASE listing announcement) 2022-09-28 https://x.com/kiyunamura/status/1574924522255691776",
+   "form": "グッズ"
   },
   {
    "title": "異素材本「南村式」",
@@ -6605,7 +6771,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2024-06-22 https://x.com/kiyunamura/status/1804494782720598223"
+   "year_source": "初出：X post 2024-06-22 https://x.com/kiyunamura/status/1804494782720598223",
+   "form": "グッズ"
   },
   {
    "title": "短歌のアクキー_custom_order_x1",
@@ -6635,7 +6802,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2026-09-20 https://x.com/kiyunamura/status/2101585457222123831"
+   "year_source": "初出：X post (BASE listing announcement) 2026-09-20 https://x.com/kiyunamura/status/2101585457222123831",
+   "form": "グッズ"
   },
   {
    "title": "短歌のアクキー_custom_order_x15",
@@ -6666,7 +6834,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2026-09-20 https://x.com/kiyunamura/status/2101585457222123831"
+   "year_source": "初出：X post (BASE listing announcement) 2026-09-20 https://x.com/kiyunamura/status/2101585457222123831",
+   "form": "グッズ"
   },
   {
    "title": "短歌のアクキー_kiyunamura_01",
@@ -6691,7 +6860,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2025-11-02 https://x.com/kiyunamura/status/1984913238757351444"
+   "year_source": "初出：X post 2025-11-02 https://x.com/kiyunamura/status/1984913238757351444",
+   "form": "グッズ"
   },
   {
    "title": "確定申告応援ペンライト",
@@ -6718,7 +6888,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2024-03-08 https://x.com/kiyunamura/status/1766097132233380330"
+   "year_source": "初出：X post (BASE listing announcement) 2024-03-08 https://x.com/kiyunamura/status/1766097132233380330",
+   "form": "グッズ"
   },
   {
    "title": "緊急事態宣言発令ケース",
@@ -6744,7 +6915,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2021-02-28 https://x.com/kiyunamura/status/1366029860041154561"
+   "year_source": "初出：X post 2021-02-28 https://x.com/kiyunamura/status/1366029860041154561",
+   "form": "グッズ"
   },
   {
    "title": "脆弱性厄除守",
@@ -6770,7 +6942,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2026-10-22 https://x.com/kiyunamura/status/2113139688408236110"
+   "year_source": "初出：X post 2026-10-22 https://x.com/kiyunamura/status/2113139688408236110",
+   "form": "グッズ"
   },
   {
    "title": "般若心経スクエアリング",
@@ -6796,7 +6969,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2021-09-11 https://x.com/kiyunamura/status/1436629340490330116"
+   "year_source": "初出：X post 2021-09-11 https://x.com/kiyunamura/status/1436629340490330116",
+   "form": "グッズ"
   },
   {
    "title": "般若心経スクエアリング2.0",
@@ -6823,7 +6997,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2022-11-01 https://x.com/kiyunamura/status/1587443150947512320"
+   "year_source": "初出：X post (BASE listing announcement) 2022-11-01 https://x.com/kiyunamura/status/1587443150947512320",
+   "form": "グッズ"
   },
   {
    "title": "般若心経バングル",
@@ -6853,7 +7028,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2021-09-10 https://x.com/kiyunamura/status/1436328548441092109"
+   "year_source": "初出：X post 2021-09-10 https://x.com/kiyunamura/status/1436328548441092109",
+   "form": "グッズ"
   },
   {
    "title": "般若心経リング",
@@ -6881,7 +7057,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2019-05-27 https://x.com/kiyunamura/status/1132909746720165888"
+   "year_source": "初出：X post 2019-05-27 https://x.com/kiyunamura/status/1132909746720165888",
+   "form": "グッズ"
   },
   {
    "title": "般若心経リング2.0 (ガラスカラー)",
@@ -6909,7 +7086,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2023-08-04 https://x.com/kiyunamura/status/1687131531561861120"
+   "year_source": "初出：X post (BASE listing announcement) 2023-08-04 https://x.com/kiyunamura/status/1687131531561861120",
+   "form": "グッズ"
   },
   {
    "title": "般若心経リング2.0 (クリアオーロラ)",
@@ -6936,7 +7114,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2023-04-10 https://x.com/kiyunamura/status/1645428061045927942"
+   "year_source": "初出：X post (BASE listing announcement) 2023-04-10 https://x.com/kiyunamura/status/1645428061045927942",
+   "form": "グッズ"
   },
   {
    "title": "般若心経リング2.0 (ネオングリーン)",
@@ -6964,7 +7143,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2023-04-24 https://x.com/kiyunamura/status/1650347276630659072"
+   "year_source": "初出：X post (BASE listing announcement) 2023-04-24 https://x.com/kiyunamura/status/1650347276630659072",
+   "form": "グッズ"
   },
   {
    "title": "言葉の端々イヤリング&amp;ピアス",
@@ -6991,7 +7171,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2021-05-08 https://x.com/kiyunamura/status/1390688720207024131"
+   "year_source": "初出：X post (BASE listing announcement) 2021-05-08 https://x.com/kiyunamura/status/1390688720207024131",
+   "form": "グッズ"
   },
   {
    "title": "言葉の端々キーホルダー",
@@ -7017,7 +7198,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2021-05-11 https://x.com/kiyunamura/status/1392107455069388800"
+   "year_source": "初出：X post 2021-05-11 https://x.com/kiyunamura/status/1392107455069388800",
+   "form": "グッズ"
   },
   {
    "title": "言葉の端々ネックレス",
@@ -7046,7 +7228,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2020-11-21 https://x.com/kiyunamura/status/1330050127516606465"
+   "year_source": "初出：X post 2020-11-21 https://x.com/kiyunamura/status/1330050127516606465",
+   "form": "グッズ"
   },
   {
    "title": "言葉の端々ヘアゴム",
@@ -7075,7 +7258,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2022-12-09 https://x.com/kiyunamura/status/1601207054722797569"
+   "year_source": "初出：X post (BASE listing announcement) 2022-12-09 https://x.com/kiyunamura/status/1601207054722797569",
+   "form": "グッズ"
   },
   {
    "title": "透過パスケース",
@@ -7105,7 +7289,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2021-01-31 https://x.com/kiyunamura/status/1355536916846759940"
+   "year_source": "初出：X post 2021-01-31 https://x.com/kiyunamura/status/1355536916846759940",
+   "form": "グッズ"
   },
   {
    "title": "透過パスケース2.0",
@@ -7138,7 +7323,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2022-09-17 https://x.com/kiyunamura/status/1570789741788037126"
+   "year_source": "初出：X post (BASE listing announcement) 2022-09-17 https://x.com/kiyunamura/status/1570789741788037126",
+   "form": "グッズ"
   },
   {
    "title": "透過ボタン",
@@ -7165,7 +7351,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2021-09-12 https://x.com/kiyunamura/status/1436937500178595841"
+   "year_source": "初出：X post 2021-09-12 https://x.com/kiyunamura/status/1436937500178595841",
+   "form": "グッズ"
   },
   {
    "title": "透過位牌2.0",
@@ -7190,7 +7377,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "透過卒塔婆",
@@ -7216,7 +7404,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "造形"
   },
   {
    "title": "透過銃",
@@ -7245,7 +7434,8 @@
    "photo_candidates": [],
    "note": "CAMPFIRE特別エディションの「透過銃 whereabouts_of_me形式」とは別作品（本人確認 2026-12-03）。",
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2020-11-21 https://x.com/kiyunamura/status/1330050127516606465"
+   "year_source": "初出：X post 2020-11-21 https://x.com/kiyunamura/status/1330050127516606465",
+   "form": "造形"
   },
   {
    "title": "過去ノベルティ《laundry_debris: prototype》",
@@ -7272,7 +7462,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2026-10-23 https://x.com/kiyunamura/status/2113560449442877463"
+   "year_source": "初出：X post 2026-10-23 https://x.com/kiyunamura/status/2113560449442877463",
+   "form": "グッズ"
   },
   {
    "title": "過去ノベルティ《recycled-debris_cursor》",
@@ -7299,7 +7490,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2026-09-20 https://x.com/kiyunamura/status/2101514468887056752"
+   "year_source": "初出：X post 2026-09-20 https://x.com/kiyunamura/status/2101514468887056752",
+   "form": "グッズ"
   },
   {
    "title": "青い鳥用の位牌",
@@ -7327,7 +7519,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2023-07-24 https://x.com/kiyunamura/status/1683434293987770371"
+   "year_source": "初出：X post (BASE listing announcement) 2023-07-24 https://x.com/kiyunamura/status/1683434293987770371",
+   "form": "造形"
   },
   {
    "title": "非実在モーテルキー",
@@ -7353,7 +7546,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2021-02-16 https://x.com/kiyunamura/status/1361575560086913027"
+   "year_source": "初出：X post 2021-02-16 https://x.com/kiyunamura/status/1361575560086913027",
+   "form": "グッズ"
   },
   {
    "title": "非実在モーテルキー(オーロラカラー)",
@@ -7378,7 +7572,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2021-07-12 https://x.com/kiyunamura/status/1414239475350204416"
+   "year_source": "初出：X post (BASE listing announcement) 2021-07-12 https://x.com/kiyunamura/status/1414239475350204416",
+   "form": "グッズ"
   },
   {
    "title": "非実在モーテルキー2.0（クリアオーロラ）",
@@ -7405,7 +7600,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2022-10-27 https://x.com/kiyunamura/status/1585611289526964224"
+   "year_source": "初出：X post 2022-10-27 https://x.com/kiyunamura/status/1585611289526964224",
+   "form": "グッズ"
   },
   {
    "title": "非実在モーテルキー2.0（ホログラム）",
@@ -7432,7 +7628,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2023-02-10 https://x.com/kiyunamura/status/1624013887485136898"
+   "year_source": "初出：X post (BASE listing announcement) 2023-02-10 https://x.com/kiyunamura/status/1624013887485136898",
+   "form": "グッズ"
   },
   {
    "title": "領収書のぬいぐるみ",
@@ -7459,7 +7656,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2021-07-30 https://x.com/kiyunamura/status/1421070963249061890"
+   "year_source": "初出：X post 2021-07-30 https://x.com/kiyunamura/status/1421070963249061890",
+   "form": "造形"
   },
   {
    "title": "領収書の抱き枕",
@@ -7492,7 +7690,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2022-05-06 https://x.com/kiyunamura/status/1522568846565330944"
+   "year_source": "初出：X post 2022-05-06 https://x.com/kiyunamura/status/1522568846565330944",
+   "form": "造形"
   },
   {
    "title": "食品ラベルのぬいぐるみ",
@@ -7520,7 +7719,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2020-06-27 https://x.com/kiyunamura/status/1276532627885834240"
+   "year_source": "初出：X post 2020-06-27 https://x.com/kiyunamura/status/1276532627885834240",
+   "form": "造形"
   },
   {
    "title": "鳥居バングル",
@@ -7548,7 +7748,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2021-10-15 https://x.com/kiyunamura/status/1448966079754113027"
+   "year_source": "初出：X post 2021-10-15 https://x.com/kiyunamura/status/1448966079754113027",
+   "form": "グッズ"
   },
   {
    "title": "鳥居バングル2.0",
@@ -7575,7 +7776,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2022-10-16 https://x.com/kiyunamura/status/1581653756135211008"
+   "year_source": "初出：X post (BASE listing announcement) 2022-10-16 https://x.com/kiyunamura/status/1581653756135211008",
+   "form": "グッズ"
   },
   {
    "title": "鳥居リング2.0",
@@ -7604,7 +7806,8 @@
    "series": null,
    "photo_candidates": [],
    "year_basis": "first_appearance",
-   "year_source": "初出：X post (BASE listing announcement) 2023-05-13 https://x.com/kiyunamura/status/1657386107586371585"
+   "year_source": "初出：X post (BASE listing announcement) 2023-05-13 https://x.com/kiyunamura/status/1657386107586371585",
+   "form": "グッズ"
   },
   {
    "title": "作家用ペンライト",
@@ -7633,7 +7836,8 @@
    "photo_candidates": [],
    "note": "「仕事用ペンライト」とは別作品（本人確認 2026-12-03）。 BASE（杞憂代理店）でも販売（¥5,500、2026-12-03公開確認）。",
    "image_local": "data/work-sangatsu-penlight-sakka.jpg",
-   "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/127186952）掲載の商品写真。CDN原寸が削除されていたため、同一ファイルのWayback Machine保存コピー（2026-01-24カテゴリページスナップショット経由）から取得"
+   "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/127186952）掲載の商品写真。CDN原寸が削除されていたため、同一ファイルのWayback Machine保存コピー（2026-01-24カテゴリページスナップショット経由）から取得",
+   "form": "グッズ"
   },
   {
    "title": "今日のペンライト_20250927",
@@ -7657,7 +7861,8 @@
    "campfire_url": null,
    "series": null,
    "photo_candidates": [],
-   "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/127187065）掲載の商品写真"
+   "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/127187065）掲載の商品写真",
+   "form": "グッズ"
   },
   {
    "title": "今日のペンライト_20251004",
@@ -7681,7 +7886,8 @@
    "campfire_url": null,
    "series": null,
    "photo_candidates": [],
-   "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/127186772）掲載の商品写真"
+   "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/127186772）掲載の商品写真",
+   "form": "グッズ"
   },
   {
    "title": "《Fragmented Print Study Cup_01》(2024)",
@@ -7704,7 +7910,8 @@
    "series": null,
    "photo_candidates": [],
    "image_local": "data/work-sangatsu-fragmented-cup-01.jpg",
-   "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/126707805）掲載の商品写真。CDN原寸が削除されていたため、同一ファイルのWayback Machine保存コピー（2026-01-24カテゴリページスナップショット経由）から取得"
+   "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/126707805）掲載の商品写真。CDN原寸が削除されていたため、同一ファイルのWayback Machine保存コピー（2026-01-24カテゴリページスナップショット経由）から取得",
+   "form": "グッズ"
   },
   {
    "title": "冬毛のパソコン02(BSoD)",
@@ -7729,7 +7936,8 @@
    "image_local": "data/work-sangatsu-fuyuge-pc-02.jpg",
    "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/126707802）掲載の商品写真。CDN原寸が削除されていたため、同一ファイルのWayback Machine保存コピー（2026-01-24カテゴリページスナップショット経由）から取得",
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2025-02-20 https://x.com/kiyunamura/status/1892550466204033433"
+   "year_source": "初出：X post 2025-02-20 https://x.com/kiyunamura/status/1892550466204033433",
+   "form": "造形"
   },
   {
    "title": "Windows10の位牌",
@@ -7755,7 +7963,8 @@
    "photo_candidates": [],
    "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/126707806）掲載の商品写真",
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2025-10-14 https://x.com/kiyunamura/status/1978069030016581798"
+   "year_source": "初出：X post 2025-10-14 https://x.com/kiyunamura/status/1978069030016581798",
+   "form": "造形"
   },
   {
    "title": "マウスカーソル_mini_prototype01.cur",
@@ -7779,7 +7988,8 @@
    "campfire_url": null,
    "series": null,
    "photo_candidates": [],
-   "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/107941152）掲載の商品写真"
+   "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/107941152）掲載の商品写真",
+   "form": "造形"
   },
   {
    "title": "《不定愁訴》(2022)",
@@ -7804,7 +8014,8 @@
    "series": null,
    "photo_candidates": [],
    "image_local": "data/work-sangatsu-futeishuso.jpg",
-   "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/70735153）掲載の商品写真"
+   "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/70735153）掲載の商品写真",
+   "form": "造形"
   },
   {
    "title": "《エラーで表示されない位牌(404 Not Found)》",
@@ -7841,7 +8052,8 @@
     "クリアブルー"
    ],
    "variant_note": "カラーバリエーション全4色。色名は自家通販BASE（杞憂代理店）の商品ページ（items/117797553、2026-12-03公開確認）による：エッジバイオレット／ガラスカラー／クリアスモーク／クリアブルー。アトリエ三月通販では英語名で2色のみ確認できていた（glass-color＝ガラスカラー、mute-blue）。mute-blue がBASEの4色のどれに当たるかは名称からは断定できないため、三月掲載時の名称のまま記録する。",
-   "image_source": "BASE（杞憂代理店）商品ページ（items/117797553）掲載写真3点（data/work-404-ihai-base-1〜3.jpg）。アトリエ三月通販の各色商品ページ掲載写真：mute-blue（items/126707808、data/work-sangatsu-404-mute-blue.jpg）／glass-color（items/126707807、data/work-sangatsu-404-glass-color.jpg。CDN原寸が削除されていたため同一ファイルのWayback Machine保存コピーから取得）。"
+   "image_source": "BASE（杞憂代理店）商品ページ（items/117797553）掲載写真3点（data/work-404-ihai-base-1〜3.jpg）。アトリエ三月通販の各色商品ページ掲載写真：mute-blue（items/126707808、data/work-sangatsu-404-mute-blue.jpg）／glass-color（items/126707807、data/work-sangatsu-404-glass-color.jpg。CDN原寸が削除されていたため同一ファイルのWayback Machine保存コピーから取得）。",
+   "form": "造形"
   },
   {
    "title": "お気持ちソックス",
@@ -7877,7 +8089,8 @@
    "photo_candidates": [],
    "note": "通常版。TV番組「イキスギさん」で作ったデザインの「例のお気持ちソックス」とは別商品（本人確認 2026-12-03）",
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2020-10-12 https://x.com/kiyunamura/status/1315601449364021249"
+   "year_source": "初出：X post 2020-10-12 https://x.com/kiyunamura/status/1315601449364021249",
+   "form": "グッズ"
   },
   {
    "title": "例のお気持ちソックス",
@@ -7904,7 +8117,8 @@
    "photo_candidates": [],
    "note": "イキスギさん（TV番組）で作ったデザインのもの。通常版のお気持ちソックスとは別商品（本人確認 2026-12-03）",
    "year_basis": "first_appearance",
-   "year_source": "初出：X post 2023-04-27 https://x.com/kiyunamura/status/1651475845431824384"
+   "year_source": "初出：X post 2023-04-27 https://x.com/kiyunamura/status/1651475845431824384",
+   "form": "グッズ"
   },
   {
    "title": "《あわせ鏡：Tinderで会った男の顔写真から作成したモーフィング》",
@@ -7935,7 +8149,8 @@
    "campfire_url": null,
    "series": null,
    "photo_candidates": [],
-   "note": "第2回大阪アンデパンダン（2020-01、サロンモザイク）出品作。2020-02-18〜21の大阪のアートフェスイベント（名称・会場未確認、exhibitions-pending参照）でも《Tinderで会った男に買ってもらった本とその記録》を添えて展示。素材表記は出品時のレビュー（ACINOLI）より。 画像：1枚目は本人の告知投稿（2020-01-10、第2回大阪アンデパンダン）掲載の作品自体（額装されたモーフィングの鏡プリント）。2枚目は2020-03-08の投稿のモーフィング顔写真プリントの接写。3枚目はArt Fest P.A.D.『SS ATELIER』（2020-02-18告知）の展示風景で、《買ってもらった本とその記録》とともに写る。 2026-12-03にBASE（杞憂代理店）で販売開始（¥38,500、商品ページの写真4点を追加）。素材・サイズはBASE商品ページ表記による（額を含む）。統合前の出典：X告知投稿 https://x.com/kiyunamura/status/1215651681611894785"
+   "note": "第2回大阪アンデパンダン（2020-01、サロンモザイク）出品作。2020-02-18〜21の大阪のアートフェスイベント（名称・会場未確認、exhibitions-pending参照）でも《Tinderで会った男に買ってもらった本とその記録》を添えて展示。素材表記は出品時のレビュー（ACINOLI）より。 画像：1枚目は本人の告知投稿（2020-01-10、第2回大阪アンデパンダン）掲載の作品自体（額装されたモーフィングの鏡プリント）。2枚目は2020-03-08の投稿のモーフィング顔写真プリントの接写。3枚目はArt Fest P.A.D.『SS ATELIER』（2020-02-18告知）の展示風景で、《買ってもらった本とその記録》とともに写る。 2026-12-03にBASE（杞憂代理店）で販売開始（¥38,500、商品ページの写真4点を追加）。素材・サイズはBASE商品ページ表記による（額を含む）。統合前の出典：X告知投稿 https://x.com/kiyunamura/status/1215651681611894785",
+   "form": "平面"
   },
   {
    "title": "《Tinderで会った男に買ってもらった本とその記録》",
@@ -7959,7 +8174,8 @@
    "campfire_url": null,
    "series": null,
    "photo_candidates": [],
-   "note": "制作年は本人の表記で2019-2020。2020-02-18〜21の大阪のアートフェスイベント（名称・会場未確認、exhibitions-pending参照）で《あわせ鏡》とともに展示。本の冊数（約30冊）は本人の投稿（2020-03-08）より。 画像は本人の告知投稿（2020-02-18、Art Fest P.A.D.『SS ATELIER』）の展示風景で、本が記録の紙片とともに多数並び、中央に《あわせ鏡》が写る。"
+   "note": "制作年は本人の表記で2019-2020。2020-02-18〜21の大阪のアートフェスイベント（名称・会場未確認、exhibitions-pending参照）で《あわせ鏡》とともに展示。本の冊数（約30冊）は本人の投稿（2020-03-08）より。 画像は本人の告知投稿（2020-02-18、Art Fest P.A.D.『SS ATELIER』）の展示風景で、本が記録の紙片とともに多数並び、中央に《あわせ鏡》が写る。",
+   "form": "インスタレーション"
   },
   {
    "title": "《404_amulet_debris poolside-signal》",
@@ -7989,7 +8205,8 @@
    "collaboration": true,
    "collaborator": "からんころん",
    "note": "からんころん×南村杞憂 合同展「404 Not Found」（2025-07-26〜27、rental gallery space albino、神戸）のコラボグッズ。商品名は購入者の投稿（本人がRT、2026-02-02）による。コラボ商品は事後通販で全完売（本人の投稿、2025-08-16）。形状・素材・価格は未確認のため空欄。 メイン写真は購入者@sosogiharararaの投稿（2026-02-02、本人がRT、元写真3000×4000）からの切り出しで、poolside-signal実物のクローズアップ。2枚目はからんころんの事後通販告知X投稿（2025-08-06）の集合写真からの切り出し（別バリエーション）、3枚目は購入者写真の全体（《404_lost_signal》と並んだ状態）。旧写真（GILD通販の公式商品写真を本人のX投稿2025-08-16のショップ画面スクリーンショットより切り出し、poolside-signal／ghost／mute-blue等のバリエーション集合）は4枚目に残置。",
-   "image_local": "data/work-karan-amulet-hires.jpg"
+   "image_local": "data/work-karan-amulet-hires.jpg",
+   "form": "グッズ"
   },
   {
    "title": "《404_lost_signal》",
@@ -8020,7 +8237,8 @@
    "collaboration": true,
    "collaborator": "からんころん",
    "note": "からんころん×南村杞憂 合同展「404 Not Found」（2025-07-26〜27、rental gallery space albino、神戸）のコラボグッズ。購入者の投稿（本人がRT、2026-02-02）では「404_lost_signal poolsi…」とバリエーション名の途中で切れており、正式なバリエーション表記は未確認。コラボ商品は事後通販で全完売（本人の投稿、2025-08-16）。形状・素材・価格は未確認のため空欄。 十字の切り抜きのあるアクリル製位牌型のピース。メイン写真は本人のInstagram投稿（2025-07-24、展示告知カルーセルの1枚目、1440×1920）。2枚目は購入者@sosogiharararaの投稿（2026-02-02、本人がRT、元写真3000×4000）からの切り出し、3枚目はその全体（《404_amulet_debris poolside-signal》と並んだ状態、いずれもpoolside-signal実物）。旧写真（GILD通販の公式商品写真を本人のX投稿2025-08-16のショップ画面スクリーンショットより切り出し、ghost-edge／login-blue／poolside-signal等のバリエーション集合）は4枚目に残置。",
-   "image_local": "data/work-karan-lost-signal-hires.jpg"
+   "image_local": "data/work-karan-lost-signal-hires.jpg",
+   "form": "グッズ"
   },
   {
    "title": "《poolside sanatorium ロゴのネオンサイン》",
@@ -8049,7 +8267,8 @@
    "collaboration": true,
    "collaborator": "からんころん",
    "note": "からんころん×南村杞憂 合同展「404 Not Found」（2025-07-26〜27、rental gallery space albino、神戸）に向けたコラボ作品。からんころん本人の投稿（2025-08-04、本人がRT）で「#404NotFound展 でコラボで作って頂いたネオンサイン」と紹介されている。素材・サイズ等は未確認のため空欄。 写真はからんころん本人のX投稿（2025-08-04、@Smile25_doll）の原寸写真（2048×1536）。メインは壁面設置時の正面・点灯写真、2枚目は斜めからの点灯写真、3枚目は消灯時の平置き写真。旧写真（Instagram版1440×1080、斜め・点灯）は解像度が低いため差し替え（2枚目がその原寸版）。",
-   "image_local": "data/work-karan-neon-hires.jpg"
+   "image_local": "data/work-karan-neon-hires.jpg",
+   "form": "平面"
   },
   {
    "title": "《少女解体新書》シリーズ",
@@ -8077,7 +8296,8 @@
    "collaborator": "More and More ARTY",
    "note": "2019-11-14からカフェギャラリーきのねで開催されたMore and More ARTY（@moamoa_arty）の展覧会で展示。本人の告知ツイート（2019-11-01）で「コラボ作品「少女解体新書」シリーズ」と明記。点数・素材・サイズは未確認のため空欄。",
    "hidden": true,
-   "hidden_reason": "本人の指示（2026-12-03）：一旦出さないでおく。再開指示があるまで非表示。"
+   "hidden_reason": "本人の指示（2026-12-03）：一旦出さないでおく。再開指示があるまで非表示。",
+   "form": "平面"
   },
   {
    "title": "100万人のキャンドルナイトでのインスタレーション（monadとのコラボ）",
@@ -8106,7 +8326,8 @@
    "collaborator": "monad",
    "note": "正式な作品タイトルは未確認のため、内容を表す仮題。本人のツイート（2019-12-04）で「空間演出家monadとのコラボでインスタレーション展示」と明記。展示は2019-12-04、会場内マップ12番。詳細（素材・サイズ等）は未確認のため空欄。",
    "hidden": true,
-   "hidden_reason": "本人の指示（2026-12-03）：一旦出さないでおく。再開指示があるまで非表示。"
+   "hidden_reason": "本人の指示（2026-12-03）：一旦出さないでおく。再開指示があるまで非表示。",
+   "form": "インスタレーション"
   },
   {
    "title": "《Welcome to The Cutter mat》(2020)",
@@ -8132,7 +8353,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "form": "平面"
   }
  ]
 }

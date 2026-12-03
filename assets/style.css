@@ -1158,6 +1158,7 @@
   .work .cap .meta{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--ink-dim);margin-top:6px;letter-spacing:.02em;line-height:1.75}
   .work .cap .meta b{color:var(--blue);font-weight:600}
   .work .cap .meta .coltag{display:inline-block;border:1.5px solid var(--blue);color:var(--blue);padding:0 7px;font-size:11px;font-weight:600;letter-spacing:.06em;line-height:1.7}
+  .work .cap .meta .formtag{display:inline-block;border:1.5px solid var(--line);color:var(--ink-dim);padding:0 7px;font-size:11px;font-weight:600;letter-spacing:.06em;line-height:1.7}
   .work.span2{grid-column:span 2}
   .work.textcard .ph{
     aspect-ratio:4/3;display:flex;flex-direction:column;justify-content:space-between;padding:16px;

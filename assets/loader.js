@@ -85,6 +85,7 @@ if (w.source_url) o.u = w.source_url;
 if (w.tagboat_url) o.tb = w.tagboat_url;
 if (w.collaboration) { o.col = 1; if (w.collaborator) o.colby = w.collaborator;}
 if (w.campfire_url) o.cf = w.campfire_url;
+if (w.form) o.form = w.form;
 if (w.variations) {
 o.vars = w.variations.map(function (v) {
 var vo = { n: v.name};
@@ -106,6 +107,7 @@ var ao = {
 t: a.title, y: a.year,
 d: "YouTubeで公開されている映像作品。初めて作品として制作した動画作品で、2020-05-05の whereabouts online interview（アトリエ三月YouTubeチャンネル）で公開。旧名義キムラユウナ時代の作品",
 m: a.medium || "ビデオ",
+form: a.form || "映像",
 src: ["youtube"],
 yt: a.youtube_url, ytt: a.youtube_title || "", ych: a.youtube_channel || ""
 };
@@ -131,6 +133,7 @@ out.push({
 t: "【This_is_an_ex-xxxxfire】" + p.title,
 y: p.year, d: d,
 m: "クラウドファンディング（CAMPFIRE）",
+form: p.form || "その他",
 s: "2020.12.05 — 12.30",
 im: imgs, src: ["campfire"], u: p.url,
 ln: [["主旨の全文を読む（note）↗", p.sourceNote], ["CAMPFIRE プロジェクトページ ↗", p.url]]

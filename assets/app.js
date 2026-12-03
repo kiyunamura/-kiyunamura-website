@@ -46,7 +46,7 @@
        種別：コラボレーション filter (arcKind).
      2026-12-03 consolidation (works.json now 263 entries incl. 2 hidden;
      this array holds 265 including the 2 page records; displayed total =
-     261 works + 2 records):
+     260 works + 2 records):
      - the 70 《Internet Debris_[Unit_404]》 1点ものパスケース entries are
        merged into ONE entry carrying vars[70] (name / photos / price /
        sold-out / BASE url per variation); its detail page renders the
@@ -462,15 +462,15 @@
     if(w.im && w.im.length){
       head='<span class="ph"><img src="'+w.im[0]+'" alt="'+esc(w.t)+' の作品写真" loading="lazy" decoding="async">'
         +(w.so===1?'<span class="sold">SOLD OUT</span>':'')
-        +'<span class="src">'+esc(srcLabel((w.src||[""])[0]))+' ↗</span></span>';
+        +'</span>';
     }else{
       head='<span class="ph pending"><span class="pending-in"><span class="pending-tt">写真準備中</span>'
         +'<span class="mono">NO PHOTO — IMAGE IN PREPARATION</span></span>'
         +(w.so===1?'<span class="sold">SOLD OUT</span>':'')
-        +'<span class="src">'+esc(srcLabel((w.src||[""])[0]))+'</span></span>';
+        +'</span>';
     }
     var meta=(w.col?'<span class="coltag">コラボレーション'+(w.colby?' × '+esc(w.colby):'')+'</span><br>':'')
-      +'<b>'+yearLabel(w)+'</b> / '+esc(srcList(w))
+      +'<b>'+yearLabel(w)+'</b>'+(w.form?' <span class="formtag">'+esc(w.form)+'</span>':'')
       +(w.p!=null?'<br>'+yen(w.p)+(w.so===1?'（SOLD OUT）':(w.so===0?'（販売中）':'')):'')
       +(w.m?'<br>'+esc(w.m):'')
       +(w.vars&&w.vars.length?'<br>全'+w.vars.length+'バリエーション（詳細ページに一覧）':'');
@@ -493,10 +493,10 @@
   }
   picked.slice(0,8).forEach(function(w){ homeGrid.appendChild(workCard(w)); });
 
-  /* archive page: year + source + kind filters + search + full grid (265 entries) */
-  var curYear="all", curSrc="all", curKind="all", curQuery="";
+  /* archive page: year + form + kind filters + search + full grid (262 entries) */
+  var curYear="all", curForm="all", curKind="all", curQuery="";
   var yearSel=document.getElementById("arcYear");
-  var srcSel=document.getElementById("arcSource");
+  var formSel=document.getElementById("arcForm");
   var kindSel=document.getElementById("arcKind");
   var arcGrid=document.getElementById("arcGrid");
   var arcCount=document.getElementById("arcCount");
@@ -504,22 +504,22 @@
   function renderArc(){
     var list=WORKS_ALL.filter(function(w){
       var okY = curYear==="all" || (curYear==="unknown" ? !w.y : String(w.y)===curYear);
-      var okS = curSrc==="all" || (w.src||[]).indexOf(curSrc)>=0;
+      var okF = curForm==="all" || w.form===curForm;
       var okK = curKind==="all" || (curKind==="collab" && !!w.col);
-      var okQ = !curQuery || (w.t+" "+(w.m||"")+" "+(w.s||"")+" "+(w.colby||"")+" "+yearLabel(w)+" "+srcList(w)+" "+(w.vars?w.vars.map(function(v){return v.n;}).join(" "):"")).toLowerCase().indexOf(curQuery)>=0;
-      return okY&&okS&&okK&&okQ;
+      var okQ = !curQuery || (w.t+" "+(w.m||"")+" "+(w.s||"")+" "+(w.colby||"")+" "+yearLabel(w)+" "+(w.form||"")+" "+(w.vars?w.vars.map(function(v){return v.n;}).join(" "):"")).toLowerCase().indexOf(curQuery)>=0;
+      return okY&&okF&&okK&&okQ;
     });
     var frag=document.createDocumentFragment();
     list.forEach(function(w){ frag.appendChild(workCard(w)); });
     arcGrid.innerHTML="";
     arcGrid.appendChild(frag);
     arcCount.textContent = list.length===WORKS_ALL.length
-      ? list.length+" 点を表示（作品261点 ＋ 記録2件）"
+      ? list.length+" 点を表示（作品260点 ＋ 記録2件）"
       : list.length+" / "+WORKS_ALL.length+" 点を表示";
     arcEmpty.style.display=list.length?"none":"block";
   }
   if(yearSel) yearSel.addEventListener("change",function(e){ curYear=e.target.value; renderArc(); });
-  if(srcSel) srcSel.addEventListener("change",function(e){ curSrc=e.target.value; renderArc(); });
+  if(formSel) formSel.addEventListener("change",function(e){ curForm=e.target.value; renderArc(); });
   if(kindSel) kindSel.addEventListener("change",function(e){ curKind=e.target.value; renderArc(); });
   document.getElementById("arcSearch").addEventListener("input",function(e){
     curQuery=e.target.value.trim().toLowerCase(); renderArc();
@@ -1070,11 +1070,11 @@
     }
     var status = w.so===1 ? '<span class="sold-tag">SOLD OUT</span>' : (w.so===0 ? "販売中" : "―");
     var spec = '<tr><th>YEAR</th><td>'+yearLabel(w)+'</td></tr>'
+      +(w.form?'<tr><th>FORM</th><td>'+esc(w.form)+'</td></tr>':'')
       +(w.m?'<tr><th>MATERIAL</th><td>'+esc(w.m)+'</td></tr>':'')
       +(w.s?'<tr><th>SIZE</th><td>'+esc(w.s)+'</td></tr>':'')
       +(w.p!=null?'<tr><th>PRICE</th><td>'+yen(w.p)+'</td></tr>':'')
       +'<tr><th>STATUS</th><td>'+status+'</td></tr>'
-      +'<tr><th>SOURCE</th><td>'+esc(srcList(w))+'</td></tr>'
       +(w.col?'<tr><th>COLLAB</th><td>コラボレーション'+(w.colby?'（× '+esc(w.colby)+'）':'')+'</td></tr>':'');
     var actions="";
     if(w.yt){
@@ -1107,7 +1107,7 @@
     }
     document.getElementById("workDetail").innerHTML =
       '<div class="dt-grid">'+ph
-      +'<div class="dt-body"><div class="yr">No.'+w.id+' / '+yearLabel(w)+' / '+esc(srcList(w))+'</div><h2>'+esc(w.t)+'</h2>'
+      +'<div class="dt-body"><div class="yr">No.'+w.id+' / '+yearLabel(w)+'</div><h2>'+esc(w.t)+'</h2>'
       +'<table class="spec">'+spec+'</table>'+descHtml
       +'<div class="dt-actions">'+actions+'<a class="btn" href="#/works">作品アーカイブへ戻る</a></div>'+refHtml+'</div></div>'+varsHtml;
     var mainImg=document.getElementById("dtMainImg");
