@@ -1151,14 +1151,14 @@
     font-family:"IBM Plex Mono",monospace;font-size:11.5px;padding:4px 9px;letter-spacing:.08em;
   }
   .work .sold{
-    position:absolute;top:0;right:0;background:#E8E8E8;color:#4A4A4A;
-    border-bottom:1.5px solid #A8A8A8;border-left:1.5px solid #A8A8A8;
+    position:absolute;top:0;right:0;background:#C9D6DE;color:#2E3D47;
+    border-bottom:1.5px solid #8FA6B3;border-left:1.5px solid #8FA6B3;
     font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:600;padding:4px 9px;letter-spacing:.08em;
   }
   /* sold-out tag on the work detail page (STATUS row): same muted tag as the card badge */
   .sold-tag{
-    display:inline-block;background:#E8E8E8;color:#4A4A4A;
-    border:1.5px solid #A8A8A8;padding:2px 9px;
+    display:inline-block;background:#C9D6DE;color:#2E3D47;
+    border:1.5px solid #8FA6B3;padding:2px 9px;
     font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:600;letter-spacing:.08em;
   }
   .work .cap{padding:13px 15px 15px;border-top:2px solid var(--line)}
@@ -1679,7 +1679,7 @@
   .var-item:hover{box-shadow:4px 4px 0 #8FA6B3,4px 4px 0 2px var(--line)}
   .var-ph{position:relative;display:block;background:var(--bg2)}
   .var-ph img{width:100%;height:130px;object-fit:contain;background:var(--bg2);display:block}
-  .var-ph .sold{position:absolute;top:0;right:0;background:#E8E8E8;color:#4A4A4A;border-bottom:1.5px solid #A8A8A8;border-left:1.5px solid #A8A8A8;font-family:"IBM Plex Mono",monospace;font-size:10.5px;font-weight:600;letter-spacing:.08em;padding:3px 8px}
+  .var-ph .sold{position:absolute;top:0;right:0;background:#C9D6DE;color:#2E3D47;border-bottom:1.5px solid #8FA6B3;border-left:1.5px solid #8FA6B3;font-family:"IBM Plex Mono",monospace;font-size:10.5px;font-weight:600;letter-spacing:.08em;padding:3px 8px}
   .var-name{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;letter-spacing:.02em;padding:8px 9px 0;word-break:break-all;line-height:1.6}
   .var-meta{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--ink-dim);padding:2px 9px 9px}
   @media (max-width:900px){.var-grid{grid-template-columns:repeat(3,1fr)}}
