@@ -1,5 +1,50 @@
 [
  {
+  "date": null,
+  "outlet": "となりのカインズさん",
+  "title": "著者ページ（南村杞憂）",
+  "url": "https://magazine.cainz.com:443/author/1114/1",
+  "type": "プロフィール掲載",
+  "topic": "著者プロフィール",
+  "source": "Web検索",
+  "verified": true,
+  "thumbnail_url": "https://magazine.cainz.com/common/images/og.jpg"
+ },
+ {
+  "date": null,
+  "outlet": "OIL by 美術手帖",
+  "title": "南村杞憂のプロフィールと作品一覧",
+  "url": "https://oil.bijutsutecho.com/artist/4339",
+  "type": "プロフィール掲載",
+  "topic": "作家プロフィール／作品一覧",
+  "source": "Web検索",
+  "verified": true,
+  "note": "Instagramハイライト「media」：美術手帖のアーティスト一覧への掲載を、2025-12-02に本人が気づいて投稿",
+  "thumbnail_url": "https://oil.bijutsutecho.com/common/img/ogp/ogp_noimg.png"
+ },
+ {
+  "date": "2018-09-14",
+  "outlet": "関西テレビ",
+  "title": "『桃色つるべ』出演（サークルクラッシュ同好会の会員として）",
+  "url": "https://www.ktv.jp/momotsuru/",
+  "type": "テレビ",
+  "topic": "サークルクラッシュ同好会",
+  "source": "Facebook（本人の投稿 2018-09-14）",
+  "verified": true,
+  "thumbnail_url": null
+ },
+ {
+  "date": "2019-04-10",
+  "outlet": "grape Japan（英語版）",
+  "title": "Transparent Presence and Ambiguous Words: The World of Acrylic Artist Yuna Kimura",
+  "url": "https://grapee.jp/en/113412",
+  "type": "インタビュー",
+  "topic": "作家紹介・インタビュー",
+  "source": "Facebook（本人の投稿 2019-04-10）",
+  "verified": true,
+  "thumbnail_url": null
+ },
+ {
   "date": "2019-07-09",
   "outlet": "お位牌Maker",
   "title": "サイバーパンクな御位牌（記事掲載）",
@@ -9,6 +54,18 @@
   "source": "Xアーカイブ（本人の投稿）",
   "verified": true,
   "thumbnail_url": null
+ },
+ {
+  "date": "2020-01-15",
+  "outlet": "FM MOOV",
+  "title": "ラジオ番組『シンクロニシティラヂオ』ゲスト出演（FM MOOV）",
+  "url": null,
+  "type": "ラジオ",
+  "topic": "ゲスト出演",
+  "source": "Facebook（本人の投稿 2020-01-15）",
+  "verified": true,
+  "thumbnail_url": null,
+  "note": " 放送局はFM MOOV（本人が2026-12-03に確認）。"
  },
  {
   "date": "2020-03-02",
@@ -34,6 +91,17 @@
   "verified": true,
   "note": "foriioでは『インターネット葬』記事として登録されているが、本人の投稿ではエビデンサックのインタビュー記事と明記",
   "thumbnail_url": "https://rensai.jp/wp-content/uploads/2020/03/ER3uRgQUEAAjZqr.jpg"
+ },
+ {
+  "date": "2020-03-05",
+  "outlet": "トゥギャッチ",
+  "title": "「エビデンスで殴れる」メリケンサック（エビデンサック）の投稿まとめ",
+  "url": "https://ch.togetter.com/2020/03/05/81953",
+  "type": "Web掲載",
+  "topic": "メリケンサック",
+  "source": "Facebook（本人の近況報告 2020-04-22に掲載媒体として明記）",
+  "verified": true,
+  "thumbnail_url": null
  },
  {
   "date": "2020-12",
@@ -197,6 +265,15 @@
   "verified": true,
   "note": "Yahoo!ニュース・LINEニュースへも配信",
   "thumbnail_url": "https://news.walkerplus.com/article/1031565/10285061_615.jpg"
+ },
+ {
+  "date": "2021-07",
+  "type": "雑誌",
+  "outlet": "anan",
+  "title": "作品《4℃のネックレス》掲載（WEB SHOP「はちみせ」オーナー・つちやあそびさんの紹介ページ内）",
+  "url": null,
+  "thumbnail_url": null,
+  "source": "本人のX投稿 2021-07-29（#anan、掲載誌面の写真つき）"
  },
  {
   "date": "2021-07-14",
@@ -502,6 +579,18 @@
   "thumbnail_url": null
  },
  {
+  "date": "2024-04-03",
+  "outlet": "MBS 毎日放送",
+  "title": "『よんチャンTV』内コーナー「知りたいがとまらない！」で紹介（「謎解き 友人から送られてきた文字列」）",
+  "url": null,
+  "type": "テレビ",
+  "topic": "高校の同級生とのLINE（シーザー暗号）",
+  "source": "Xアーカイブ（本人の投稿・放送画面の写真）",
+  "verified": true,
+  "note": "本人が「LINEのやりとりがバズって夕方のほっこりニュースになった」と記憶していた出演。2024-03-13のX投稿（高校の同級生とのLINE：ドイツ語→シーザー暗号、いいね約8.3万）が、2024-04-03放送のMBS夕方ニュース『よんチャンTV』（画面表示18:31）で取り上げられた。本人の出演ではなく投稿の紹介。放送当日に本人が投稿したテレビ画面の写真で、番組ロゴ（4chan TV）・コーナー名・見出し・「現代美術作家 南村杞憂さん」の紹介ボードとLINE画面を確認。第三者の視聴ブログ『何ゴト？』にも「暗号を送ってくれる友人：よんチャンTV【2024/04/03】」の記録あり。コーナーロゴ上の小さなサブラベルは写真では判読不能。放送画面写真のローカルコピー：media-yonchan-tv-20240403.jpg",
+  "thumbnail_url": "https://pbs.twimg.com/media/GKOzUJlbgAAkqIQ.jpg"
+ },
+ {
   "date": "2024-04-11",
   "outlet": "ハフポスト日本版",
   "title": "文房具のデザインから着想した作品（記事）",
@@ -744,6 +833,41 @@
   "thumbnail_url": "https://prcdn.freetls.fastly.net/release_image/63671/18/63671-18-e81769cbbdf6aa7b5b8fc275933df709-3900x3261.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
  },
  {
+  "date": "2026-02-02",
+  "outlet": "PR TIMES（一般社団法人神戸芸術振興協会）",
+  "title": "港町・神戸から発信する楽しめるホテル型アートフェア「KOBE ART MARCHÉ 2026」5月22日(金) 〜 5月24日(日)に開催！",
+  "url": "https://prtimes.jp/main/html/rd/p/000000012.000100544.html",
+  "type": "プレスリリース",
+  "topic": "KOBE ART MARCHÉ 2026（アトリエ三月ブース出展）",
+  "source": "Web検索",
+  "verified": true,
+  "note": "リリース本文では出展ギャラリーとしてアトリエ三月が掲載。本人の出展作家としての参加はアトリエ三月の告知（原康浩氏のnote）で確認",
+  "thumbnail_url": "https://prcdn.freetls.fastly.net/release_image/100544/12/100544-12-5dcacade64432ee7e7a6c5bed475e22c-3900x834.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+ },
+ {
+  "date": "2026-07-02",
+  "outlet": "PR TIMES（株式会社タグボート）",
+  "title": "「Tokyo Contemporary / tagboat」始動！アートフェアの、その先へ。タグボートが提案する、新しい現代アートフェア",
+  "url": "https://prtimes.jp/main/html/rd/p/000000090.000042448.html",
+  "type": "プレスリリース",
+  "topic": "Tokyo Contemporary / tagboat（出展アーティストとして掲載）",
+  "source": "Web検索",
+  "verified": true,
+  "thumbnail_url": "https://prcdn.freetls.fastly.net/release_image/42448/90/42448-90-563b229c05fa8b87abf1f9dca73251b1-979x622.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+ },
+ {
+  "date": "2026-09",
+  "outlet": "tagboat",
+  "title": "Tokyo Contemporaryインタビュー・南村杞憂",
+  "url": "https://tagboat.tokyo/artistinterview/tokyocontemporary_namurakiyu",
+  "type": "インタビュー",
+  "topic": "Tokyo Contemporary / tagboat 出展者インタビュー",
+  "source": "Xアーカイブ（@tagboatgallery の告知を本人がRT、2026-09-26）",
+  "verified": true,
+  "note": "公開日は記事ページに明記なし。画像アップロードと本人のRTから2026年9月と判断",
+  "thumbnail_url": "https://tagboat.tokyo/wp-content/uploads/2026/09/11271139_65640152ce954.jpg"
+ },
+ {
   "date": "2026-11-20",
   "outlet": "MARZEL",
   "title": "誰も残そうとしないものを、今のうちに拾っておきたい。インターネットカルチャーを独自の視点で形にする南村杞憂さんの制作論。",
@@ -753,37 +877,5 @@
   "source": "Web検索",
   "verified": true,
   "thumbnail_url": "https://marzel.jp/wp/wp-content/uploads/2026/11/kiyunamura_main.jpg"
- },
- {
-  "date": null,
-  "outlet": "となりのカインズさん",
-  "title": "著者ページ（南村杞憂）",
-  "url": "https://magazine.cainz.com:443/author/1114/1",
-  "type": "プロフィール掲載",
-  "topic": "著者プロフィール",
-  "source": "Web検索",
-  "verified": true,
-  "thumbnail_url": "https://magazine.cainz.com/common/images/og.jpg"
- },
- {
-  "date": null,
-  "outlet": "OIL by 美術手帖",
-  "title": "南村杞憂のプロフィールと作品一覧",
-  "url": "https://oil.bijutsutecho.com/artist/4339",
-  "type": "プロフィール掲載",
-  "topic": "作家プロフィール／作品一覧",
-  "source": "Web検索",
-  "verified": true,
-  "note": "Instagramハイライト「media」：美術手帖のアーティスト一覧への掲載を、2025-12-02に本人が気づいて投稿",
-  "thumbnail_url": "https://oil.bijutsutecho.com/common/img/ogp/ogp_noimg.png"
- },
- {
-  "date": "2021-07",
-  "type": "雑誌",
-  "outlet": "anan",
-  "title": "作品《4℃のネックレス》掲載（WEB SHOP「はちみせ」オーナー・つちやあそびさんの紹介ページ内）",
-  "url": null,
-  "thumbnail_url": null,
-  "source": "本人のX投稿 2021-07-29（#anan、掲載誌面の写真つき）"
  }
 ]

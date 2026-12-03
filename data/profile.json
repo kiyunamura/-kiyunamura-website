@@ -1,6 +1,24 @@
 {
  "awards": [
   {
+   "text": "「第72回 現代美術展（現展）」入選",
+   "year": 2016,
+   "source": "本人のFacebook投稿 2016-05-24（国立新美術館、作品「女拓」）",
+   "default_hidden": true
+  },
+  {
+   "text": "「ART SENSE vol.4」審査員特別賞「晴智賞」・第3位",
+   "year": 2016,
+   "source": "本人のFacebook投稿 2016-10-20",
+   "default_hidden": true
+  },
+  {
+   "text": "「牛乳パック展」人気投票 同率1位",
+   "year": 2019,
+   "source": "カフェギャラリーきのね「牛乳パック展」2019-02-16〜28、透明アクリル製の牛乳パック作品を出品、人気投票で同率1位（会期中に売約）。本人の指示で受賞歴に追加（2026-12-03）",
+   "default_hidden": true
+  },
+  {
    "text": "「ミスiD2021」Edge!賞",
    "year": 2021
   },
@@ -41,5 +59,14 @@
   "note_url": "https://note.com/kiyunamura/n/n2225038f3307",
   "note_title": "はじめまして、南村杞憂と申します"
  },
- "summary": "独学でデジタルファブリケーションの手法を駆使し、インターネットカルチャーやSNS等をテーマに日々けったいなものを制作しています。"
+ "summary": "独学でデジタルファブリケーションの手法を駆使し、インターネットカルチャーやSNS等をテーマに日々けったいなものを制作しています。",
+ "artist_photos": [
+  "data/artist-1.jpg",
+  "data/artist-2.jpg",
+  "data/artist-3.jpg",
+  "data/artist-4.jpg",
+  "data/artist-5.jpg",
+  "data/artist-6.jpg"
+ ],
+ "artist_photos_note": "本人が2026-12-03に追加で送ったアー写6点。うち1点はヒーロー使用中の現場写真と同一。"
 }

@@ -1,8 +1,8 @@
 {
  "version": 2,
- "note": "作品アーカイブ v2（2026-12-03構築）。BASE全商品クロール（289件取得）＋tagboat 49点＋ポートフォリオ2025（9点）＋CAMPFIREリターン作品3点をタイトル正規化で統合。BASE作品タイトルの《題名》(年)表記から年を抽出。不明な項目はnull（捏造なし）。imagesは出典ページで確認できた画像URL。photo_candidatesはXアーカイブの本人の投稿写真のうちツイート文に作品名が明記されたもので、未確定候補として分離してある。",
+ "note": "作品アーカイブ v2（2026-12-03構築）。BASE全商品クロール（289件取得）＋tagboat 49点＋ポートフォリオ2025（9点）＋CAMPFIREリターン作品3点をタイトル正規化で統合。BASE作品タイトルの《題名》(年)表記から年を抽出。不明な項目はnull（捏造なし）。imagesは出典ページで確認できた画像URL。photo_candidatesはXアーカイブの本人の投稿写真のうちツイート文に作品名が明記されたもので、未確定候補として分離してある。 2026-12-03重複監査：404位牌のカラーバリエーション2件を1件に統合、お気持ちソックスの再出品2件を1件に統合（委託商品3件は別途 work-history へ移動済み）。",
  "generated_at": "2026-12-03",
- "count": 321,
+ "count": 263,
  "works": [
   {
    "title": "《うにお願いします_02》(2026)",
@@ -515,7 +515,10 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "collaboration": true,
+   "collaborator": "1:09",
+   "note": "404チャイナ展（2024-04-30〜、日暮里・元映画館）出品の1:09とのコラボ作品。"
   },
   {
    "title": "《404チャイナ展_南村杞憂×1:09コラボeye_green》(2024)",
@@ -540,7 +543,10 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "collaboration": true,
+   "collaborator": "1:09",
+   "note": "404チャイナ展（2024-04-30〜、日暮里・元映画館）出品の1:09とのコラボ作品。"
   },
   {
    "title": "《BSoD_01》(2024)",
@@ -1426,12 +1432,16 @@
    "year": 2022,
    "description": null,
    "material": "アクリル材、ネジ",
-   "size": null,
+   "size": "W100×H60×D200mm",
    "price": null,
    "sold_out": null,
-   "images": [],
+   "images": [
+    "data/work-ie-ihai-tagboat.jpg",
+    "data/work-ie-ihai-original.jpg"
+   ],
    "sources": [
-    "portfolio"
+    "portfolio",
+    "tagboat"
    ],
    "source": "portfolio",
    "source_url": null,
@@ -1442,21 +1452,17 @@
    "series": "位牌",
    "photo_candidates": [
     {
-     "url": "https://pbs.twimg.com/media/FZUP98GakAAvuW-.jpg",
-     "tweet_date": "2022-08-04",
-     "tweet_id": "1555166810726866944"
-    },
-    {
-     "url": "https://pbs.twimg.com/media/FZUP98KakAAosop.jpg",
-     "tweet_date": "2022-08-04",
-     "tweet_id": "1555166810726866944"
-    },
-    {
      "url": "https://pbs.twimg.com/media/FaRc-EVaAAAq9K5.jpg",
      "tweet_date": "2022-08-16",
      "tweet_id": "1559473600780189696"
     }
-   ]
+   ],
+   "image_local": "data/work-ie-ihai-tagboat.jpg",
+   "image_source": "本人のX投稿（2022-08-04、https://x.com/kiyunamura/status/1555166810726866944）掲載の現物写真。バズった現物（2022年9月10日の本人投稿で「バズった現物」と明記）の写真",
+   "aliases": [
+    "Internet Explorerの位牌1.0"
+   ],
+   "note": "tagboat出品名「Internet Explorerの位牌1.0」と同一作品（本人が同一と確認 2026-12-03）。 メイン画像はtagboat商品写真（product_id 71444）に差し替え（本人が2026-12-03に指定）。バズった現物の写真は2枚目に保持。"
   },
   {
    "title": "《TOKYO_ASMR_02.wav》(2022)",
@@ -2114,43 +2120,6 @@
    "photo_candidates": []
   },
   {
-   "title": "16220-2575141式透過機関銃",
-   "year": 2020,
-   "description": "CAMPFIRE「南村杞憂制作生活支援」リターン（先行受注生産）。",
-   "material": null,
-   "size": null,
-   "price": null,
-   "sold_out": null,
-   "images": [],
-   "sources": [
-    "campfire"
-   ],
-   "source": "campfire",
-   "source_url": "https://camp-fire.jp/projects/351345/view",
-   "base_item_id": null,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": "https://camp-fire.jp/projects/351345/view",
-   "series": null,
-   "photo_candidates": [
-    {
-     "url": "https://pbs.twimg.com/media/EmD27z3VMAEVaX4.jpg",
-     "tweet_date": "2020-11-05",
-     "tweet_id": "1324329803512606722"
-    },
-    {
-     "url": "https://pbs.twimg.com/media/EmD27z3U8Ac5WNB.jpg",
-     "tweet_date": "2020-11-05",
-     "tweet_id": "1324329803512606722"
-    },
-    {
-     "url": "https://pbs.twimg.com/media/EmD27z3U8AACzLz.jpg",
-     "tweet_date": "2020-11-05",
-     "tweet_id": "1324329803512606722"
-    }
-   ]
-  },
-  {
    "title": "4℃のネックレス",
    "year": 2020,
    "description": "素材:アクリル材、ニッケルチェーン\n\n長さは今の所90cmチェーンを使用してユニセックス使用していただける具合のペンダント仕様にしています。",
@@ -2180,11 +2149,13 @@
    "title": "whereabouts_of_me",
    "year": 2020,
    "description": "転々としていた期間の食料・日用品のレシートを1枚にした塩ビ製ポスター作品。whereabouts＝所在、「私の所在」。CAMPFIRE「南村杞憂制作生活支援」リターン（エディション付き）。",
-   "material": null,
+   "material": "塩ビ",
    "size": null,
    "price": null,
    "sold_out": null,
-   "images": [],
+   "images": [
+    "https://static.camp-fire.jp/uploads/editor_uploaded_image/image/1165284/561D67D6-8887-42BB-BAB6-76D1F5902AF3.jpeg"
+   ],
    "sources": [
     "campfire"
    ],
@@ -2206,7 +2177,9 @@
      "tweet_date": "2020-12-12",
      "tweet_id": "1337750947959697408"
     }
-   ]
+   ],
+   "image_local": "data/work-campfire-poster.jpg",
+   "image_source": "CAMPFIREプロジェクトページ（https://camp-fire.jp/projects/351345/view）掲載のポスター作品現物写真（レシートを1枚にした塩ビ製ポスターを手に持った写真）。プロジェクトのポスター画像を作品画像として使用（本人指示 2026-12-03）。"
   },
   {
    "title": "《エラーが発生した時のお前》(2020)",
@@ -2321,7 +2294,8 @@
     "https://baseec-img-mng.akamaized.net/images/item/origin/a0c243d4a3ad1f8995c451da6b2fc299.jpg"
    ],
    "sources": [
-    "base"
+    "base",
+    "campfire"
    ],
    "source": "base",
    "source_url": "https://kiyunamura.thebase.in/items/38493892",
@@ -2330,7 +2304,11 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "aliases": [
+    "16220-2575141式透過機関銃"
+   ],
+   "note": "CAMPFIRE「南村杞憂制作生活支援」のリターン「16220-2575141式透過機関銃」と同一作品（本人が同一と確認 2026-12-03）。"
   },
   {
    "title": "透過銃 whereabouts_of_me形式",
@@ -2340,7 +2318,9 @@
    "size": null,
    "price": null,
    "sold_out": null,
-   "images": [],
+   "images": [
+    "data/work-touka-ju-whereabouts.jpg"
+   ],
    "sources": [
     "campfire"
    ],
@@ -2351,18 +2331,8 @@
    "tagboat_url": null,
    "campfire_url": "https://camp-fire.jp/projects/351345/view",
    "series": null,
-   "photo_candidates": [
-    {
-     "url": "https://pbs.twimg.com/media/EpClY1jUUAEU3p3.jpg",
-     "tweet_date": "2020-12-12",
-     "tweet_id": "1337750947959697408"
-    },
-    {
-     "url": "https://pbs.twimg.com/media/EpClY1jUcAEsNkt.jpg",
-     "tweet_date": "2020-12-12",
-     "tweet_id": "1337750947959697408"
-    }
-   ]
+   "photo_candidates": [],
+   "note": "CAMPFIREの特別エディションとして制作されたもので、BASEの通常版「透過銃」とは別作品（本人確認 2026-12-03）。 写真は本人の投稿（2020-12-12、CAMPFIREリターン紹介）で手に持っている透明な拳銃型のもの。同投稿のもう1枚は《透過機関銃》のため登録していない。"
   },
   {
    "title": "《デザイン》(2019)",
@@ -2744,29 +2714,6 @@
    "photo_candidates": []
   },
   {
-   "title": "Internet Explorerの位牌1.0",
-   "year": null,
-   "description": null,
-   "material": null,
-   "size": "W100×H60×D200mm",
-   "price": null,
-   "sold_out": true,
-   "images": [
-    "http://www.tagboat.com/upload/save_image/12152229_657c54a25d9ea.jpg"
-   ],
-   "sources": [
-    "tagboat"
-   ],
-   "source": "tagboat",
-   "source_url": "https://www.tagboat.com/products/detail.php?product_id=71444",
-   "base_item_id": null,
-   "tagboat_product_id": 71444,
-   "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=71444",
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
    "title": "OFFLINE Mirror",
    "year": null,
    "description": "サイズ:70×100×8mm\n素材:アクリル材\n\n私が欲しかったので作りました",
@@ -2884,7 +2831,7 @@
    "photo_candidates": []
   },
   {
-   "title": "《Internet Debris_[Unit_404]_ cyber-respawn_01》(1点ものパスケース)",
+   "title": "《Internet Debris_[Unit_404]》(1点ものパスケース)",
    "year": null,
    "description": "サイズ:115×75×17mm\n素材:アクリル材\nワイヤーチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケース\n制作中に出たエラー品から着想を得たデザインです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
    "material": "アクリル材",
@@ -2893,1695 +2840,1160 @@
    "sold_out": true,
    "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/18e40977be8a4137622c2bcf979a8c2e.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/faf72790cdae816f9e76397d2c0d4f1f.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/136413166",
-   "base_item_id": 136413166,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_ idle-glow_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nワイヤーチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケース\n\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/83283957e5436b67dce47e9a94fc5d8b.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/8fdd5321918e0bceb0b7e86b1231e7b0.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/54ade04bd08c29146541d5d3954d4ff4.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/135159862",
-   "base_item_id": 135159862,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_404-blue-found_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\n制作中にたまたまできたエラー品から着想を得た柄を本体に施したデザインです\n\nクリアオーロララメ×クリアブルー×エッジバイオレット×ホワイト\n\n日光に照らすとエッジがバイオレットに光る板を一部使用しています\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/e80a593edb0aa61dcefc961a14419266.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/1e25995c02912ec0b9e0c80311447e0d.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/115962067",
-   "base_item_id": 115962067,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_404-blue-found_02》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\n制作中にたまたまできたエラー品から着想を得た柄を本体に施したデザインです\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/ac3e216ba8a283b4310c07961c143b1d.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/116797489",
-   "base_item_id": 116797489,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_after-image_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nワイヤーチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケース\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
+    "https://baseec-img-mng.akamaized.net/images/item/origin/ac3e216ba8a283b4310c07961c143b1d.jpg",
     "https://baseec-img-mng.akamaized.net/images/item/origin/b055332a4c39ef2defc3616c67b4a592.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/83d424581781086f3c270fcd51be2132.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/6ca8936f2b9efdd5ef0cf16414adea8b.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/135485082",
-   "base_item_id": 135485082,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_angelchrome_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもokですし飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/14d0c2e467b345b0afbe089f8eb3f57b.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/3bfae65dcabb8cc1c610f996e93d5421.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/119ac9565194b4de93b5c2e8e3c20c2c.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/110000304",
-   "base_item_id": 110000304,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_angelchrome_02》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもokですし飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/d5693e34ba064e1e8cf6fa300c25035b.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/57b8b3c09df1a0e2a47a25ff304cb4e0.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/1b487f124d9fb9f6e9a38febf0a1a0cf.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/110207180",
-   "base_item_id": 110207180,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_angelchrome_04》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/f820e14dba7632c4505048561fb9c658.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/123b52d03b5f028778853a6cf5d141b3.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/3dfba8a1e078680084889fa8e383d0a8.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/113196981",
-   "base_item_id": 113196981,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_angelcloud_02》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材、レーザーディスク\nボールチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材、レーザーディスク",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/e2ca28f9e47b924b136940ae9e18fc99.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/19ad05b6c322b55126a74598c52d9378.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/112745135",
-   "base_item_id": 112745135,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_angelcloud_03》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/6c2746c30224d4bfe41021a26042801d.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/003e63cc9493bde14705f0fdda56e8a8.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/24ffe67b743ea2752e8c718e2cb063b8.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/30d03d7e4b367d456d014bafae59af48.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/116319810",
-   "base_item_id": 116319810,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_angelcloud_04》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/c61976006c6da761e08edd48255a4f77.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/3db4608a428a40a5f93be54f2bbee924.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/12104c9ee8df3a965864198b8ac30a8c.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/116319835",
-   "base_item_id": 116319835,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_angelcloud_05》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nワイヤーチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケース\n\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/1fc2294917f686c79e24efa73048ea01.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/46716f77c53a4f8316dbb1e290832ae7.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/136749095",
-   "base_item_id": 136749095,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_angelicerror_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\n制作中にたまたまできたエラー品から着想を得た柄を本体に施したデザインです\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/02421cd69801ad7ac315314c77be3884.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/92111239332b511e2f1ecb6a9900a64a.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/c682d1a313e04f97dcb794718b4b8789.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/114219503",
-   "base_item_id": 114219503,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_angelicerror_03》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nワイヤーチェーン付き\n\n制作中にたまたまできたエラー品から着想を得た柄を本体に施したデザインです\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/f3ce63ae29cf6cd43d51595dc657e49d.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/141853208",
-   "base_item_id": 141853208,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_blackout_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもokですし飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/51313ee2e1d64375835cb29741231ed3.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/113027921",
-   "base_item_id": 113027921,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_blankdrive_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\nクリア×ホワイト×ミラー\nまだデータの入っていないドライブのような、シンプルなカラーリングです\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもokですし飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
+    "https://baseec-img-mng.akamaized.net/images/item/origin/f3ce63ae29cf6cd43d51595dc657e49d.jpg",
+    "https://baseec-img-mng.akamaized.net/images/item/origin/51313ee2e1d64375835cb29741231ed3.jpg",
     "https://baseec-img-mng.akamaized.net/images/item/origin/cf3a052422f5d9de685f1412781a0501.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/cba2c4e6b12df09e707bb18d756f03ad.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/113028356",
-   "base_item_id": 113028356,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_blue-buffer_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nワイヤーチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケース\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/a8e053685a8a72719a76090785d98b87.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/150be670b0ab6e0ceccae6e38be0c5ea.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/21ecb61c6ae4c12157c7089fd54ac961.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/136847991",
-   "base_item_id": 136847991,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_bluemod_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nワイヤーチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/5df1300e7fe931f90db1c53f4d3938ea.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/134525146",
-   "base_item_id": 134525146,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_bondi-blue_01》 (1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nワイヤーチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケース\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
+    "https://baseec-img-mng.akamaized.net/images/item/origin/5df1300e7fe931f90db1c53f4d3938ea.jpg",
     "https://baseec-img-mng.akamaized.net/images/item/origin/e06698de36025074ca6a4e9b72e2b99c.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/ac4ff9a50f797ab5045835d9722003e9.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/141850516",
-   "base_item_id": 141850516,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_depth-buffer_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nワイヤーチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケース\n全体的にオーロラに輝きます\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/1b829633b58bbd073948374ca0cc57bc.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/ee4c6779c863e410522e9eabd0bb8dda.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/137267735",
-   "base_item_id": 137267735,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_depth-overflow_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nワイヤーチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケース\n実際に出たエラー品から着想を得たデザインです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/d84fd0c65e7e627a700c0d2c69fa1c77.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/134885857",
-   "base_item_id": 134885857,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_depth-overflow_02》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nワイヤーチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケース\n実際に出たエラー品から着想を得たデザインです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
+    "https://baseec-img-mng.akamaized.net/images/item/origin/d84fd0c65e7e627a700c0d2c69fa1c77.jpg",
     "https://baseec-img-mng.akamaized.net/images/item/origin/21f31b3b0ffeb0762b89c839cdde38d8.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/8f5fc3e55c72652691d97b8f0f7ae6f2.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/73da21950102be8cae72fe3879a5e797.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/c362783ca221dc240c09d346fb36e384.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/135045190",
-   "base_item_id": 135045190,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_dreamcore_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nワイヤーチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケース\n\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/c30f3107434e7e93c643f728b9d61c94.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/2c277c944f9cc3e6379372f80ec2a5f1.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/136748768",
-   "base_item_id": 136748768,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_dustnode_02》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材、レーザーディスク\nボールチェーン付き\n\nレーザーディスク×クリア×ホログラムラメ×シルバー\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材、レーザーディスク",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/89818d0d6adc1d5cfcd2ff7395903e6a.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/2c0b98a903185d9c47e4f5d37d187f92.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/111715330",
-   "base_item_id": 111715330,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_errorblue_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもokですし飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 8800,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/f04b74e55c22dac9a516287ccde223ba.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/99d8cb4d3b794d0cb3c7fca3f5dd3fee.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/109355634",
-   "base_item_id": 109355634,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_errorhaze_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもokですし飾ってもかわいい小作品です\n\nマットな質感の素材です\n\n※ 本製品の外装はマット加工（すりガラス風仕上げ）を施しております。\nそのため、強い摩擦や爪などの尖ったもので擦ると、薄い線状の跡が残ることがあります。\n製品の特性としてあらかじめご了承のうえ、優しくお取り扱いください。",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/faa9621cda0a440df0b270c984bd224c.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/24ddfd92fa98981cac27628f0cb441b3.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/ca0d04eb51e736a7ec9fd1d3f3e33763.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/154ee9b88d6ba4c31a313debd4201d7b.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/111229096",
-   "base_item_id": 111229096,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_gamingjunk_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材、レーザーディスク\nボールチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもokですし飾ってもかわいい小作品です",
-   "material": "アクリル材、レーザーディスク",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/d1aa6bdb8fe69eb95418020ba3f52bb0.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/37bc08bbe6e86f143f7757bbc50b738b.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/d0c5a8cd400187bf28fcc31656ce3ad7.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/dac4fc6c18b7e5b7ad47c0fa6afa2b89.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/79d969c7dc118d6847d55ee2332f6be8.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/111228742",
-   "base_item_id": 111228742,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_glassmint_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもokですし飾ってもかわいい小作品です\nガラスカラー(glassmint)モデルの1作目となります",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 8800,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/d1c5b9753a002a24cb804fac664c6c04.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/3c0e0f544dcbf81e27086b22da439aa6.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/a7c4ab1cac0844e5c6b17caae4b8d63e.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/109006388",
-   "base_item_id": 109006388,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_gridmint_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもokですし飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/69a1ebc967ae8c24f5b0e2b6d47dacd1.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/09e3099afae7bf45e263da193f813d35.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/110508860",
-   "base_item_id": 110508860,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_hologlitch_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもokですし飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/b62012a896ea6a92e7cd3fa0be901dda.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/2dd305e53b6273c88664e9100baff88a.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/109650046",
-   "base_item_id": 109650046,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_hologlitch_02》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもokですし飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/5d02914c04d33a9486431d2eaa7791a0.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/9d15655eb2f61797351353209db4b623.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/110000261",
-   "base_item_id": 110000261,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_ice-smoke_01》 (1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nワイヤーチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケース\nスモークカラーの板を表に使用しています\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/13cb6e954a296b9678f0d888ac1dd5ed.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/bf0eed6e59e6f22fbefefe91197736f3.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/141851302",
-   "base_item_id": 141851302,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_icenode_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもokですし飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/77c52b6e6c31532d41b142c56b698383.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/9340a5001b78ae16cccd3dd4f0475734.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/109655297",
-   "base_item_id": 109655297,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_icenode_02》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\nミラー×ライトブルー×ガラスカラー\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/454050db6ab6e7bf769e2b7e65854c9f.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/993a482be50bf1a82ab018240a431ac8.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/111715099",
-   "base_item_id": 111715099,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_idle-glow_02》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nワイヤーチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケース\n\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/e7a0d3942bbf1cbb23e5329fb85a46e3.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/306426eb5d2271b6a897b1df2a00e5b2.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/3cca2fbb07c54e1a031231dec00a5228.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/136649440",
-   "base_item_id": 136649440,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_idle-glow_03》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nワイヤーチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケース\n\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/2bac21c49bb9ad46977aba2ff626c945.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/af136c97ba638c59d29cf8591b758c28.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/141854513",
-   "base_item_id": 141854513,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_laserjunk_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材、レーザーディスク\nボールチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもokですし飾ってもかわいい小作品です",
-   "material": "アクリル材、レーザーディスク",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/ac5d77c157a7fdd5be795e90583722c2.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/110813882",
-   "base_item_id": 110813882,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_limebit_03》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\nネオングリーン×グレー×ブルー×シルバー\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
+    "https://baseec-img-mng.akamaized.net/images/item/origin/ac5d77c157a7fdd5be795e90583722c2.jpg",
     "https://baseec-img-mng.akamaized.net/images/item/origin/5150ad58f7247930fed1083601069b2f.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/857a4e91f498e6dd5fc50d7df390032f.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/111526382",
-   "base_item_id": 111526382,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_limebit_04》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\nネオングリーン×グレー×シルバー\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/7ff8224b69df0519e276f54181af06da.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/ce9b4913cb9bd342ce1bef529bf48c4f.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/112745256",
-   "base_item_id": 112745256,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_meme-says-hello_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nワイヤーチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/0b9356a15bdc5d4ba1a664d7a2c49fe2.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/134364806",
-   "base_item_id": 134364806,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_muted-signal_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nワイヤーチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケース\n制作中に出たエラー品から着想を得たデザインです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
+    "https://baseec-img-mng.akamaized.net/images/item/origin/0b9356a15bdc5d4ba1a664d7a2c49fe2.jpg",
     "https://baseec-img-mng.akamaized.net/images/item/origin/d3647b9684646c9d7aad0109e06433e4.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/f18097e7e55ba7de59480f5d50ae5a0c.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/4911c8f09db9119ec2ea6a6d22ab4697.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/135913085",
-   "base_item_id": 135913085,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_muted-signal_02》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nワイヤーチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケース\n制作中に出たエラー品から着想を得たデザインです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/2472bad57b0620821092f0f5ac08fd7f.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/136026701",
-   "base_item_id": 136026701,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_mutemint_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもokですし飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/0e0d00401e28a181abe171e80981b7ea.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/109346899",
-   "base_item_id": 109346899,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_neon-cache_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nワイヤーチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケース\n製作中に出たエラー品から着想を得たデザインです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
+    "https://baseec-img-mng.akamaized.net/images/item/origin/2472bad57b0620821092f0f5ac08fd7f.jpg",
+    "https://baseec-img-mng.akamaized.net/images/item/origin/0e0d00401e28a181abe171e80981b7ea.jpg",
     "https://baseec-img-mng.akamaized.net/images/item/origin/93a90f3c176484600d059ad3da48220d.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/4d4cbfc7f1ad74f30df274c437835648.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/e45ab46522842989534a2e9b21875034.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/135484107",
-   "base_item_id": 135484107,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_neoncore_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\nネオングリーン×ブルー×グレー×ラメ\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/e65ec79ba6307406992a02029932df63.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/6bdc91ff15e4b1e1ce4a1f0d34d1ffd8.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/112745516",
-   "base_item_id": 112745516,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_neongreen_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもokですし飾ってもかわいい小作品です\nネオングリーンモデルの1作目となります",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 8800,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/4c8118058b0ea0c0ee1660269a24a438.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/269dc88465b398f00c8d0f69c3f70e6c.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/108841151",
-   "base_item_id": 108841151,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_nullice_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもokですし飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 8800,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/07500d344232bad2b4cb466afb4f58ab.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/3b9fe8639bbe5264a7d1e8e12449fa31.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/109647822",
-   "base_item_id": 109647822,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_nullice_02+noise》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもokですし飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/2cfce1dcc7331499bc9121185c9d9d8f.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/c7044618e3e2d0ef774ddea6dfbc58e5.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/f894545829c579f441b077f0b7c020c0.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/110508680",
-   "base_item_id": 110508680,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_nullice_03》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\nガラスカラー×クリア×ホログラムラメ\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/5a824a1f2b3b32ed1e4cb1a397021320.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/b4b7cef9bbf7a24c4b0d4f01dfb8990a.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/111521136",
-   "base_item_id": 111521136,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_nullsilver_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもokですし飾ってもかわいい小作品です\n\nマットな質感のクリア素材です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/ef1bc233d64e379d1864341f4e9e3465.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/d52bbf1a8246c2f06c2fdb49e3c30c5c.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/5864696383509ee74e44e6a21837c512.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/110814040",
-   "base_item_id": 110814040,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_offcore_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもokですし飾ってもかわいい小作品です\n\nマットな質感の素材です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/c437472f33d62a9c92ad141ac845e90a.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/4f18ce81db5f9cfdb88fa173b696774a.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/d03639f9d9a54c2a3b386aaba703908e.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/bb0f49af6dcbf27ef33bd77b1e6a6da0.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/052de7474b2fd080b35a0e1c98d02539.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/38c7f334dd56e3849a54ad4c719f3775.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/110814625",
-   "base_item_id": 110814625,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_offcore_02》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもokですし飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/af155342fec1f92996c71e23830c1fe0.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/7920cd10cd06faee19b7233ef36af0c2.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/b816669a7f5c2018c59d3458365d981d.png"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/113027294",
-   "base_item_id": 113027294,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_post-hello_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nワイヤーチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケース\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/363f5174344d75febf44f7af42b7d15d.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/c8ac2de7e6d06e89c6a469e1494047b8.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/135485000",
-   "base_item_id": 135485000,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_signal-fade_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nワイヤーチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケース\n本体はマットな質感の一品\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/332c797a307abb7f5ee924538c893b2c.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/136847902",
-   "base_item_id": 136847902,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_sleepblue_02》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもokですし飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
+    "https://baseec-img-mng.akamaized.net/images/item/origin/332c797a307abb7f5ee924538c893b2c.jpg",
     "https://baseec-img-mng.akamaized.net/images/item/origin/75a123dcd46bacb47ab78190ce0b1daf.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/89a8d51d5d4271de95a2d3f0c36dd838.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/110207007",
-   "base_item_id": 110207007,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_sleepmint_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもokですし飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/459ba602c7682735b096f9d83dcb7411.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/57560bc5caca500bc07963cb1e1197d9.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/110316993",
-   "base_item_id": 110316993,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_softcrash_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nワイヤーチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケース\n実際に出たエラー品から着想を得たデザインです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/b8c5f50de6329f32fe59474da3970f43.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/86596506bcf0a25aadab0091e16f2477.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/25f9f78e80131107a60e0d56c37a06a2.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/acd7dfc536b8ef1ddbe0b1fc8d63d007.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/135135766",
-   "base_item_id": 135135766,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_softcrash_02》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nワイヤーチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケース\n実際に出たエラー品から着想を得たデザインです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/fec25384d9832e56d43369e1c79c1c78.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/151536837",
-   "base_item_id": 151536837,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_standby-error_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nワイヤーチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケース\n製作中に出たエラー品から着想を得たデザインです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
+    "https://baseec-img-mng.akamaized.net/images/item/origin/fec25384d9832e56d43369e1c79c1c78.jpg",
     "https://baseec-img-mng.akamaized.net/images/item/origin/3bb06e9092f6c84a488940ad5b669428.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/98def0fcfd433da136b1dbdba2b6c7a3.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/135484565",
-   "base_item_id": 135484565,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_standby-error_02》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nワイヤーチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケース\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/fd10ac09977d3c2801c74d2d4e7e4d0f.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/4d203189a3f852f8864511f315de8186.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/749887e34fbe61858187be5cfbdd44b8.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/141852377",
-   "base_item_id": 141852377,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_unknownmod_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材、レーザーディスク\nボールチェーン付き\n\nターコイズ×ホワイト×ホログラム×％シルバー\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材、レーザーディスク",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/97e17aead47decb245ab73ae41426617.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/66bf064fd363fc920ab3cd136cce14d1.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/91f74116ea14e101ffdf008fdc958fbc.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/112356735",
-   "base_item_id": 112356735,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_unknownmod_02》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材、レーザーディスク\nボールチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材、レーザーディスク",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/10c7ed370a16d95e8667e5560e880efc.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/112565509",
-   "base_item_id": 112565509,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_unknownmod_03》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材、レーザーディスク\nボールチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材、レーザーディスク",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
+    "https://baseec-img-mng.akamaized.net/images/item/origin/10c7ed370a16d95e8667e5560e880efc.jpg",
     "https://baseec-img-mng.akamaized.net/images/item/origin/3e20b49b7eb88e8a2a0dac04383f41be.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/1412f8b7e41deed6794cf8f06682ae12.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/123216517",
-   "base_item_id": 123216517,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_unknownmod_04》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/833f95faccfea268b20629605c068574.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/134525242",
-   "base_item_id": 134525242,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_vaperwave_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもokですし飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
+    "https://baseec-img-mng.akamaized.net/images/item/origin/833f95faccfea268b20629605c068574.jpg",
     "https://baseec-img-mng.akamaized.net/images/item/origin/92a578561ca1bb162d0b99f48db01334.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/59cebad6a1c06d05afb8de83454c43b3.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/c424240137a3fc276efb597524712d9b.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/3d66df388312f342692e84f2dee10d7a.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/109080280",
-   "base_item_id": 109080280,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_vaperwave_02》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもokですし飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/0cf1c8e0a97f5e1aa3ccae0f60f2b289.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/681c64ae15449e9a8edf8a21ba0f6d39.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/109347876",
-   "base_item_id": 109347876,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_vaperwave_04》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもokですし飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/34d89bb7f8818e82e286504878db5c3b.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/f7c4234fe5db8545908adb1cd9f843ba.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/110317033",
-   "base_item_id": 110317033,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_vaporwave_05》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nボールチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケースです\n実際にお使いいただいてもokですし飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/aea0cc8ee706066e1fc53fbd59083449.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/36fe76d9862521bc13c32a70d623c324.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/111128640",
-   "base_item_id": 111128640,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_wind-at-poolside_01》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nワイヤーチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケース\n制作中に出たエラー品から着想を得たデザインです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/1c90c8651c4fec527909f978fbc32ead.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/1e91f1fc1c45065547621affde1127c5.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/136425639",
-   "base_item_id": 136425639,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "《Internet Debris_[Unit_404]_wind-at-poolside_02》(1点ものパスケース)",
-   "year": null,
-   "description": "サイズ:115×75×17mm\n素材:アクリル材\nワイヤーチェーン付き\n\nインターネットモチーフのプラモデル風の1点ものパスケース\n制作中に出たエラー品から着想を得たデザインです\n実際にお使いいただいてもok且つ飾ってもかわいい小作品です",
-   "material": "アクリル材",
-   "size": "115×75×17mm",
-   "price": 9900,
-   "sold_out": true,
-   "images": [
     "https://baseec-img-mng.akamaized.net/images/item/origin/940a751a060c9760df70142cec65e654.jpg"
    ],
    "sources": [
     "base"
    ],
    "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/141852571",
-   "base_item_id": 141852571,
+   "source_url": null,
+   "base_item_id": null,
    "tagboat_product_id": null,
    "tagboat_url": null,
    "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
+   "series": "Internet Debris",
+   "photo_candidates": [],
+   "variations": [
+    {
+     "name": "cyber-respawn_01",
+     "title": "《Internet Debris_[Unit_404]_ cyber-respawn_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/18e40977be8a4137622c2bcf979a8c2e.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/faf72790cdae816f9e76397d2c0d4f1f.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/136413166",
+     "base_item_id": 136413166
+    },
+    {
+     "name": "idle-glow_01",
+     "title": "《Internet Debris_[Unit_404]_ idle-glow_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/83283957e5436b67dce47e9a94fc5d8b.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/8fdd5321918e0bceb0b7e86b1231e7b0.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/54ade04bd08c29146541d5d3954d4ff4.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/135159862",
+     "base_item_id": 135159862
+    },
+    {
+     "name": "404-blue-found_01",
+     "title": "《Internet Debris_[Unit_404]_404-blue-found_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/e80a593edb0aa61dcefc961a14419266.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/1e25995c02912ec0b9e0c80311447e0d.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/115962067",
+     "base_item_id": 115962067
+    },
+    {
+     "name": "404-blue-found_02",
+     "title": "《Internet Debris_[Unit_404]_404-blue-found_02》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/ac3e216ba8a283b4310c07961c143b1d.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/116797489",
+     "base_item_id": 116797489
+    },
+    {
+     "name": "after-image_01",
+     "title": "《Internet Debris_[Unit_404]_after-image_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/b055332a4c39ef2defc3616c67b4a592.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/83d424581781086f3c270fcd51be2132.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/6ca8936f2b9efdd5ef0cf16414adea8b.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/135485082",
+     "base_item_id": 135485082
+    },
+    {
+     "name": "angelchrome_01",
+     "title": "《Internet Debris_[Unit_404]_angelchrome_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/14d0c2e467b345b0afbe089f8eb3f57b.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/3bfae65dcabb8cc1c610f996e93d5421.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/119ac9565194b4de93b5c2e8e3c20c2c.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/110000304",
+     "base_item_id": 110000304
+    },
+    {
+     "name": "angelchrome_02",
+     "title": "《Internet Debris_[Unit_404]_angelchrome_02》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/d5693e34ba064e1e8cf6fa300c25035b.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/57b8b3c09df1a0e2a47a25ff304cb4e0.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/1b487f124d9fb9f6e9a38febf0a1a0cf.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/110207180",
+     "base_item_id": 110207180
+    },
+    {
+     "name": "angelchrome_04",
+     "title": "《Internet Debris_[Unit_404]_angelchrome_04》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/f820e14dba7632c4505048561fb9c658.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/123b52d03b5f028778853a6cf5d141b3.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/3dfba8a1e078680084889fa8e383d0a8.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/113196981",
+     "base_item_id": 113196981
+    },
+    {
+     "name": "angelcloud_02",
+     "title": "《Internet Debris_[Unit_404]_angelcloud_02》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/e2ca28f9e47b924b136940ae9e18fc99.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/19ad05b6c322b55126a74598c52d9378.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材、レーザーディスク",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/112745135",
+     "base_item_id": 112745135
+    },
+    {
+     "name": "angelcloud_03",
+     "title": "《Internet Debris_[Unit_404]_angelcloud_03》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/6c2746c30224d4bfe41021a26042801d.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/003e63cc9493bde14705f0fdda56e8a8.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/24ffe67b743ea2752e8c718e2cb063b8.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/30d03d7e4b367d456d014bafae59af48.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/116319810",
+     "base_item_id": 116319810
+    },
+    {
+     "name": "angelcloud_04",
+     "title": "《Internet Debris_[Unit_404]_angelcloud_04》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/c61976006c6da761e08edd48255a4f77.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/3db4608a428a40a5f93be54f2bbee924.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/12104c9ee8df3a965864198b8ac30a8c.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/116319835",
+     "base_item_id": 116319835
+    },
+    {
+     "name": "angelcloud_05",
+     "title": "《Internet Debris_[Unit_404]_angelcloud_05》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/1fc2294917f686c79e24efa73048ea01.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/46716f77c53a4f8316dbb1e290832ae7.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/136749095",
+     "base_item_id": 136749095
+    },
+    {
+     "name": "angelicerror_01",
+     "title": "《Internet Debris_[Unit_404]_angelicerror_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/02421cd69801ad7ac315314c77be3884.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/92111239332b511e2f1ecb6a9900a64a.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/c682d1a313e04f97dcb794718b4b8789.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/114219503",
+     "base_item_id": 114219503
+    },
+    {
+     "name": "angelicerror_03",
+     "title": "《Internet Debris_[Unit_404]_angelicerror_03》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/f3ce63ae29cf6cd43d51595dc657e49d.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/141853208",
+     "base_item_id": 141853208
+    },
+    {
+     "name": "blackout_01",
+     "title": "《Internet Debris_[Unit_404]_blackout_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/51313ee2e1d64375835cb29741231ed3.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/113027921",
+     "base_item_id": 113027921
+    },
+    {
+     "name": "blankdrive_01",
+     "title": "《Internet Debris_[Unit_404]_blankdrive_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/cf3a052422f5d9de685f1412781a0501.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/cba2c4e6b12df09e707bb18d756f03ad.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/113028356",
+     "base_item_id": 113028356
+    },
+    {
+     "name": "blue-buffer_01",
+     "title": "《Internet Debris_[Unit_404]_blue-buffer_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/a8e053685a8a72719a76090785d98b87.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/150be670b0ab6e0ceccae6e38be0c5ea.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/21ecb61c6ae4c12157c7089fd54ac961.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/136847991",
+     "base_item_id": 136847991
+    },
+    {
+     "name": "bluemod_01",
+     "title": "《Internet Debris_[Unit_404]_bluemod_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/5df1300e7fe931f90db1c53f4d3938ea.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/134525146",
+     "base_item_id": 134525146
+    },
+    {
+     "name": "bondi-blue_01",
+     "title": "《Internet Debris_[Unit_404]_bondi-blue_01》 (1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/e06698de36025074ca6a4e9b72e2b99c.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/ac4ff9a50f797ab5045835d9722003e9.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/141850516",
+     "base_item_id": 141850516
+    },
+    {
+     "name": "depth-buffer_01",
+     "title": "《Internet Debris_[Unit_404]_depth-buffer_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/1b829633b58bbd073948374ca0cc57bc.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/ee4c6779c863e410522e9eabd0bb8dda.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/137267735",
+     "base_item_id": 137267735
+    },
+    {
+     "name": "depth-overflow_01",
+     "title": "《Internet Debris_[Unit_404]_depth-overflow_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/d84fd0c65e7e627a700c0d2c69fa1c77.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/134885857",
+     "base_item_id": 134885857
+    },
+    {
+     "name": "depth-overflow_02",
+     "title": "《Internet Debris_[Unit_404]_depth-overflow_02》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/21f31b3b0ffeb0762b89c839cdde38d8.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/8f5fc3e55c72652691d97b8f0f7ae6f2.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/73da21950102be8cae72fe3879a5e797.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/c362783ca221dc240c09d346fb36e384.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/135045190",
+     "base_item_id": 135045190
+    },
+    {
+     "name": "dreamcore_01",
+     "title": "《Internet Debris_[Unit_404]_dreamcore_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/c30f3107434e7e93c643f728b9d61c94.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/2c277c944f9cc3e6379372f80ec2a5f1.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/136748768",
+     "base_item_id": 136748768
+    },
+    {
+     "name": "dustnode_02",
+     "title": "《Internet Debris_[Unit_404]_dustnode_02》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/89818d0d6adc1d5cfcd2ff7395903e6a.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/2c0b98a903185d9c47e4f5d37d187f92.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材、レーザーディスク",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/111715330",
+     "base_item_id": 111715330
+    },
+    {
+     "name": "errorblue_01",
+     "title": "《Internet Debris_[Unit_404]_errorblue_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/f04b74e55c22dac9a516287ccde223ba.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/99d8cb4d3b794d0cb3c7fca3f5dd3fee.jpg"
+     ],
+     "price": 8800,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/109355634",
+     "base_item_id": 109355634
+    },
+    {
+     "name": "errorhaze_01",
+     "title": "《Internet Debris_[Unit_404]_errorhaze_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/faa9621cda0a440df0b270c984bd224c.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/24ddfd92fa98981cac27628f0cb441b3.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/ca0d04eb51e736a7ec9fd1d3f3e33763.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/154ee9b88d6ba4c31a313debd4201d7b.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/111229096",
+     "base_item_id": 111229096
+    },
+    {
+     "name": "gamingjunk_01",
+     "title": "《Internet Debris_[Unit_404]_gamingjunk_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/d1aa6bdb8fe69eb95418020ba3f52bb0.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/37bc08bbe6e86f143f7757bbc50b738b.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/d0c5a8cd400187bf28fcc31656ce3ad7.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/dac4fc6c18b7e5b7ad47c0fa6afa2b89.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/79d969c7dc118d6847d55ee2332f6be8.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材、レーザーディスク",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/111228742",
+     "base_item_id": 111228742
+    },
+    {
+     "name": "glassmint_01",
+     "title": "《Internet Debris_[Unit_404]_glassmint_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/d1c5b9753a002a24cb804fac664c6c04.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/3c0e0f544dcbf81e27086b22da439aa6.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/a7c4ab1cac0844e5c6b17caae4b8d63e.jpg"
+     ],
+     "price": 8800,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/109006388",
+     "base_item_id": 109006388
+    },
+    {
+     "name": "gridmint_01",
+     "title": "《Internet Debris_[Unit_404]_gridmint_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/69a1ebc967ae8c24f5b0e2b6d47dacd1.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/09e3099afae7bf45e263da193f813d35.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/110508860",
+     "base_item_id": 110508860
+    },
+    {
+     "name": "hologlitch_01",
+     "title": "《Internet Debris_[Unit_404]_hologlitch_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/b62012a896ea6a92e7cd3fa0be901dda.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/2dd305e53b6273c88664e9100baff88a.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/109650046",
+     "base_item_id": 109650046
+    },
+    {
+     "name": "hologlitch_02",
+     "title": "《Internet Debris_[Unit_404]_hologlitch_02》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/5d02914c04d33a9486431d2eaa7791a0.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/9d15655eb2f61797351353209db4b623.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/110000261",
+     "base_item_id": 110000261
+    },
+    {
+     "name": "ice-smoke_01",
+     "title": "《Internet Debris_[Unit_404]_ice-smoke_01》 (1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/13cb6e954a296b9678f0d888ac1dd5ed.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/bf0eed6e59e6f22fbefefe91197736f3.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/141851302",
+     "base_item_id": 141851302
+    },
+    {
+     "name": "icenode_01",
+     "title": "《Internet Debris_[Unit_404]_icenode_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/77c52b6e6c31532d41b142c56b698383.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/9340a5001b78ae16cccd3dd4f0475734.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/109655297",
+     "base_item_id": 109655297
+    },
+    {
+     "name": "icenode_02",
+     "title": "《Internet Debris_[Unit_404]_icenode_02》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/454050db6ab6e7bf769e2b7e65854c9f.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/993a482be50bf1a82ab018240a431ac8.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/111715099",
+     "base_item_id": 111715099
+    },
+    {
+     "name": "idle-glow_02",
+     "title": "《Internet Debris_[Unit_404]_idle-glow_02》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/e7a0d3942bbf1cbb23e5329fb85a46e3.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/306426eb5d2271b6a897b1df2a00e5b2.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/3cca2fbb07c54e1a031231dec00a5228.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/136649440",
+     "base_item_id": 136649440
+    },
+    {
+     "name": "idle-glow_03",
+     "title": "《Internet Debris_[Unit_404]_idle-glow_03》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/2bac21c49bb9ad46977aba2ff626c945.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/af136c97ba638c59d29cf8591b758c28.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/141854513",
+     "base_item_id": 141854513
+    },
+    {
+     "name": "laserjunk_01",
+     "title": "《Internet Debris_[Unit_404]_laserjunk_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/ac5d77c157a7fdd5be795e90583722c2.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材、レーザーディスク",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/110813882",
+     "base_item_id": 110813882
+    },
+    {
+     "name": "limebit_03",
+     "title": "《Internet Debris_[Unit_404]_limebit_03》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/5150ad58f7247930fed1083601069b2f.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/857a4e91f498e6dd5fc50d7df390032f.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/111526382",
+     "base_item_id": 111526382
+    },
+    {
+     "name": "limebit_04",
+     "title": "《Internet Debris_[Unit_404]_limebit_04》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/7ff8224b69df0519e276f54181af06da.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/ce9b4913cb9bd342ce1bef529bf48c4f.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/112745256",
+     "base_item_id": 112745256
+    },
+    {
+     "name": "meme-says-hello_01",
+     "title": "《Internet Debris_[Unit_404]_meme-says-hello_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/0b9356a15bdc5d4ba1a664d7a2c49fe2.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/134364806",
+     "base_item_id": 134364806
+    },
+    {
+     "name": "muted-signal_01",
+     "title": "《Internet Debris_[Unit_404]_muted-signal_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/d3647b9684646c9d7aad0109e06433e4.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/f18097e7e55ba7de59480f5d50ae5a0c.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/4911c8f09db9119ec2ea6a6d22ab4697.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/135913085",
+     "base_item_id": 135913085
+    },
+    {
+     "name": "muted-signal_02",
+     "title": "《Internet Debris_[Unit_404]_muted-signal_02》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/2472bad57b0620821092f0f5ac08fd7f.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/136026701",
+     "base_item_id": 136026701
+    },
+    {
+     "name": "mutemint_01",
+     "title": "《Internet Debris_[Unit_404]_mutemint_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/0e0d00401e28a181abe171e80981b7ea.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/109346899",
+     "base_item_id": 109346899
+    },
+    {
+     "name": "neon-cache_01",
+     "title": "《Internet Debris_[Unit_404]_neon-cache_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/93a90f3c176484600d059ad3da48220d.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/4d4cbfc7f1ad74f30df274c437835648.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/e45ab46522842989534a2e9b21875034.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/135484107",
+     "base_item_id": 135484107
+    },
+    {
+     "name": "neoncore_01",
+     "title": "《Internet Debris_[Unit_404]_neoncore_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/e65ec79ba6307406992a02029932df63.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/6bdc91ff15e4b1e1ce4a1f0d34d1ffd8.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/112745516",
+     "base_item_id": 112745516
+    },
+    {
+     "name": "neongreen_01",
+     "title": "《Internet Debris_[Unit_404]_neongreen_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/4c8118058b0ea0c0ee1660269a24a438.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/269dc88465b398f00c8d0f69c3f70e6c.jpg"
+     ],
+     "price": 8800,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/108841151",
+     "base_item_id": 108841151
+    },
+    {
+     "name": "nullice_01",
+     "title": "《Internet Debris_[Unit_404]_nullice_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/07500d344232bad2b4cb466afb4f58ab.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/3b9fe8639bbe5264a7d1e8e12449fa31.jpg"
+     ],
+     "price": 8800,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/109647822",
+     "base_item_id": 109647822
+    },
+    {
+     "name": "nullice_02+noise",
+     "title": "《Internet Debris_[Unit_404]_nullice_02+noise》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/2cfce1dcc7331499bc9121185c9d9d8f.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/c7044618e3e2d0ef774ddea6dfbc58e5.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/f894545829c579f441b077f0b7c020c0.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/110508680",
+     "base_item_id": 110508680
+    },
+    {
+     "name": "nullice_03",
+     "title": "《Internet Debris_[Unit_404]_nullice_03》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/5a824a1f2b3b32ed1e4cb1a397021320.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/b4b7cef9bbf7a24c4b0d4f01dfb8990a.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/111521136",
+     "base_item_id": 111521136
+    },
+    {
+     "name": "nullsilver_01",
+     "title": "《Internet Debris_[Unit_404]_nullsilver_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/ef1bc233d64e379d1864341f4e9e3465.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/d52bbf1a8246c2f06c2fdb49e3c30c5c.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/5864696383509ee74e44e6a21837c512.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/110814040",
+     "base_item_id": 110814040
+    },
+    {
+     "name": "offcore_01",
+     "title": "《Internet Debris_[Unit_404]_offcore_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/c437472f33d62a9c92ad141ac845e90a.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/4f18ce81db5f9cfdb88fa173b696774a.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/d03639f9d9a54c2a3b386aaba703908e.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/bb0f49af6dcbf27ef33bd77b1e6a6da0.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/052de7474b2fd080b35a0e1c98d02539.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/38c7f334dd56e3849a54ad4c719f3775.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/110814625",
+     "base_item_id": 110814625
+    },
+    {
+     "name": "offcore_02",
+     "title": "《Internet Debris_[Unit_404]_offcore_02》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/af155342fec1f92996c71e23830c1fe0.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/7920cd10cd06faee19b7233ef36af0c2.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/b816669a7f5c2018c59d3458365d981d.png"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/113027294",
+     "base_item_id": 113027294
+    },
+    {
+     "name": "post-hello_01",
+     "title": "《Internet Debris_[Unit_404]_post-hello_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/363f5174344d75febf44f7af42b7d15d.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/c8ac2de7e6d06e89c6a469e1494047b8.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/135485000",
+     "base_item_id": 135485000
+    },
+    {
+     "name": "signal-fade_01",
+     "title": "《Internet Debris_[Unit_404]_signal-fade_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/332c797a307abb7f5ee924538c893b2c.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/136847902",
+     "base_item_id": 136847902
+    },
+    {
+     "name": "sleepblue_02",
+     "title": "《Internet Debris_[Unit_404]_sleepblue_02》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/75a123dcd46bacb47ab78190ce0b1daf.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/89a8d51d5d4271de95a2d3f0c36dd838.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/110207007",
+     "base_item_id": 110207007
+    },
+    {
+     "name": "sleepmint_01",
+     "title": "《Internet Debris_[Unit_404]_sleepmint_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/459ba602c7682735b096f9d83dcb7411.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/57560bc5caca500bc07963cb1e1197d9.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/110316993",
+     "base_item_id": 110316993
+    },
+    {
+     "name": "softcrash_01",
+     "title": "《Internet Debris_[Unit_404]_softcrash_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/b8c5f50de6329f32fe59474da3970f43.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/86596506bcf0a25aadab0091e16f2477.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/25f9f78e80131107a60e0d56c37a06a2.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/acd7dfc536b8ef1ddbe0b1fc8d63d007.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/135135766",
+     "base_item_id": 135135766
+    },
+    {
+     "name": "softcrash_02",
+     "title": "《Internet Debris_[Unit_404]_softcrash_02》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/fec25384d9832e56d43369e1c79c1c78.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/151536837",
+     "base_item_id": 151536837
+    },
+    {
+     "name": "standby-error_01",
+     "title": "《Internet Debris_[Unit_404]_standby-error_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/3bb06e9092f6c84a488940ad5b669428.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/98def0fcfd433da136b1dbdba2b6c7a3.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/135484565",
+     "base_item_id": 135484565
+    },
+    {
+     "name": "standby-error_02",
+     "title": "《Internet Debris_[Unit_404]_standby-error_02》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/fd10ac09977d3c2801c74d2d4e7e4d0f.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/4d203189a3f852f8864511f315de8186.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/749887e34fbe61858187be5cfbdd44b8.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/141852377",
+     "base_item_id": 141852377
+    },
+    {
+     "name": "unknownmod_01",
+     "title": "《Internet Debris_[Unit_404]_unknownmod_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/97e17aead47decb245ab73ae41426617.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/66bf064fd363fc920ab3cd136cce14d1.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/91f74116ea14e101ffdf008fdc958fbc.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材、レーザーディスク",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/112356735",
+     "base_item_id": 112356735
+    },
+    {
+     "name": "unknownmod_02",
+     "title": "《Internet Debris_[Unit_404]_unknownmod_02》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/10c7ed370a16d95e8667e5560e880efc.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材、レーザーディスク",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/112565509",
+     "base_item_id": 112565509
+    },
+    {
+     "name": "unknownmod_03",
+     "title": "《Internet Debris_[Unit_404]_unknownmod_03》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/3e20b49b7eb88e8a2a0dac04383f41be.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/1412f8b7e41deed6794cf8f06682ae12.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材、レーザーディスク",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/123216517",
+     "base_item_id": 123216517
+    },
+    {
+     "name": "unknownmod_04",
+     "title": "《Internet Debris_[Unit_404]_unknownmod_04》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/833f95faccfea268b20629605c068574.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/134525242",
+     "base_item_id": 134525242
+    },
+    {
+     "name": "vaperwave_01",
+     "title": "《Internet Debris_[Unit_404]_vaperwave_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/92a578561ca1bb162d0b99f48db01334.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/59cebad6a1c06d05afb8de83454c43b3.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/c424240137a3fc276efb597524712d9b.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/3d66df388312f342692e84f2dee10d7a.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/109080280",
+     "base_item_id": 109080280
+    },
+    {
+     "name": "vaperwave_02",
+     "title": "《Internet Debris_[Unit_404]_vaperwave_02》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/0cf1c8e0a97f5e1aa3ccae0f60f2b289.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/681c64ae15449e9a8edf8a21ba0f6d39.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/109347876",
+     "base_item_id": 109347876
+    },
+    {
+     "name": "vaperwave_04",
+     "title": "《Internet Debris_[Unit_404]_vaperwave_04》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/34d89bb7f8818e82e286504878db5c3b.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/f7c4234fe5db8545908adb1cd9f843ba.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/110317033",
+     "base_item_id": 110317033
+    },
+    {
+     "name": "vaporwave_05",
+     "title": "《Internet Debris_[Unit_404]_vaporwave_05》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/aea0cc8ee706066e1fc53fbd59083449.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/36fe76d9862521bc13c32a70d623c324.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/111128640",
+     "base_item_id": 111128640
+    },
+    {
+     "name": "wind-at-poolside_01",
+     "title": "《Internet Debris_[Unit_404]_wind-at-poolside_01》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/1c90c8651c4fec527909f978fbc32ead.jpg",
+      "https://baseec-img-mng.akamaized.net/images/item/origin/1e91f1fc1c45065547621affde1127c5.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/136425639",
+     "base_item_id": 136425639
+    },
+    {
+     "name": "wind-at-poolside_02",
+     "title": "《Internet Debris_[Unit_404]_wind-at-poolside_02》(1点ものパスケース)",
+     "images": [
+      "https://baseec-img-mng.akamaized.net/images/item/origin/940a751a060c9760df70142cec65e654.jpg"
+     ],
+     "price": 9900,
+     "sold_out": true,
+     "material": "アクリル材",
+     "size": "115×75×17mm",
+     "source": "base",
+     "source_url": "https://kiyunamura.thebase.in/items/141852571",
+     "base_item_id": 141852571
+    }
+   ],
+   "note": "BASEで1点ものとして個別販売されていた全70バリエーションを1エントリに集約（2026-12-03）。価格は66点が¥9,900、4点が¥8,800。全点SOLD OUT。素材は63点がアクリル材、7点がアクリル材・レーザーディスク。各バリエーションの写真・価格・販売元は variations 内に保持。"
   },
   {
    "title": "《今日のペンライト》(2025〜)",
@@ -4607,7 +4019,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "note": "日付別の「今日のペンライト」はそれぞれ別作品（本人確認 2026-12-03）。"
   },
   {
    "title": "《刺繍57577_01.doc》(202X)",
@@ -4867,114 +4280,6 @@
    "source": "base",
    "source_url": "https://kiyunamura.thebase.in/items/161882748",
    "base_item_id": 161882748,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "【委託】図面アクリルキーホルダー",
-   "year": null,
-   "description": "【岡本健作(床下重工)委託商品】\nTwitter @tokoshita_\n\n素材:アクリル材、ボールチェーン、UVプリント",
-   "material": "アクリル材、ボールチェーン、UVプリント",
-   "size": null,
-   "price": 1320,
-   "sold_out": true,
-   "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/d6bb05fe23a2a3758577cc2af37ca9be.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/5e1f64925e87d0df3d57aca0003091f6.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/41848005",
-   "base_item_id": 41848005,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "【委託】図面柄Tシャツ",
-   "year": null,
-   "description": "健作(床下重工)委託商品】\nTwitter @tokoshita_\n\n「ハウジング柄」だそうです\n私はよく知らないのでわかりません\n\nサイズ\nM:身丈70/身幅52/肩幅47/袖丈20\nL: 身丈74/身幅55/肩幅50/袖丈22",
-   "material": null,
-   "size": null,
-   "price": 3300,
-   "sold_out": true,
-   "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/20688962080359664f32e4ef01637701.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/bc0b2a8a9ccbc676798e1aad55dcdf0c.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/7ddc8f6a9db34e626ba383e1445f7205.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/74e105228d35626f2c0a50c12ed7779f.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/51672599",
-   "base_item_id": 51672599,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "【委託】図面柄iPhoneケース(ノズル柄)",
-   "year": null,
-   "description": "【岡本健作(床下重工)委託商品】\nTwitter @tokoshita_\n\n対応機種:iPhone12 Pro\n素材:TPU、UVプリント\nカラー:クリア素材に黒インク",
-   "material": "TPU、UVプリント",
-   "size": null,
-   "price": 3300,
-   "sold_out": true,
-   "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/ce44628a907e50cb2a9042564d87b330.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/c78140f3f4872000962b7576fd58ddb9.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/19b01ce6807f86f8c5e1a049d7cc3f8b.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/51670472",
-   "base_item_id": 51670472,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "お気持ちソックス",
-   "year": null,
-   "description": "サイズ:23~25cm/25~27cm\n文言バリエーション一覧:帰りたい/あとで殴る/いや限界/しばくぞ/結構キてる/分かってんのか/ふざけるな/どけ/しらんけど/知らんがな\nカラー:黒地×白刺繍/白地×黒刺繍\n\n足元からお気持ちを表明できる靴下を作りました\nチクチク言葉です 刺繍だけに\n靴下って滑りやすいからいやですね\n\n2023/03/17 アップデート情報:文言ラインナップに「しらんけど」「知らんがな」を追加しました。\n\n※こちらの製品は受注を受けてから製作されるため半月〜1ヶ月ほど製作にお時間をいただきます。ご了承ください。",
-   "material": null,
-   "size": "23~25cm/25~27cm",
-   "price": 1980,
-   "sold_out": true,
-   "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/2ae4a5b4e17aabb3d7695cd8b2a775e4.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/f32359c3dd0c0f28a58b12f37df204e4.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/c02c5b7c9ea14e85b81785cd5529b6d8.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/d99db0a9db13609d0b93d2eee829d002.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/1ea9693e214a133247cec3ab35871888.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/41a951bf794f673fbbf8c16e6e341535.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/c99393ed451715941007c974922e4dac.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/615a44e0cc37144bc2d4063a4fb9f4c9.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/9ee4164f69429afdd421f9fbfb953362.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/7fa725d56eaf65be922cc23b0f215778.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/bbe1993944fbf8d407399321186cc959.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/43555028",
-   "base_item_id": 43555028,
    "tagboat_product_id": null,
    "tagboat_url": null,
    "campfire_url": null,
@@ -6317,7 +5622,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "note": "「作家用ペンライト」とは別作品（本人確認 2026-12-03）。"
   },
   {
    "title": "作品集「#これでフォロワー減りました」",
@@ -6413,30 +5719,6 @@
    "base_item_id": null,
    "tagboat_product_id": 79220,
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=79220",
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": []
-  },
-  {
-   "title": "例のお気持ちソックス",
-   "year": null,
-   "description": "サイズ:約23〜25cm/約25〜27cm\nカラー:黒地×白刺繍/白地×黒刺繍\n\n例のお気持ちソックスです。\n\n※こちらの製品は受注を受けてから製作されるため半月〜1ヶ月ほど製作にお時間をいただきます。ご了承ください。",
-   "material": null,
-   "size": "約23〜25cm/約25〜27cm",
-   "price": 1980,
-   "sold_out": true,
-   "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/773d9ab0a9bc3c045031680d606d13af.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/0d1263dfe2dd3f893cb79770f649595f.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/74117640",
-   "base_item_id": 74117640,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
    "campfire_url": null,
    "series": null,
    "photo_candidates": []
@@ -7737,7 +7019,8 @@
    "tagboat_url": null,
    "campfire_url": null,
    "series": null,
-   "photo_candidates": []
+   "photo_candidates": [],
+   "note": "CAMPFIRE特別エディションの「透過銃 whereabouts_of_me形式」とは別作品（本人確認 2026-12-03）。"
   },
   {
    "title": "過去ノベルティ《laundry_debris: prototype》",
@@ -8071,6 +7354,494 @@
    "campfire_url": null,
    "series": null,
    "photo_candidates": []
+  },
+  {
+   "title": "作家用ペンライト",
+   "year": null,
+   "description": null,
+   "material": null,
+   "size": null,
+   "price": 5500,
+   "sold_out": false,
+   "images": [
+    "https://baseec-img-mng.akamaized.net/images/item/origin/75b19440024d2d252b7c230cd934b00b.jpg"
+   ],
+   "sources": [
+    "sangatsu"
+   ],
+   "source": "sangatsu",
+   "source_url": "https://www.sangatsu.net/items/127186952",
+   "base_item_id": null,
+   "tagboat_product_id": null,
+   "tagboat_url": null,
+   "campfire_url": null,
+   "series": null,
+   "photo_candidates": [],
+   "note": "「仕事用ペンライト」とは別作品（本人確認 2026-12-03）。",
+   "image_local": "data/work-sangatsu-penlight-sakka.jpg",
+   "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/127186952）掲載の商品写真。CDN原寸が削除されていたため、同一ファイルのWayback Machine保存コピー（2026-01-24カテゴリページスナップショット経由）から取得"
+  },
+  {
+   "title": "今日のペンライト_20250927",
+   "year": 2025,
+   "description": null,
+   "material": null,
+   "size": null,
+   "price": 5500,
+   "sold_out": false,
+   "images": [
+    "https://baseec-img-mng.akamaized.net/images/item/origin/cd8e47d65ea55aee86d15d963ba5cd07.jpg"
+   ],
+   "sources": [
+    "sangatsu"
+   ],
+   "source": "sangatsu",
+   "source_url": "https://www.sangatsu.net/items/127187065",
+   "base_item_id": null,
+   "tagboat_product_id": null,
+   "tagboat_url": null,
+   "campfire_url": null,
+   "series": null,
+   "photo_candidates": [],
+   "image_local": "data/work-sangatsu-penlight-20250927.jpg",
+   "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/127187065）掲載の商品写真"
+  },
+  {
+   "title": "今日のペンライト_20251004",
+   "year": 2025,
+   "description": null,
+   "material": null,
+   "size": null,
+   "price": 5500,
+   "sold_out": true,
+   "images": [
+    "https://baseec-img-mng.akamaized.net/images/item/origin/07e08e0ed941edef2268b94205be4af1.jpg"
+   ],
+   "sources": [
+    "sangatsu"
+   ],
+   "source": "sangatsu",
+   "source_url": "https://www.sangatsu.net/items/127186772",
+   "base_item_id": null,
+   "tagboat_product_id": null,
+   "tagboat_url": null,
+   "campfire_url": null,
+   "series": null,
+   "photo_candidates": [],
+   "image_local": "data/work-sangatsu-penlight-20251004.jpg",
+   "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/127186772）掲載の商品写真"
+  },
+  {
+   "title": "《Fragmented Print Study Cup_01》(2024)",
+   "year": 2024,
+   "description": "サイズ:直径80mm、高さ110mm\n素材:陶器\n1点もの湯呑み、サイン入り",
+   "material": "陶器",
+   "size": "直径80mm、高さ110mm",
+   "price": 11000,
+   "sold_out": false,
+   "images": [
+    "https://baseec-img-mng.akamaized.net/images/item/origin/a27cedf95259b5e1a58e1a3ec35a2e2c.jpg"
+   ],
+   "sources": [
+    "sangatsu"
+   ],
+   "source": "sangatsu",
+   "source_url": "https://www.sangatsu.net/items/126707805",
+   "base_item_id": null,
+   "tagboat_product_id": null,
+   "tagboat_url": null,
+   "campfire_url": null,
+   "series": null,
+   "photo_candidates": [],
+   "image_local": "data/work-sangatsu-fragmented-cup-01.jpg",
+   "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/126707805）掲載の商品写真。CDN原寸が削除されていたため、同一ファイルのWayback Machine保存コピー（2026-01-24カテゴリページスナップショット経由）から取得"
+  },
+  {
+   "title": "冬毛のパソコン02(BSoD)",
+   "year": null,
+   "description": null,
+   "material": null,
+   "size": null,
+   "price": 66000,
+   "sold_out": false,
+   "images": [
+    "https://baseec-img-mng.akamaized.net/images/item/origin/24fbee71abcba41a6dd9c6154d14849e.jpg"
+   ],
+   "sources": [
+    "sangatsu"
+   ],
+   "source": "sangatsu",
+   "source_url": "https://www.sangatsu.net/items/126707802",
+   "base_item_id": null,
+   "tagboat_product_id": null,
+   "tagboat_url": null,
+   "campfire_url": null,
+   "series": null,
+   "photo_candidates": [],
+   "image_local": "data/work-sangatsu-fuyuge-pc-02.jpg",
+   "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/126707802）掲載の商品写真。CDN原寸が削除されていたため、同一ファイルのWayback Machine保存コピー（2026-01-24カテゴリページスナップショット経由）から取得"
+  },
+  {
+   "title": "Windows10の位牌",
+   "year": null,
+   "description": null,
+   "material": null,
+   "size": null,
+   "price": 44000,
+   "sold_out": true,
+   "images": [
+    "https://baseec-img-mng.akamaized.net/images/item/origin/23c8d100c0b88e33d1647df6e6b86fe0.jpg"
+   ],
+   "sources": [
+    "sangatsu"
+   ],
+   "source": "sangatsu",
+   "source_url": "https://www.sangatsu.net/items/126707806",
+   "base_item_id": null,
+   "tagboat_product_id": null,
+   "tagboat_url": null,
+   "campfire_url": null,
+   "series": null,
+   "photo_candidates": [],
+   "image_local": "data/work-sangatsu-windows10-ihai.jpg",
+   "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/126707806）掲載の商品写真"
+  },
+  {
+   "title": "マウスカーソル_mini_prototype01.cur",
+   "year": null,
+   "description": null,
+   "material": null,
+   "size": null,
+   "price": 22000,
+   "sold_out": true,
+   "images": [
+    "https://baseec-img-mng.akamaized.net/images/item/origin/815da978d242d178f91dcdc219a19a93.jpg"
+   ],
+   "sources": [
+    "sangatsu"
+   ],
+   "source": "sangatsu",
+   "source_url": "https://www.sangatsu.net/items/107941152",
+   "base_item_id": null,
+   "tagboat_product_id": null,
+   "tagboat_url": null,
+   "campfire_url": null,
+   "series": null,
+   "photo_candidates": [],
+   "image_local": "data/work-sangatsu-cursor-mini-prototype01.jpg",
+   "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/107941152）掲載の商品写真"
+  },
+  {
+   "title": "《不定愁訴》(2022)",
+   "year": 2022,
+   "description": null,
+   "material": null,
+   "size": null,
+   "price": 27500,
+   "sold_out": true,
+   "images": [
+    "https://baseec-img-mng.akamaized.net/images/item/origin/ba8a9ea2da0c7694939e5868a697847c.jpg"
+   ],
+   "sources": [
+    "sangatsu"
+   ],
+   "source": "sangatsu",
+   "source_url": "https://www.sangatsu.net/items/70735153",
+   "base_item_id": null,
+   "tagboat_product_id": null,
+   "tagboat_url": null,
+   "campfire_url": null,
+   "series": null,
+   "photo_candidates": [],
+   "image_local": "data/work-sangatsu-futeishuso.jpg",
+   "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/70735153）掲載の商品写真"
+  },
+  {
+   "title": "《エラーで表示されない位牌(404 Not Found)》",
+   "year": null,
+   "description": null,
+   "material": null,
+   "size": null,
+   "price": 44000,
+   "sold_out": false,
+   "images": [
+    "https://baseec-img-mng.akamaized.net/images/item/origin/0e4cfaaf1da1c4010261d389d64be339.jpg",
+    "https://baseec-img-mng.akamaized.net/images/item/origin/5a7af85b8eb87e9087c2e29721a9a93f.jpg"
+   ],
+   "sources": [
+    "sangatsu"
+   ],
+   "source": "sangatsu",
+   "source_url": "https://sangatsu.shopselect.net/categories/3056901",
+   "base_item_id": null,
+   "tagboat_product_id": null,
+   "tagboat_url": null,
+   "campfire_url": null,
+   "series": null,
+   "photo_candidates": [],
+   "variants": [
+    "mute-blue",
+    "glass-color"
+   ],
+   "variant_note": "カラーバリエーション全4色（本人確認）。自家通販（BASE）では4色を1つの商品ページで販売していたが、その商品ページは今回のBASEクロール（289件取得分）には含まれておらず統合できなかった。アトリエ三月通販で名称を確認できたのは mute-blue / glass-color の2色のみで、残り2色の名称は出典未確認のため未記載。",
+   "image_local": "data/work-sangatsu-404-mute-blue.jpg",
+   "image_source": "アトリエ三月通販の各色商品ページ掲載写真：mute-blue（items/126707808、data/work-sangatsu-404-mute-blue.jpg）／glass-color（items/126707807、data/work-sangatsu-404-glass-color.jpg。CDN原寸が削除されていたため同一ファイルのWayback Machine保存コピーから取得）。本人のBASE（杞憂代理店）の4色バリエーション商品ページは現行ショップ・クロール289件のいずれでも確認できなかったため、三月側の2色写真で代替した"
+  },
+  {
+   "title": "お気持ちソックス",
+   "year": null,
+   "description": "サイズ:23~25cm/25~27cm\n文言バリエーション一覧:帰りたい/あとで殴る/いや限界/しばくぞ/結構キてる/分かってんのか/ふざけるな/どけ/しらんけど/知らんがな\nカラー:黒地×白刺繍/白地×黒刺繍\n\n足元からお気持ちを表明できる靴下を作りました\nチクチク言葉です 刺繍だけに\n靴下って滑りやすいからいやですね\n\n2023/03/17 アップデート情報:文言ラインナップに「しらんけど」「知らんがな」を追加しました。\n\n※こちらの製品は受注を受けてから製作されるため半月〜1ヶ月ほど製作にお時間をいただきます。ご了承ください。",
+   "material": null,
+   "size": "23~25cm/25~27cm",
+   "price": 1980,
+   "sold_out": true,
+   "images": [
+    "https://baseec-img-mng.akamaized.net/images/item/origin/2ae4a5b4e17aabb3d7695cd8b2a775e4.jpg",
+    "https://baseec-img-mng.akamaized.net/images/item/origin/f32359c3dd0c0f28a58b12f37df204e4.jpg",
+    "https://baseec-img-mng.akamaized.net/images/item/origin/c02c5b7c9ea14e85b81785cd5529b6d8.jpg",
+    "https://baseec-img-mng.akamaized.net/images/item/origin/d99db0a9db13609d0b93d2eee829d002.jpg",
+    "https://baseec-img-mng.akamaized.net/images/item/origin/1ea9693e214a133247cec3ab35871888.jpg",
+    "https://baseec-img-mng.akamaized.net/images/item/origin/41a951bf794f673fbbf8c16e6e341535.jpg",
+    "https://baseec-img-mng.akamaized.net/images/item/origin/c99393ed451715941007c974922e4dac.jpg",
+    "https://baseec-img-mng.akamaized.net/images/item/origin/615a44e0cc37144bc2d4063a4fb9f4c9.jpg",
+    "https://baseec-img-mng.akamaized.net/images/item/origin/9ee4164f69429afdd421f9fbfb953362.jpg",
+    "https://baseec-img-mng.akamaized.net/images/item/origin/7fa725d56eaf65be922cc23b0f215778.jpg",
+    "https://baseec-img-mng.akamaized.net/images/item/origin/bbe1993944fbf8d407399321186cc959.jpg"
+   ],
+   "sources": [
+    "base"
+   ],
+   "source": "base",
+   "source_url": "https://kiyunamura.thebase.in/items/43555028",
+   "base_item_id": 43555028,
+   "tagboat_product_id": null,
+   "tagboat_url": null,
+   "campfire_url": null,
+   "series": null,
+   "photo_candidates": [],
+   "note": "通常版。TV番組「イキスギさん」で作ったデザインの「例のお気持ちソックス」とは別商品（本人確認 2026-12-03）"
+  },
+  {
+   "title": "例のお気持ちソックス",
+   "year": null,
+   "description": "サイズ:約23〜25cm/約25〜27cm\nカラー:黒地×白刺繍/白地×黒刺繍\n\n例のお気持ちソックスです。\n\n※こちらの製品は受注を受けてから製作されるため半月〜1ヶ月ほど製作にお時間をいただきます。ご了承ください。",
+   "material": null,
+   "size": "約23〜25cm/約25〜27cm",
+   "price": 1980,
+   "sold_out": true,
+   "images": [
+    "https://baseec-img-mng.akamaized.net/images/item/origin/773d9ab0a9bc3c045031680d606d13af.jpg",
+    "https://baseec-img-mng.akamaized.net/images/item/origin/0d1263dfe2dd3f893cb79770f649595f.jpg"
+   ],
+   "sources": [
+    "base"
+   ],
+   "source": "base",
+   "source_url": "https://kiyunamura.thebase.in/items/74117640",
+   "base_item_id": 74117640,
+   "tagboat_product_id": null,
+   "tagboat_url": null,
+   "campfire_url": null,
+   "series": null,
+   "photo_candidates": [],
+   "note": "イキスギさん（TV番組）で作ったデザインのもの。通常版のお気持ちソックスとは別商品（本人確認 2026-12-03）"
+  },
+  {
+   "title": "《あわせ鏡：Tinderで会った男の顔写真から作成したモーフィング》",
+   "year": 2020,
+   "description": "Tinderで会った男の顔写真から作成したモーフィング（平均顔）を鏡にプリントした作品。鏡なので正面から見ると男の顔は見えない代わりに、鑑賞者が幾多の男たちと重なって見える。",
+   "material": "鏡、UVプリント",
+   "size": null,
+   "price": null,
+   "sold_out": null,
+   "images": [
+    "data/work-awase-kagami-1.jpg",
+    "data/work-awase-kagami-2.jpg",
+    "data/work-awase-kagami-pad.jpg"
+   ],
+   "sources": [
+    "x"
+   ],
+   "source": "x",
+   "source_url": "https://x.com/kiyunamura/status/1215651681611894785",
+   "base_item_id": null,
+   "tagboat_product_id": null,
+   "tagboat_url": null,
+   "campfire_url": null,
+   "series": null,
+   "photo_candidates": [],
+   "note": "第2回大阪アンデパンダン（2020-01、サロンモザイク）出品作。2020-02-18〜21の大阪のアートフェスイベント（名称・会場未確認、exhibitions-pending参照）でも《Tinderで会った男に買ってもらった本とその記録》を添えて展示。素材表記は出品時のレビュー（ACINOLI）より。 画像：1枚目は本人の告知投稿（2020-01-10、第2回大阪アンデパンダン）掲載の作品自体（額装されたモーフィングの鏡プリント）。2枚目は2020-03-08の投稿のモーフィング顔写真プリントの接写。3枚目はArt Fest P.A.D.『SS ATELIER』（2020-02-18告知）の展示風景で、《買ってもらった本とその記録》とともに写る。"
+  },
+  {
+   "title": "《Tinderで会った男に買ってもらった本とその記録》",
+   "year": 2020,
+   "description": "Tinderで会った男に買ってもらった本（約30冊）とその記録を並べた作品。",
+   "material": null,
+   "size": null,
+   "price": null,
+   "sold_out": null,
+   "images": [
+    "data/work-tinder-books-pad.jpg"
+   ],
+   "sources": [
+    "x"
+   ],
+   "source": "x",
+   "source_url": "https://x.com/kiyunamura/status/1229628088599769089",
+   "base_item_id": null,
+   "tagboat_product_id": null,
+   "tagboat_url": null,
+   "campfire_url": null,
+   "series": null,
+   "photo_candidates": [],
+   "note": "制作年は本人の表記で2019-2020。2020-02-18〜21の大阪のアートフェスイベント（名称・会場未確認、exhibitions-pending参照）で《あわせ鏡》とともに展示。本の冊数（約30冊）は本人の投稿（2020-03-08）より。 画像は本人の告知投稿（2020-02-18、Art Fest P.A.D.『SS ATELIER』）の展示風景で、本が記録の紙片とともに多数並び、中央に《あわせ鏡》が写る。"
+  },
+  {
+   "title": "《404_amulet_debris poolside-signal》",
+   "year": 2025,
+   "description": "からんころん（@Smile25_doll）とのコラボ作品。合同展「404 Not Found」のコラボグッズとして制作され、会場およびGILDの開催記念通販で販売された。",
+   "material": null,
+   "size": null,
+   "price": null,
+   "sold_out": true,
+   "images": [
+    "data/work-karan-amulet-hires.jpg",
+    "data/work-karan-amulet-flatlay.jpg",
+    "data/work-karan-pair-buyer.jpg",
+    "data/work-karan-amulet.jpg"
+   ],
+   "sources": [
+    "x"
+   ],
+   "source": "x",
+   "source_url": null,
+   "base_item_id": null,
+   "tagboat_product_id": null,
+   "tagboat_url": null,
+   "campfire_url": null,
+   "series": null,
+   "photo_candidates": [],
+   "collaboration": true,
+   "collaborator": "からんころん",
+   "note": "からんころん×南村杞憂 合同展「404 Not Found」（2025-07-26〜27、rental gallery space albino、神戸）のコラボグッズ。商品名は購入者の投稿（本人がRT、2026-02-02）による。コラボ商品は事後通販で全完売（本人の投稿、2025-08-16）。形状・素材・価格は未確認のため空欄。 メイン写真は購入者@sosogiharararaの投稿（2026-02-02、本人がRT、元写真3000×4000）からの切り出しで、poolside-signal実物のクローズアップ。2枚目はからんころんの事後通販告知X投稿（2025-08-06）の集合写真からの切り出し（別バリエーション）、3枚目は購入者写真の全体（《404_lost_signal》と並んだ状態）。旧写真（GILD通販の公式商品写真を本人のX投稿2025-08-16のショップ画面スクリーンショットより切り出し、poolside-signal／ghost／mute-blue等のバリエーション集合）は4枚目に残置。",
+   "image_local": "data/work-karan-amulet-hires.jpg"
+  },
+  {
+   "title": "《404_lost_signal》",
+   "year": 2025,
+   "description": "からんころん（@Smile25_doll）とのコラボ作品。合同展「404 Not Found」のコラボグッズとして制作され、会場およびGILDの開催記念通販で販売された。",
+   "material": null,
+   "size": null,
+   "price": null,
+   "sold_out": true,
+   "images": [
+    "data/work-karan-lost-signal-hires.jpg",
+    "data/work-karan-lost-signal-buyer.jpg",
+    "data/work-karan-pair-buyer.jpg",
+    "data/work-karan-lost-signal.jpg"
+   ],
+   "sources": [
+    "x",
+    "instagram"
+   ],
+   "source": "x",
+   "source_url": null,
+   "base_item_id": null,
+   "tagboat_product_id": null,
+   "tagboat_url": null,
+   "campfire_url": null,
+   "series": null,
+   "photo_candidates": [],
+   "collaboration": true,
+   "collaborator": "からんころん",
+   "note": "からんころん×南村杞憂 合同展「404 Not Found」（2025-07-26〜27、rental gallery space albino、神戸）のコラボグッズ。購入者の投稿（本人がRT、2026-02-02）では「404_lost_signal poolsi…」とバリエーション名の途中で切れており、正式なバリエーション表記は未確認。コラボ商品は事後通販で全完売（本人の投稿、2025-08-16）。形状・素材・価格は未確認のため空欄。 十字の切り抜きのあるアクリル製位牌型のピース。メイン写真は本人のInstagram投稿（2025-07-24、展示告知カルーセルの1枚目、1440×1920）。2枚目は購入者@sosogiharararaの投稿（2026-02-02、本人がRT、元写真3000×4000）からの切り出し、3枚目はその全体（《404_amulet_debris poolside-signal》と並んだ状態、いずれもpoolside-signal実物）。旧写真（GILD通販の公式商品写真を本人のX投稿2025-08-16のショップ画面スクリーンショットより切り出し、ghost-edge／login-blue／poolside-signal等のバリエーション集合）は4枚目に残置。",
+   "image_local": "data/work-karan-lost-signal-hires.jpg"
+  },
+  {
+   "title": "《poolside sanatorium ロゴのネオンサイン》",
+   "year": 2025,
+   "description": "からんころんのブランド「poolside sanatorium」のロゴをコラボで制作したネオンサイン。合同展「404 Not Found」のために制作された。",
+   "material": null,
+   "size": null,
+   "price": null,
+   "sold_out": null,
+   "images": [
+    "data/work-karan-neon-hires.jpg",
+    "data/work-karan-neon-angle.jpg",
+    "data/work-karan-neon-unlit.jpg"
+   ],
+   "sources": [
+    "x"
+   ],
+   "source": "x",
+   "source_url": null,
+   "base_item_id": null,
+   "tagboat_product_id": null,
+   "tagboat_url": null,
+   "campfire_url": null,
+   "series": null,
+   "photo_candidates": [],
+   "collaboration": true,
+   "collaborator": "からんころん",
+   "note": "からんころん×南村杞憂 合同展「404 Not Found」（2025-07-26〜27、rental gallery space albino、神戸）に向けたコラボ作品。からんころん本人の投稿（2025-08-04、本人がRT）で「#404NotFound展 でコラボで作って頂いたネオンサイン」と紹介されている。素材・サイズ等は未確認のため空欄。 写真はからんころん本人のX投稿（2025-08-04、@Smile25_doll）の原寸写真（2048×1536）。メインは壁面設置時の正面・点灯写真、2枚目は斜めからの点灯写真、3枚目は消灯時の平置き写真。旧写真（Instagram版1440×1080、斜め・点灯）は解像度が低いため差し替え（2枚目がその原寸版）。",
+   "image_local": "data/work-karan-neon-hires.jpg"
+  },
+  {
+   "title": "《少女解体新書》シリーズ",
+   "year": 2019,
+   "description": "More and More ARTYとのコラボ作品シリーズ。本人の自撮りが\"解剖\"された作品。",
+   "material": null,
+   "size": null,
+   "price": null,
+   "sold_out": null,
+   "images": [
+    "data/work-shojo-kaitai-shinsho.jpg"
+   ],
+   "sources": [
+    "x"
+   ],
+   "source": "x",
+   "source_url": null,
+   "base_item_id": null,
+   "tagboat_product_id": null,
+   "tagboat_url": null,
+   "campfire_url": null,
+   "series": null,
+   "photo_candidates": [],
+   "collaboration": true,
+   "collaborator": "More and More ARTY",
+   "note": "2019-11-14からカフェギャラリーきのねで開催されたMore and More ARTY（@moamoa_arty）の展覧会で展示。本人の告知ツイート（2019-11-01）で「コラボ作品「少女解体新書」シリーズ」と明記。点数・素材・サイズは未確認のため空欄。",
+   "hidden": true,
+   "hidden_reason": "本人の指示（2026-12-03）：一旦出さないでおく。再開指示があるまで非表示。"
+  },
+  {
+   "title": "100万人のキャンドルナイトでのインスタレーション（monadとのコラボ）",
+   "year": 2019,
+   "description": "空間演出家monadとのコラボによるインスタレーション展示。「100万人のキャンドルナイト」（西梅田、ハービスPLAZA前）で展示。",
+   "material": null,
+   "size": null,
+   "price": null,
+   "sold_out": null,
+   "images": [
+    "data/work-candle-night-monad-1.jpg",
+    "data/work-candle-night-monad-2.jpg"
+   ],
+   "sources": [
+    "x"
+   ],
+   "source": "x",
+   "source_url": null,
+   "base_item_id": null,
+   "tagboat_product_id": null,
+   "tagboat_url": null,
+   "campfire_url": null,
+   "series": null,
+   "photo_candidates": [],
+   "collaboration": true,
+   "collaborator": "monad",
+   "note": "正式な作品タイトルは未確認のため、内容を表す仮題。本人のツイート（2019-12-04）で「空間演出家monadとのコラボでインスタレーション展示」と明記。展示は2019-12-04、会場内マップ12番。詳細（素材・サイズ等）は未確認のため空欄。",
+   "hidden": true,
+   "hidden_reason": "本人の指示（2026-12-03）：一旦出さないでおく。再開指示があるまで非表示。"
   }
  ]
 }

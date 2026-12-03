@@ -71,12 +71,18 @@
   },
   {
    "client": "映像作家100人（@eizo100jp）",
-   "description": "青いカーソルをモチーフにした立体トロフィー。シルバーカラーで受賞者ごとに名入れ。サンプルでは文字化けの仮名を仮刻印。デザイン・デジタルファブリケーションを担当。映像作家100人は2026年で20年目のアーカイブプロジェクト。",
-   "photo_url": "https://pbs.twimg.com/media/HIDC97QbwAAVVXL.jpg",
+   "description": "青いカーソルをモチーフにした立体トロフィー。透明アクリル板を積層しボルトで留めた構造で、ピクセル状のカーソルの内側に青いカーソルを配し、「2026」「映像作家100人」の文字を刻印。シルバーカラーで受賞者ごとに名入れ（「awardee name:」欄へ受賞者名を刻印）。サンプルでは文字化けの仮名を仮刻印。デザイン・デジタルファブリケーションを担当。映像作家100人は2026年で20年目のアーカイブプロジェクト。",
+   "photo_url": "data/trophy-eizosakka-1.jpg",
    "role": "トロフィー製作（デザイン・制作）",
-   "source": "本人のX投稿 2026-05-11、および @eizo100jp 公式投稿",
+   "source": "本人のX投稿 2026-05-11（https://x.com/kiyunamura/status/2053855806882488529）、および @eizo100jp 公式投稿（2026-05-11・2026-06-01）、受賞者 @wearenio の投稿（2026-10-05）。画像4点は各投稿の写真を原寸で取得しdata/に保存（1点目＝本人の投稿のサンプル全景（文字化けの仮名を仮刻印したサンプル）。2点目＝@eizo100jp 2026-05-11発表時の斜めアングル。3点目＝@eizo100jp 2026-06-01「これからデジタルファブリケーションによる制作に入ります」投稿の近接アングル。4点目＝実際に受賞者へ届けられたトロフィー（受賞者名「NIO」の名入れ入り、自立した状態）を @wearenio が投稿した写真）。元の画像URL: https://pbs.twimg.com/media/HIDC97QbwAAVVXL.jpg / https://pbs.twimg.com/media/HIBxxBubYAAQMis.jpg / https://pbs.twimg.com/media/HJsC8V0bUAAZsSy.jpg / https://pbs.twimg.com/media/HS9mW98boAA4wt4.jpg",
    "title": "「映像作家100人2026」受賞トロフィー製作",
-   "year": 2026
+   "year": 2026,
+   "photos": [
+    "data/trophy-eizosakka-1.jpg",
+    "data/trophy-eizosakka-2.jpg",
+    "data/trophy-eizosakka-3.jpg",
+    "data/trophy-eizosakka-4.jpg"
+   ]
   },
   {
    "client": "アトリエ「空白」",
@@ -147,12 +153,17 @@
   },
   {
    "client": "岡本健作（画家）",
-   "description": "画家・岡本健作のレシピ本ZINE『絵描きメシ』（2024-05-18発行）の編集および装丁監修を担当。岡本健作による13レシピを収録。本人が「絵画作品とZINEのちょうど真ん中くらいの少し特別感のあるプロダクトに仕上がりました」と述べている。",
-   "photo_url": "https://pbs.twimg.com/media/GN2IaRMWgAEYzZ_.jpg",
-   "role": "編集・装丁監修",
-   "source": "本人のX投稿 2024-05-18（「【ZINEを編集しました】画家によるレシピ本、岡本健作著『絵描きメシ』の編集&装丁監修をしました」）。画像3点とも目視確認済み（1枚目＝パッケージ状態の実物、発行日ラベルに2024年5月18日と記載。2枚目＝中面）",
-   "title": "レシピ本ZINE『絵描きメシ』編集・装丁監修",
-   "year": 2024
+   "description": "画家・岡本健作のレシピ本ZINE『絵描きメシ』（2024-05-18発行）の編集・製本・装丁監修を担当。岡本健作による13レシピを収録。表紙はキャンバス布に絵の具で一点ずつ描かれた手描き仕様で、布製のタイトルタグと金属リング綴じによる手製本。素材は絵の具、キャンバス布、ボール紙、画用紙、金具（製品ラベル記載）。本人が「絵画作品とZINEのちょうど真ん中くらいの少し特別感のあるプロダクトに仕上がりました」と述べている。本人いわく、編集だけでなく製本・監修までかなり深く関わった仕事（2026-12-03本人の発言）。",
+   "photo_url": "data/job-egakimeshi-1.jpg",
+   "role": "編集・製本・装丁監修",
+   "source": "本人のX投稿 2024-05-18（「【ZINEを編集しました】画家によるレシピ本、岡本健作著『絵描きメシ』の編集&装丁監修をしました」、https://x.com/kiyunamura/status/1791738221443137930）。画像3点は同投稿の写真を原寸で取得しdata/に保存（1点目＝パッケージ状態の完成品、発行日ラベルに2024年5月18日と記載。2点目＝開いた状態の中面・タイトルページ。3点目＝完成品の集合写真）。仕様（素材・発行日）は製品ラベルの記載による。製本への関与は本人の発言（2026-12-03「かなり編集とか製本とか監修した」）による。元の画像URL: https://pbs.twimg.com/media/GN2IaRMWgAEYzZ_.jpg / https://pbs.twimg.com/media/GN2IaROWsAAznBX.jpg / https://pbs.twimg.com/media/GN2IaROW0AEjUI-.jpg",
+   "title": "レシピ本ZINE『絵描きメシ』編集・製本・装丁監修",
+   "year": 2024,
+   "photos": [
+    "data/job-egakimeshi-1.jpg",
+    "data/job-egakimeshi-2.jpg",
+    "data/job-egakimeshi-3.jpg"
+   ]
   },
   {
    "title": "食品衛生責任者プレート製作（YaMaO）",
@@ -178,6 +189,42 @@
    "description": "大阪市阿倍野区松虫通のアートスペースOUOU廊（1Fギャラリー・カフェ、2F書店）の古物商許可標識を制作。古本屋の営業に必要な許認可番号入りの標識で、本人・OUOU廊ともに「書籍商プレート」と呼称。南村の普段のアクリル作品と雰囲気の似た仕上がりで、壁掛け・棚置きの2通りの設置が可能。2026年6月、同廊のプレオープンに先立って取り付けられ、書店エリア店頭に配置。",
    "photo_url": null,
    "source": "OUOU廊 Instagram投稿（2026-06-19、https://www.instagram.com/p/DZv__emkuQ7/）。本人のInstagramストーリーズでも「書籍商プレートを制作させていただきました」と告知"
+  },
+  {
+   "title": "委託販売グッズ制作（図面アクリルキーホルダー）",
+   "client": "杞憂代理店（委託販売）",
+   "year": null,
+   "description": "本人の通販「杞憂代理店」で委託販売されたグッズ。本人の作品ではないが制作に関与したため仕事履歴に記録。",
+   "images": [
+    "https://baseec-img-mng.akamaized.net/images/item/origin/d6bb05fe23a2a3758577cc2af37ca9be.jpg",
+    "https://baseec-img-mng.akamaized.net/images/item/origin/5e1f64925e87d0df3d57aca0003091f6.jpg"
+   ],
+   "source": "本人の指摘 2026-12-03（【委託】表記＝委託販売品）"
+  },
+  {
+   "title": "委託販売グッズ制作（図面柄Tシャツ）",
+   "client": "杞憂代理店（委託販売）",
+   "year": null,
+   "description": "本人の通販「杞憂代理店」で委託販売されたグッズ。本人の作品ではないが制作に関与したため仕事履歴に記録。",
+   "images": [
+    "https://baseec-img-mng.akamaized.net/images/item/origin/20688962080359664f32e4ef01637701.jpg",
+    "https://baseec-img-mng.akamaized.net/images/item/origin/bc0b2a8a9ccbc676798e1aad55dcdf0c.jpg",
+    "https://baseec-img-mng.akamaized.net/images/item/origin/7ddc8f6a9db34e626ba383e1445f7205.jpg",
+    "https://baseec-img-mng.akamaized.net/images/item/origin/74e105228d35626f2c0a50c12ed7779f.jpg"
+   ],
+   "source": "本人の指摘 2026-12-03（【委託】表記＝委託販売品）"
+  },
+  {
+   "title": "委託販売グッズ制作（図面柄iPhoneケース(ノズル柄)）",
+   "client": "杞憂代理店（委託販売）",
+   "year": null,
+   "description": "本人の通販「杞憂代理店」で委託販売されたグッズ。本人の作品ではないが制作に関与したため仕事履歴に記録。",
+   "images": [
+    "https://baseec-img-mng.akamaized.net/images/item/origin/ce44628a907e50cb2a9042564d87b330.jpg",
+    "https://baseec-img-mng.akamaized.net/images/item/origin/c78140f3f4872000962b7576fd58ddb9.jpg",
+    "https://baseec-img-mng.akamaized.net/images/item/origin/19b01ce6807f86f8c5e1a049d7cc3f8b.jpg"
+   ],
+   "source": "本人の指摘 2026-12-03（【委託】表記＝委託販売品）"
   }
  ]
 }

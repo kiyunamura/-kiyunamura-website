@@ -1,0 +1,306 @@
+{
+ "note": "本人のXアーカイブ（エクスポート時点）から、本人のオリジナル投稿のみをいいね（favorite_count）数順に上位30件選出。リツイートは除外。いいね数・リポスト数はアーカイブ記録時点の値。categoryは「作品」（作品・制作に関する投稿）と「テキスト」（文章主体の投稿）の分類。work_titleは作品アーカイブ（works.json）に実在するタイトルと一致する場合のみ記載。",
+ "count": 30,
+ "posts": [
+  {
+   "date": "2020-12-24",
+   "text": "4℃のネックレス作りました https://t.co/XK2isQefgS",
+   "favorite_count": 210290,
+   "retweet_count": 31649,
+   "url": "https://x.com/kiyunamura/status/1342024971824975872",
+   "media_url": "https://pbs.twimg.com/media/Ep_UmNEUUAENtPC.jpg",
+   "work_title": "4℃のネックレス",
+   "category": "作品"
+  },
+  {
+   "date": "2021-02-24",
+   "text": "彼氏を歴史博物館に連れて行ったら近代日本コーナーで見失いかけた https://t.co/BE0MCHLNZQ",
+   "favorite_count": 164376,
+   "retweet_count": 18050,
+   "url": "https://x.com/kiyunamura/status/1364464607054622725",
+   "media_url": "https://pbs.twimg.com/media/Eu-NUvvVgAQgL0i.jpg",
+   "work_title": null,
+   "category": "テキスト"
+  },
+  {
+   "date": "2020-12-24",
+   "text": "ツイッター二毛作です\nhttps://t.co/7zTdOqa9Xg https://t.co/7MqMoWAbuu",
+   "favorite_count": 121781,
+   "retweet_count": 21833,
+   "url": "https://x.com/kiyunamura/status/1342091298371588097",
+   "media_url": "https://pbs.twimg.com/media/EqAQ611VEAE2TcG.jpg",
+   "work_title": null,
+   "category": "テキスト"
+  },
+  {
+   "date": "2024-12-25",
+   "text": "メリケンサックのぬいぐるみを作りました\nこいつで殴られたらふわふわします https://t.co/xtCEX9kfwj",
+   "favorite_count": 119546,
+   "retweet_count": 12541,
+   "url": "https://x.com/kiyunamura/status/1871838719667539970",
+   "media_url": "https://pbs.twimg.com/media/GfobZGxbsAAd8ra.jpg",
+   "work_title": "メリケンサックのぬいぐるみ_バズった現物",
+   "category": "作品"
+  },
+  {
+   "date": "2024-11-06",
+   "text": "美容室で「この髪色で」ってお願いして美容師さんを困らせたことがある https://t.co/eMOm6caD62",
+   "favorite_count": 104830,
+   "retweet_count": 6423,
+   "url": "https://x.com/kiyunamura/status/1854121869940805679",
+   "media_url": "https://pbs.twimg.com/media/GbsqAxnaAAEBrR5.jpg",
+   "work_title": null,
+   "category": "テキスト"
+  },
+  {
+   "date": "2022-08-03",
+   "text": "今日はInternet Explorerの四十九日です https://t.co/tGMpXiU0VR",
+   "favorite_count": 83640,
+   "retweet_count": 16977,
+   "url": "https://x.com/kiyunamura/status/1554777589059059712",
+   "media_url": "https://pbs.twimg.com/media/FZOt-JjaMAAIOHP.jpg",
+   "work_title": "Internet Explorerの位牌",
+   "category": "作品"
+  },
+  {
+   "date": "2024-03-13",
+   "text": "高校の時の同級生でLINEやとドイツ語でしか喋らん奴がおったんやけど数年ぶりに連絡とったらシーザー暗号でしか喋らん奴に進化しとった https://t.co/5ygL3HQ5z3",
+   "favorite_count": 82546,
+   "retweet_count": 7482,
+   "url": "https://x.com/kiyunamura/status/1767885006159102269",
+   "media_url": "https://pbs.twimg.com/media/GIjKCKwbsAAgQHG.jpg",
+   "work_title": null,
+   "category": "テキスト"
+  },
+  {
+   "date": "2025-02-03",
+   "text": "冬毛のパソコンを作りました https://t.co/j6KFT4ixpy",
+   "favorite_count": 76337,
+   "retweet_count": 6044,
+   "url": "https://x.com/kiyunamura/status/1886410653772263510",
+   "media_url": "https://pbs.twimg.com/media/Gi3gfORaQAAXsVv.jpg",
+   "work_title": "冬毛のパソコン_01",
+   "category": "作品"
+  },
+  {
+   "date": "2024-03-26",
+   "text": "梅田のロフトで見かけて鞄にも入らんし本棚にも入らんし何のためにどうやって使うんか全くわからんしそもそも持ち帰りの袋にも入らんくて結局手持ちで持って帰ってるけど魅力しかなくて反射で買ってしまった 何？？どういうこと？？？？ https://t.co/4fukVRgnVH",
+   "favorite_count": 61574,
+   "retweet_count": 7067,
+   "url": "https://x.com/kiyunamura/status/1772599598042828969",
+   "media_url": "https://pbs.twimg.com/media/GJmGIPTbIAEyoUD.jpg",
+   "work_title": null,
+   "category": "テキスト"
+  },
+  {
+   "date": "2025-12-05",
+   "text": "4℃のネックレスをアップデートしました https://t.co/qkzfvlxEfb https://t.co/yuVjwjYOcV",
+   "favorite_count": 53734,
+   "retweet_count": 5836,
+   "url": "https://x.com/kiyunamura/status/1996934847772913824",
+   "media_url": "https://pbs.twimg.com/media/G7aJqI-asAA0PHC.jpg",
+   "work_title": "4℃のネックレス_2.0",
+   "category": "作品"
+  },
+  {
+   "date": "2023-06-15",
+   "text": "Internet Explorerの一周忌やってる https://t.co/8vypOJ7kAC",
+   "favorite_count": 52280,
+   "retweet_count": 15166,
+   "url": "https://x.com/kiyunamura/status/1669343958038892548",
+   "media_url": "https://pbs.twimg.com/media/FyqzdlDacAQ7K9x.jpg",
+   "work_title": "《Internet Explorerの位牌2.0》(2023)",
+   "category": "作品"
+  },
+  {
+   "date": "2023-10-26",
+   "text": "謝罪する時に使えるスタンプ作りました https://t.co/cB30wLWGhy",
+   "favorite_count": 50793,
+   "retweet_count": 9782,
+   "url": "https://x.com/kiyunamura/status/1717499733764382729",
+   "media_url": "https://pbs.twimg.com/media/F9XI2khaQAAJYiG.jpg",
+   "work_title": null,
+   "category": "作品"
+  },
+  {
+   "date": "2025-06-30",
+   "text": "5月くらいにブルースクリーンの位牌作ってたんだけどまさか本当にブルースクリーンがなくなる展開を迎えるとは https://t.co/nrMNCk8WhW https://t.co/JjwCOkfwqB",
+   "favorite_count": 45475,
+   "retweet_count": 8699,
+   "url": "https://x.com/kiyunamura/status/1939510149028384957",
+   "media_url": "https://pbs.twimg.com/media/GuqGMnhXgAA3yTo.jpg",
+   "work_title": "《エラーで表示されない位牌(位牌_BSoD_en)》(2025)",
+   "category": "作品"
+  },
+  {
+   "date": "2024-03-15",
+   "text": "実家猫(人嫌い)撫でたら「ﾎﾓｻﾋﾟに触られてマジ鬱」みたいな顔されて草 https://t.co/ErgPeFzF67",
+   "favorite_count": 44566,
+   "retweet_count": 4040,
+   "url": "https://x.com/kiyunamura/status/1768536346161971544",
+   "media_url": "https://pbs.twimg.com/media/GIsabkIagAAWmar.jpg",
+   "work_title": null,
+   "category": "テキスト"
+  },
+  {
+   "date": "2023-09-06",
+   "text": "動物病院の診察で翻弄されるねずみ好きすぎる https://t.co/zI4bNKrDuG",
+   "favorite_count": 43252,
+   "retweet_count": 6516,
+   "url": "https://x.com/kiyunamura/status/1699404408772276568",
+   "media_url": "https://pbs.twimg.com/media/F5V_TPFbIAEPL4-.jpg",
+   "work_title": null,
+   "category": "テキスト"
+  },
+  {
+   "date": "2026-01-04",
+   "text": "地元の神社にえげつない可愛いレースの御守り新登場してて神 https://t.co/turJolN3IE",
+   "favorite_count": 33527,
+   "retweet_count": 1190,
+   "url": "https://x.com/kiyunamura/status/2007749692642443526",
+   "media_url": "https://pbs.twimg.com/media/G9z1s_easAAcoHE.jpg",
+   "work_title": null,
+   "category": "テキスト"
+  },
+  {
+   "date": "2024-02-07",
+   "text": "あの、すいません、先月来たうちの子\nオスと聞いていたんですけど\n単独飼育なんですけど\nなんか、増えてて、\n景品表示法違反ねずみっていうか\nは？？？？？ https://t.co/5PpEgsdXqd https://t.co/wtc3ffhZaS",
+   "favorite_count": 32717,
+   "retweet_count": 5166,
+   "url": "https://x.com/kiyunamura/status/1754886863943606740",
+   "media_url": "https://pbs.twimg.com/media/GFqcTHcbcAA7npL.jpg",
+   "work_title": null,
+   "category": "テキスト"
+  },
+  {
+   "date": "2021-04-25",
+   "text": "46という数字のシルエットをおぼろげながら浮かび上がらせるキャンペーンをしています https://t.co/ZpncUyydEE",
+   "favorite_count": 27534,
+   "retweet_count": 4437,
+   "url": "https://x.com/kiyunamura/status/1386276654574575618",
+   "media_url": "https://pbs.twimg.com/media/Ez0LQmtVkAYmaYt.jpg",
+   "work_title": null,
+   "category": "作品"
+  },
+  {
+   "date": "2024-05-04",
+   "text": "ばかでかキャンバスにちみちみのはむちゃんいる作品あってウケてる https://t.co/KQJ1TiIQbD",
+   "favorite_count": 24507,
+   "retweet_count": 2159,
+   "url": "https://x.com/kiyunamura/status/1786700073776324620",
+   "media_url": "https://pbs.twimg.com/media/GMufOVKboAAOnK2.jpg",
+   "work_title": null,
+   "category": "テキスト"
+  },
+  {
+   "date": "2020-02-28",
+   "text": "いつでも誰でもエビデンスで殴れるメリケンサック作ったので見てください\nちなみに透明性高いけど脆いので実践には向きません https://t.co/Gqtgq9pelf",
+   "favorite_count": 23786,
+   "retweet_count": 9695,
+   "url": "https://x.com/kiyunamura/status/1233403865506037761",
+   "media_url": "https://pbs.twimg.com/media/ER3uRgOU4AEMyeD.jpg",
+   "work_title": null,
+   "category": "作品"
+  },
+  {
+   "date": "2024-08-24",
+   "text": "東京タワーをかじる推定約700mのでかはむちゃんをもらったので「おまえは今日から関西の子になるよ」「通天閣もおいしいよ」っておしえてる https://t.co/2XQCvtG8bR",
+   "favorite_count": 22748,
+   "retweet_count": 4465,
+   "url": "https://x.com/kiyunamura/status/1827347756043874455",
+   "media_url": "https://pbs.twimg.com/media/GVwLGR4a8AITrJG.jpg",
+   "work_title": null,
+   "category": "テキスト"
+  },
+  {
+   "date": "2022-11-23",
+   "text": "ドカタ作業してる男捕まえて「その足元のやつめっちゃかわいいどこで売ってんの？」って聞いたら「ワークマン」て言ってたけどこれ普通にファッショングッズとしてめっちゃ可愛くない？欲しい https://t.co/xnPdEXEOwD",
+   "favorite_count": 22458,
+   "retweet_count": 3569,
+   "url": "https://x.com/kiyunamura/status/1595368963038642176",
+   "media_url": "https://pbs.twimg.com/media/FiPjnS2aUAACP2S.jpg",
+   "work_title": null,
+   "category": "テキスト"
+  },
+  {
+   "date": "2021-09-10",
+   "text": "般若心経をバングルにしました\n法事の時カンペになります https://t.co/iykTcWEO21",
+   "favorite_count": 22050,
+   "retweet_count": 4673,
+   "url": "https://x.com/kiyunamura/status/1436322865247260675",
+   "media_url": "https://pbs.twimg.com/media/E-7YBlPVcAIa1l2.jpg",
+   "work_title": "般若心経バングル",
+   "category": "作品"
+  },
+  {
+   "date": "2022-12-05",
+   "text": "4℃職人の朝は早い―――\n村では今年の4℃作りが最盛期を迎えている https://t.co/66en4wSfSV",
+   "favorite_count": 15497,
+   "retweet_count": 3206,
+   "url": "https://x.com/kiyunamura/status/1599485243089891329",
+   "media_url": "https://pbs.twimg.com/media/FjKDWXUaMAAkXwH.jpg",
+   "work_title": "4℃のネックレス",
+   "category": "作品"
+  },
+  {
+   "date": "2024-07-20",
+   "text": "「何もしてないのにパソコンが壊れた」の立体作品 https://t.co/hiW0ZRwSiI",
+   "favorite_count": 15169,
+   "retweet_count": 477,
+   "url": "https://x.com/kiyunamura/status/1814468239956816163",
+   "media_url": "https://pbs.twimg.com/media/GS5JPxaasAEJ3gJ.jpg",
+   "work_title": null,
+   "category": "作品"
+  },
+  {
+   "date": "2024-03-14",
+   "text": "某検索してはいけない系アカウント肉あぶくをフォローしているのが友人にバレて「なんで肉あぶくフォローしてんの？？？？」と急に色々人としての軸を疑われたが答えは簡単で彼が学部時代の後輩だからです 彼は当時からずっとああです",
+   "favorite_count": 15044,
+   "retweet_count": 2123,
+   "url": "https://x.com/kiyunamura/status/1768229763322372238",
+   "media_url": null,
+   "work_title": null,
+   "category": "テキスト"
+  },
+  {
+   "date": "2023-09-15",
+   "text": "透明な絆創膏の指輪を作りました https://t.co/Hk4SYUDSu2",
+   "favorite_count": 14761,
+   "retweet_count": 2257,
+   "url": "https://x.com/kiyunamura/status/1702645007948415353",
+   "media_url": "https://pbs.twimg.com/media/F6EClPbb0AAW1vs.jpg",
+   "work_title": null,
+   "category": "作品"
+  },
+  {
+   "date": "2024-12-16",
+   "text": "panpanya先生の「枕魚(ﾏｸﾗｳｵ)」が欲しくて作った https://t.co/bn4r8aiyt7",
+   "favorite_count": 12206,
+   "retweet_count": 1260,
+   "url": "https://x.com/kiyunamura/status/1868640848008925470",
+   "media_url": "https://pbs.twimg.com/media/Ge6-8XQaoAASXcf.jpg",
+   "work_title": null,
+   "category": "テキスト"
+  },
+  {
+   "date": "2024-07-26",
+   "text": "着けてもエラーで表示されないアクセサリー https://t.co/fXVeHmuTb9",
+   "favorite_count": 11818,
+   "retweet_count": 1614,
+   "url": "https://x.com/kiyunamura/status/1816849922660139090",
+   "media_url": "https://pbs.twimg.com/media/GTa_X49acAAxltE.jpg",
+   "work_title": null,
+   "category": "作品"
+  },
+  {
+   "date": "2024-05-24",
+   "text": "出てきなさい\n四角くなるよ https://t.co/dnOKocKwa6",
+   "favorite_count": 11198,
+   "retweet_count": 634,
+   "url": "https://x.com/kiyunamura/status/1793901160979664982",
+   "media_url": "https://pbs.twimg.com/media/GOU3mGhaYAE0H99.jpg",
+   "work_title": null,
+   "category": "テキスト"
+  }
+ ]
+}

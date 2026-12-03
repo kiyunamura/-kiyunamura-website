@@ -1,60 +1,819 @@
 <!doctype html>
-<html lang="ja">
+<html lang="ja" data-theme="hybrid">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>南村杞憂 | Kiyu Namura - 公式サイト</title>
-<meta name="description" content="現代美術作家・南村杞憂（Kiyu Namura）の公式サイト。作品、展示、プロフィール、ショップへのリンク。">
-<meta property="og:title" content="南村杞憂 | Kiyu Namura">
-<meta property="og:description" content="インターネットカルチャーやSNS等をテーマに、日々けったいなものを制作しています。">
-<meta property="og:type" content="website">
-<link rel="stylesheet" href="assets/style.css">
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>南村杞憂 公式サイト</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Silkscreen:wght@400;700&family=Zen+Kaku+Gothic+New:wght@500;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/style.css" />
 </head>
 <body>
-<header class="header"><div class="header-inner">
-<a class="logo" href="#top">南村杞憂 <span>| Kiyu Namura</span></a>
-<button id="menuBtn" class="menu-btn">メニュー</button>
-<nav class="nav">
-<a href="#news">News</a><a href="#works">Artworks</a><a href="#exhibitions">Exhibitions</a><a href="#profile">Profile</a><a href="#links">Links / Contact</a><a href="https://kiyunamura.thebase.in/" target="_blank" rel="noopener">Shop ↗</a>
-</nav></div></header>
+
+<header class="site-head" id="siteHead">
+  <div class="head-in">
+    <a class="brand" href="#top" aria-label="南村杞憂 トップへ">
+      <span class="eyes" aria-hidden="true"><i></i><i></i></span>
+      <b>南村杞憂</b><span>Kiyu Namura</span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="メインナビゲーション">
+      <a href="#profile">PROFILE</a>
+      <a href="#now">NOW</a>
+      <a href="#/works">WORKS</a>
+      <a href="#/exhibitions">EXHIBITION</a>
+      <a href="#/client-work">CLIENT WORK</a>
+      <a href="#/graphic">GRAPHIC</a>
+      <a href="#/media">MEDIA</a>
+      <a href="#/viral">VIRAL</a>
+      <a href="#links">LINKS</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="メニューを開く">
+      <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span aria-hidden="true">MENU</span>
+    </button>
+    <div class="head-clock" aria-hidden="true"><span class="live-dot" style="margin-right:7px"></span><span id="clock">--:--:--</span></div>
+  </div>
+</header>
 
 <main id="top">
-<section class="hero">
-<div class="face" aria-hidden="true"><i></i><i></i></div>
-<p style="color:var(--blue-deep);font-weight:700;margin:0">どうも、南村杞憂です。</p>
-<h1>南村杞憂<br><span style="font-size:.45em;color:var(--muted)">Kiyu Namura</span></h1>
-<p>独学でデジタルファブリケーションの手法を駆使し、インターネットカルチャーやSNS等をテーマに日々けったいなものを制作しています。</p>
-<a class="btn" href="#works">作品を見る</a>
-<a class="btn ghost" href="#exhibitions">展示情報</a>
-</section>
+ <div class="view" id="view-home">
 
-<section class="section" id="news"><h2>News</h2><p class="lead">開催中・最新のお知らせ</p><div class="grid" id="newsList"></div></section>
+  <!-- ============ HERO ============ -->
+  <div class="hero" data-layout="cover">
+    <div class="wrap hero-grid">
+      <div class="hero-left">
+        <table class="meta-table" aria-label="基本情報">
+          <tr><td>NAME</td><td>南村杞憂（なむらきゆう） / Kiyu Namura</td></tr>
+          <tr><td>FIELD</td><td>現代美術 ― インターネット文化、ミーム、ネット土着のフォークアート</td></tr>
+          <tr><td>MEDIUM</td><td>アクリル、EL管、ネジ、テキスト、フリーフォント</td></tr>
+          <tr><td>BASE</td><td>関西 / Japan（1995年 徳島県生まれ）</td></tr>
+        </table>
+        <h1 class="name">Kiyu <span class="thin">Namura</span></h1>
+        <figure class="typo-win" style="margin:0">
+          <img id="typoImg" src="data/work-bsod.jpg" alt="《位牌_BSoD_ja》（2025）" />
+          <figcaption id="typoCap">《位牌_BSoD_ja》 (2025)</figcaption>
+        </figure>
+        <p class="name-jp">南村杞憂<span class="rd">なむらきゆう</span></p>
+        <p class="hero-state">1995年生まれ、インターネット育ち。SNSやネットミーム、バズ文化といったネット特有の一過性と土着性をテーマに、独学のデジタルファブリケーションで日々けったいなものを制作しています。ミームを物質化し、刹那的なネット文化をリアルへ引き出して保存・再提示する――<b>ネット土着のフォークアート</b>の試みです。</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#sec-works">作品を見る ↓</a>
+          <a class="btn" href="#now">開催中の個展：〜12.13</a>
+        </div>
+        <p class="hero-note">FILE: index.html / UPDATED: 2026-12-03 / STATUS: 個展開催中</p>
+      </div>
 
-<section class="section" id="works"><h2>Artworks</h2><p class="lead">代表作・販売中の作品はショップ（杞憂代理店）へリンクしています。画像は順次追加できます。</p><div class="grid" id="worksGrid"></div></section>
+      <div class="hero-right">
+        <svg class="barcode" width="118" height="44" viewBox="0 0 118 44" role="img" aria-label="バーコード">
+          <g fill="currentColor">
+            <rect x="0" width="3" height="34"/><rect x="5" width="1.5" height="34"/><rect x="9" width="4" height="34"/><rect x="16" width="2" height="34"/><rect x="21" width="1.5" height="34"/><rect x="25" width="5" height="34"/><rect x="33" width="2" height="34"/><rect x="38" width="3" height="34"/><rect x="44" width="1.5" height="34"/><rect x="48" width="4" height="34"/><rect x="55" width="2" height="34"/><rect x="60" width="5" height="34"/><rect x="68" width="1.5" height="34"/><rect x="72" width="3" height="34"/><rect x="78" width="2" height="34"/><rect x="83" width="4" height="34"/><rect x="90" width="1.5" height="34"/><rect x="94" width="3" height="34"/><rect x="100" width="2" height="34"/><rect x="105" width="5" height="34"/><rect x="113" width="3" height="34"/>
+          </g>
+          <text x="0" y="43" font-family="IBM Plex Mono, monospace" font-size="8" fill="currentColor" letter-spacing="2">4 562021 261203</text>
+        </svg>
+        <figure class="fig-main is-active" style="margin:0" data-win="hero-scene.jpg" tabindex="0" aria-label="展示風景の写真">
+          <img id="heroMainImg" src="data/hero-scene.jpg" alt="大きなエラーダイアログ作品を持つ展示風景" />
+          <figcaption class="hero-cap" id="heroMainCap">展示風景</figcaption>
+        </figure>
+        <div class="hero-badge-mobile"><span class="live-dot" aria-hidden="true"></span>個展開催中 — kiyunamura_anmn_2026.zip ／ 〜12.13 cafe Anamune（大阪）</div>
+        <div class="fig-tag tag-a" id="heroTagA">展示風景</div>
+        <figure class="fig-extra fig-x1" style="margin:0" data-win="work-photo-03.jpg">
+          <img id="heroX1Img" src="data/work-offline.jpg" alt="《OFFLINE Mirror》の作品写真" />
+          <figcaption class="hero-cap" id="heroX1Cap">《OFFLINE Mirror》</figcaption>
+        </figure>
+        <figure class="fig-extra fig-x2" style="margin:0" data-win="work-photo-04.jpg">
+          <img id="heroX2Img" src="data/work-omamori.jpg" alt="《脆弱性厄除守》の作品写真" />
+          <figcaption class="hero-cap" id="heroX2Cap">《脆弱性厄除守》</figcaption>
+        </figure>
+        <div class="fig-tag tag-c" id="heroTagC">Hello World</div>
+        <div class="fig-tag tag-b" id="heroTagB">ポップアップ_win「Hello World」</div>
+        <div class="v-text">OFFICIAL ARCHIVE — ACRYLIC / EL / TEXT — SINCE 2018</div>
+        <div class="win-task" aria-hidden="true"><span class="wt-tab is-active">work-photo-01.jpg</span><span class="wt-tab">work-photo-02.jpg</span><span class="wt-tab">work-photo-03.jpg</span><span class="wt-clock">個展開催中 〜12.13</span></div>
+        <div class="idx-panel">
+          <div class="idx-list" id="idxList" role="group" aria-label="作品インデックス（ホバー／タップで写真が切り替わります）"></div>
+          <figure class="idx-view" style="margin:0">
+            <div class="ph"><img id="idxImg" src="data/work-bsod.jpg" alt="《位牌_BSoD_ja》（2025）の作品写真" /></div>
+            <figcaption id="idxCap">《位牌_BSoD_ja》 (2025)</figcaption>
+          </figure>
+        </div>
+        <div class="u-bar">
+          <span class="mono" id="uLabel">RANDOM PICK — 《位牌_BSoD_ja》 (2025)</span>
+          <button type="button" id="uShuffle">別の作品を表示</button>
+        </div>
+      </div>
+    </div>
+    <!-- magazine-cover furniture (cover layout only): issue strip,
+         cover lines and barcode laid over the photo material -->
+    <div class="cover-ui">
+      <div class="cover-top mono"><span>南村杞憂 公式サイト — KIYUNAMURA OFFICIAL SITE</span><span>HELLO WORLD ／ NET-NATIVE FOLK ART</span></div>
+      <!-- scattered DM-style annotations, kept in the photo's empty
+           zones so they never touch her face -->
+      <div class="cover-anno" aria-hidden="true">
+        <span class="anno-t mono">NET-NATIVE FOLK ART</span>
+        <span class="anno-v mono">ARE YOU SURE YOU WANT TO LEAVE THIS PAGE?</span>
+        <div class="anno-b mono">
+          <span class="anno-b-h">\HELLO WORLD/</span>
+          <span>Are you sure you want to leave this page?</span>
+          <span>[ OK ]&nbsp;&nbsp;[ Cancel ]</span>
+          <span class="anno-b-f">FILE: HELLO_WORLD.TXT</span>
+        </div>
+      </div>
+      <div class="cover-lines">
+        <a class="cl cl-main" href="#now"><span class="cl-tag">開催中</span><span class="cl-tt">個展「kiyunamura_anmn_2026.zip」</span><span class="cl-sub mono">2026.11.26 — 12.13 ／ cafe Anamune（大阪・心斎橋）＋ コラボカフェ</span></a>
+      </div>
+      <div class="cover-barcode" aria-hidden="true">
+        <svg width="104" height="30" viewBox="0 0 104 30" role="img" aria-label="バーコード">
+          <g fill="currentColor">
+            <rect x="0" width="3" height="30"/><rect x="5" width="1.5" height="30"/><rect x="9" width="4" height="30"/><rect x="16" width="2" height="30"/><rect x="21" width="1.5" height="30"/><rect x="25" width="5" height="30"/><rect x="33" width="2" height="30"/><rect x="38" width="3" height="30"/><rect x="44" width="1.5" height="30"/><rect x="48" width="4" height="30"/><rect x="55" width="2" height="30"/><rect x="60" width="5" height="30"/><rect x="68" width="1.5" height="30"/><rect x="72" width="3" height="30"/><rect x="78" width="2" height="30"/><rect x="83" width="4" height="30"/><rect x="90" width="1.5" height="30"/><rect x="94" width="3" height="30"/><rect x="100" width="2" height="30"/>
+          </g>
+        </svg>
+        <span class="mono">KIYUNAMURA — HELLO WORLD</span>
+      </div>
+    </div>
+    <div class="w-track" id="wTrack">
+      <div class="w-ph">
+        <img class="w-img on" src="data/work-bsod.jpg" alt="作品写真" />
+        <img class="w-img" src="data/work-fujiko.jpg" alt="" aria-hidden="true" />
+        <img class="w-img" src="data/work-offline.jpg" alt="" aria-hidden="true" />
+        <img class="w-img" src="data/work-omamori.jpg" alt="" aria-hidden="true" />
+        <span class="w-hint">SCROLL ↓</span>
+        <div class="w-cap" id="wCap">《位牌_BSoD_ja》 (2025)</div>
+        <div class="w-dots" id="wDots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+  </div>
 
-<section class="section" id="exhibitions"><h2>Exhibitions</h2><p class="lead">個展歴を中心に掲載しています。</p><div class="list" id="exList"></div></section>
 
-<section class="section" id="profile"><h2>Profile</h2>
-<div class="card">
-<h3>南村杞憂 | Kiyu Namura</h3>
-<p>1995年生まれ。徳島県出身、関西在住。<br>関西学院大学文学部文化歴史学科哲学倫理学専攻卒業、神戸大学大学院国際文化学研究科博士課程前期課程修了。</p>
-<p>独学でデジタルファブリケーションの手法を駆使し、インターネットカルチャーやSNS等をテーマに日々けったいなものを制作しています。制作以外にもラジオMCなども務め、神戸のコミュニティFM「FM MOOV」にて毎週水曜18:35〜18:45放送中のラジオ番組「世界の音楽」でレギュラーパーソナリティーとして出演中。</p>
-<p>好きなものはモンティ・パイソンと小林賢太郎と水曜どうでしょう。</p>
-<h4>受賞歴</h4><ul id="awardsList"></ul>
-<h4>メディア＆イベント等</h4><ul id="mediaList"></ul>
-</div>
-<div class="card" style="margin-top:18px"><h3>フリーフォント「ネオひらがな」</h3><p>画像生成AIにひらがなの字母になった漢字を読ませ、AIに新解釈で字崩しをさせて作った新しいひらがな。無料・商用利用可能です。配布ファイルは移行確認後にこのページへ再掲載します（旧Wixページにも掲載中）。</p></div>
-</section>
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track" id="marqueeTrack"></div>
+  </div>
 
-<section class="section" id="links"><h2>Links / Contact</h2><p class="lead">お問い合わせは Instagram / X のDM、またはショップのお問い合わせからお願いします。旧サイトのフォームは移行に伴い廃止しました。</p>
-<div class="links">
-<a href="https://www.instagram.com/kiyunamura/" target="_blank" rel="noopener">Instagram @kiyunamura ↗</a>
-<a href="https://x.com/kiyunamura" target="_blank" rel="noopener">X @kiyunamura ↗</a>
-<a href="https://kiyunamura.thebase.in/" target="_blank" rel="noopener">Shop 杞憂代理店 ↗</a>
-<a href="https://www.tiktok.com/@kiyunamura/" target="_blank" rel="noopener">TikTok ↗</a>
-</div></section>
+  <!-- ============ PROFILE ============ -->
+  <section id="profile">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-no">SEC.01</span>
+        <h2>PROFILE</h2><span class="jp">プロフィール</span>
+      </div>
+      <div class="prof-grid">
+        <div>
+          <figure class="portrait">
+            <img src="data/portrait.jpg" alt="南村杞憂の作家ポートレート" />
+            <figcaption><b>PORTRAIT</b> 南村杞憂</figcaption>
+          </figure>
+          <p class="prof-lead">
+            南村杞憂（なむらきゆう）。1995年生まれ、徳島県出身、関西在住。関西学院大学文学部哲学倫理学専修卒業、神戸大学大学院国際文化学研究科博士課程前期課程修了。独学でデジタルファブリケーションの手法を駆使し、インターネットカルチャーやSNS等をテーマに日々けったいなものを制作しています。制作以外にもラジオMCなども務めています。好きなものはモンティ・パイソンと小林賢太郎と水曜どうでしょう。
+          </p>
+          <div class="prof-block">
+            <h4><span class="mono">ステートメント</span>STATEMENT</h4>
+            <p>1995年生まれ、インターネット育ち。SNSやネットミーム、バズ文化といったネット特有の一過性と土着性をテーマに制作している。当たり前にネット上にあったものが、ふと消えることもある時代、デジタル空間のヴァナキュラーな営みは失われやすい。</p>
+            <p>スワイプ文化を見越した創作行為を、まだ名付けられていない「ネット土着のフォークアート」と捉え、ミームの物質化やSNS的感覚を活かした作品作りを通じて、刹那的なネット文化をリアルへ引き出し、保存・再提示する試みを行っている。</p>
+            <p>近年は、デモやプロテストの現場における自発的な創意工夫にも関心を寄せている。SNS上で共有されながら拡散していくプラカード、ペンライト、コール、ミーム的なユーモアといった、市民による非中央集権的な表現実践は、単なる抗議の道具ではなく、SNS以後の感覚によって更新された「参加型のヴァナキュラー表現」であり、匿名的な連帯や即興性、拡散可能性を前提に生成される一種のソーシャル・インターフェースでもある。路上とタイムラインが接続された現在、デモ空間は政治的主張の場であると同時に、ミーム、UI感覚、身体表現が交差するリアルタイムなメディア環境としても立ち現れている。</p>
+            <div style="margin-top:16px"><a class="btn" href="https://note.com/kiyunamura/n/n2225038f3307" target="_blank" rel="noopener">ステートメント全文はnoteで読む ↗</a></div>
+          </div>
+          <div class="prof-block">
+            <h4><span class="mono">メディア・登壇（抜粋）</span>MEDIA</h4>
+            <ul>
+              <li><span class="mono">2021.04</span>徳島新聞にてインタビュー記事掲載</li>
+              <li><span class="mono">2021.11</span>『やさしいニュース』YouTube番組にて特集（テレビ大阪）</li>
+              <li><span class="mono">2023.02</span>『DEEPな店の常連さんに密着 イキスギさんについてった』出演（TBSテレビ）</li>
+              <li><span class="mono">2023.04</span>『FINEBOYS』2023年5月号にて作品《お気持ちソックス》掲載（日之出出版）</li>
+              <li><span class="mono">RADIO</span>FM MOOV「シネマルネサンス」アシスタントパーソナリティー（2018.04〜2019.03）</li>
+              <li><span class="mono">RADIO</span>FM MOOV「世界の音楽」アシスタントパーソナリティー（毎週水曜 18:35〜18:45）</li>
+              <li><span class="mono">ALL</span><a href="#/media" style="color:var(--blue);font-weight:700">メディア掲載の全記録（75件）を見る →</a></li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <div class="prof-block" style="margin-top:0">
+            <h4 style="margin-top:0"><span class="mono">受賞歴</span>AWARDS</h4>
+            <ul id="awardsList">
+              <li class="award-old" hidden><span class="mono">2016</span>「第72回 現代美術展（現展）」入選</li>
+              <li class="award-old" hidden><span class="mono">2016</span>「ART SENSE vol.4」審査員特別賞「晴智賞」・第3位</li>
+              <li class="award-old" hidden><span class="mono">2019</span>「牛乳パック展」人気投票 同率1位</li>
+              <li><span class="mono">2021</span>「ミスiD2021」Edge!賞</li>
+              <li><span class="mono">2023</span>「メタセコイア・キョウマチボリ・アートフェア2023」徳光健治賞／美術解説するぞー 鈴木博文賞／Artist Cafe Fukuoka賞</li>
+              <li><span class="mono">2024</span>「第9回 SHIBUYA ART AWARDS」入選</li>
+            </ul>
+            <button type="button" class="mini-toggle" id="awardsToggle" aria-expanded="false" aria-controls="awardsList">2016–2019年の受賞も見る ↓</button>
+          </div>
+          <div class="prof-block">
+            <h4><span class="mono">基本データ</span>DATA</h4>
+            <ul>
+              <li><span class="mono">BORN</span>1995年・徳島県</li>
+              <li><span class="mono">BASE</span>関西在住</li>
+              <li><span class="mono">EDU.</span>関西学院大学文学部 哲学倫理学専修 卒業</li>
+              <li><span class="mono">EDU.</span>神戸大学大学院 国際文化学研究科 博士課程前期課程 修了</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="artist-photos">
+        <h4><span class="mono">アーティスト写真</span>ARTIST PHOTO</h4>
+        <div class="ap-slide">
+          <figure>
+            <img id="apImg" src="data/artist-1.jpg" alt="駅の通路で、銀色の袖のコートを着て立つ南村杞憂" loading="lazy" />
+            <figcaption><b>PHOTO</b><span id="apCount">01 / 06</span></figcaption>
+          </figure>
+          <div class="ap-nav">
+            <button type="button" id="apPrev" aria-label="前の写真へ">← PREV</button>
+            <button type="button" id="apNext" aria-label="次の写真へ">NEXT →</button>
+            <div class="ap-dots" id="apDots" role="group" aria-label="写真を選択"></div>
+          </div>
+        </div>
+        <script>
+        (function(){
+          var PHOTOS=[
+            {src:"data/artist-1.jpg", alt:"駅の通路で、銀色の袖のコートを着て立つ南村杞憂"},
+            {src:"data/artist-2.jpg", alt:"駅の柱にもたれて笑う南村杞憂"},
+            {src:"data/artist-3.jpg", alt:"青い光に包まれて立つ南村杞憂"},
+            {src:"data/artist-4.jpg", alt:"VHS風の映像の中で、レトロなパソコンの前に座る南村杞憂"},
+            {src:"data/artist-5.jpg", alt:"屋上で領収書のぬいぐるみを抱える南村杞憂の後ろ姿"},
+            {src:"data/artist-6.jpg", alt:"エラーダイアログの布作品を広げて持つ南村杞憂"}
+          ];
+          var img=document.getElementById("apImg"),
+              count=document.getElementById("apCount"),
+              dots=document.getElementById("apDots"),
+              cur=0;
+          PHOTOS.forEach(function(p,i){
+            var b=document.createElement("button");
+            b.type="button";
+            b.setAttribute("aria-label","写真"+(i+1)+"を表示");
+            if(i===0) b.className="on";
+            b.addEventListener("click",function(){ show(i); });
+            dots.appendChild(b);
+          });
+          function show(i){
+            cur=(i+PHOTOS.length)%PHOTOS.length;
+            img.src=PHOTOS[cur].src;
+            img.alt=PHOTOS[cur].alt;
+            count.textContent=("0"+(cur+1)).slice(-2)+" / 0"+PHOTOS.length;
+            var bs=dots.querySelectorAll("button");
+            for(var k=0;k<bs.length;k++) bs[k].classList.toggle("on",k===cur);
+          }
+          document.getElementById("apPrev").addEventListener("click",function(){ show(cur-1); });
+          document.getElementById("apNext").addEventListener("click",function(){ show(cur+1); });
+        })();
+        </script>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NOW ============ -->
+  <section id="now">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-no">SEC.02</span>
+        <h2>NOW / CURRENT EXHIBITION</h2><span class="jp">現在の活動</span>
+        <span class="right">2026-12-03 時点</span>
+      </div>
+
+      <div class="now-panel">
+        <div class="now-top">
+          <span class="st"><i></i>開催中</span>
+          <span>SOLO EXHIBITION + COLLABO CAFÉ</span>
+          <span style="margin-left:auto">OSAKA, JAPAN</span>
+        </div>
+        <div class="now-visuals">
+          <button type="button" class="now-vis" id="nowFlyerBtn" aria-label="個展「kiyunamura_anmn_2026.zip」の公式フライヤーを拡大表示">
+            <img src="data/39E1827E-7EF0-4735-8110-DAB6475D0177-photo-603198C3-BBCD-44F1-AB85-35F60183840A.jpg" alt="個展「kiyunamura_anmn_2026.zip」公式フライヤー" loading="lazy">
+            <span>公式フライヤー ― クリックで拡大 ↗</span>
+          </button>
+          <button type="button" class="now-vis" id="nowMenuBtn" aria-label="cafe Anamune コラボメニュー画像を拡大表示">
+            <img src="data/anmn-menu.jpg" alt="cafe Anamune コラボメニュー画像" loading="lazy">
+            <span>コラボメニューを見る ↗</span>
+          </button>
+        </div>
+        <div class="now-grid">
+          <div class="now-main">
+            <h3>kiyunamura_anmn_<span class="zip">2026.zip</span></h3>
+            <div class="now-dates">2026.11.26 THU — 12.13 SUN</div>
+            <p class="now-venue">cafe Anamune（アナムネ）<br>
+              <span class="mono">大阪市西心斎橋1-8-16 中西ビル501 / Instagram: @johnny_anamune</span>
+            </p>
+            <table class="spec">
+              <tr><th>予約枠</th><td>各2時間制 ― 11:00（限定5組）／ 13:00（限定3組）／ 15:00（限定3組）<br>予約多数の場合は17:00枠を追加予定</td></tr>
+              <tr><th>入店料</th><td>メニューをオーダーしない場合は ¥500</td></tr>
+              <tr><th>事前注文割引</th><td>セット ¥200引き ／ 単品 ¥100引き</td></tr>
+            </table>
+          </div>
+          <div class="now-side">
+            <h4><span class="mono">青いコラボメニュー（全4種）</span>COLLABO MENU</h4>
+            <table class="menu">
+              <tr><td>パフェ</td><td>¥2,300</td></tr>
+              <tr><td>ココナッツカレー</td><td>¥2,300</td></tr>
+              <tr><td>ホット塩バニラ</td><td>¥1,500</td></tr>
+              <tr><td>ソーダ</td><td>¥1,500</td></tr>
+              <tr class="hl"><td>セット</td><td>¥3,200</td></tr>
+            </table>
+            <p>展示とコラボカフェが一体になった個展です。メニューの色は作品の青に合わせた会期限定仕様。詳細と最新情報はInstagramの告知投稿でご確認ください。</p>
+          </div>
+        </div>
+        <div class="now-actions">
+          <a class="btn primary" href="https://www.instagram.com/p/DgZHTHyDgbQ/" target="_blank" rel="noopener">Instagramで告知を見る ↗</a>
+          <a class="btn" href="#sec-exhibitions">これまでの展示 ↓</a>
+        </div>
+      </div>
+
+      <div class="next-panel">
+        <span class="next-label">NEXT / 次の展示</span>
+        <div class="next-body">
+          <h4>アトリエ三月年末展2026</h4>
+          <p class="next-meta">2026.12.11 FRI — 12.27 SUN ／ アトリエ三月（大阪）／ 14:00〜20:00（最終日18:00まで・水木休み）</p>
+        </div>
+        <button type="button" class="next-flyer" id="nextMeetBtn" aria-label="「MEET CULTURE in OSAKA 2026」の公式フライヤーを拡大表示">
+          <img src="data/meet-culture-visual.jpg" alt="「MEET CULTURE in OSAKA 2026」公式フライヤー" loading="lazy">
+          <span>公式フライヤー ↗</span>
+        </button>
+        <div class="next-body">
+          <h4>MEET CULTURE in OSAKA 2026</h4>
+          <p class="next-meta">2026.12.19 SAT — 12.20 SUN ／ SEASIDE STUDIO CASO（大阪）／ 入場無料</p>
+          <p class="next-note">南村杞憂の作品が、イベントのメインビジュアルに採用されています。</p>
+        </div>
+        <a class="btn" href="#/exhibitions">展示歴を見る →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WORKS ============ -->
+  <section id="sec-works">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-no">SEC.03</span>
+        <h2>WORKS</h2><span class="jp">作品</span>
+        <span class="right">8点 ― アーカイブには261点を収録</span>
+      </div>
+      <div class="works-grid" id="worksGrid"></div>
+      <div class="more-row">
+        <a class="btn" href="#/works">作品アーカイブ（261点収録）→</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXHIBITIONS ============ -->
+  <section id="sec-exhibitions">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-no">SEC.04</span>
+        <h2>EXHIBITIONS</h2><span class="jp">展示歴</span>
+        <span class="right">直近5件 ― 続きは展示歴ページへ</span>
+      </div>
+      <ul class="ex-list" id="exList"></ul>
+      <div class="more-row">
+        <a class="btn" href="#/exhibitions">展示歴をすべて見る →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LINKS ============ -->
+  <section id="links">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-no">SEC.05</span>
+        <h2>LINKS</h2><span class="jp">リンク</span>
+      </div>
+      <div class="links">
+        <a href="https://www.instagram.com/kiyunamura/" target="_blank" rel="noopener">
+          <span class="svc">INSTAGRAM</span><span class="id">@kiyunamura</span><span class="arw">OPEN ↗</span>
+        </a>
+        <a href="https://x.com/kiyunamura" target="_blank" rel="noopener">
+          <span class="svc">X</span><span class="id">@kiyunamura</span><span class="arw">OPEN ↗</span>
+        </a>
+        <a href="https://www.tiktok.com/@kiyunamura/" target="_blank" rel="noopener">
+          <span class="svc">TIKTOK</span><span class="id">@kiyunamura</span><span class="arw">OPEN ↗</span>
+        </a>
+        <a href="https://note.com/kiyunamura" target="_blank" rel="noopener">
+          <span class="svc">NOTE</span><span class="id">note ― 南村杞憂</span><span class="arw">OPEN ↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" style="border-bottom:none">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-no">SEC.06</span>
+        <h2>CONTACT</h2><span class="jp">問い合わせ</span>
+      </div>
+      <h3 class="cform-title">CONTACT FORM<span class="mono">お問い合わせフォーム</span></h3>
+      <!-- 送信先は Web3Forms（https://api.web3forms.com/submit）。
+           下の access_key はプレースホルダです：web3forms.com で無料取得した
+           アクセスキーに value を差し替えると、入力内容が登録メールアドレスへ届きます。 -->
+      <form class="cform" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+        <input type="hidden" name="subject" value="公式サイトからの問い合わせ">
+        <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+        <label>お名前<span class="mono">NAME *</span>
+          <input type="text" name="name" required autocomplete="name">
+        </label>
+        <label>メールアドレス<span class="mono">EMAIL *</span>
+          <input type="email" name="email" required autocomplete="email">
+        </label>
+        <label>お問い合わせ内容<span class="mono">MESSAGE *</span>
+          <textarea name="message" rows="6" required></textarea>
+        </label>
+        <button class="btn primary" type="submit" id="contactSubmit">送信する</button>
+        <p class="cform-status" id="contactStatus" role="status" aria-live="polite"></p>
+      </form>
+      <div class="cform-done" id="contactDone" hidden tabindex="-1">
+        <p class="done-tt">送信しました</p>
+        <p>お問い合わせありがとうございます。内容を確認のうえ、ご入力いただいたメールアドレスへ返信します。</p>
+      </div>
+      <p class="contact-note">展示・取材・制作のご相談は上記フォームからご連絡ください（Instagram のDMでも受け付けています）。作品の購入・在庫確認はBASE「杞憂代理店」が窓口です。</p>
+    </div>
+  </section>
+ </div><!-- /view-home -->
+
+  <!-- ============ WORKS ARCHIVE PAGE ============ -->
+  <div class="view" id="view-works">
+    <div class="wrap">
+      <div class="page-head">
+        <a class="back-link" href="#top">← TOP / トップへ</a>
+        <div class="page-title-row">
+          <h2>WORKS ARCHIVE</h2><span class="jp">作品アーカイブ</span>
+          <span class="right">全261点＋記録2件収録（作品データ v2）</span>
+        </div>
+        <p class="page-lead">作品アーカイブ v2 の全261点を収録しています。BASE「杞憂代理店」の全商品、tagboat掲載作品、ポートフォリオ、CAMPFIREリターン作品をタイトルで統合したデータ（2026-12-03構築）に、映像作品《n本分の喪失》（2020／YouTube）とCAMPFIREプロジェクト【This_is_an_ex-xxxxfire】の記録、アトリエ三月通販の掲載作品（404位牌の色違い統合後は9点）、初期作品2点（《あわせ鏡》《Tinderで会った男に買ってもらった本とその記録》）とコラボレーション作品5点を加えたものです。売り切れの作品には SOLD OUT と表示しています。《Internet Debris_[Unit_404]》の1点ものパスケースは、全70バリエーションを1件に集約して掲載しています（各バリエーションの写真・名前・価格は詳細ページの一覧で見られます）。年が記録されていない作品は「年不明」と表示しています。</p>
+      </div>
+      
+      <div class="archive-tools">
+        <input type="search" id="arcSearch" placeholder="タイトル・素材・サイズで検索" aria-label="作品を検索" />
+        <select id="arcYear" aria-label="年で絞り込む">
+          <option value="all">年：すべて</option>
+          <option value="2026">2026</option>
+          <option value="2025">2025</option>
+          <option value="2024">2024</option>
+          <option value="2023">2023</option>
+          <option value="2022">2022</option>
+          <option value="2021">2021</option>
+          <option value="2020">2020</option>
+          <option value="2019">2019</option>
+          <option value="2018">2018</option>
+          <option value="unknown">年不明</option>
+        </select>
+        <select id="arcSource" aria-label="出典で絞り込む">
+          <option value="all">出典：すべて</option>
+          <option value="base">BASE</option>
+          <option value="tagboat">tagboat</option>
+          <option value="campfire">CAMPFIRE</option>
+          <option value="portfolio">ポートフォリオ</option>
+          <option value="youtube">YouTube（映像）</option>
+          <option value="sangatsu">アトリエ三月（通販）</option>
+          <option value="x">X（投稿記録）</option>
+        </select>
+        <select id="arcKind" aria-label="種別で絞り込む">
+          <option value="all">種別：すべて</option>
+          <option value="collab">コラボレーション</option>
+        </select>
+        <span class="cnt" id="arcCount"></span>
+      </div>
+      <div class="works-grid" id="arcGrid"></div>
+      <p class="empty-note" id="arcEmpty" style="display:none">該当する作品がありません。</p>
+<p class="contact-note" style="margin-top:26px">価格・販売状態は掲載時点の情報です。最新の在庫は各販売ページでご確認ください。</p>
+
+    </div>
+  </div>
+
+  <!-- ============ EXHIBITIONS PAGE ============ -->
+  <div class="view" id="view-exhibitions">
+    <div class="wrap">
+      <div class="page-head">
+        <a class="back-link" href="#top">← TOP / トップへ</a>
+        <div class="page-title-row">
+          <h2>EXHIBITIONS</h2><span class="jp">展示歴</span>
+          <span class="right">2015 — 2026 / 全145件（展示90 ＋ イベント出展37 ＋ トーク・講義9 ＋ WS 7 ＋ モデル・出演2）</span>
+        </div>
+        <p class="page-lead">2015年から2026年までの展示記録と、トーク・講義・ワークショップ、モデル・出演の記録です。展示90件、イベント出展37件、トーク・講義9件、WS 7件、モデル・出演2件の全145件を年別に収録しています。</p>
+      </div>
+      <h3 class="kv-title"><span class="mono">個展ビジュアル</span>SOLO EXHIBITION VISUALS</h3>
+      <div class="kv-grid" id="soloVisuals"></div>
+      <div class="filters" id="exFilters" role="group" aria-label="展示歴の絞り込み">
+        <button type="button" data-excat="all" aria-pressed="true">ALL / すべて</button>
+        <button type="button" data-excat="ex" aria-pressed="false">展示</button>
+        <button type="button" data-excat="event" aria-pressed="false">イベント出展</button>
+        <button type="button" data-excat="talk" aria-pressed="false">トーク・講義</button>
+        <button type="button" data-excat="ws" aria-pressed="false">WS</button>
+        <button type="button" data-excat="appearance" aria-pressed="false">モデル・出演</button>
+      </div>
+      <div class="archive-tools">
+        <input type="search" id="exSearch" placeholder="タイトル・会場・都市で検索" aria-label="展示歴を検索" />
+        <span class="cnt" id="exCount"></span>
+      </div>
+      <div class="yr-jump" id="exYrJump" aria-label="年へ移動"></div>
+      <div id="exYears"></div>
+      <p class="empty-note" id="exEmpty" style="display:none">該当する記録がありません。</p>
+    </div>
+  </div>
+
+  <!-- ============ WORK (CLIENT WORK) PAGE ============ -->
+  <div class="view" id="view-jobs">
+    <div class="wrap">
+      <div class="page-head">
+        <a class="back-link" href="#top">← TOP / トップへ</a>
+        <div class="page-title-row">
+          <h2>CLIENT WORK</h2><span class="jp">仕事履歴</span>
+          <span class="right">2015 — 2026</span>
+        </div>
+        <p class="page-lead">展示・作品とは別に、依頼を受けて制作・協力した仕事の記録です。</p>
+      </div>
+
+      
+      <article class="job">
+        <div class="job-top"><span>2026</span><span>トロフィー製作（デザイン・制作）</span></div>
+        <div class="job-grid">
+          <figure class="job-ph">
+            <img src="data/trophy-eizosakka-1.jpg" alt="映像作家100人2026の受賞トロフィーのサンプル全景。透明アクリル板を積層したピクセル状のカーソルの中に青いカーソルが配され、文字化けの仮名が仮刻印されている" />
+            <div class="job-ph-row r3">
+              <img src="data/trophy-eizosakka-2.jpg" alt="受賞トロフィーを斜めから撮った写真（公式発表時のアングル）。積層したアクリル板とボルト留めの構造が見える" />
+              <img src="data/trophy-eizosakka-3.jpg" alt="受賞トロフィーの近接写真。「2026」「映像作家100人」の刻印と青いカーソルの細部が見える" />
+              <img src="data/trophy-eizosakka-4.jpg" alt="実際に受賞者へ届けられた完成品のトロフィー。受賞者名「NIO」の名入れ入りで自立した状態" />
+            </div>
+          </figure>
+          <div class="job-body" style="padding:0">
+            <h3>「映像作家100人2026」受賞トロフィー製作</h3>
+            <p class="job-client">映像作家100人（@eizo100jp）</p>
+            <p>青いカーソルをモチーフにした立体トロフィー。透明アクリル板を積層しボルトで留めた構造で、ピクセル状のカーソルの内側に青いカーソルを配し、「2026」「映像作家100人」の文字を刻印。シルバーカラーで受賞者ごとに名入れ（「awardee name:」欄へ受賞者名を刻印）。サンプルでは文字化けの仮名を仮刻印。デザイン・デジタルファブリケーションを担当。映像作家100人は2026年で20年目のアーカイブプロジェクト。</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="job-top"><span>2026</span><span>プレート製作（受注制作）</span></div>
+        <div class="job-body">
+          <h3>OUOU廊 書籍商プレート製作</h3>
+          <p class="job-client">OUOU廊（大阪市阿倍野区）</p>
+          <p>2026年6月製作。OUOU廊の古物商許可標識（書籍商）のプレートです。同廊2Fの書店エリア店頭に設置され、壁掛け・棚置きの両方に対応する仕様になっています。</p>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="job-top"><span>2024</span><span>プレート製作（受注制作）</span></div>
+        <div class="job-grid">
+          <figure class="job-ph tall">
+            <img src="data/job-dfloor-eisei-1.jpg" alt="カセットテープの壁の前に置かれた食品衛生責任者プレート。「YaMaO」の文字と「令和6年6月6日 第666号」の刻印が見える" />
+            <div class="job-ph-row">
+              <img src="data/job-dfloor-eisei-2.jpg" alt="食品衛生責任者プレートを斜めから撮った近接写真。銀色に刻まれた文字が見える" />
+              <img src="data/job-dfloor-eisei-3.jpg" alt="手に持った食品衛生責任者プレート。黒いアクリル板に銀色の文字が刻まれている" />
+            </div>
+          </figure>
+          <div class="job-body" style="padding:0">
+            <h3>食品衛生責任者プレート製作（YaMaO）</h3>
+            <p class="job-client">逆再生（確認中）</p>
+            <p>食品衛生責任者の標識を模した黒アクリルのプレート。「YaMaO」の屋号と「令和6年6月6日 第666号」等の文言を刻んだ受注制作です。</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="job-top"><span>2024</span><span>編集・製本・装丁監修</span></div>
+        <div class="job-grid">
+          <figure class="job-ph tall">
+            <img src="data/job-egakimeshi-1.jpg" alt="レシピ本ZINE『絵描きメシ』のパッケージ状態の完成品。キャンバス布の表紙に手描きの模様と布製のタイトルタグ、製品ラベルが見える" />
+            <div class="job-ph-row">
+              <img src="data/job-egakimeshi-2.jpg" alt="『絵描きメシ』を開いた状態。タイトルページとレシピの中面、金属リング綴じが見える" />
+              <img src="data/job-egakimeshi-3.jpg" alt="完成した『絵描きメシ』の集合写真。1冊ごとに異なる手描きの表紙が並んでいる" />
+            </div>
+          </figure>
+          <div class="job-body" style="padding:0">
+            <h3>レシピ本ZINE『絵描きメシ』編集・製本・装丁監修</h3>
+            <p class="job-client">岡本健作（画家）</p>
+            <p>画家・岡本健作のレシピ本ZINE『絵描きメシ』（2024-05-18発行）の編集・製本・装丁監修を担当。岡本健作による13レシピを収録。表紙はキャンバス布に絵の具で一点ずつ描かれた手描き仕様で、布製のタイトルタグと金属リング綴じによる手製本。素材は絵の具、キャンバス布、ボール紙、画用紙、金具（製品ラベル記載）。編集だけでなく、製本・監修まで手がけた仕事。</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="job-top"><span>2023</span><span>スタンド製作（受注制作）</span></div>
+        <div class="job-grid">
+          <figure class="job-ph">
+            <img src="data/job-dfloor-stand.jpg" alt="テクノバーdfloorに納品したカセットテープスタンド。カセット2本を立てた状態" />
+          </figure>
+          <div class="job-body" style="padding:0">
+            <h3>テクノバーdfloor カセットテープスタンド製作</h3>
+            <p class="job-client">テクノバーdfloor（@BARdfloor）</p>
+            <p>テクノバーdfloorからの依頼で製作し納品したカセットテープスタンド。“Cassette Tape”と“Now Playing”の文字を全体にあしらったデザインで、1枚ものはもちろん2枚組・3枚組も置ける仕様。受注での製作も受け付けている。</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="job-top"><span>2023</span><span>コラボグッズ制作（クラウドファンディング返礼品）</span></div>
+        <div class="job-grid">
+          <figure class="job-ph">
+            <img src="data/job-kinone-socks.jpg" alt="きのねロゴソックスのパッケージを含むクラウドファンディング返礼品一式" />
+          </figure>
+          <div class="job-body" style="padding:0">
+            <h3>きのねロゴソックス</h3>
+            <p class="job-client">カフェギャラリーきのね</p>
+            <p>カフェギャラリーきのねの新店舗改装クラウドファンディングの返礼品として提供されたコラボグッズ。きのねのロゴをあしらったソックスで、パッケージの発行ラベルには2023年9月と記載。同クラファンでは、文字オーダーのワンポイントソックス制作も実施した。</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="job-top"><span>2022</span><span>看板制作</span></div>
+        <div class="job-grid">
+          <figure class="job-ph">
+            <img src="data/job-kinone-sign.jpg" alt="カフェギャラリーきのね新店舗の看板。ロゴを切り抜いた看板が壁に設置された様子" />
+          </figure>
+          <div class="job-body" style="padding:0">
+            <h3>カフェギャラリーきのね 新店舗看板制作</h3>
+            <p class="job-client">カフェギャラリーきのね</p>
+            <p>カフェギャラリーきのね新店舗の看板制作に携わった。レーザー加工でロゴを抜き加工したシンプルな看板で、塗装のカラーリングはオーナーに任せた。切り抜いてできたパーツも玄関口に置かれている。</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="job-top"><span>自家通販「杞憂代理店」</span><span>委託販売グッズ制作</span></div>
+        <div class="job-body">
+          <h3>委託販売グッズ制作</h3>
+          <p class="job-client">岡本健作（床下重工） ― Twitter @tokoshita_</p>
+          <p>自家通販「杞憂代理店」で委託販売している、岡本健作（床下重工）のグッズ3点です。南村杞憂の作品ではありませんが、制作には南村杞憂も関わっているため、作品アーカイブではなくこちらの仕事履歴に掲載しています。</p>
+          <div class="consign">
+            <figure>
+              <img src="data/job-consign-keyholder.jpg" alt="図面アクリルキーホルダーの商品写真" loading="lazy" />
+              <figcaption><b>図面アクリルキーホルダー</b><span>¥1,320（SOLD OUT）<br />アクリル材、ボールチェーン、UVプリント<br /><a href="https://kiyunamura.thebase.in/items/41848005" target="_blank" rel="noopener">杞憂代理店の商品ページ ↗</a></span></figcaption>
+            </figure>
+            <figure>
+              <img src="data/job-consign-tshirt.jpg" alt="図面柄Tシャツの商品写真" loading="lazy" />
+              <figcaption><b>図面柄Tシャツ</b><span>¥3,300（SOLD OUT）<br />「ハウジング柄」／サイズ M・L<br /><a href="https://kiyunamura.thebase.in/items/51672599" target="_blank" rel="noopener">杞憂代理店の商品ページ ↗</a></span></figcaption>
+            </figure>
+            <figure>
+              <img src="data/job-consign-case.jpg" alt="図面柄iPhoneケース(ノズル柄)の商品写真" loading="lazy" />
+              <figcaption><b>図面柄iPhoneケース(ノズル柄)</b><span>¥3,300（SOLD OUT）<br />TPU、UVプリント／対応機種 iPhone12 Pro<br /><a href="https://kiyunamura.thebase.in/items/51670472" target="_blank" rel="noopener">杞憂代理店の商品ページ ↗</a></span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="job-top"><span>GRAPHIC DESIGN</span><span>DM / FLYER / COVER</span></div>
+        <div class="job-body">
+          <h3>グラフィックデザイン</h3>
+          <p>DM・フライヤー・会誌表紙などの平面デザインは、専用ページ「GRAPHIC」にまとめました。受注デザイン10件、自分の展示DM・フライヤー18件、サークラ会誌表紙（2018—2026）を掲載しています。</p>
+          <div style="margin-top:14px"><a class="btn" href="#/graphic">グラフィックデザインのページを見る →</a></div>
+        </div>
+      </article>
+
+      <div class="job-cards">
+        <article class="job-card">
+          <span class="yr">2019</span>
+          <h3>エッセイ「変わっていたいと不健全を夢見ることはとっても健全だ」寄稿</h3>
+          <p>文学フリマで販売された冊子にエッセイを寄稿。</p>
+          <span class="role">寄稿（エッセイ） ― 文学フリマ頒布冊子</span>
+        </article>
+        <article class="job-card">
+          <span class="yr">2018</span>
+          <h3>「氷晶ノ国のAlice 〜誰も知らない物語〜」美術協力</h3>
+          <p>アトリエ「空白」の公募企画展「氷晶ノ国のAlice 〜誰も知らない物語〜」への美術協力。</p>
+          <span class="role">美術協力 ― アトリエ「空白」</span>
+        </article>
+        <article class="job-card">
+          <span class="yr">2018</span>
+          <h3>インターネット大倫理文学第2巻『問題のある子』寄稿</h3>
+          <p>青本舎の文芸誌「インターネット大倫理文学」第2巻への寄稿。</p>
+          <span class="role">寄稿 ― 青本舎</span>
+        </article>
+        <article class="job-card">
+          <span class="yr">2018</span>
+          <h3>インターネット大倫理文学 新刊寄稿</h3>
+          <p>青本舎「インターネット大倫理文学」の新刊への寄稿。文学フリマ大阪にて頒布。</p>
+          <span class="role">寄稿 ― 青本舎（文学フリマ大阪）</span>
+        </article>
+        <article class="job-card">
+          <span class="yr">2015</span>
+          <h3>舞妓アンティークス 看板製作協力</h3>
+          <p>京都・祇園の「舞妓アンティークス」の店舗看板の製作協力。</p>
+          <span class="role">看板製作協力 ― 舞妓アンティークス</span>
+        </article>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ GRAPHIC DESIGN PAGE ============ -->
+  <div class="view" id="view-graphic">
+    <div class="wrap">
+      <div class="page-head">
+        <a class="back-link" href="#top">← TOP / トップへ</a>
+        <div class="page-title-row">
+          <h2>GRAPHIC DESIGN</h2><span class="jp">グラフィックデザイン</span>
+          <span class="right">DM / FLYER / COVER — 2014 — 2026</span>
+        </div>
+        <p class="page-lead">DM・フライヤー・表紙などの平面デザインの仕事です。自分の展示のために自作したDM・フライヤー、自分のワークショップのフライヤー、毎年担当しているサークル会誌の表紙、ギャラリーや団体から依頼を受けた受注デザインの4つに分けて掲載しています。</p>
+      </div>
+
+      <div class="gd-stats" aria-label="グラフィックデザインの内訳">
+        <span><b>GD-01</b>自分の展示DM・フライヤー 18件</span>
+        <span><b>GD-02</b>自分のワークショップのフライヤー 5件</span>
+        <span><b>GD-03</b>サークラ会誌表紙 2018 — 2026</span>
+        <span><b>GD-04</b>受注デザイン 10件</span>
+      </div>
+
+      <div class="gd-sub"><span class="no">GD-01</span><h4>自分の展示DM・フライヤー</h4><span class="ln"></span><span class="c">18 EXHIBITIONS</span></div>
+      <p class="gd-lead">ここに掲載した自分の個展・参加展示のフライヤー／DMは、すべて自分でデザインしています。DMはデザインだけでなく制作も自作で、箔押し（2021年〜）や、レーザーカットで切り取ったフォルダ型の変形DMなど、一点ずつ手作りしたものもあります。クリックすると拡大表示します。</p>
+      <div class="gd-flyers" id="gdOwnFlyers"></div>
+
+      <div class="gd-sub"><span class="no">GD-02</span><h4>自分のワークショップのフライヤー</h4><span class="ln"></span><span class="c">5 WORKSHOPS</span></div>
+      <p class="gd-lead">HONJO FACTOR（大阪）で開催していたワークショップ『ここでなにつくる？』のフライヤーデザイン。</p>
+      <div class="gd-flyers" id="gdWsFlyers"></div>
+
+      <div class="gd-sub"><span class="no">GD-03</span><h4>サークラ会誌表紙</h4><span class="ln"></span><span class="c">2018 — 2026</span></div>
+      <p class="gd-lead">京都大学サークルクラッシュ同好会（現・サークルクラッシュ研究所）の会誌表紙デザイン。2018年のVol.6.5から2026年分まで毎年担当しています。年に1回のほぼ唯一の平面作品（デジタルコラージュ）で、vaporwaveやモンティ・パイソン風、レシート柄など、毎年作風が変わります。2018年のvol.7の表紙イラストは、サークルの新アイコンにも採用されました。</p>
+      <div class="covers" id="ccCoversGraphic"></div>
+
+      <div class="gd-sub"><span class="no">GD-04</span><h4>受注デザイン</h4><span class="ln"></span><span class="c">10 WORKS</span></div>
+      <p class="gd-lead">ギャラリーや団体から依頼を受けてデザインしたDM・フライヤー・パンフレットと告知ビジュアルです。アトリエ三月の公募展DM（コンペFLAG2026・FLAG2025／小作品コンペSwimmy 2025）や年末展『KOBO2025』の告知ビジュアル（簡易アニメーション）など。複数画像があるものはサムネイルで切り替えられます。</p>
+      <div class="gd-grid" id="gdCommissions"></div>
+
+      <p class="contact-note" style="margin-top:26px">グラフィックデザインのご依頼・ご相談は Instagram のDMからご連絡ください。仕事履歴の全体は <a href="#/client-work" style="color:var(--blue);font-weight:700">CLIENT WORK</a> に掲載しています。</p>
+    </div>
+  </div>
+
+  <!-- ============ MEDIA PAGE ============ -->
+  <div class="view" id="view-media">
+    <div class="wrap">
+      <div class="page-head">
+        <a class="back-link" href="#top">← TOP / トップへ</a>
+        <div class="page-title-row">
+          <h2>MEDIA</h2><span class="jp">メディア掲載</span>
+          <span class="right">2018 — 2026 / 全75件</span>
+        </div>
+        <p class="page-lead">新聞・テレビ・ラジオ・Webメディアなどに掲載・紹介された記録の全件リストです。インタビュー、作品紹介記事、テレビ・ラジオ・ポッドキャスト出演、書籍・雑誌掲載、プレスリリースを含み、日付順に並べています。著者紹介・プロフィールページ（日付なし）は末尾の「プロフィール・著者紹介」にまとめて掲載しています。タイトルをクリックすると掲載ページへ移動します（URLが確認できたもののみリンク）。各記事のサムネイル画像が取得できたものは、サムネイル付きで表示しています。</p>
+      </div>
+      <div class="filters" id="mdFilters" role="group" aria-label="メディア掲載の種別絞り込み"></div>
+      <div class="archive-tools">
+        <input type="search" id="mdSearch" placeholder="媒体名・タイトル・テーマで検索" aria-label="メディア掲載を検索" />
+        <span class="cnt" id="mdCount"></span>
+      </div>
+      <div class="yr-jump" id="mdYrJump" aria-label="年へ移動"></div>
+      <div id="mdYears"></div>
+      <p class="empty-note" id="mdEmpty" style="display:none">該当する記録がありません。</p>
+    </div>
+  </div>
+
+  <!-- ============ VIRAL POSTS PAGE ============ -->
+  <div class="view" id="view-viral">
+    <div class="wrap">
+      <div class="page-head">
+        <a class="back-link" href="#top">← TOP / トップへ</a>
+        <div class="page-title-row">
+          <h2>VIRAL POSTS on X</h2><span class="jp">バズった投稿</span>
+          <span class="right">いいね数 上位30件</span>
+        </div>
+        <p class="page-lead">X（@kiyunamura）への投稿のうち、いいね数が多かった上位30件を、いいね数の多い順に並べたページです。作品の投稿13件と、テキストの投稿17件。いいね数・リポスト数はXアーカイブ（エクスポート時点）の記録で、現在の数とは異なる場合があります。関連する作品がある投稿には、作品アーカイブの詳細ページへのリンクを付けています。</p>
+      </div>
+      <div class="viral-list" id="viralList"></div>
+      <p class="contact-note" style="margin-top:26px">写真は各投稿の添付画像です。「Xで見る」から元の投稿を開けます。</p>
+    </div>
+  </div>
+
+  <!-- ============ WORK DETAIL PAGE ============ -->
+  <div class="view" id="view-work">
+    <div class="wrap">
+      <div class="page-head">
+        <a class="back-link" href="#/works">← WORKS ARCHIVE / 作品アーカイブ</a>
+      </div>
+      <div id="workDetail"></div>
+      <nav class="pager" id="workPager" aria-label="前後の作品"></nav>
+    </div>
+  </div>
 </main>
-<footer class="footer">© <span id="year"></span> Kiyu Namura. All rights reserved.<br>旧サイト: kiyunamura.wixsite.com/website</footer>
-<script src="assets/data.js"></script>
-<script src="assets/main.js"></script>
-</body></html>
+
+<footer>
+  <div class="wrap foot-in">
+    <div class="mono">
+      © 2026 Kiyu Namura — ALL RIGHTS RESERVED<br>
+      UPDATED: 2026-12-03
+    </div>
+    <svg width="150" height="40" viewBox="0 0 150 40" aria-hidden="true">
+      <g fill="currentColor">
+        <rect x="0" width="4" height="30"/><rect x="7" width="2" height="30"/><rect x="12" width="5" height="30"/><rect x="21" width="2" height="30"/><rect x="26" width="3" height="30"/><rect x="33" width="6" height="30"/><rect x="43" width="2" height="30"/><rect x="48" width="4" height="30"/><rect x="56" width="2" height="30"/><rect x="61" width="5" height="30"/><rect x="70" width="3" height="30"/><rect x="77" width="2" height="30"/><rect x="82" width="6" height="30"/><rect x="92" width="2" height="30"/><rect x="97" width="4" height="30"/><rect x="105" width="2" height="30"/><rect x="110" width="5" height="30"/><rect x="119" width="3" height="30"/><rect x="126" width="2" height="30"/><rect x="131" width="6" height="30"/><rect x="141" width="2" height="30"/><rect x="146" width="4" height="30"/>
+      </g>
+      <text x="0" y="39" font-family="IBM Plex Mono, monospace" font-size="7.5" fill="currentColor" letter-spacing="3">Kiyu Namura ARCHIVE</text>
+    </svg>
+  </div>
+</footer>
+
+<dialog id="flyerDlg" aria-labelledby="flyerDlgTitle">
+  <button class="dlg-close" id="flyerDlgClose" type="button" aria-label="フライヤーを閉じる">×</button>
+  <div class="flyer-ph"><img id="flyerDlgImg" alt="" /></div>
+  <div class="dlg-body">
+    <span class="yr" id="flyerDlgKind">SOLO EXHIBITION — FLYER / KEY VISUAL</span>
+    <h3 id="flyerDlgTitle"></h3>
+    <p class="mono" id="flyerDlgSub"></p>
+    <p class="mono" id="flyerDlgNote" style="display:none"></p>
+    <div class="dt-thumbs" id="flyerThumbs"></div>
+    <div class="flyer-gallery" id="flyerGallery" style="display:none">
+      <h4 class="fg-title"><span class="mono">展示風景・詳細</span>VENUE &amp; DETAILS</h4>
+      <div class="fg-grid" id="flyerGalleryGrid"></div>
+    </div>
+  </div>
+</dialog>
+
+<script src="assets/loader.js"></script>
+</body>
+</html>

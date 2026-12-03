@@ -27,19 +27,21 @@
   "year": 2019
  },
  {
-  "note": "目視確認済み。告知ツイートの画像は1枚のみでDM画像そのもの（ネオン風タイトル・会期2020/07/31-08/11・会場アトリエ三月）。従来どおり正しい",
+  "note": "目視確認済み。告知ツイートの画像は1枚のみでDM画像そのもの（ネオン風タイトル・会期2020/07/31-08/11・会場アトリエ三月）。従来どおり正しい／圧着ハガキ型作品ステートメント（投げ銭配布）の写真2点を末尾に追加（2020-08-07・08の本人投稿より原寸取得）。",
   "source_tweet_date": "2020-07-31",
   "title": "インターネット葬",
   "venue": "アトリエ三月",
   "verified": true,
   "visual_url": "https://pbs.twimg.com/media/EeO5xUHU4AE6QFb.jpg",
   "images": [
-   "https://pbs.twimg.com/media/EeO5xUHU4AE6QFb.jpg"
+   "https://pbs.twimg.com/media/EeO5xUHU4AE6QFb.jpg",
+   "~/workspace/kiyunamura-website/data/statement-internet-sou-1.jpg",
+   "~/workspace/kiyunamura-website/data/statement-internet-sou-2.jpg"
   ],
   "year": 2020
  },
  {
-  "note": "目視確認済み。1枚目=印刷フライヤーの写真（タイトル・会期2021/06/17-06/28・会場cafe Anamune・QRコード入り）。ただし情報量の多い面で、表面にあたるキービジュアル面は告知ツイート内に確認できなかったため、この写真をメインとした。2枚目=コラボメニュー表。3枚目=作品（アクリル）の写真",
+  "note": "目視確認済み。1枚目=印刷フライヤーの写真（タイトル・会期2021/06/17-06/28・会場cafe Anamune・QRコード入り）。ただし情報量の多い面で、表面にあたるキービジュアル面は告知ツイート内に確認できなかったため、この写真をメインとした。2枚目=コラボメニュー表。3枚目=作品（アクリル）の写真 【箔押しDM】この回のDMは、本人が1枚ずつオーロラホログラムをまだらに箔押しして作った自作DM（1点もの）。本人の投稿（2021-05-28 https://x.com/kiyunamura/status/1398228988208635904 ※添付は動画）。静止画でも確認でき、1枚目の告知写真そのものが箔押しDMの実物で、タイトル・QRコード等に虹色の反射が見える。追加した最後の写真は2021-06-01の投稿（DMハガキ設置場所の告知）で、複数枚を並べると1枚ごとに箔の色味・のり方が異なることが分かる。ローカル保存：data/dm-ranchi-foil-1.jpg",
   "source_tweet_date": "2021-05-27",
   "title": "第42回全国オンライン乱痴気外来爆破ツアー",
   "venue": "cafe Anamune",
@@ -48,24 +50,41 @@
   "images": [
    "https://pbs.twimg.com/media/E2YgI3pVUAEby_n.jpg",
    "https://pbs.twimg.com/media/E2YgI3qVgAEkjaH.jpg",
-   "https://pbs.twimg.com/media/E2YgI3qVoAAzfXL.jpg"
+   "https://pbs.twimg.com/media/E2YgI3qVoAAzfXL.jpg",
+   "/home/hatch/workspace/kiyunamura-website/data/dm-ranchi-foil-1.jpg"
   ],
   "year": 2021
  },
  {
-  "note": "目視確認済み。本文のみの告知ツイート（2022-10-25）には画像なし。初日ツイート（2022-10-27）の写真がフライヤー（ラベルシールシート）で、タイトル・会期2022.10.27-11.13・会場（前衛喫茶マチモ）が繰り返し印字されている。従来どおり正しい",
+  "note": "目視確認済み。本文のみの告知ツイート（2022-10-25）には画像なし。初日ツイート（2022-10-27）の写真がフライヤー（ラベルシールシート）で、タイトル・会期2022.10.27-11.13・会場（前衛喫茶マチモ）が繰り返し印字されている。従来どおり正しい 【箔押しDM「nudgenudge」】この回のDMは、ラベルシール風DMに本人が1点ずつ直筆サインをホログラム箔押しした自作DM（愛称 nudgenudge）。「DMが既に1点もの」と本人が投稿（2022-10-25 https://x.com/kiyunamura/status/1584894616914243584 、写真4点が dm-nudgenudge-1〜2.jpg ほか）。来場者 @shirosk の写真（2022-10-30「個展DMもらった。手作り箔押しー」）が dm-nudgenudge-3〜4.jpg",
   "source_tweet_date": "2022-10-27",
   "title": "自発的対称性びりびり",
   "venue": "前衛喫茶マチモ",
   "verified": true,
   "visual_url": "https://pbs.twimg.com/media/FgD4XhWaEAAurQX.jpg",
   "images": [
-   "https://pbs.twimg.com/media/FgD4XhWaEAAurQX.jpg"
+   "https://pbs.twimg.com/media/FgD4XhWaEAAurQX.jpg",
+   "~/workspace/kiyunamura-website/data/dm-nudgenudge-1.jpg",
+   "~/workspace/kiyunamura-website/data/dm-nudgenudge-2.jpg",
+   "~/workspace/kiyunamura-website/data/dm-nudgenudge-3.jpg",
+   "~/workspace/kiyunamura-website/data/dm-nudgenudge-4.jpg"
   ],
   "year": 2022
  },
  {
-  "note": "目視確認済み。1枚目=レシート風フライヤーの写真（タイトル・会期・会場iiieの住所等を印字した「お客様控え」デザイン）。2枚目=コラボフード（青いご飯）の写真。3枚目=作品（領収書クッション）の写真。フライヤーは1枚目で従来どおり正しい",
+  "note": "目視確認済み。アトリエ三月公式Instagram（@sangatsu_art、2023-01-14投稿）の告知は、キービジュアルを6枚のタイルに分割したグリッド投稿だったため、6タイル（投稿順：CnbGXUaJFtW／CnbGaoMpSOH／CnbGc3yJWUx／CnbGeqQJziL／CnbGgk0pdmW／CnbGj7bJxZP）を元の横長1枚に再合成したもの。画像内の文字で「インターネット葬2.0 — 2023.1.13〜1.24／南村杞憂 Kiyu Namura solo exhibition」と確認でき、会場風景（全館を使った白い空間）にタイトル等を重ねた公式キービジュアル。ローカル保存：data/so2-visual.jpg（4320×2880）",
+  "source": "Instagram（アトリエ三月 @sangatsu_art）2023-01-14 グリッド投稿6点を再合成",
+  "title": "インターネット葬2.0",
+  "venue": "アトリエ三月",
+  "verified": true,
+  "visual_url": "~/workspace/kiyunamura-website/data/so2-visual.jpg",
+  "images": [
+   "~/workspace/kiyunamura-website/data/so2-visual.jpg"
+  ],
+  "year": 2023
+ },
+ {
+  "note": "目視確認済み。1枚目=レシート風フライヤーの写真（タイトル・会期・会場iiieの住所等を印字した「お客様控え」デザイン）。2枚目=コラボフード（青いご飯）の写真。3枚目=作品（領収書クッション）の写真。フライヤーは1枚目で従来どおり正しい 【箔押しDM】この回のDM（レシート風フライヤー）も本人の自作箔押しDMと判断できる。1枚目の実物写真で、会期・営業時間の行、合計欄、バーコード部にホログラム箔特有の虹色のまだらな反射が確認できる（2021年「乱痴気外来爆破ツアー」、2022年「自発的対称性びりびり」の箔押しDMと同手法）。",
   "source_tweet_date": "2023-02-28",
   "title": "Nudge Nudge",
   "venue": "iiie",
@@ -105,7 +124,7 @@
   "year": 2023
  },
  {
-  "note": "【順序を修正】目視確認の結果、従来メインだった2枚目はDMカードの写真で、情報面カード（タイトル・会期2024/02/03〜03/02・会場24PILLARS・プロフィール・地図）を含んでいた。1枚目=タイトル入りパターン柄のキービジュアル（表面）を先頭に変更し、2枚目=DMカード写真（表面パターン柄＋情報面）とした",
+  "note": "【順序を修正】目視確認の結果、従来メインだった2枚目はDMカードの写真で、情報面カード（タイトル・会期2024/02/03〜03/02・会場24PILLARS・プロフィール・地図）を含んでいた。1枚目=タイトル入りパターン柄のキービジュアル（表面）を先頭に変更し、2枚目=DMカード写真（表面パターン柄＋情報面）とした 【変形DM】この回のDMはフォルダ（ファイル）型の変形DMで、本人がレーザーカットで切り取って制作したもの。2枚目の写真がその実物（表面パターン柄＋情報面カード）。本人の投稿（2024-02-01）「フォルダ型のDMは通販と個展会場と知り合いのギャラリーにて配布します」。ローカル保存：data/dm-ngy-shaped-1.jpg",
   "source_tweet_date": "2024-02-01",
   "title": "kiyunamura_ngy.zip",
   "venue": "24PILLARS",
@@ -132,7 +151,7 @@
   "year": 2024
  },
  {
-  "note": "【順序を修正】従来メインだった2枚目はフライヤー裏面（情報面：タイトル・会期2024/08/10〜08/13・会場藤本生花店レンタルスペース・プロフィール・地図）だった。1枚目=タイトル入りパターン柄のキービジュアル（表面）を先頭に変更。3枚目=DMカード実物の写真（表面パターン柄と裏面情報面の両方）",
+  "note": "【順序を修正】従来メインだった2枚目はフライヤー裏面（情報面：タイトル・会期2024/08/10〜08/13・会場藤本生花店レンタルスペース・プロフィール・地図）だった。1枚目=タイトル入りパターン柄のキービジュアル（表面）を先頭に変更。3枚目=DMカード実物の写真（表面パターン柄と裏面情報面の両方） 【変形DM】この回のDMもフォルダ（ファイル）型の変形DM（本人がレーザーカットで制作）。3枚目の写真がその実物（表面パターン柄＋情報面カード、コンクリート床に置いた実物写真）。ローカル保存：data/dm-tksm-shaped-1.jpg",
   "source_tweet_date": "2024-07-26",
   "title": "kiyunamura_tksm.zip",
   "venue": "藤本生花店 レンタルスペース",
@@ -255,5 +274,41 @@
   ],
   "visual_url": "data/meet-culture-visual.jpg",
   "source": "本人提供（公式フライヤー）"
+ },
+ {
+  "title": "インターネット葬 東京巡回展",
+  "venue": "前衛喫茶マチモ",
+  "year": 2020,
+  "verified": true,
+  "source_tweet_date": "2020-09-08",
+  "visual_url": "~/workspace/kiyunamura-website/data/sou-tokyo-tour-visual.gif",
+  "images": [
+   "~/workspace/kiyunamura-website/data/sou-tokyo-tour-visual.gif",
+   "~/workspace/kiyunamura-website/data/sou-tokyo-tour-visual-still.jpg",
+   "~/workspace/kiyunamura-website/data/sou-tokyo-tour-1.jpg",
+   "~/workspace/kiyunamura-website/data/sou-tokyo-tour-2.jpg",
+   "~/workspace/kiyunamura-website/data/sou-tokyo-tour-3.jpg"
+  ],
+  "note": "【キービジュアル発見】告知投稿（2020-08-17 https://x.com/kiyunamura/status/1295320997462081537 ）の添付は静止画ではなく、グリッチアニメーションの動くキービジュアルだった（X上はvideo形式・10.4秒・1066×720。本人の記憶通りGIF的なアニメーション形式）。デザインはネオン風「インターネット葬」タイトル＋「PLAY AGAIN? YES/NO」ダイアログ＋会期・会場情報で構成された正式な告知ビジュアル。サイト表示用にGIF化したもの（sou-tokyo-tour-visual.gif、640×432）を先頭に登録。原寸mp4は sou-tokyo-tour-visual.mp4、代表フレーム静止画は sou-tokyo-tour-visual-still.jpg。後続の3点は本人の在廊告知投稿（2020-09-08）添付の新作写真（食費ラベル風ぬいぐるみ／マチモ店内のネオン風作品）。紙のDM/フライヤー静止画は確認できず、このアニメーションビジュアルが実質のキービジュアル。"
+ },
+ {
+  "title": "kiyunamura_tky.zip",
+  "images": [
+   "~/workspace/kiyunamura-website/data/tky-zip-visual.jpg"
+  ],
+  "visual_url": "~/workspace/kiyunamura-website/data/tky-zip-visual.jpg",
+  "note": "【2026-12-03 本人が画像を提供】方眼紙の地に作品写真（カーソル、エラーウィンドウ、カセットテープ、MOTELタグ、領収書、QRコード、バーコード等）が散らばり「kiyunamura_tky.zip」の文字が繰り返し入った総柄デザインのキービジュアル。"
+ },
+ {
+  "title": "dope girl",
+  "venue": "イロリムラ（89α）",
+  "year": 2018,
+  "verified": true,
+  "visual_url": "~/workspace/kiyunamura-website/data/dope-girl-dm.jpg",
+  "images": [
+   "~/workspace/kiyunamura-website/data/dope-girl-dm.jpg"
+  ],
+  "source": "イロリムラ公式サイト 2018年イベント案内ブログ（irorimura2018.sblo.jp/article/182720233.html）の先頭画像。原寸303×450をローカル保存：data/dope-girl-dm.jpg",
+  "note": "目視確認済み。DM画像そのもの：ピンクの「dope girl」タイトル＋モデル本人の写真＋周囲に作品を配したメインビジュアルで、下部に「は ま や トモミキシ 共同主催グループ展」と明記。会場イロリムラ公式アーカイブ（89α 2018）にも同じ画像が使われている。本人のXアーカイブ・Facebookサルベージには告知画像は残っておらず、会場公式ブログが唯一の入手元（原寸が小さいのは元のアップロードサイズのため）。"
  }
 ]
