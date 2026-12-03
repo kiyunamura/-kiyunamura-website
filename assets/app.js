@@ -999,7 +999,7 @@
      市民グループの集会 / グループ展主催者 were also dropped at the
      artist's request, 2026-12-03). The flyer's design credit is
      confirmed by the artist (2026-12-03); only the name is withheld.
-     (The 2018 「赤信号の真ん中で」 flyer was removed from GD-04 at
+     (The 2018 「赤信号の真ん中で」 DM was removed from GD-04 at
      the artist's request, 2026-12-04; it remains in GD-01's group
      subsection, since she exhibited in it.) */
   var DESIGN_COMMISSIONS=window.__D.DESIGN_COMMISSIONS;
