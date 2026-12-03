@@ -10,7 +10,7 @@
      including the 2 page records above, and the displayed total follows
      works.json = 325):
      - the 3 【委託】 items (岡本健作／床下重工 consignment goods) are NOT her
-       works: removed here, listed under CLIENT WORK as 委託販売グッズ制作.
+       works: removed here, listed under CLIENT WORK as 図面柄グッズ制作.
      - sangatsu 404 color entries (mute-blue / glass-color) merged into
        《エラーで表示されない位牌(404 Not Found)》 (4 color variations).
      - 「Internet Explorerの位牌」(portfolio) + 「Internet Explorerの位牌1.0」
