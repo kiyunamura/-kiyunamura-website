@@ -495,15 +495,16 @@
   "title": "404チャイナ展",
   "venue": "元映画館",
   "year": 2024,
-  "visual_url": "data/scene-404china-1.jpg",
+  "visual_url": "data/404china-main-visual.jpg",
   "images": [
+   "data/404china-main-visual.jpg",
    "data/scene-404china-1.jpg",
    "data/scene-404china-2.jpg",
    "data/scene-404china-3.jpg",
    "data/scene-404china-4.jpg"
   ],
   "source": "本人のX投稿",
-  "note": "展示風景サルベージ（2026-12-03）で追加。本人のX投稿の写真・公式フライヤー画像をもとに登録。"
+  "note": "展示風景サルベージ（2026-12-03）で追加。本人のX投稿の写真をもとに登録。2026-12-03、公式サイト（nirohsy.github.io/404chinaten）のog:image＝DMカードデザインをメインビジュアルとして先頭に追加。"
  },
  {
   "title": "Tangled Dimensions（下村悠天、南村杞憂、ももえ）",
@@ -640,13 +641,14 @@
   "title": "404 Not found",
   "venue": "rental gallery space albino",
   "year": 2025,
-  "visual_url": "data/scene-404notfound-1.jpg",
+  "visual_url": "data/404notfound-main-visual.jpg",
   "images": [
+   "data/404notfound-main-visual.jpg",
    "data/scene-404notfound-1.jpg",
    "data/scene-404notfound-2.jpg"
   ],
   "source": "本人のX投稿",
-  "note": "展示風景サルベージ（2026-12-03）で追加。本人のX投稿の写真・公式フライヤー画像をもとに登録。"
+  "note": "展示風景サルベージ（2026-12-03）で追加。本人のX投稿の写真をもとに登録。メインビジュアル（本人の告知投稿 2025-06-20 の画像）を2026-12-03に追加。"
  },
  {
   "title": "OSAKA ART MARKET",

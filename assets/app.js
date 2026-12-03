@@ -616,7 +616,7 @@
         : (isPhoto
         ? "PHOTO "+(i+1)+" / "+imgs.length+"（展示風景・作品写真／フライヤーではありません）"
         : (imgs.length>1
-        ? "IMAGE "+(i+1)+" / "+imgs.length+(i===0?"（メイン：表面／キービジュアル）":"（追加画像）")
+        ? "IMAGE "+(i+1)+" / "+imgs.length
         : (kindLabel ? "COVER IMAGE" : "FLYER / KEY VISUAL"))));
       var noteEl=document.getElementById("flyerDlgNote");
       var note=effNotes?effNotes[i]:null;
@@ -630,7 +630,7 @@
       imgs.forEach(function(u,i){
         var b=document.createElement("button");
         b.type="button"; b.className="dt-thumb";
-        b.setAttribute("aria-label","画像"+(i+1)+"を表示"+(i===0?"（メイン）":""));
+        b.setAttribute("aria-label","画像"+(i+1)+"を表示");
         b.innerHTML='<img src="'+u+'" alt="" loading="lazy">';
         armVisualFallback(b.querySelector("img"));
         b.addEventListener("click",function(){ show(i); });
