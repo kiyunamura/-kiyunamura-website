@@ -87,8 +87,15 @@
   {
    "client": "アトリエ「空白」",
    "description": "公募企画展「氷晶ノ国のAlice 〜誰も知らない物語〜」への美術協力。",
+   "photo_url": "data/job-hyoushou-alice-1.jpg",
+   "photos": [
+    "data/job-hyoushou-alice-1.jpg",
+    "data/job-hyoushou-alice-2.jpg",
+    "data/job-hyoushou-alice-3.jpg",
+    "data/job-hyoushou-alice-4.jpg"
+   ],
    "role": "美術協力",
-   "source": "本人の旧メモ（2015-2018）",
+   "source": "本人の旧メモ（2015-2018）／写真は本人提供（2026-12-04）",
    "title": "「氷晶ノ国のAlice 〜誰も知らない物語〜」美術協力",
    "year": 2018
   },
