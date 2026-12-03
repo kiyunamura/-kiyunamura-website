@@ -167,83 +167,23 @@
  "own_exhibition_flyers": {
   "exhibitions": [
    {
-    "title": "メシベノ解剖学",
-    "year": 2015,
-    "section": "group",
-    "kind": "DM",
-    "note": "有志展「メシベノ解剖学」（2015-06-14〜21、金魚カフェ）のDM。本人の自作デザイン（2026-12-03本人確認）。画像は本人のFacebook投稿（2015-06-21）からサルベージ。"
+    "title": "インターネットやめろ",
+    "year": 2026
    },
    {
-    "title": "赤信号の真ん中で",
-    "year": 2018,
-    "section": "group",
-    "kind": "フライヤー",
-    "note": "グループ展「赤信号の真ん中で」（2018-01-17〜22、大阪・イロリムラ）のフライヤー。本人も出展作家として参加。本人が2019年の投稿で「これまでに作成したパンフやDMデザイン」の1点として紹介した。GD-04（受注デザイン）にも掲載。"
+    "title": "kiyunamura_anmn_2026.zip",
+    "year": 2026
    },
    {
-    "title": "シールドコイル探査日誌",
-    "year": 2018
+    "title": "kiyunamura_anmn.zip",
+    "year": 2025
    },
    {
-    "title": "ERROR302",
-    "year": 2019
+    "title": "kiyunamura_ytr.zip",
+    "year": 2025
    },
    {
-    "title": "テレパシー英会話教室",
-    "year": 2019,
-    "section": "group",
-    "kind": "DM",
-    "note": "木村友南・谷崎壮太朗の2人展（2019-12-05〜11、DESIGN FESTA GALLERY原宿 WEST 2-C）のDM。本人の自作デザイン（2026-12-03本人確認・本人が画像を提供）。"
-   },
-   {
-    "title": "インターネット葬",
-    "year": 2020
-   },
-   {
-    "title": "インターネット葬 東京巡回展",
-    "year": 2020,
-    "kind": "告知ビジュアル（アニメーション）",
-    "note": "紙のDMは作らず、告知はグリッチアニメーションのキービジュアルで行った（2026-12-03 本人の指摘でGD-01に追加）。"
-   },
-   {
-    "title": "第42回全国オンライン乱痴気外来爆破ツアー",
-    "year": 2021
-   },
-   {
-    "title": "自発的対称性びりびり",
-    "year": 2022
-   },
-   {
-    "title": "Nudge Nudge",
-    "year": 2023
-   },
-   {
-    "title": "インターネット・キッチュ",
-    "year": 2023
-   },
-   {
-    "title": "ちくわ大明神",
-    "year": 2023,
-    "note": "裏面のデザインはカフェギャラリーきのねのまことさんによる（2026-12-03本人確認）。表面は本人のデザイン。"
-   },
-   {
-    "title": "kiyunamura_ngy.zip",
-    "year": 2024
-   },
-   {
-    "title": "kiyunamura_osk.zip",
-    "year": 2024
-   },
-   {
-    "title": "kiyunamura_tksm.zip",
-    "year": 2024
-   },
-   {
-    "title": "kiyunamura_kyt.zip",
-    "year": 2024
-   },
-   {
-    "title": "kiyunamura_fuk.zip",
+    "title": "kiyunamura_yrgkt.zip",
     "year": 2025
    },
    {
@@ -253,24 +193,84 @@
     "note": "本人の発言（2026-12-03）：この展示のDMは本人のデザインではない。GRAPHICページの自作DM一覧には載せない。展示ビジュアル自体は展示歴用として保持。"
    },
    {
-    "title": "kiyunamura_yrgkt.zip",
+    "title": "kiyunamura_fuk.zip",
     "year": 2025
    },
    {
-    "title": "kiyunamura_ytr.zip",
-    "year": 2025
+    "title": "kiyunamura_kyt.zip",
+    "year": 2024
    },
    {
-    "title": "kiyunamura_anmn.zip",
-    "year": 2025
+    "title": "kiyunamura_tksm.zip",
+    "year": 2024
    },
    {
-    "title": "インターネットやめろ",
-    "year": 2026
+    "title": "kiyunamura_osk.zip",
+    "year": 2024
    },
    {
-    "title": "kiyunamura_anmn_2026.zip",
-    "year": 2026
+    "title": "kiyunamura_ngy.zip",
+    "year": 2024
+   },
+   {
+    "title": "ちくわ大明神",
+    "year": 2023,
+    "note": "裏面のデザインはカフェギャラリーきのねのまことさんによる（2026-12-03本人確認）。表面は本人のデザイン。"
+   },
+   {
+    "title": "インターネット・キッチュ",
+    "year": 2023
+   },
+   {
+    "title": "Nudge Nudge",
+    "year": 2023
+   },
+   {
+    "title": "自発的対称性びりびり",
+    "year": 2022
+   },
+   {
+    "title": "第42回全国オンライン乱痴気外来爆破ツアー",
+    "year": 2021
+   },
+   {
+    "title": "インターネット葬 東京巡回展",
+    "year": 2020,
+    "kind": "告知ビジュアル（アニメーション）",
+    "note": "紙のDMは作らず、告知はグリッチアニメーションのキービジュアルで行った（2026-12-03 本人の指摘でGD-01に追加）。"
+   },
+   {
+    "title": "インターネット葬",
+    "year": 2020
+   },
+   {
+    "title": "テレパシー英会話教室",
+    "year": 2019,
+    "section": "group",
+    "kind": "DM",
+    "note": "木村友南・谷崎壮太朗の2人展（2019-12-05〜11、DESIGN FESTA GALLERY原宿 WEST 2-C）のDM。本人の自作デザイン（2026-12-03本人確認・本人が画像を提供）。"
+   },
+   {
+    "title": "ERROR302",
+    "year": 2019
+   },
+   {
+    "title": "シールドコイル探査日誌",
+    "year": 2018
+   },
+   {
+    "title": "赤信号の真ん中で",
+    "year": 2018,
+    "section": "group",
+    "kind": "フライヤー",
+    "note": "グループ展「赤信号の真ん中で」（2018-01-17〜22、大阪・イロリムラ）のフライヤー。本人も出展作家として参加。本人が2019年の投稿で「これまでに作成したパンフやDMデザイン」の1点として紹介した。GD-04（受注デザイン）にも掲載。"
+   },
+   {
+    "title": "メシベノ解剖学",
+    "year": 2015,
+    "section": "group",
+    "kind": "DM",
+    "note": "有志展「メシベノ解剖学」（2015-06-14〜21、金魚カフェ）のDM。本人の自作デザイン（2026-12-03本人確認）。画像は本人のFacebook投稿（2015-06-21）からサルベージ。"
    }
   ],
   "note": "本人の個展・参加展示のフライヤー／DMは全て本人のデザイン。画像データは exhibition-visuals.json に収録済みのため、ここでは展示タイトルで参照するのみ（画像の複製はしない）。 GRAPHICページ（GD-01）の拡大表示ではデザイン画像（フライヤー表面・裏面、キービジュアル、DM実物の写真）のみを表示する。会場風景・展示作品の写真などの展示アーカイブ画像は exhibition-visuals.json の graphic_images から除外し、展示歴側のギャラリーでのみ表示する（2026-12-03 本人の指示で分離）。GD-01内は個展とグループ展・2人展で小見出しを分けて表示する（2026-12-03 本人の指示）。グループ展・2人展のエントリには section: 「group」を付け、個展は無印。",

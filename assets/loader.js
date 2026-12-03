@@ -300,14 +300,9 @@ function buildOwnFlyers(dwJ) {
 var list = ((dwJ.own_exhibition_flyers || {}).exhibitions || [])
 .filter(function (e) { return e.design_credit!== "not_by_artist";})
 .map(function (e) { var o = { y: e.year, t: e.title}; if (e.kind) o.kind = e.kind; if (e.section) o.sec = e.section; return o;});
-list.reverse();
-/* the artist's chosen order: インターネットやめろ (Fukuoka) before
-kiyunamura_anmn_2026.zip (Osaka) */
-for (var i = 0; i + 1 < list.length; i++) {
-if (list[i].t === "kiyunamura_anmn_2026.zip" && list[i + 1].t === "インターネットやめろ") {
-var tmp = list[i]; list[i] = list[i + 1]; list[i + 1] = tmp;
-}
-}
+/* the data array is stored in display order, newest first (the
+artist's chosen order: インターネットやめろ (Fukuoka) before
+kiyunamura_anmn_2026.zip (Osaka)); no reordering here. */
 return list;
 }
 
