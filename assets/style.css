@@ -1396,7 +1396,7 @@
 
   /* EXHIBITIONS full archive */
   .ex-list.full{margin-bottom:6px}
-.ex-list .ex-note{grid-column:1/-1;font-size:13px;line-height:1.7;color:var(--ink-dim);letter-spacing:.02em}
+.ex-list .ex-note{grid-column:2/-1;font-size:13px;line-height:1.7;color:var(--ink-dim);letter-spacing:.02em}
   .ex-list.full li{grid-template-columns:182px 1fr auto}
   .ex-list.full li:first-child{border-top:1px solid var(--line-soft)}
   .ex-list .tp.talk{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -1410,6 +1410,7 @@
   @media (max-width:720px){
     .ex-list.full li{grid-template-columns:1fr auto}
     .ex-list.full .dt{display:block;grid-column:1/-1}
+    .ex-list.full .ex-note{grid-column:1/-1}
   }
 
   /* WORK page */
