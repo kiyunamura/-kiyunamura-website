@@ -670,6 +670,21 @@
   @media (min-width:901px) and (max-width:1250px){
     .hero[data-layout="cover"] .hero-state{margin-top:112px}
   }
+  /* face clearance, scene cover, wide desktops (artist, 2026-12-04):
+     above the 901-1250 band the box's top-right corner reaches her
+     face again — the scene photo is width-fitted, so as the window
+     widens her face slides right and down while the text column
+     stays anchored to the centred wrap. Narrow the statement box
+     in the scene case only, so its right edge stays left of her
+     face (x ≈ 35% of the frame). The popup cover has no face and
+     keeps the 27em box; the 901-1250 band already clears her face
+     vertically via the 112px margin above, so it is untouched. */
+  @media (min-width:1251px){
+    .hero[data-layout="cover"]:not(.cover-alt) .hero-state{max-width:22em}
+  }
+  @media (min-width:1750px){
+    .hero[data-layout="cover"]:not(.cover-alt) .hero-state{max-width:20em}
+  }
   .hero[data-layout="cover"] .hero-state b{background:#2E3D47;color:#F4F9FC}
   .hero[data-layout="cover"] .hero-note{
     display:inline-block;background:rgba(244,249,252,.88);color:#2E3D47;padding:3px 9px;margin-top:12px;
