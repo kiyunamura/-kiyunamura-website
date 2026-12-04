@@ -848,23 +848,23 @@
   });
   renderExFull();
 
-  /* media page: full coverage list (80 records — media.json (81 records)
-     minus the 1 omit:true record, ガジェット通信 2021-07-14, which was not
-     her own coverage), grouped by year, newest first. Types are MECE by
-     medium — Web / YouTube / テレビ / ラジオ / ポッドキャスト / 新聞 / 雑誌 / 書籍
-     (reclassified 2026-12-04, with 新聞 split out from Web later the same
-     day; the interview/article nature of an item is
-     carried in its title/topic instead). The 2 undated records (both
-     profile:true: となりのカインズさん著者ページ / OIL by 美術手帖) are
-     author-introduction pages, not dated coverage, so they are kept out
-     of the dated list and shown as a separate
-     「プロフィール・著者紹介」 group at the very end, without dates. */
+  /* media page: full coverage list (82 records — media.json (84 records)
+     minus the 2 omit:true records: ガジェット通信 2021-07-14, which was not
+     her own coverage, and the となりのカインズさん author page, dropped
+     2026-12-04 at her word), grouped by year, newest first. Types are MECE
+     by medium — Web / YouTube / テレビ / ラジオ / ポッドキャスト / 新聞 / 雑誌 /
+     書籍 / その他 (reclassified 2026-12-04, with 新聞 split out from Web
+     later the same day; the interview/article nature of an item is
+     carried in its title/topic instead). The OIL by 美術手帖 artist-profile
+     entry (undated) is typed その他 and lists as a normal entry in the
+     「日付なし」 group (the old profile:true end-group was removed
+     2026-12-04). */
   var mdType="all", mdQuery="";
   var mdYearsEl=document.getElementById("mdYears");
   var mdCountEl=document.getElementById("mdCount");
   var mdEmptyEl=document.getElementById("mdEmpty");
   var mdFEl=document.getElementById("mdFilters");
-  ["all","Web","YouTube","テレビ","ラジオ","ポッドキャスト","新聞","雑誌","書籍"].forEach(function(ty,i){
+  ["all","Web","YouTube","テレビ","ラジオ","ポッドキャスト","新聞","雑誌","書籍","その他"].forEach(function(ty,i){
     var b=document.createElement("button");
     b.type="button"; b.textContent=ty==="all"?"ALL / すべて":ty; b.dataset.ty=ty;
     b.setAttribute("aria-pressed", i===0?"true":"false");
@@ -967,16 +967,6 @@
     });
     mdJumpEl.appendChild(b);
   });
-  (function(){
-    var b=document.createElement("button");
-    b.type="button"; b.textContent="プロフィール・著者紹介";
-    b.setAttribute("aria-label", "プロフィール・著者紹介へ移動");
-    b.addEventListener("click",function(){
-      var t=document.getElementById("mdy-profile");
-      if(t) t.scrollIntoView();
-    });
-    mdJumpEl.appendChild(b);
-  })();
   renderMedia();
 
   /* work page: circle crash magazine covers, newest first (2026 Vol.15 → 2018) */
