@@ -38,6 +38,7 @@ return r.json();
 function fmtDt(start, end, dateStr, year) {
 function f(d) { return d? d.replace(/-/g, "."): "";}
 if (start && end) {
+if (start === end) return f(start);
 var a = f(start), b = f(end);
 if (a.slice(0, 4) === b.slice(0, 4)) b = b.slice(5);
 return a + " — " + b;
