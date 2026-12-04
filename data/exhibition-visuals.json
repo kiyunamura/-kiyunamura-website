@@ -103,6 +103,31 @@
   "graphic_note": "GRAPHICページ（GD-01）ではデザイン画像のみ表示する。会場風景・展示作品の写真などの展示アーカイブ画像は graphic_images に含めず、展示歴側のギャラリーでのみ表示する（2026-12-03 本人の指示で分離）。"
  },
  {
+  "title": "三月企画年末展2020",
+  "venue": "アトリエ三月",
+  "year": 2020,
+  "visual_url": "https://pbs.twimg.com/media/EqDGULkUcAM3UxH.jpg",
+  "images": [
+   "https://pbs.twimg.com/media/EqDGULkUcAM3UxH.jpg",
+   "https://pbs.twimg.com/media/EqDGULkU8AAHTO5.jpg",
+   "https://pbs.twimg.com/media/EqDGULkVQAAYsm9.jpg"
+  ],
+  "source": "本人のX投稿（2020-12-25）からサルベージ（2026-12-04）",
+  "note": "本人の告知投稿に添付されていた画像"
+ },
+ {
+  "title": "タイポ展",
+  "venue": "デザインフェスタギャラリー原宿 EAST ART PIECE",
+  "year": 2020,
+  "visual_url": "https://pbs.twimg.com/media/EgP9B81VoAEOYVa.jpg",
+  "images": [
+   "https://pbs.twimg.com/media/EgP9B81VoAEOYVa.jpg",
+   "https://pbs.twimg.com/media/EgP9B81VAAA50-6.jpg"
+  ],
+  "source": "本人のX投稿（2020-08-25）からサルベージ（2026-12-04）",
+  "note": "本人の告知投稿に添付されていた画像（展示ブースE-17）"
+ },
+ {
   "note": "目視確認済み。1枚目=印刷フライヤーの写真（タイトル・会期2021/06/17-06/28・会場cafe Anamune・QRコード入り）。ただし情報量の多い面で、表面にあたるキービジュアル面は告知ツイート内に確認できなかったため、この写真をメインとした。2枚目=コラボメニュー表。3枚目=作品（アクリル）の写真 【箔押しDM】この回のDMは、本人が1枚ずつオーロラホログラムをまだらに箔押しして作った自作DM（1点もの）。本人の投稿（2021-05-28 https://x.com/kiyunamura/status/1398228988208635904 ※添付は動画）。静止画でも確認でき、1枚目の告知写真そのものが箔押しDMの実物で、タイトル・QRコード等に虹色の反射が見える。追加した最後の写真は2021-06-01の投稿（DMハガキ設置場所の告知）で、複数枚を並べると1枚ごとに箔の色味・のり方が異なることが分かる。ローカル保存：data/dm-ranchi-foil-1.jpg",
   "source_tweet_date": "2021-05-27",
   "title": "第42回全国オンライン乱痴気外来爆破ツアー",
@@ -124,6 +149,30 @@
   "graphic_note": "GRAPHICページ（GD-01）ではデザイン画像のみ表示する。会場風景・展示作品の写真などの展示アーカイブ画像は graphic_images に含めず、展示歴側のギャラリーでのみ表示する（2026-12-03 本人の指示で分離）。"
  },
  {
+  "title": "第3回大阪アンデパンダン",
+  "venue": "gekilin.＆アトリエ三月",
+  "year": 2021,
+  "visual_url": "https://pbs.twimg.com/media/Erw9NnRVoAEHu0H.jpg",
+  "images": [
+   "https://pbs.twimg.com/media/Erw9NnRVoAEHu0H.jpg"
+  ],
+  "source": "本人のX投稿（2021-01-15）からサルベージ（2026-12-04）",
+  "note": "本人の告知投稿に添付されていた画像"
+ },
+ {
+  "title": "OSAKA LAUGH & ART 2021",
+  "venue": "大阪市中央公会堂",
+  "year": 2021,
+  "visual_url": "https://pbs.twimg.com/media/FByovEpX0AEN7O5.jpg",
+  "images": [
+   "https://pbs.twimg.com/media/FByovEpX0AEN7O5.jpg",
+   "https://pbs.twimg.com/media/FByovE8WYAMA2JC.jpg",
+   "https://pbs.twimg.com/media/FByovE0XEAARU1u.jpg"
+  ],
+  "source": "本人のX投稿（2021-10-16）からサルベージ（2026-12-04）",
+  "note": "本人の参加報告投稿に添付されていた画像"
+ },
+ {
   "note": "目視確認済み。本文のみの告知ツイート（2022-10-25）には画像なし。初日ツイート（2022-10-27）の写真がフライヤー（ラベルシールシート）で、タイトル・会期2022.10.27-11.13・会場（前衛喫茶マチモ）が繰り返し印字されている。従来どおり正しい。この回のDMは、ラベルシール風DMに本人が1点ずつ直筆サインをホログラム箔押しした自作DM。「DMが既に1点もの」と本人が投稿（2022-10-25 https://x.com/kiyunamura/status/1584894616914243584 、写真4点が dm-nudgenudge-1〜2.jpg ほか）。来場者 @shirosk の写真（2022-10-30「個展DMもらった。手作り箔押しー」）が dm-nudgenudge-3〜4.jpg。（訂正：この回のDMに「nudgenudge」という愛称はない。「Nudge Nudge」は2023年の別個展のレシート風箔押しDMを指す。2026-12-03本人確認。ファイル名は当時の命名のまま不変）",
   "source_tweet_date": "2022-10-27",
   "title": "自発的対称性びりびり",
@@ -138,6 +187,18 @@
    "~/workspace/kiyunamura-website/data/dm-nudgenudge-4.jpg"
   ],
   "year": 2022
+ },
+ {
+  "title": "Osaka indecompe 2022",
+  "venue": "gekilin.",
+  "year": 2022,
+  "visual_url": "https://pbs.twimg.com/media/FJSkzzIakAAwOGS.jpg",
+  "images": [
+   "https://pbs.twimg.com/media/FJSkzzIakAAwOGS.jpg",
+   "https://pbs.twimg.com/media/FJSkzzhaIAQHkuB.jpg"
+  ],
+  "source": "本人のX投稿（2022-01-17）からサルベージ（2026-12-04）",
+  "note": "本人の告知投稿に添付されていた画像"
  },
  {
   "note": "目視確認済み。アトリエ三月公式Instagram（@sangatsu_art、2023-01-14投稿）の告知は、キービジュアルを6枚のタイルに分割したグリッド投稿だったため、6タイル（投稿順：CnbGXUaJFtW／CnbGaoMpSOH／CnbGc3yJWUx／CnbGeqQJziL／CnbGgk0pdmW／CnbGj7bJxZP）を元の横長1枚に再合成したもの。画像内の文字で「インターネット葬2.0 — 2023.1.13〜1.24／南村杞憂 Kiyu Namura solo exhibition」と確認でき、会場風景（全館を使った白い空間）にタイトル等を重ねた公式キービジュアル。ローカル保存：data/so2-visual.jpg（4320×2880）",
@@ -213,6 +274,32 @@
   "year": 2023
  },
  {
+  "title": "Osaka indecompe 2023",
+  "venue": "enoco",
+  "year": 2023,
+  "visual_url": "https://pbs.twimg.com/media/Fm-O6z7agAQAX3u.jpg",
+  "images": [
+   "https://pbs.twimg.com/media/Fm-O6z7agAQAX3u.jpg",
+   "https://pbs.twimg.com/media/Fm-O6z4aAAIwllz.jpg",
+   "https://pbs.twimg.com/media/Fm-O6z6aYAYAAPO.jpg"
+  ],
+  "source": "本人のX投稿（2023-01-21）からサルベージ（2026-12-04）",
+  "note": "本人の来場報告投稿に添付されていた画像"
+ },
+ {
+  "title": "きのね5周年展",
+  "venue": "カフェギャラリーきのね",
+  "year": 2023,
+  "visual_url": "https://pbs.twimg.com/media/F5Vz8I4bsAAdTs5.jpg",
+  "images": [
+   "https://pbs.twimg.com/media/F5Vz8I4bsAAdTs5.jpg",
+   "https://pbs.twimg.com/media/F5Vz8I4bQAAk9tG.jpg",
+   "https://pbs.twimg.com/media/F5Vz8I8aMAAgg3o.jpg"
+  ],
+  "source": "本人のX投稿（2023-09-06）からサルベージ（2026-12-04）",
+  "note": "本人の告知投稿に添付されていた画像"
+ },
+ {
   "note": "【順序を修正】目視確認の結果、従来メインだった2枚目はDMカードの写真で、情報面カード（タイトル・会期2024/02/03〜03/02・会場24PILLARS・プロフィール・地図）を含んでいた。1枚目=タイトル入りパターン柄のキービジュアル（表面）を先頭に変更し、2枚目=DMカード写真（表面パターン柄＋情報面）とした 【変形DM】この回のDMはフォルダ（ファイル）型の変形DMで、本人がレーザーカットで切り取って制作したもの。2枚目の写真がその実物（表面パターン柄＋情報面カード）。本人の投稿（2024-02-01）「フォルダ型のDMは通販と個展会場と知り合いのギャラリーにて配布します」。ローカル保存：data/dm-ngy-shaped-1.jpg",
   "source_tweet_date": "2024-02-01",
   "title": "kiyunamura_ngy.zip",
@@ -271,6 +358,31 @@
    "data/scene-kyt-zip-2.jpg"
   ],
   "year": 2024
+ },
+ {
+  "title": "アトリエ三月年末展2024",
+  "venue": "アトリエ三月",
+  "year": 2024,
+  "visual_url": "https://pbs.twimg.com/media/GfEQJQ-awAAo_pi.jpg",
+  "images": [
+   "https://pbs.twimg.com/media/GfEQJQ-awAAo_pi.jpg",
+   "https://pbs.twimg.com/media/GfEQJQ_bkAAtAXD.jpg"
+  ],
+  "source": "本人のX投稿（2024-12-18）からサルベージ（2026-12-04）",
+  "note": "本人の告知投稿に添付されていた画像"
+ },
+ {
+  "title": "インターネットギーク展",
+  "venue": "はちみせ",
+  "year": 2024,
+  "visual_url": "https://pbs.twimg.com/media/GNNYoUdbMAAFBbk.jpg",
+  "images": [
+   "https://pbs.twimg.com/media/GNNYoUdbMAAFBbk.jpg",
+   "https://pbs.twimg.com/media/GNNYoUdaUAEOCue.jpg",
+   "https://pbs.twimg.com/media/GNNaeX0bQAI5nvu.jpg"
+  ],
+  "source": "本人のX投稿（2024-05-10）からサルベージ（2026-12-04）",
+  "note": "本人の告知投稿に添付されていた画像"
  },
  {
   "note": "【順序を修正】従来メインだった2枚目はフライヤー情報面（タイトル・会期2025/02/01〜03/02・会場Artist Cafe Fukuoka・プロフィール・トークイベント・地図）だった。1枚目=タイトル入りパターン柄のキービジュアル（表面）を先頭に変更",
@@ -345,6 +457,19 @@
    "https://pbs.twimg.com/media/G6KtsyNacAcCB_V.jpg"
   ],
   "year": 2025
+ },
+ {
+  "title": "偏愛EXPO by 熱視線",
+  "venue": "阪神梅田本店2F",
+  "year": 2025,
+  "visual_url": "https://pbs.twimg.com/media/G3XaiGQboAEofO-.jpg",
+  "images": [
+   "https://pbs.twimg.com/media/G3XaiGQboAEofO-.jpg",
+   "https://pbs.twimg.com/media/G3XaiGSa4AAhv5Y.jpg",
+   "https://pbs.twimg.com/media/G3XaiGSb0AAzHnF.jpg"
+  ],
+  "source": "本人のX投稿（2025-10-16）からサルベージ（2026-12-04）",
+  "note": "本人の参加報告投稿に添付されていた画像"
  },
  {
   "title": "kiyunamura_anmn_2026.zip",
@@ -882,5 +1007,16 @@
   ],
   "source": "本人のX投稿（2023-08-21、当日）",
   "note": "1枚目は参加者全員プレゼントのキーホルダー、2枚目は当日の物販の写真。"
+ },
+ {
+  "title": "OPEN THE MIRRORR",
+  "venue": "gallery mirrorr",
+  "year": 2026,
+  "visual_url": "https://pbs.twimg.com/amplify_video_thumb/2078727959058542592/img/LCGGK7hqxAFkg9rJ.jpg",
+  "images": [
+   "https://pbs.twimg.com/amplify_video_thumb/2078727959058542592/img/LCGGK7hqxAFkg9rJ.jpg"
+  ],
+  "source": "本人のX投稿（2026-07-19）からサルベージ（2026-12-04）",
+  "note": "本人の告知投稿の動画サムネイル画像"
  }
 ]
