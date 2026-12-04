@@ -585,7 +585,21 @@
      barcode needs bottom:20 + its ~70px height, so 120px leaves ~30px
      of air under the FILE note — and the whole hero (and everything
      below it) pulls up by the difference. */
-  .hero[data-layout="cover"]{min-height:600px}
+  /* 80% fit (artist, 2026-12-04): she asked for the whole hero —
+     masthead, photo, statement box, barcode, cover lines and the
+     marquee under it — to settle inside the first desktop screen
+     instead of spilling past it. The hero is now ~80vh tall,
+     clamped so short screens keep a workable minimum and tall
+     screens do not stretch it absurdly; the left column's vertical
+     metrics below are trimmed in proportion (top padding, masthead
+     cap, statement line-height, CTA/note margins, bottom padding).
+     The photo itself is untouched — still full-bleed. The statement
+     box keeps its face clearance: the scene photo's face bottom
+     (31% of its 0.562 aspect) tops out ~258px at the widest width
+     where the box can reach it horizontally, and the box top stays
+     ~315px. On phones the max-width:900px block below still zeroes
+     this min-height. */
+  .hero[data-layout="cover"]{min-height:clamp(740px,80vh,820px)}
   .hero[data-layout="cover"] .hero-grid{display:block}
   .hero[data-layout="cover"] .hero-right{
     position:absolute;inset:0;z-index:0;min-height:0;padding:0;overflow:hidden;background:var(--bg2);
@@ -617,19 +631,19 @@
   .hero[data-layout="cover"] .hero-badge-mobile{display:none}
   .hero[data-layout="cover"] .hero-left{
     position:relative;z-index:2;border-right:none;max-width:600px;
-    padding:78px 28px 120px 2px;
+    padding:62px 28px 104px 2px;
   }
   .hero[data-layout="cover"] .meta-table,.hero[data-layout="cover"] .typo-win{display:none}
-  .hero[data-layout="cover"] h1.name{font-size:clamp(44px,5.1vw,66px);line-height:1.04;color:#2E3D47}
+  .hero[data-layout="cover"] h1.name{font-size:clamp(42px,4.8vw,60px);line-height:1.04;color:#2E3D47}
   .hero[data-layout="cover"] h1.name .thin{color:transparent;-webkit-text-stroke:2px #2E3D47}
   .hero[data-layout="cover"] .name-jp{
-    color:#2E3D47;font-weight:700;display:inline-block;
+    color:#2E3D47;font-weight:700;display:inline-block;margin-top:12px;
     background:rgba(244,249,252,.78);padding:2px 12px 2px 2px;
   }
   .hero[data-layout="cover"] .name-jp .rd{font-weight:500}
   .hero[data-layout="cover"] .hero-state{
     background:rgba(244,249,252,.93);color:#2E3D47;
-    border:2px solid var(--line);padding:13px 16px;max-width:27em;font-size:15px;
+    border:2px solid var(--line);padding:11px 16px;max-width:27em;font-size:15px;line-height:1.8;
     /* face clearance (artist's correction, 2026-12-03): the cover
        photo stays full-bleed; only this box moves — down and smaller —
        so its top-right corner no longer covers her face in the scene
@@ -640,12 +654,13 @@
     margin-top:76px;
   }
   @media (min-width:901px) and (max-width:1250px){
-    .hero[data-layout="cover"] .hero-state{margin-top:128px}
+    .hero[data-layout="cover"] .hero-state{margin-top:112px}
   }
   .hero[data-layout="cover"] .hero-state b{background:#2E3D47;color:#F4F9FC}
   .hero[data-layout="cover"] .hero-note{
-    display:inline-block;background:rgba(244,249,252,.88);color:#2E3D47;padding:3px 9px;
+    display:inline-block;background:rgba(244,249,252,.88);color:#2E3D47;padding:3px 9px;margin-top:12px;
   }
+  .hero[data-layout="cover"] .hero-cta{margin-top:18px}
   .hero[data-layout="cover"] .cover-ui{display:block;position:absolute;inset:0;z-index:3;pointer-events:none}
   .hero[data-layout="cover"] .cover-top{
     position:absolute;top:0;left:0;right:0;
