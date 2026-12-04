@@ -26,6 +26,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Silkscreen:wght@400;700&family=Zen+Kaku+Gothic+New:wght@500;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="assets/style.css" />
+<script src="assets/i18n.js"></script>
 </head>
 <body>
 
@@ -256,7 +257,7 @@
           PHOTOS.forEach(function(p,i){
             var b=document.createElement("button");
             b.type="button";
-            b.setAttribute("aria-label","写真"+(i+1)+"を表示");
+            b.setAttribute("aria-label",window.__t?window.__t("photo_show").replace("{n}",i+1):"写真"+(i+1)+"を表示");
             if(i===0) b.className="on";
             b.addEventListener("click",function(){ show(i); });
             dots.appendChild(b);
@@ -264,7 +265,7 @@
           function show(i){
             cur=(i+PHOTOS.length)%PHOTOS.length;
             img.src=PHOTOS[cur].src;
-            img.alt=PHOTOS[cur].alt;
+            img.alt=window.__tr?window.__tr(PHOTOS[cur].alt):PHOTOS[cur].alt;
             count.textContent=("0"+(cur+1)).slice(-2)+" / 0"+PHOTOS.length;
             var bs=dots.querySelectorAll("button");
             for(var k=0;k<bs.length;k++) bs[k].classList.toggle("on",k===cur);
@@ -852,6 +853,9 @@
     <div class="mono">
       © 2026 Kiyu Namura — ALL RIGHTS RESERVED<br>
       UPDATED: 2026-12-03
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang="ja" aria-pressed="true">JP</button><span aria-hidden="true">/</span><button type="button" data-lang="en" aria-pressed="false">EN</button><span aria-hidden="true">/</span><button type="button" data-lang="zh" aria-pressed="false">中文</button>
+      </div>
     </div>
     <svg width="150" height="40" viewBox="0 0 150 40" aria-hidden="true">
       <g fill="currentColor">

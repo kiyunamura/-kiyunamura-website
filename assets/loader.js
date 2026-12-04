@@ -60,18 +60,21 @@ var CAT = { "展示": "ex", "イベント出展": "event", "トーク・講義":
 
 function buildWorks(worksJ, additionsJ, projectsJ) {
 var out = worksJ.works.map(function (w) {
-var o = { t: w.title};
+var o = { t: w.title, td: LZ(w.title, w.title_en, w.title_zh)};
 if (w.year!= null) o.y = w.year;
 if (w.price!= null) o.p = w.price;
 if (w.sold_out!= null) o.so = w.sold_out? 1: 0;
-var d = w.description || "";
+var d = LZ(w.description || "", w.description_en, w.description_zh);
 if (w.variants && w.variants.length) {
-var extra = "全4色のカラーバリエーション（" + w.variants.join("／") + "）。";
+var vlist = LZ(w.variants.join("／"),
+(w.variants_en || w.variants).join("／"),
+(w.variants_zh || w.variants).join("／"));
+var extra = LTf("colors_desc", { n: w.variants.length, list: vlist});
 d = d? d + "\n\n" + extra: extra;
 }
 if (d) o.d = d;
-if (w.material) o.m = w.material;
-if (w.size) o.s = w.size;
+if (w.material) o.m = LZ(w.material, w.material_en, w.material_zh);
+if (w.size) o.s = LZ(w.size, w.size_en, w.size_zh);
 var imgs = [];
 if (w.image_local) imgs.push(norm(w.image_local));
 imgs = normAll(imgs.concat(w.images || []));
@@ -84,7 +87,7 @@ if (w.campfire_url) o.cf = w.campfire_url;
 if (w.form) o.form = w.form;
 if (w.variations) {
 o.vars = w.variations.map(function (v) {
-var vo = { n: v.name};
+var vo = { n: LZ(v.name, v.name_en, v.name_zh), nj: v.name};
 var vim = normAll(v.images || []);
 if (vim.length) vo.im = vim;
 if (v.price!= null) vo.p = v.price;
@@ -100,9 +103,9 @@ return o;
 (additionsJ.additions || []).forEach(function (a) {
 if (!a.youtube_url) return;
 var ao = {
-t: a.title, y: a.year,
-d: "YouTubeで公開されている映像作品。初めて作品として制作した動画作品で、2020-05-05の whereabouts online interview（アトリエ三月YouTubeチャンネル）で公開。旧名義キムラユウナ時代の作品",
-m: a.medium || "ビデオ",
+t: a.title, td: LZ(a.title, a.title_en, a.title_zh), y: a.year,
+d: LZ(a.description || LT("add_desc"), a.description_en, a.description_zh),
+m: LZ(a.medium || "ビデオ", a.medium_en, a.medium_zh),
 form: a.form || "作品",
 src: ["youtube"],
 yt: a.youtube_url, ytt: a.youtube_title || "", ych: a.youtube_channel || ""
@@ -121,18 +124,22 @@ imgs.sort(function (a, b) {
 return (a.indexOf("work-campfire-poster") < 0? 1: 0) - (b.indexOf("work-campfire-poster") < 0? 1: 0);
 });
 var pct = p.targetAmount? Math.round(p.amountRaised / p.targetAmount * 100): null;
-var d = "コンセプトは【whereabouts_of_me】。" + (p.conceptSummary || "")
-+ " " + (p.fundsUse || "")
-+ " 結果は" + p.supporters + "人の支援で¥" + Number(p.amountRaised).toLocaleString("ja-JP")
-+ (pct? "（" + pct + "%）": "") + "を集めて終了。経緯の詳細はnoteにまとめられています。";
+var d = LTf("cf_desc", {
+concept: LZ(p.conceptSummary || "", p.conceptSummary_en, p.conceptSummary_zh),
+funds: LZ(p.fundsUse || "", p.fundsUse_en, p.fundsUse_zh),
+n: p.supporters,
+amt: Number(p.amountRaised).toLocaleString("ja-JP"),
+pct: pct? LTf("cf_pct", { p: pct}): ""
+});
 out.push({
 t: "【This_is_an_ex-xxxxfire】" + p.title,
+td: "【This_is_an_ex-xxxxfire】" + LZ(p.title, p.title_en, p.title_zh),
 y: p.year, d: d,
-m: "クラウドファンディング（CAMPFIRE）",
+m: LT("cf_material"),
 form: p.form || "作品",
 s: "2020.12.05 — 12.30",
 im: imgs, src: ["campfire"], u: p.url,
-ln: [["主旨の全文を読む（note）↗", p.sourceNote], ["CAMPFIRE プロジェクトページ ↗", p.url]]
+ln: [[LT("cf_link_note"), p.sourceNote], [LT("cf_link_page"), p.url]]
 });
 });
 return out;
@@ -141,14 +148,15 @@ return out;
 function buildExhibitions(exJ) {
 return exJ.exhibitions.map(function (e) {
 var o = {
-t: e.title, ty: e.type, c: CAT[e.category] || "ex",
-v: e.venue || "", ci: e.city || "", y: e.year,
+t: e.title, td: LZ(e.title, e.title_en, e.title_zh), ty: e.type, c: CAT[e.category] || "ex",
+v: LZ(e.venue || "", e.venue_en, e.venue_zh), vj: e.venue || "",
+ci: LZ(e.city || "", e.city_en, e.city_zh), cij: e.city || "", y: e.year,
 dt: fmtDt(e.start, e.end, e.date, e.year),
 sk: sortKey(e.start, e.date, e.year)
 };
-if (e.category === "モデル・出演" && e.note) o.n = e.note;
-if (e.display_note && e.note) o.dn = e.note;
-if (e.statement) o.st = e.statement;
+if (e.category === "モデル・出演" && e.note) o.n = LZ(e.note, e.note_en, e.note_zh);
+if (e.display_note && e.note) o.dn = LZ(e.note, e.note_en, e.note_zh);
+if (e.statement) o.st = LZ(e.statement, e.statement_en, e.statement_zh);
 if (e.current) o.cur = 1;
 return o;
 });
@@ -192,6 +200,25 @@ K[t] = CURATION.EX_VISUAL_KIND[t];
 return K;
 }
 
+/* i18n (2026-12-04): assets/i18n.js loads in <head> before this file and
+exposes window.__LANG ("ja" | "en" | "zh") and window.__t(key) for the
+app-string dictionary. The loader bakes the CURRENT language's text into
+the display fields (td / d / m / s / v / ci / st / dn / n / tp) while the
+original Japanese stays in the key fields (t for works/exhibitions —
+EX_VISUALS and friends are keyed by the Japanese title). Switching
+language stores the choice and reloads, so only one language is ever
+baked at a time. Missing translations fall back to Japanese. */
+var LANG = window.__LANG || "ja";
+function LZ(ja, en, zh) {
+return LANG === "en" ? (en || ja) : LANG === "zh" ? (zh || ja) : ja;
+}
+function LT(key) { return window.__t ? window.__t(key) : key; }
+function LTf(key, vals) {
+var s = LT(key);
+Object.keys(vals || {}).forEach(function (k) { s = s.split("{" + k + "}").join(String(vals[k])); });
+return s;
+}
+
 var GD_VISUALS = {};
 var GD_VISUAL_NOTES = {};
 function buildVisuals(visJ, exJ, dwJ) {
@@ -231,11 +258,11 @@ return V;
 
 function buildMedia(mediaJ) {
 return mediaJ.filter(function (m) { return!m.omit;}).map(function (m) {
-var o = { o: m.outlet, t: m.title, ty: m.type};
+var o = { o: m.outlet, t: LZ(m.title, m.title_en, m.title_zh), ty: m.type};
 if (m.profile) o.pf = true;
 if (m.date) o.d = m.date;
 if (m.url) o.u = m.url;
-if (m.topic) o.tp = m.topic;
+if (m.topic) o.tp = LZ(m.topic, m.topic_en, m.topic_zh);
 if (m.thumbnail_url) o.th = norm(m.thumbnail_url);
 if (m.images) o.imgs = normAll(m.images);
 return o;
@@ -255,18 +282,18 @@ function buildCommissions(dwJ) {
 return (dwJ.commissions || [])
 .filter(function (c) { return c.design_credit_confirmed!== false;})
 .map(function (c) {
-var o = { y: c.year, t: c.title};
+var o = { y: c.year, t: LZ(c.title, c.title_en, c.title_zh)};
 if (c.client &&!c.client_display_hidden) o.client = c.client;
 if (c.animation_gif) {
 o.imgs = [norm(c.animation_gif)];
 o.tall = true;
-o.note = "アニメーションGIF（ループ再生）";
+o.note = LT("gif_note");
 } else {
 o.imgs = normAll(c.image_urls || []);
 }
-o.alts = o.imgs.map(function () { return c.title;});
-if (c.items) o.items = c.items;
-if (c.description) o.d = c.description;
+o.alts = o.imgs.map(function () { return o.t;});
+if (c.items) o.items = LZ(c.items, c.items_en, c.items_zh);
+if (c.description) o.d = LZ(c.description, c.description_en, c.description_zh);
 return o;
 });
 }
@@ -302,7 +329,7 @@ return out;
 function buildOwnFlyers(dwJ) {
 var list = ((dwJ.own_exhibition_flyers || {}).exhibitions || [])
 .filter(function (e) { return e.design_credit!== "not_by_artist";})
-.map(function (e) { var o = { y: e.year, t: e.title}; if (e.kind) o.kind = e.kind; if (e.section) o.sec = e.section; return o;});
+.map(function (e) { var o = { y: e.year, t: e.title, td: LZ(e.title, e.title_en, e.title_zh)}; if (e.kind) o.kind = LZ(e.kind, e.kind_en, e.kind_zh); if (e.section) o.sec = e.section; return o;});
 /* the data array is stored in display order, newest first (the
 artist's chosen order: kiyunamura_anmn_2026.zip (Osaka) before
 インターネットやめろ (Fukuoka)); no reordering here. */
@@ -313,7 +340,7 @@ function buildWsFlyers(dwJ) {
 return ((dwJ.own_workshop_flyers || {}).workshops || [])
 .slice()
 .sort(function (a, b) { return a.date < b.date? 1: -1;})
-.map(function (w) { return { y: Number(String(w.date).slice(0, 4)), t: w.title};});
+.map(function (w) { return { y: Number(String(w.date).slice(0, 4)), t: w.title, td: LZ(w.title, w.title_en, w.title_zh)};});
 }
 
 function buildSoloVisuals(exJ, visuals) {
@@ -325,10 +352,11 @@ var ka = sortKey(a.start, a.date, a.year), kb = sortKey(b.start, b.date, b.year)
 return ka < kb? 1: -1;
 });
 return solos.map(function (e, i) {
+var vn = LZ(e.venue || "", e.venue_en, e.venue_zh), ci = LZ(e.city || "", e.city_en, e.city_zh);
 var o = {
-y: e.year, t: e.title,
+y: e.year, t: e.title, td: LZ(e.title, e.title_en, e.title_zh),
 dt: fmtDt(e.start, e.end, e.date, e.year),
-vn: (e.venue || "") + (e.city? "（" + e.city + "）": "")
+vn: vn + (ci? "（" + ci + "）": "")
 };
 if (e.current) o.tag = "開催中";
 else if (i === solos.length - 1) o.tag = "初個展";
@@ -377,7 +405,7 @@ document.body.appendChild(s);
 console.error("data load failed", err);
 var el = document.createElement("p");
 el.style.cssText = "padding:24px;font-family:sans-serif";
-el.textContent = "データを読み込めませんでした。時間をおいて再読み込みしてください。";
+el.textContent = LT("loader_error");
 document.body.appendChild(el);
 });
 })();

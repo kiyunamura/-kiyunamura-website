@@ -94,16 +94,16 @@
       var mi=document.getElementById("heroMainImg");
       if(!mi||Math.random()<0.5) return;
       mi.src="data/hero-popup-win.jpg";
-      mi.alt="ポップアップ_win「Hello World」の接写写真";
+      mi.alt=window.__t ? window.__t("work_alt_popup") : "ポップアップ_win「Hello World」の接写写真";
       var fig=mi.parentNode;
       if(fig){
         fig.setAttribute("data-win","hero-popup-win.jpg");
-        fig.setAttribute("aria-label","ポップアップ_winの接写写真");
+        fig.setAttribute("aria-label",window.__t ? window.__t("fig_aria_popup") : "ポップアップ_winの接写写真");
       }
       var mc=document.getElementById("heroMainCap");
-      if(mc) mc.textContent="ポップアップ_win「Hello World」";
+      if(mc) mc.textContent=window.__tr ? window.__tr("ポップアップ_win「Hello World」") : "ポップアップ_win「Hello World」";
       var ta=document.getElementById("heroTagA");
-      if(ta) ta.textContent="ポップアップ_win「Hello World」";
+      if(ta) ta.textContent=window.__tr ? window.__tr("ポップアップ_win「Hello World」") : "ポップアップ_win「Hello World」";
       var hero=document.querySelector(".hero");
       if(hero) hero.classList.add("cover-alt");
     })();
@@ -250,7 +250,7 @@
         for(var i=0;i<WORKS_ALL.length&&works.length<6;i++){
           var w=WORKS_ALL[i];
           if(w.im&&w.im.length&&w.t.indexOf("【委託】")!==0&&!works.some(function(x){ return x.src===w.im[0]; }))
-            works.push({src:w.im[0], cap:w.t+(w.y?" ("+w.y+")":""), alt:w.t+" の作品写真"});
+            works.push({src:w.im[0], cap:DT(w)+(w.y?" ("+w.y+")":""), alt:Tf("work_photo_of", {t: DT(w)})});
         }
       }
       list.innerHTML="";
@@ -288,7 +288,7 @@
       if(!wPicks.length) return;
       track.querySelectorAll(".w-img").forEach(function(im,i){
         var p=wPicks[Math.min(i,wPicks.length-1)];
-        im.src=p.src; im.alt=i===0?(p.alt||"作品写真"):"";
+        im.src=p.src; im.alt=i===0?(p.alt||T("photo_generic")):"";
       });
       updFull();
     }
@@ -375,9 +375,9 @@
       var pool=WORKS_ALL.filter(function(w){ return w.im&&w.im.length&&w.t.indexOf("【委託】")!==0; });
       if(!pool.length) return;
       var w=pool[Math.floor(Math.random()*pool.length)];
-      var lab=w.t+(w.y?" ("+w.y+")":"");
+      var lab=DT(w)+(w.y?" ("+w.y+")":"");
       var mi=document.getElementById("heroMainImg"), mc=document.getElementById("heroMainCap"), ta=document.getElementById("heroTagA");
-      if(mi){ mi.src=w.im[0]; mi.alt=w.t+" の作品写真"; }
+      if(mi){ mi.src=w.im[0]; mi.alt=Tf("work_photo_of", {t: DT(w)}); }
       if(mc) mc.textContent=lab;
       if(ta) ta.textContent=lab;
       syncSingle();
@@ -411,6 +411,46 @@
 
   function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");}
 
+  /* i18n (2026-12-04): window.__t(key) / window.__tr(jaString) come from
+     assets/i18n.js. The loader already baked the current language into
+     the td / d / m / v / ci / st / dn / tp display fields; the Japanese
+     original stays in t (the key for EX_VISUALS etc.). DT(x) is the
+     display title for a data object; DTitle(jaTitle) maps a bare
+     Japanese title (flyer keys, viral work links) to its display form. */
+  var LANG = window.__LANG || "ja";
+  function T(key){ return window.__t ? window.__t(key) : key; }
+  function Tf(key, vals){
+    var s = T(key);
+    Object.keys(vals || {}).forEach(function(k){ s = s.split("{" + k + "}").join(String(vals[k])); });
+    return s;
+  }
+  function DT(x){ return (x && (x.td || x.t)) || ""; }
+  var TD = {};
+  WORKS_ALL.forEach(function(w){ TD[w.t] = DT(w); });
+  EXHIBITIONS_ALL.forEach(function(x){ TD[x.t] = DT(x); });
+  (window.__D.OWN_FLYERS || []).forEach(function(o){ TD[o.t] = o.td || o.t; });
+  (window.__D.WS_FLYERS || []).forEach(function(o){ TD[o.t] = o.td || o.t; });
+  function DTitle(t){ return TD[t] || t; }
+  function typeLabel(ty){
+    if(!ty) return ty;
+    var k = "extype_" + (ty === "バーイベント（主催）" ? "バーイベント主催" : ty);
+    var v = T(k);
+    return v === k ? ty : v;
+  }
+  function formLabel(f){
+    if(!f) return f;
+    var k = "form_" + f, v = T(k);
+    return v === k ? f : v;
+  }
+  function mdTypeLabel(ty){
+    var k = "type_" + ty, v = T(k);
+    return v === k ? ty : v;
+  }
+  function colbyLabel(name){
+    if(name === "からんころん") return T("collab_by_karankoron");
+    return name;
+  }
+
   /* marquee below the hero: announcements (not work titles), built
      from the exhibition data — the current show (cur) plus the next
      two upcoming shows after it. This band is the announcement
@@ -423,8 +463,8 @@
       var threshold=cur?cur.sk:"0000-00-00";
       var ups=EXHIBITIONS_ALL.filter(function(x){ return !x.cur&&x.sk>threshold; })
         .sort(function(a,b){ return a.sk<b.sk?-1:(a.sk>b.sk?1:0); }).slice(0,2);
-      if(cur) parts.push("【開催中】『"+cur.t+"』："+cur.dt+" ／ "+cur.v+(cur.ci?"（"+cur.ci+"）":""));
-      ups.forEach(function(x){ parts.push("【次の展示】『"+x.t+"』："+x.dt+" ／ "+x.v+(x.ci?"（"+x.ci+"）":"")); });
+      if(cur) parts.push(T("marquee_now")+"『"+DT(cur)+"』："+cur.dt+" ／ "+cur.v+(cur.ci?"（"+cur.ci+"）":""));
+      ups.forEach(function(x){ parts.push(T("marquee_next")+"『"+DT(x)+"』："+x.dt+" ／ "+x.v+(x.ci?"（"+x.ci+"）":"")); });
     }
     if(!parts.length) parts.push("kiyunamura_anmn_2026.zip");
     var seq = parts.map(function(n){return "<span>"+esc(n)+" <b>●</b></span>";}).join("");
@@ -440,41 +480,41 @@
       var open=btn.getAttribute("aria-expanded")==="true";
       document.querySelectorAll("#awardsList .award-old").forEach(function(li){ li.hidden=open; });
       btn.setAttribute("aria-expanded",String(!open));
-      btn.textContent = open ? "2016–2019年の受賞も見る ↓" : "2016–2019年の受賞を閉じる ↑";
+      btn.textContent = open ? T("awards_open") : T("awards_close");
     });
   })();
 
   /* works v2 helpers */
   function yen(p){ return "¥" + Number(p).toLocaleString("ja-JP"); }
   function srcLabel(s){
-    return {base:"BASE", tagboat:"tagboat", campfire:"CAMPFIRE", portfolio:"PORTFOLIO", youtube:"YouTube", sangatsu:"アトリエ三月", x:"X"}[s] || s;
+    return {base:"BASE", tagboat:"tagboat", campfire:"CAMPFIRE", portfolio:"PORTFOLIO", youtube:"YouTube", sangatsu:T("src_sangatsu"), x:"X"}[s] || s;
   }
   function srcList(w){ return (w.src||[]).map(srcLabel).join(" / "); }
-  function yearLabel(w){ return w.y ? String(w.y) : "年不明"; }
+  function yearLabel(w){ return w.y ? String(w.y) : T("year_unknown"); }
 
   /* works: card factory (click = open the work's detail page) */
   function workCard(w){
     var card=document.createElement("button");
     card.type="button";
     card.className="work";
-    card.setAttribute("aria-label", w.t+" の詳細を開く");
+    card.setAttribute("aria-label", Tf("work_open_aria", {t: DT(w)}));
     var head;
     if(w.im && w.im.length){
-      head='<span class="ph"><img src="'+w.im[0]+'" alt="'+esc(w.t)+' の作品写真" loading="lazy" decoding="async">'
+      head='<span class="ph"><img src="'+w.im[0]+'" alt="'+esc(Tf("work_photo_of", {t: DT(w)}))+'" loading="lazy" decoding="async">'
         +(w.so===1?'<span class="sold">SOLD OUT</span>':'')
         +'</span>';
     }else{
-      head='<span class="ph pending"><span class="pending-in"><span class="pending-tt">写真準備中</span>'
+      head='<span class="ph pending"><span class="pending-in"><span class="pending-tt">'+esc(T("photo_prep"))+'</span>'
         +'<span class="mono">NO PHOTO — IMAGE IN PREPARATION</span></span>'
         +(w.so===1?'<span class="sold">SOLD OUT</span>':'')
         +'</span>';
     }
-    var meta=(w.col?'<span class="coltag">コラボレーション'+(w.colby?' × '+esc(w.colby):'')+'</span><br>':'')
-      +'<b>'+yearLabel(w)+'</b>'+(w.form?' <span class="formtag">'+esc(w.form)+'</span>':'')
-      +(w.p!=null?'<br>'+yen(w.p)+(w.so===1?'（SOLD OUT）':(w.so===0?'（販売中）':'')):'')
+    var meta=(w.col?'<span class="coltag">'+esc(T("collab"))+(w.colby?' × '+esc(colbyLabel(w.colby)):'')+'</span><br>':'')
+      +'<b>'+yearLabel(w)+'</b>'+(w.form?' <span class="formtag">'+esc(formLabel(w.form))+'</span>':'')
+      +(w.p!=null?'<br>'+yen(w.p)+(w.so===1?'（SOLD OUT）':(w.so===0?T("on_sale"):'')):'')
       +(w.m?'<br>'+esc(w.m):'')
-      +(w.vars&&w.vars.length?'<br>全'+w.vars.length+'バリエーション（詳細ページに一覧）':'');
-    card.innerHTML=head+'<span class="cap"><h3>'+esc(w.t)+'</h3><span class="meta">'+meta+'</span></span>';
+      +(w.vars&&w.vars.length?'<br>'+Tf("vars_meta", {n: w.vars.length}):'');
+    card.innerHTML=head+'<span class="cap"><h3>'+esc(DT(w))+'</h3><span class="meta">'+meta+'</span></span>';
     card.addEventListener("click",function(){ go("#/work/"+w.id); });
     return card;
   }
@@ -506,7 +546,7 @@
       var okY = curYear==="all" || (curYear==="unknown" ? !w.y : String(w.y)===curYear);
       var okF = curForm==="all" || w.form===curForm;
       var okK = curKind==="all" || (curKind==="collab" && !!w.col);
-      var okQ = !curQuery || (w.t+" "+(w.m||"")+" "+(w.s||"")+" "+(w.colby||"")+" "+yearLabel(w)+" "+(w.form||"")+" "+(w.vars?w.vars.map(function(v){return v.n;}).join(" "):"")).toLowerCase().indexOf(curQuery)>=0;
+      var okQ = !curQuery || (w.t+" "+DT(w)+" "+(w.m||"")+" "+(w.s||"")+" "+(w.colby||"")+" "+yearLabel(w)+" "+(w.form||"")+" "+(w.vars?w.vars.map(function(v){return v.n+" "+(v.nj||"");}).join(" "):"")).toLowerCase().indexOf(curQuery)>=0;
       return okY&&okF&&okK&&okQ;
     });
     var frag=document.createDocumentFragment();
@@ -514,8 +554,8 @@
     arcGrid.innerHTML="";
     arcGrid.appendChild(frag);
     arcCount.textContent = list.length===WORKS_ALL.length
-      ? list.length+" 点を表示"
-      : list.length+" / "+WORKS_ALL.length+" 点を表示";
+      ? Tf("count_works", {n: list.length})
+      : Tf("count_works_of", {n: list.length, m: WORKS_ALL.length});
     arcEmpty.style.display=list.length?"none":"block";
   }
   if(yearSel) yearSel.addEventListener("change",function(e){ curYear=e.target.value; renderArc(); });
@@ -616,11 +656,11 @@
           if(!imgEl.complete || !imgEl.naturalWidth){ imgEl.onerror=null; imgEl.src=fb; }
         },6000);
       }
-      imgEl.alt=((kindLabel||EX_VISUAL_KIND[title])?"「"+title+"」":"個展「"+title+"」")+((isPhoto&&!isKv)?"の展示写真 ":(isKv?"のキービジュアル ":"のビジュアル "))+(i+1)+" / "+imgs.length;
+      imgEl.alt=((kindLabel||EX_VISUAL_KIND[title])?"「"+DTitle(title)+"」":T("ex_solo_prefix")+"「"+DTitle(title)+"」")+((isPhoto&&!isKv)?T("alt_photo"):(isKv?T("alt_kv"):T("alt_visual")))+(i+1)+" / "+imgs.length;
       kindEl.textContent=(kindLabel||EX_VISUAL_KIND[title]||"SOLO EXHIBITION")+" — "+(isKv
-        ? "KEY VISUAL "+(i+1)+" / "+imgs.length+(i===0?"（グリッチアニメーション／GIF）":"（静止画フレーム）")
+        ? "KEY VISUAL "+(i+1)+" / "+imgs.length+(i===0?T("kv_aria"):T("still_aria"))
         : (isPhoto
-        ? "PHOTO "+(i+1)+" / "+imgs.length+"（展示風景・作品写真）"
+        ? "PHOTO "+(i+1)+" / "+imgs.length+T("photo_aria_suffix")
         : (imgs.length>1
         ? "IMAGE "+(i+1)+" / "+imgs.length
         : (kindLabel ? "COVER IMAGE" : "FLYER / KEY VISUAL"))));
@@ -636,7 +676,7 @@
       imgs.forEach(function(u,i){
         var b=document.createElement("button");
         b.type="button"; b.className="dt-thumb";
-        b.setAttribute("aria-label","画像"+(i+1)+"を表示");
+        b.setAttribute("aria-label",Tf("thumb_aria", {i: i+1}));
         b.innerHTML='<img src="'+u+'" alt="" loading="lazy">';
         armVisualFallback(b.querySelector("img"));
         b.addEventListener("click",function(){ show(i); });
@@ -654,7 +694,7 @@
     var galSec=document.getElementById("flyerGallery");
     var galGrid=document.getElementById("flyerGalleryGrid");
     var fgTitleEl=flyerDlg.querySelector("#flyerGallery .fg-title");
-    if(fgTitleEl) fgTitleEl.innerHTML = galHead || '<span class="mono">展示風景・詳細</span>VENUE &amp; DETAILS';
+    if(fgTitleEl) fgTitleEl.innerHTML = galHead || ('<span class="mono">'+esc(LANG === "en" ? "GALLERY" : T("dlg_gallery_head"))+'</span>VENUE &amp; DETAILS');
     var gStart=EX_VISUAL_KV_COUNT[title]||1;
     if(galGrid) galGrid.innerHTML="";
     if(galSec && galGrid && imgs.length>gStart){
@@ -663,7 +703,7 @@
           var note=effNotes[idx];
           var b=document.createElement("button");
           b.type="button"; b.className="fg-item"; b.dataset.idx=idx;
-          b.setAttribute("aria-label","展示風景・詳細の写真 "+(idx+1)+" / "+imgs.length+" を大きく表示");
+          b.setAttribute("aria-label",Tf("gallery_aria", {i: idx+1, n: imgs.length}));
           b.innerHTML='<img src="'+imgs[idx]+'" alt="" loading="lazy">'+(note?'<span class="fg-cap">'+esc(note)+'</span>':'');
           armVisualFallback(b.querySelector("img"));
           b.addEventListener("click",function(){
@@ -676,7 +716,7 @@
       }
       galSec.style.display="";
     }else if(galSec){ galSec.style.display="none"; }
-    document.getElementById("flyerDlgTitle").textContent=title;
+    document.getElementById("flyerDlgTitle").textContent=DTitle(title);
     document.getElementById("flyerDlgSub").textContent=sub;
     /* statement section: full text, only when this exhibition has one */
     var stmtSec=document.getElementById("flyerStmt");
@@ -730,26 +770,33 @@
         im.classList.add("zoomable");
         im.setAttribute("role","button");
         im.setAttribute("tabindex","0");
-        im.setAttribute("aria-label", title+" の写真"+(srcs.length>1?" "+(i+1)+" / "+srcs.length:"")+"を拡大表示");
-        function open(){ openFlyer(title, sub, srcs, i, "CLIENT WORK", {}, '<span class="mono">写真</span>PHOTOS'); }
+        im.setAttribute("aria-label", srcs.length>1 ? Tf("job_photo_aria2", {title: title, i: i+1, n: srcs.length}) : Tf("job_photo_aria1", {title: title}));
+        function open(){ openFlyer(title, sub, srcs, i, "CLIENT WORK", {}, '<span class="mono">'+esc(LANG === "en" ? "GALLERY" : T("dlg_photos_head"))+'</span>PHOTOS'); }
         im.addEventListener("click",open);
         im.addEventListener("keydown",function(e){ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); open(); } });
       });
     });
   })();
-  /* NOW section: current exhibition flyer (main) + collabo menu (2nd image) */
-  var nowSub="2026.11.26 — 12.13／cafe Anamune（大阪）";
+  /* NOW section: current exhibition flyer (main) + collabo menu (2nd image).
+     Sub lines are composed from the exhibition data so they localize. */
+  function exSub(x){ return x ? x.dt+"／"+(x.v||"")+(x.ci?"（"+x.ci+"）":"") : ""; }
+  var curEx=null, meetEx=null;
+  EXHIBITIONS_ALL.forEach(function(x){
+    if(x.cur) curEx=x;
+    if(x.t==="MEET CULTURE in OSAKA 2026") meetEx=x;
+  });
+  var nowSub=exSub(curEx) || "2026.11.26 — 12.13／cafe Anamune（大阪）";
   var nowFlyerBtn=document.getElementById("nowFlyerBtn");
   var nowMenuBtn=document.getElementById("nowMenuBtn");
   if(nowFlyerBtn) nowFlyerBtn.addEventListener("click",function(){ openFlyer("kiyunamura_anmn_2026.zip", nowSub, exImgs("kiyunamura_anmn_2026.zip"), 0); });
-  if(nowMenuBtn) nowMenuBtn.addEventListener("click",function(){ openFlyer("kiyunamura_anmn_2026.zip", nowSub+" ― コラボメニュー", exImgs("kiyunamura_anmn_2026.zip"), 1); });
+  if(nowMenuBtn) nowMenuBtn.addEventListener("click",function(){ openFlyer("kiyunamura_anmn_2026.zip", nowSub+T("menu_suffix"), exImgs("kiyunamura_anmn_2026.zip"), 1); });
   /* NEXT panel: MEET CULTURE official flyer (user-provided) */
   var nextMeetBtn=document.getElementById("nextMeetBtn");
-  if(nextMeetBtn) nextMeetBtn.addEventListener("click",function(){ openFlyer("MEET CULTURE in OSAKA 2026", "2026.12.19 — 12.20／SEASIDE STUDIO CASO（大阪）", exImgs("MEET CULTURE in OSAKA 2026"), 0); });
+  if(nextMeetBtn) nextMeetBtn.addEventListener("click",function(){ openFlyer("MEET CULTURE in OSAKA 2026", exSub(meetEx), exImgs("MEET CULTURE in OSAKA 2026"), 0); });
   function exThumb(title, sub){
     var b=document.createElement("button");
     b.type="button"; b.className="ex-thumb";
-    b.setAttribute("aria-label",(EX_VISUAL_KIND[title]?"「"+title+"」":"個展「"+title+"」")+(EX_VISUAL_KV_COUNT[title]?"のキービジュアルと展示写真を拡大表示":(EX_VISUAL_PHOTOS[title]?"の展示写真を拡大表示":"のフライヤーを拡大表示")));
+    b.setAttribute("aria-label",(EX_VISUAL_KIND[title]?"「"+DTitle(title)+"」":T("ex_solo_prefix")+"「"+DTitle(title)+"」")+(EX_VISUAL_KV_COUNT[title]?T("ex_thumb_kv"):(EX_VISUAL_PHOTOS[title]?T("ex_thumb_photo"):T("ex_thumb_flyer"))));
     b.innerHTML='<img src="'+exMain(title)+'" alt="" loading="lazy">';
     armVisualFallback(b.querySelector("img"));
     b.addEventListener("click",function(){ openFlyer(title, sub, exImgs(title), 0); });
@@ -765,7 +812,7 @@
     li.innerHTML='<span class="yr">'+x.yr+'</span><span class="dt">'+x.dt+'</span>'
       +'<span class="tt'+(hasFlyer?" tt-flex":"")+'">'
       +(hasFlyer?'<span class="ex-thumb-slot"></span>':"")
-      +'<span>'+esc(x.tt)+(place?' <span class="vn">'+place+'</span>':'')+'</span></span>'
+      +'<span>'+esc(x.ttd || x.tt)+(place?' <span class="vn">'+place+'</span>':'')+'</span></span>'
       +'<span class="tp">'+x.tp+'</span>';
     if(hasFlyer) li.querySelector(".ex-thumb-slot").replaceWith(exThumb(x.tt, x.dt+"／"+(x.vn||"")+(x.city?"（"+x.city+"）":"")));
     return li;
@@ -777,7 +824,7 @@
      2026-11-07 インターネットやめろ → 2026-10-02 Tokyo Contemporary / tagboat */
   var el=document.getElementById("exList");
   EXHIBITIONS_ALL.slice().sort(function(a,b){ return a.sk<b.sk?1:(a.sk>b.sk?-1:0); }).slice(0,5).forEach(function(x){
-    el.appendChild(exRow({yr:String(x.y), dt:x.dt, tt:x.t, vn:x.v, city:x.ci, tp:x.cur?"開催中":x.ty, now:!!x.cur}));
+    el.appendChild(exRow({yr:String(x.y), dt:x.dt, tt:x.t, ttd:DT(x), vn:x.v, city:x.ci, tp:x.cur?T("tag_now"):typeLabel(x.ty), now:!!x.cur}));
   });
 
   /* exhibitions page: full archive (141 records), grouped by year, newest first */
@@ -797,8 +844,8 @@
     li.innerHTML='<span class="dt">'+esc(x.dt)+'</span>'
       +'<span class="tt'+(hasFlyer?" tt-flex":"")+'">'
       +(hasFlyer?'<span class="ex-thumb-slot"></span>':"")
-      +'<span>'+esc(x.t)+(place?' <span class="vn">― '+place+'</span>':'')+'</span></span>'
-      +(x.cur?'<span class="tp">開催中</span>':'<span class="tp'+(x.c==="talk"||x.c==="ws"?" talk":"")+'">'+esc(x.ty)+'</span>')
+      +'<span>'+esc(DT(x))+(place?' <span class="vn">― '+place+'</span>':'')+'</span></span>'
+      +(x.cur?'<span class="tp">'+esc(T("tag_now"))+'</span>':'<span class="tp'+(x.c==="talk"||x.c==="ws"?" talk":"")+'">'+esc(typeLabel(x.ty))+'</span>')
       +(x.n?'<span class="ex-note">'+esc(x.n)+'</span>':'');
     if(hasFlyer) li.querySelector(".ex-thumb-slot").replaceWith(exThumb(x.t, x.dt+"／"+(x.v||"")+(x.ci?"（"+x.ci+"）":"")));
     return li;
@@ -806,7 +853,7 @@
   function renderExFull(){
     var list=exSorted.filter(function(x){
       var okC = exCat==="all"||x.c===exCat;
-      var okQ = !exQuery || (x.t+" "+x.v+" "+x.ci+" "+x.ty+" "+x.y+" "+(x.n||"")).toLowerCase().indexOf(exQuery)>=0;
+      var okQ = !exQuery || (x.t+" "+DT(x)+" "+x.v+" "+(x.vj||"")+" "+x.ci+" "+(x.cij||"")+" "+x.ty+" "+x.y+" "+(x.n||"")).toLowerCase().indexOf(exQuery)>=0;
       return okC&&okQ;
     });
     exYearsEl.innerHTML="";
@@ -822,7 +869,7 @@
       byYear[y].forEach(function(x){ ul.appendChild(exFullRow(x)); });
       exYearsEl.appendChild(ul);
     });
-    exCountEl.textContent=list.length+" / "+EXHIBITIONS_ALL.length+" 件を表示";
+    exCountEl.textContent=Tf("count_items_of", {n: list.length, m: EXHIBITIONS_ALL.length});
     exEmptyEl.style.display=list.length?"none":"block";
   }
   document.querySelectorAll("#exFilters button").forEach(function(b){
@@ -839,7 +886,7 @@
   [2026,2025,2024,2023,2022,2021,2020,2019,2018,2017,2016,2015].forEach(function(y){
     var b=document.createElement("button");
     b.type="button"; b.textContent=y;
-    b.setAttribute("aria-label", y+"年の活動歴へ移動");
+    b.setAttribute("aria-label", Tf("jump_ex", {y: y}));
     b.addEventListener("click",function(){
       var t=document.getElementById("exy-"+y);
       if(t) t.scrollIntoView();
@@ -866,7 +913,7 @@
   var mdFEl=document.getElementById("mdFilters");
   ["all","Web","YouTube","テレビ","ラジオ","ポッドキャスト","新聞","雑誌","書籍","その他"].forEach(function(ty,i){
     var b=document.createElement("button");
-    b.type="button"; b.textContent=ty==="all"?"ALL / すべて":ty; b.dataset.ty=ty;
+    b.type="button"; b.textContent=ty==="all"?T("all_label"):mdTypeLabel(ty); b.dataset.ty=ty;
     b.setAttribute("aria-pressed", i===0?"true":"false");
     b.addEventListener("click",function(){
       mdFEl.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed","false");});
@@ -884,7 +931,7 @@
   function mdRow(x){
     var li=document.createElement("li");
     var isProfile = mdIsProfile(x);
-    var title = x.t || x.tp || "（タイトル未確認）";
+    var title = x.t || x.tp || T("media_untitled");
     var dateDisp = x.d? x.d.replace(/-/g,".") : "";
     var main = '<span class="outlet">'+esc(x.o)+'</span>';
     if(x.u){
@@ -895,11 +942,11 @@
     if(x.t && x.tp) main += '<span class="topic"> ― '+esc(x.tp)+'</span>';
     if(x.th){
       li.className="has-thumb"+(isProfile?" is-profile":"");
-      var thumb = '<span class="md-thumb zoomable" role="button" tabindex="0" aria-label="'+esc(x.o)+' の掲載記事サムネイルを拡大表示"><img src="'+x.th+'" alt="'+esc(x.o)+' の掲載記事サムネイル" loading="lazy"></span>';
+      var thumb = '<span class="md-thumb zoomable" role="button" tabindex="0" aria-label="'+esc(Tf("media_thumb_aria", {o: x.o}))+'"><img src="'+x.th+'" alt="'+esc(Tf("media_thumb_alt", {o: x.o}))+'" loading="lazy"></span>';
       if(isProfile){
-        li.innerHTML=thumb+'<span class="md-main">'+main+'</span><span class="tp">'+esc(x.ty)+'</span>';
+        li.innerHTML=thumb+'<span class="md-main">'+main+'</span><span class="tp">'+esc(mdTypeLabel(x.ty))+'</span>';
       }else{
-        li.innerHTML=thumb+'<span class="md-main"><span class="dt-in">'+dateDisp+'</span>'+main+'</span><span class="tp">'+esc(x.ty)+'</span>';
+        li.innerHTML=thumb+'<span class="md-main"><span class="dt-in">'+dateDisp+'</span>'+main+'</span><span class="tp">'+esc(mdTypeLabel(x.ty))+'</span>';
       }
       /* click / Enter / Space opens the shared enlarge dialog (notesMap={} → no captions) */
       var mdThumbEl=li.querySelector(".md-thumb");
@@ -910,9 +957,9 @@
       mdThumbEl.addEventListener("keydown",function(e){ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); openMd(); } });
     }else if(isProfile){
       li.className="is-profile";
-      li.innerHTML='<span>'+main+'</span><span class="tp">'+esc(x.ty)+'</span>';
+      li.innerHTML='<span>'+main+'</span><span class="tp">'+esc(mdTypeLabel(x.ty))+'</span>';
     }else{
-      li.innerHTML='<span class="dt">'+dateDisp+'</span><span>'+main+'</span><span class="tp">'+esc(x.ty)+'</span>';
+      li.innerHTML='<span class="dt">'+dateDisp+'</span><span>'+main+'</span><span class="tp">'+esc(mdTypeLabel(x.ty))+'</span>';
     }
     return li;
   }
@@ -927,7 +974,7 @@
     var profiles=list.filter(function(x){ return mdIsProfile(x); });
     var years=[], byYear={};
     dated.forEach(function(x){
-      var y = x.d? x.d.slice(0,4) : "日付なし";
+      var y = x.d? x.d.slice(0,4) : T("no_date");
       if(!byYear[y]){byYear[y]=[];years.push(y);} byYear[y].push(x);
     });
     years.forEach(function(y){
@@ -943,14 +990,14 @@
     if(profiles.length){
       var pHead=document.createElement("div");
       pHead.className="ex-year-head md-profile-head"; pHead.id="mdy-profile";
-      pHead.innerHTML='<span class="y">プロフィール・著者紹介</span><span class="en">PROFILE / AUTHOR</span><span class="ln"></span><span class="c">'+profiles.length+' RECORDS</span>';
+      pHead.innerHTML='<span class="y">'+esc(T("media_profile_head"))+'</span><span class="en">PROFILE / AUTHOR</span><span class="ln"></span><span class="c">'+profiles.length+' RECORDS</span>';
       mdYearsEl.appendChild(pHead);
       var pUl=document.createElement("ul");
       pUl.className="md-list md-profile-list";
       profiles.forEach(function(x){ pUl.appendChild(mdRow(x)); });
       mdYearsEl.appendChild(pUl);
     }
-    mdCountEl.textContent=list.length+" / "+MEDIA.length+" 件を表示";
+    mdCountEl.textContent=Tf("count_items_of", {n: list.length, m: MEDIA.length});
     mdEmptyEl.style.display=list.length?"none":"block";
   }
   document.getElementById("mdSearch").addEventListener("input",function(e){
@@ -960,7 +1007,7 @@
   ["2026","2025","2024","2023","2022","2021","2020","2019","2018"].forEach(function(y){
     var b=document.createElement("button");
     b.type="button"; b.textContent=y;
-    b.setAttribute("aria-label", y+"の掲載記録へ移動");
+    b.setAttribute("aria-label", Tf("jump_md", {y: y}));
     b.addEventListener("click",function(){
       var t=document.getElementById("mdy-"+y);
       if(t) t.scrollIntoView();
@@ -978,18 +1025,18 @@
     CC_COVERS.forEach(function(c){
       var f=document.createElement("figure");
       f.className="cover"+(c.wide?" wide":"");
-      var altTxt="サークルクラッシュ同好会 会誌 "+c.y+"年 "+(c.issue||"")+"の表紙"+(c.wide?"（見開き全体図）":"");
+      var altTxt=T("cover_title_prefix")+" "+c.y+(LANG === "ja" ? "年 " : " ")+(c.issue||"")+(LANG === "ja" ? "の表紙" : "")+(c.wide?T("cover_spread"):"");
       f.innerHTML=(c.img
-        ? '<button type="button" class="stage cover-open" aria-label="'+altTxt+'を拡大表示"><img src="'+c.img+'" alt="'+altTxt+'" loading="lazy"></button>'
-        : '<div class="stage"><span class="nophoto">'+c.y+'<br><small>表紙画像なし</small></span></div>')
-        +'<figcaption><b>'+c.y+'</b>'+(c.issue?' '+esc(c.issue):'')+(c.note?'<span>'+esc(c.note)+'</span>':'')+(c.img?'<span class="chint">クリックで拡大 ↗</span>':'')+'</figcaption>';
+        ? '<button type="button" class="stage cover-open" aria-label="'+esc(altTxt)+'"><img src="'+c.img+'" alt="'+esc(altTxt)+'" loading="lazy"></button>'
+        : '<div class="stage"><span class="nophoto">'+c.y+'<br><small>'+esc(T("cover_none"))+'</small></span></div>')
+        +'<figcaption><b>'+c.y+'</b>'+(c.issue?' '+esc(c.issue):'')+(c.note?'<span>'+esc(c.note)+'</span>':'')+(c.img?'<span class="chint">'+esc(T("click_enlarge"))+'</span>':'')+'</figcaption>';
       if(c.img){
         /* same enlarge dialog as the GD-01 flyers (openFlyer / flyerDlg);
            the cover's short note is registered so the dialog shows it */
-        var dlgTitle="サークルクラッシュ同好会 会誌 "+(c.issue||"");
+        var dlgTitle=T("cover_title_prefix")+" "+(c.issue||"");
         if(c.note) EX_VISUAL_NOTES[dlgTitle]={"0":c.note};
         f.querySelector(".cover-open").addEventListener("click",function(){
-          openFlyer(dlgTitle, c.y+"年／表紙デザイン：南村杞憂", [c.img], 0, "MAGAZINE COVER");
+          openFlyer(dlgTitle, Tf("cover_sub", {y: c.y}), [c.img], 0, "MAGAZINE COVER");
         });
       }
       ccEl.appendChild(f);
@@ -1025,13 +1072,13 @@
       }
       var stageHtml = c.imgs.length
         ? '<div class="gd-stage'+(c.tall?' tall':'')+'"><img src="'+c.imgs[0]+'" alt="'+esc(c.alts[0])+'" loading="lazy"></div>'
-        : '<div class="gd-stage"><span class="gd-nophoto">'+(c.y?c.y:"")+'<br><small>画像なし — NO PHOTO</small></span></div>';
+        : '<div class="gd-stage"><span class="gd-nophoto">'+(c.y?c.y:"")+'<br><small>'+esc(T("no_photo"))+'</small></span></div>';
       card.innerHTML=stageHtml
         +thumbs
-        +'<div class="gd-body"><span class="yr">'+(c.y?c.y:"年不詳")+'</span><h5>'+esc(c.t)+'</h5>'
+        +'<div class="gd-body"><span class="yr">'+(c.y?c.y:T("gd_year_unknown"))+'</span><h5>'+esc(c.t)+'</h5>'
         +(c.client?'<p class="client">'+esc(c.client)+'</p>':"")
         +'<p class="desc">'+esc(c.d)+'</p>'
-        +(c.items?'<div class="items"><span class="items-h">ITEMS — アイテム</span><ul>'+c.items.map(function(it){ return '<li>'+esc(it)+'</li>'; }).join("")+'</ul></div>':"")
+        +(c.items?'<div class="items"><span class="items-h">'+esc(T("gd_items_head"))+'</span><ul>'+c.items.map(function(it){ return '<li>'+esc(it)+'</li>'; }).join("")+'</ul></div>':"")
         +(c.note?'<p class="note">'+esc(c.note)+'</p>':"")+'</div>';
       if(c.imgs.length>1){
         var mainImg=card.querySelector(".gd-stage img");
@@ -1067,12 +1114,12 @@
       if(!exMain(o.t)) return;
       var b=document.createElement("button");
       b.type="button"; b.className="gd-flyer";
-      var kindLbl=o.kind? o.kind: "フライヤー";
-      b.setAttribute("aria-label","「"+o.t+"」の"+kindLbl+"を拡大表示");
-      b.innerHTML='<span class="stage"><img src="'+exMain(o.t)+'" alt="「'+esc(o.t)+'」の'+kindLbl+'" loading="lazy"></span>'
-        +'<span class="cap"><b>'+o.y+'</b><span class="tt">'+esc(o.t)+'</span>'
+      var kindLbl=o.kind? o.kind: T("flyer_default_kind");
+      b.setAttribute("aria-label",Tf("flyer_aria", {t: o.td || o.t, kind: kindLbl}));
+      b.innerHTML='<span class="stage"><img src="'+exMain(o.t)+'" alt="'+esc(LANG === "ja" ? "「"+o.t+"」の"+kindLbl : (o.td || o.t)+" — "+kindLbl)+'" loading="lazy"></span>'
+        +'<span class="cap"><b>'+o.y+'</b><span class="tt">'+esc(o.td || o.t)+'</span>'
         +(o.kind? '<span class="kind">'+esc(o.kind)+'</span>': "")+'</span>';
-      b.addEventListener("click",function(){ openFlyer(o.t, o.y+"年／"+(o.kind? o.kind+"／": "")+"デザイン：南村杞憂", gdImgs(o.t), 0, null, GD_VISUAL_NOTES[o.t]); });
+      b.addEventListener("click",function(){ openFlyer(o.t, o.kind? Tf("flyer_sub", {y: o.y, kind: o.kind}) : Tf("flyer_sub_nk", {y: o.y}), gdImgs(o.t), 0, null, GD_VISUAL_NOTES[o.t]); });
       (o.sec==="group"? ownGroupEl: ownSoloEl).appendChild(b);
     });
   }
@@ -1089,10 +1136,10 @@
       if(!exMain(o.t)) return;
       var b=document.createElement("button");
       b.type="button"; b.className="gd-flyer";
-      b.setAttribute("aria-label","「"+o.t+"」のフライヤーを拡大表示");
-      b.innerHTML='<span class="stage"><img src="'+exMain(o.t)+'" alt="「'+esc(o.t)+'」のフライヤー" loading="lazy"></span>'
-        +'<span class="cap"><b>'+o.y+'</b><span class="tt">'+esc(o.t)+'</span></span>';
-      b.addEventListener("click",function(){ openFlyer(o.t, o.y+"年／HONJO FACTOR／デザイン：南村杞憂", exImgs(o.t), 0); });
+      b.setAttribute("aria-label",Tf("flyer_aria", {t: o.td || o.t, kind: T("flyer_default_kind")}));
+      b.innerHTML='<span class="stage"><img src="'+exMain(o.t)+'" alt="'+esc(LANG === "ja" ? "「"+o.t+"」のフライヤー" : (o.td || o.t)+" — "+T("flyer_default_kind"))+'" loading="lazy"></span>'
+        +'<span class="cap"><b>'+o.y+'</b><span class="tt">'+esc(o.td || o.t)+'</span></span>';
+      b.addEventListener("click",function(){ openFlyer(o.t, Tf("ws_sub", {y: o.y}), exImgs(o.t), 0); });
       wsEl.appendChild(b);
     });
   }
@@ -1109,15 +1156,15 @@
       d.className="kv photo";
       var isPhoto=!!EX_VISUAL_PHOTOS[s.t];
       var hasKv=!!EX_VISUAL_KV_COUNT[s.t];
-      d.setAttribute("aria-label","個展「"+s.t+"」"+(hasKv?"のキービジュアルと展示写真を拡大表示":(isPhoto?"の展示写真を拡大表示":"のフライヤーを拡大表示")));
-      d.innerHTML='<img src="'+img+'" alt="個展「'+esc(s.t)+'」'+(hasKv?"のキービジュアル（GIFアニメーション）":(isPhoto?"の展示写真":"のフライヤー／キービジュアル"))+'" loading="lazy"><span class="in"><span class="ky">SOLO / '+s.y+(s.tag?" — "+esc(s.tag):"")+'</span><h4>'+esc(s.t)+'</h4><span class="kvn">'+s.dt+'<br>'+esc(s.vn)+'</span><span class="flyer-hint">'+(hasKv?"KEY VISUAL（GIF）＋展示写真":(isPhoto?"PHOTO（展示写真）":"FLYER"))+' — '+(imgs.length>1?"全"+imgs.length+"枚／":"")+'クリックで拡大 ↗</span></span>';
+      d.setAttribute("aria-label",T("ex_solo_prefix")+"「"+(s.td || s.t)+"」"+(hasKv?T("ex_thumb_kv"):(isPhoto?T("ex_thumb_photo"):T("ex_thumb_flyer"))));
+      d.innerHTML='<img src="'+img+'" alt="'+esc(T("ex_solo_prefix"))+'「'+esc(s.td || s.t)+'」'+(hasKv?T("solo_alt_gif"):(isPhoto?T("solo_alt_photo"):T("solo_alt_flyer")))+'" loading="lazy"><span class="in"><span class="ky">SOLO / '+s.y+(s.tag?" — "+esc(s.tag === "開催中" ? T("tag_now") : T("tag_first_solo")):"")+'</span><h4>'+esc(s.td || s.t)+'</h4><span class="kvn">'+s.dt+'<br>'+esc(s.vn)+'</span><span class="flyer-hint">'+(hasKv?T("kv_hint_gif"):(isPhoto?T("kv_hint_photo"):"FLYER"))+' — '+(imgs.length>1?Tf("kv_hint_count", {n: imgs.length}):"")+esc(T("click_enlarge"))+'</span></span>';
       armVisualFallback(d.querySelector("img"));
       d.addEventListener("click",function(){ openFlyer(s.t, s.dt+"／"+s.vn, imgs, 0); });
       kvEl.appendChild(d);
     }else{
       var t=document.createElement("div");
       t.className="kv c"+(i%4);
-      t.innerHTML='<span class="ky">SOLO / '+s.y+(s.tag?" — "+esc(s.tag):"")+'</span><h4>'+esc(s.t)+'</h4><span class="kvn">'+s.dt+'<br>'+esc(s.vn)+'</span>';
+      t.innerHTML='<span class="ky">SOLO / '+s.y+(s.tag?" — "+esc(s.tag === "開催中" ? T("tag_now") : T("tag_first_solo")):"")+'</span><h4>'+esc(s.td || s.t)+'</h4><span class="kvn">'+s.dt+'<br>'+esc(s.vn)+'</span>';
       kvEl.appendChild(t);
     }
   });
@@ -1131,62 +1178,62 @@
     var ph;
     if(w.im && w.im.length && !((w.src||[]).indexOf("youtube")>=0 && w.yt)){
       var thumbs = w.im.length>1
-        ? '<div class="dt-thumbs">'+w.im.map(function(u,i){ return '<button type="button" class="dt-thumb'+(i===0?" on":"")+'" data-src="'+u+'" aria-label="写真'+(i+1)+'を表示"><img src="'+u+'" alt="" loading="lazy"></button>'; }).join("")+'</div>'
+        ? '<div class="dt-thumbs">'+w.im.map(function(u,i){ return '<button type="button" class="dt-thumb'+(i===0?" on":"")+'" data-src="'+u+'" aria-label="'+esc(Tf("thumb_aria", {i: i+1}))+'"><img src="'+u+'" alt="" loading="lazy"></button>'; }).join("")+'</div>'
         : '';
-      ph='<div><div class="dt-ph"><img id="dtMainImg" src="'+w.im[0]+'" alt="'+esc(w.t)+' の作品写真"></div>'+thumbs+'</div>';
+      ph='<div><div class="dt-ph"><img id="dtMainImg" src="'+w.im[0]+'" alt="'+esc(Tf("work_photo_of", {t: DT(w)}))+'"></div>'+thumbs+'</div>';
     }else if((w.src||[]).indexOf("youtube")>=0){
       var ytId="";
       if(w.yt){ var ymm=w.yt.match(/(?:youtu\.be\/|[?&]v=)([A-Za-z0-9_-]{11})/); if(ymm) ytId=ymm[1]; }
       if(ytId){
-        ph='<div><div class="dt-ph"><div class="dt-video"><iframe src="https://www.youtube-nocookie.com/embed/'+ytId+'" title="'+esc(w.ytt||w.t)+'" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div></div><p class="mono" style="font-size:12px;color:var(--ink-dim);margin-top:10px">VIDEO WORK / 映像作品 ― YouTube（'+esc(w.ych||"")+'チャンネル）で公開中。このページでそのまま再生できます</p></div>';
+        ph='<div><div class="dt-ph"><div class="dt-video"><iframe src="https://www.youtube-nocookie.com/embed/'+ytId+'" title="'+esc(w.ytt||DT(w))+'" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div></div><p class="mono" style="font-size:12px;color:var(--ink-dim);margin-top:10px">'+esc(Tf("video_note_embed", {ch: w.ych || ""}))+'</p></div>';
       }else{
-        ph='<div class="dt-ph"><div class="txtph"><span class="mono" style="font-size:12px;color:var(--ink-dim)">VIDEO WORK / 映像作品</span><br><br><span style="font-family:var(--font-display);font-size:24px;line-height:1.55">'+esc(w.t)+'</span><br><br><span class="mono" style="font-size:12px;color:var(--ink-dim)">本編はYouTubeで公開されています（右のボタンから視聴できます）</span></div></div>';
+        ph='<div class="dt-ph"><div class="txtph"><span class="mono" style="font-size:12px;color:var(--ink-dim)">'+esc(T("video_note_link"))+'</span><br><br><span style="font-family:var(--font-display);font-size:24px;line-height:1.55">'+esc(DT(w))+'</span><br><br><span class="mono" style="font-size:12px;color:var(--ink-dim)">'+esc(T("video_note_body"))+'</span></div></div>';
       }
     }else{
-      ph='<div class="dt-ph"><div class="txtph"><span class="mono" style="font-size:12px;color:var(--ink-dim)">PHOTO IN PREPARATION</span><span class="nophoto-badge">写真準備中</span><br><br><span style="font-family:var(--font-display);font-size:24px;line-height:1.55">'+esc(w.t)+'</span><br><br><span class="mono" style="font-size:12px;color:var(--ink-dim)">この作品の写真は準備中です。確定した写真が用意でき次第、掲載します。</span></div></div>';
+      ph='<div class="dt-ph"><div class="txtph"><span class="mono" style="font-size:12px;color:var(--ink-dim)">'+esc(T("prep_head"))+'</span><span class="nophoto-badge">'+esc(T("prep_badge"))+'</span><br><br><span style="font-family:var(--font-display);font-size:24px;line-height:1.55">'+esc(DT(w))+'</span><br><br><span class="mono" style="font-size:12px;color:var(--ink-dim)">'+esc(T("prep_body"))+'</span></div></div>';
     }
-    var status = w.so===1 ? '<span class="sold-tag">SOLD OUT</span>' : (w.so===0 ? "販売中" : "―");
+    var status = w.so===1 ? '<span class="sold-tag">SOLD OUT</span>' : (w.so===0 ? esc(T("status_on_sale")) : "―");
     var spec = '<tr><th>YEAR</th><td>'+yearLabel(w)+'</td></tr>'
-      +(w.form?'<tr><th>FORM</th><td>'+esc(w.form)+'</td></tr>':'')
+      +(w.form?'<tr><th>FORM</th><td>'+esc(formLabel(w.form))+'</td></tr>':'')
       +(w.m?'<tr><th>MATERIAL</th><td>'+esc(w.m)+'</td></tr>':'')
       +(w.s?'<tr><th>SIZE</th><td>'+esc(w.s)+'</td></tr>':'')
       +(w.p!=null?'<tr><th>PRICE</th><td>'+yen(w.p)+'</td></tr>':'')
       +'<tr><th>STATUS</th><td>'+status+'</td></tr>'
-      +(w.col?'<tr><th>COLLAB</th><td>コラボレーション'+(w.colby?'（× '+esc(w.colby)+'）':'')+'</td></tr>':'');
+      +(w.col?'<tr><th>COLLAB</th><td>'+esc(T("collab"))+(w.colby?'（× '+esc(colbyLabel(w.colby))+'）':'')+'</td></tr>':'');
     var actions="";
     if(w.yt){
-      actions+='<a class="btn primary" href="'+w.yt+'" target="_blank" rel="noopener">YouTubeで映像を見る ↗</a>';
+      actions+='<a class="btn primary" href="'+w.yt+'" target="_blank" rel="noopener">'+esc(T("btn_youtube"))+'</a>';
     }
     if(w.ln){
       w.ln.forEach(function(l,i){ actions+='<a class="btn'+(i===0?' primary':'')+'" href="'+l[1]+'" target="_blank" rel="noopener">'+esc(l[0])+'</a>'; });
     }
     if(w.so===0){
-      if(w.u && (w.src||[]).indexOf("base")>=0) actions+='<a class="btn primary" href="'+w.u+'" target="_blank" rel="noopener">BASE「杞憂代理店」で購入する ↗</a>';
-      if(w.u && (w.src||[]).indexOf("sangatsu")>=0) actions+='<a class="btn primary" href="'+w.u+'" target="_blank" rel="noopener">アトリエ三月 通販で購入する ↗</a>';
-      if(w.tb) actions+='<a class="btn" href="'+w.tb+'" target="_blank" rel="noopener">tagboatで購入する ↗</a>';
-      else if(w.u && (w.src||[]).indexOf("tagboat")>=0) actions+='<a class="btn primary" href="'+w.u+'" target="_blank" rel="noopener">tagboatで購入する ↗</a>';
-      if(w.cf) actions+='<a class="btn" href="'+w.cf+'" target="_blank" rel="noopener">CAMPFIREプロジェクト ↗</a>';
+      if(w.u && (w.src||[]).indexOf("base")>=0) actions+='<a class="btn primary" href="'+w.u+'" target="_blank" rel="noopener">'+esc(T("btn_base"))+'</a>';
+      if(w.u && (w.src||[]).indexOf("sangatsu")>=0) actions+='<a class="btn primary" href="'+w.u+'" target="_blank" rel="noopener">'+esc(T("btn_sangatsu"))+'</a>';
+      if(w.tb) actions+='<a class="btn" href="'+w.tb+'" target="_blank" rel="noopener">'+esc(T("btn_tagboat"))+'</a>';
+      else if(w.u && (w.src||[]).indexOf("tagboat")>=0) actions+='<a class="btn primary" href="'+w.u+'" target="_blank" rel="noopener">'+esc(T("btn_tagboat"))+'</a>';
+      if(w.cf) actions+='<a class="btn" href="'+w.cf+'" target="_blank" rel="noopener">'+esc(T("btn_campfire"))+'</a>';
     }
     var refs=[];
-    if(w.u && w.so!==0 && !w.ln) refs.push('<a href="'+w.u+'" target="_blank" rel="noopener">'+esc((w.src||[])[0]==="campfire" ? "CAMPFIREプロジェクトページ" : (w.src||[])[0]==="x" ? "X 投稿" : srcLabel((w.src||[""])[0])+" 商品ページ")+' ↗</a>');
-    if(w.tb && w.so!==0) refs.push('<a href="'+w.tb+'" target="_blank" rel="noopener">tagboat 商品ページ ↗</a>');
-    if(w.cf && w.so!==0) refs.push('<a href="'+w.cf+'" target="_blank" rel="noopener">CAMPFIREプロジェクト（2020年実施・終了）↗</a>');
+    if(w.u && w.so!==0 && !w.ln) refs.push('<a href="'+w.u+'" target="_blank" rel="noopener">'+esc((w.src||[])[0]==="campfire" ? T("ref_campfire") : (w.src||[])[0]==="x" ? T("ref_x") : Tf("ref_product", {src: srcLabel((w.src||[""])[0])}))+' ↗</a>');
+    if(w.tb && w.so!==0) refs.push('<a href="'+w.tb+'" target="_blank" rel="noopener">'+esc(T("ref_tagboat"))+'</a>');
+    if(w.cf && w.so!==0) refs.push('<a href="'+w.cf+'" target="_blank" rel="noopener">'+esc(T("ref_campfire_done"))+'</a>');
     if(w.yt && w.ytt) refs.push('<span>YouTube: '+esc(w.ytt)+'（'+esc(w.ych||"")+'）</span>');
     var refHtml = refs.length ? '<p class="dt-refs">'+refs.join("　／　")+'</p>' : '';
-    var descHtml = w.d ? '<p class="dt-desc">'+esc(w.d)+'</p>' : '<p class="dt-desc" style="color:var(--ink-dim)">説明文は未登録です。</p>';
+    var descHtml = w.d ? '<p class="dt-desc">'+esc(w.d)+'</p>' : '<p class="dt-desc" style="color:var(--ink-dim)">'+esc(T("desc_none"))+'</p>';
     var varsHtml = "";
     if(w.vars && w.vars.length){
-      varsHtml = '<section class="var-sec"><h3 class="var-title"><span class="mono">バリエーション全'+w.vars.length+'点</span>VARIATIONS — ALL '+w.vars.length+'</h3>'
-        +'<p class="var-note">1点ものパスケースの全バリエーション（全点 SOLD OUT）。各バリエーションの写真・名前・価格です。クリックするとBASEの商品ページが開きます。</p>'
+      varsHtml = '<section class="var-sec"><h3 class="var-title"><span class="mono">'+esc(Tf("var_title", {n: w.vars.length}))+'</span>VARIATIONS — ALL '+w.vars.length+'</h3>'
+        +'<p class="var-note">'+esc(T("var_note"))+'</p>'
         +'<div class="var-grid">'+w.vars.map(function(v){
-          return '<a class="var-item" href="'+v.u+'" target="_blank" rel="noopener"><span class="var-ph"><img src="'+v.im[0]+'" alt="《Internet Debris_[Unit_404]_ '+esc(v.n)+'》（1点ものパスケース）の写真" loading="lazy">'+(v.so===1?'<span class="sold">SOLD OUT</span>':'')+'</span><span class="var-name">'+esc(v.n)+'</span><span class="var-meta">'+yen(v.p)+(v.im.length>1?' ／ 写真'+v.im.length+'枚':'')+'</span></a>';
+          return '<a class="var-item" href="'+v.u+'" target="_blank" rel="noopener"><span class="var-ph"><img src="'+v.im[0]+'" alt="'+esc(Tf("var_alt", {name: v.n}))+'" loading="lazy">'+(v.so===1?'<span class="sold">SOLD OUT</span>':'')+'</span><span class="var-name">'+esc(v.n)+'</span><span class="var-meta">'+yen(v.p)+(v.im.length>1?Tf("var_photos", {n: v.im.length}):'')+'</span></a>';
         }).join("")+'</div></section>';
     }
     document.getElementById("workDetail").innerHTML =
       '<div class="dt-grid">'+ph
-      +'<div class="dt-body"><div class="yr">No.'+w.id+' / '+yearLabel(w)+'</div><h2>'+esc(w.t)+'</h2>'
+      +'<div class="dt-body"><div class="yr">No.'+w.id+' / '+yearLabel(w)+'</div><h2>'+esc(DT(w))+'</h2>'
       +'<table class="spec">'+spec+'</table>'+descHtml
-      +'<div class="dt-actions">'+actions+'<a class="btn" href="#/works">作品アーカイブへ戻る</a></div>'+refHtml+'</div></div>'+varsHtml;
+      +'<div class="dt-actions">'+actions+'<a class="btn" href="#/works">'+esc(T("back_to_works"))+'</a></div>'+refHtml+'</div></div>'+varsHtml;
     var mainImg=document.getElementById("dtMainImg");
     if(mainImg){
       document.querySelectorAll(".dt-thumb").forEach(function(b){
@@ -1199,9 +1246,9 @@
     }
     var prev=WORKS_ALL[idx-1], next=WORKS_ALL[idx+1];
     document.getElementById("workPager").innerHTML =
-      (prev? '<a href="#/work/'+prev.id+'"><span class="mono">← PREV</span>'+esc(prev.t)+'</a>' : '<a class="off" aria-hidden="true"></a>')
-      +(next? '<a class="nx" href="#/work/'+next.id+'"><span class="mono">NEXT →</span>'+esc(next.t)+'</a>' : '<a class="off" aria-hidden="true"></a>');
-    document.title = w.t+" | 南村杞憂 公式サイト";
+      (prev? '<a href="#/work/'+prev.id+'"><span class="mono">← PREV</span>'+esc(DT(prev))+'</a>' : '<a class="off" aria-hidden="true"></a>')
+      +(next? '<a class="nx" href="#/work/'+next.id+'"><span class="mono">NEXT →</span>'+esc(DT(next))+'</a>' : '<a class="off" aria-hidden="true"></a>');
+    document.title = DT(w)+T("work_title_suffix");
   }
 
   /* viral posts: top 30 of the artist's own X posts by likes, from the X archive
@@ -1224,12 +1271,12 @@
       var text=p.t.replace(/\s*https:\/\/t\.co\/\S+/g,"").trim();
       var ph=p.im?'<div class="v-ph"><img src="'+p.im+'" alt="'+esc(text.slice(0,40))+' の投稿写真" loading="lazy" decoding="async"></div>':"";
       var wid=p.w?workId(p.w):null;
-      var links='<a class="btn" href="'+p.u+'" target="_blank" rel="noopener">Xで見る ↗</a>'
-        +(wid?'<a class="btn primary" href="#/work/'+wid+'">関連作品：'+esc(p.w)+' →</a>':"");
+      var links='<a class="btn" href="'+p.u+'" target="_blank" rel="noopener">'+esc(T("viral_on_x"))+'</a>'
+        +(wid?'<a class="btn primary" href="#/work/'+wid+'">'+esc(T("viral_related"))+esc(DTitle(p.w))+' →</a>':"");
       card.innerHTML=ph+'<div class="viral-body">'
-        +'<div class="viral-top"><span class="viral-rank">No.'+(i+1)+'</span><span>'+p.d+'</span><span class="viral-cat">'+esc(p.c)+'</span></div>'
+        +'<div class="viral-top"><span class="viral-rank">No.'+(i+1)+'</span><span>'+p.d+'</span><span class="viral-cat">'+esc(p.c === "作品" ? T("cat_work") : p.c === "テキスト" ? T("cat_text") : p.c)+'</span></div>'
         +'<p class="viral-text">'+esc(text)+'</p>'
-        +'<div class="viral-stats"><span>いいね<b>'+fmt(p.f)+'</b></span><span>リポスト<b>'+fmt(p.r)+'</b></span></div>'
+        +'<div class="viral-stats"><span>'+esc(T("viral_likes"))+'<b>'+fmt(p.f)+'</b></span><span>'+esc(T("viral_reposts"))+'<b>'+fmt(p.r)+'</b></span></div>'
         +'<div class="viral-links">'+links+'</div></div>';
       list.appendChild(card);
     });
@@ -1259,7 +1306,7 @@
   function route(h){
     if(typeof h!=="string") h=location.hash||"";
     if(h.indexOf("#/work/")===0){ showView("view-work"); renderDetail(h.slice(7)); window.scrollTo(0,0); return; }
-    document.title="南村杞憂 公式サイト";
+    document.title=T("site_title");
     if(h==="#/works"){ showView("view-works"); window.scrollTo(0,0); return; }
     if(h==="#/exhibitions"){ showView("view-exhibitions"); window.scrollTo(0,0); return; }
     if(h==="#/client-work"){ showView("view-jobs"); window.scrollTo(0,0); return; }
@@ -1313,12 +1360,12 @@
   function closeMenu(){
     siteHead.classList.remove("nav-open");
     menuBtn.setAttribute("aria-expanded","false");
-    menuBtn.setAttribute("aria-label","メニューを開く");
+    menuBtn.setAttribute("aria-label",T("menu_open"));
   }
   menuBtn.addEventListener("click",function(){
     var open=siteHead.classList.toggle("nav-open");
     menuBtn.setAttribute("aria-expanded",open?"true":"false");
-    menuBtn.setAttribute("aria-label",open?"メニューを閉じる":"メニューを開く");
+    menuBtn.setAttribute("aria-label",open?T("menu_close"):T("menu_open"));
   });
   document.getElementById("mainNav").addEventListener("click",function(e){
     if(e.target.closest("a")) closeMenu();
@@ -1351,7 +1398,7 @@
   var btn=document.getElementById("contactSubmit");
   form.addEventListener("submit",function(e){
     e.preventDefault();
-    status.textContent="送信中…";
+    status.textContent=window.__t ? window.__t("form_sending") : "送信中…";
     btn.disabled=true;
     fetch("https://api.web3forms.com/submit",{method:"POST",body:new FormData(form)})
       .then(function(r){ return r.json(); })
@@ -1365,7 +1412,7 @@
         }
       })
       .catch(function(){
-        status.textContent="送信できませんでした。お手数ですが、InstagramのDMからご連絡ください。";
+        status.textContent=window.__t ? window.__t("form_error") : "送信できませんでした。お手数ですが、InstagramのDMからご連絡ください。";
         btn.disabled=false;
       });
   });
