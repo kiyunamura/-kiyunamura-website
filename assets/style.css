@@ -1321,6 +1321,11 @@
   .links .id{font-family:var(--font-display);font-size:clamp(18px,2.6vw,24px);font-weight:400;letter-spacing:.03em}
   .links .arw{margin-left:auto;font-family:"IBM Plex Mono",monospace;color:var(--blue);font-weight:600}
   .contact-note{font-size:14.5px;color:var(--ink-dim);margin:0 0 34px;line-height:1.85}
+  .stockists{list-style:none;margin:-18px 0 34px;padding:0;max-width:640px}
+  .stockists li{display:flex;align-items:baseline;gap:14px;padding:10px 2px;border-top:1px solid var(--line-soft);font-size:15px;flex-wrap:wrap}
+  .stockists li:last-child{border-bottom:1px solid var(--line-soft)}
+  .stockists .st-area{color:var(--ink-dim);font-size:13.5px}
+  .stockists a{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:.14em;color:var(--blue);font-weight:600;flex:none}
   /* contact form (Web3Forms) */
   .cform-title{font-family:var(--font-display-en);font-weight:700;font-size:19px;letter-spacing:.03em;margin:6px 0 14px}
   .cform-title .mono{font-size:11px;color:var(--blue);letter-spacing:.22em;font-weight:600;margin-left:10px}
