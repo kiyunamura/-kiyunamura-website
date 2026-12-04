@@ -170,6 +170,12 @@ if (ty.indexOf("ワークショップ") >= 0) return "WORKSHOP";
 if (ty.indexOf("トーク") >= 0) return "TALK EVENT";
 if (ty.indexOf("講義") >= 0) return "LECTURE";
 if (ty.indexOf("モデル") >= 0) return "MODEL";
+if (ty.indexOf("公募展") >= 0) return "OPEN CALL EXHIBITION";
+if (ty.indexOf("即売") >= 0) return "SALES EVENT";
+if (ty.indexOf("催事展") >= 0) return "SALES EXHIBITION";
+if (ty.indexOf("委託販売") >= 0) return "CONSIGNMENT SALES";
+if (ty.indexOf("同人イベント") >= 0) return "DOUJIN EVENT";
+if (ty.indexOf("ポップアップ") >= 0) return "POP-UP";
 return "EVENT";
 }
 function buildVisualKind(exJ) {
