@@ -1,72 +1,120 @@
 {
- "awards": [
-  {
-   "text": "「第72回 現代美術展（現展）」入選",
-   "year": 2016,
-   "source": "本人のFacebook投稿 2016-05-24（国立新美術館、作品「女拓」）",
-   "default_hidden": true
-  },
-  {
-   "text": "「ART SENSE vol.4」審査員特別賞「晴智賞」・第3位",
-   "year": 2016,
-   "source": "本人のFacebook投稿 2016-10-20",
-   "default_hidden": true
-  },
-  {
-   "text": "「牛乳パック展」人気投票 同率1位",
-   "year": 2019,
-   "source": "カフェギャラリーきのね「牛乳パック展」2019-02-16〜28、透明アクリル製の牛乳パック作品を出品、人気投票で同率1位（会期中に売約）。本人の指示で受賞歴に追加（2026-12-03）",
-   "default_hidden": true
-  },
-  {
-   "text": "「ミスiD2021」Edge!賞",
-   "year": 2021
-  },
-  {
-   "text": "「メタセコイア・キョウマチボリ・アートフェア2023」徳光健治賞／美術解説するぞー 鈴木博文賞／Artist Cafe Fukuoka賞",
-   "year": 2023
-  },
-  {
-   "text": "「第9回 SHIBUYA ART AWARDS」入選",
-   "year": 2024
-  }
- ],
- "born": 1995,
- "education": [
-  "関西学院大学文学部哲学倫理学専修卒業",
-  "神戸大学大学院国際文化学研究科博士課程前期課程修了"
- ],
- "name": "南村杞憂",
- "nameEn": "Kiyu Namura",
- "nameReading": "ナムラ キユウ",
- "notes": "受賞歴2023年の3つ目は、旧Wix掲載の『矢野裕子賞』ではなくユーザー提供資料に基づき『Artist Cafe Fukuoka賞』に訂正（2026-12-03）。",
- "origin": "徳島県出身、関西在住",
- "radio": [
-  "FM MOOV「シネマルネサンス」（2018年4月〜2019年3月）",
-  "FM MOOV「世界の音楽」毎週水曜18:35〜18:45 アシスタントパーソナリティーとして出演"
- ],
- "statement": {
-  "recentInterests": "デモやプロテストの現場における自発的な創意工夫。SNS上で共有・拡散するプラカード、ペンライト、コール、ミーム的なユーモアといった市民による非中央集権的な表現実践を、参加型のヴァナキュラー表現／ソーシャル・インターフェースとして注目している。",
-  "source": "ユーザー提供RTF（20260524.rtf）",
-  "themes": [
-   "インターネット育ち",
-   "ネット特有の一過性と土着性",
-   "ネット土着のフォークアート",
-   "ミームの物質化",
-   "刹那的なネット文化をリアルへ引き出し、保存・再提示する"
+  "awards": [
+    {
+      "text": "「第72回 現代美術展（現展）」入選",
+      "year": 2016,
+      "source": "本人のFacebook投稿 2016-05-24（国立新美術館、作品「女拓」）",
+      "default_hidden": true,
+      "text_en": "Selected for 「The 72nd Contemporary Art Exhibition (Genten)」",
+      "text_zh": "入选「第72届 现代美术展（现展）」"
+    },
+    {
+      "text": "「ART SENSE vol.4」審査員特別賞「晴智賞」・第3位",
+      "year": 2016,
+      "source": "本人のFacebook投稿 2016-10-20",
+      "default_hidden": true,
+      "text_en": "「ART SENSE vol.4」 Jury Special Prize 「Seichi Prize」 and 3rd Place",
+      "text_zh": "「ART SENSE vol.4」评审特别奖「晴智奖」・第3名"
+    },
+    {
+      "text": "「牛乳パック展」人気投票 同率1位",
+      "year": 2019,
+      "source": "カフェギャラリーきのね「牛乳パック展」2019-02-16〜28、透明アクリル製の牛乳パック作品を出品、人気投票で同率1位（会期中に売約）。本人の指示で受賞歴に追加（2026-12-03）",
+      "default_hidden": true,
+      "text_en": "「Milk Carton Exhibition」 Popular Vote, Tied for 1st Place",
+      "text_zh": "「牛奶盒展」人气投票 并列第1名"
+    },
+    {
+      "text": "「ミスiD2021」Edge!賞",
+      "year": 2021,
+      "text_en": "「Miss iD 2021」 Edge! Prize",
+      "text_zh": "「Miss iD2021」Edge!奖"
+    },
+    {
+      "text": "「メタセコイア・キョウマチボリ・アートフェア2023」徳光健治賞／美術解説するぞー 鈴木博文賞／Artist Cafe Fukuoka賞",
+      "year": 2023,
+      "text_en": "「Metasequoia Kyomachibori Art Fair 2023」 Kenji Tokumitsu Prize / Bijutsu Kaisetsu Suruzo — Hirofumi Suzuki Prize / Artist Cafe Fukuoka Prize",
+      "text_zh": "「水杉京町堀艺术博览会2023」德光健治奖／美术解说するぞー 铃木博文奖／Artist Cafe Fukuoka奖"
+    },
+    {
+      "text": "「第9回 SHIBUYA ART AWARDS」入選",
+      "year": 2024,
+      "text_en": "Selected for 「The 9th SHIBUYA ART AWARDS」",
+      "text_zh": "入选「第9届 SHIBUYA ART AWARDS」"
+    }
   ],
-  "version": "2026-05-24",
-  "note_url": "https://note.com/kiyunamura/n/n2225038f3307",
-  "note_title": "はじめまして、南村杞憂と申します"
- },
- "summary": "独学でデジタルファブリケーションの手法を駆使し、インターネットカルチャーやSNS等をテーマに日々けったいなものを制作しています。",
- "artist_photos": [
-  "data/artist-4.jpg",
-  "data/artist-5.jpg",
-  "data/artist-1.jpg",
-  "data/artist-2.jpg",
-  "data/artist-3.jpg",
-  "data/artist-6.jpg"
- ],
- "artist_photos_note": "本人が2026-12-03に追加で送ったアー写6点。うち1点はヒーロー使用中の現場写真と同一。"
+  "born": 1995,
+  "education": [
+    "関西学院大学文学部哲学倫理学専修卒業",
+    "神戸大学大学院国際文化学研究科博士課程前期課程修了"
+  ],
+  "name": "南村杞憂",
+  "nameEn": "Kiyu Namura",
+  "nameReading": "ナムラ キユウ",
+  "notes": "受賞歴2023年の3つ目は、旧Wix掲載の『矢野裕子賞』ではなくユーザー提供資料に基づき『Artist Cafe Fukuoka賞』に訂正（2026-12-03）。",
+  "origin": "徳島県出身、関西在住",
+  "radio": [
+    "FM MOOV「シネマルネサンス」（2018年4月〜2019年3月）",
+    "FM MOOV「世界の音楽」毎週水曜18:35〜18:45 アシスタントパーソナリティーとして出演"
+  ],
+  "statement": {
+    "recentInterests": "デモやプロテストの現場における自発的な創意工夫。SNS上で共有・拡散するプラカード、ペンライト、コール、ミーム的なユーモアといった市民による非中央集権的な表現実践を、参加型のヴァナキュラー表現／ソーシャル・インターフェースとして注目している。",
+    "source": "ユーザー提供RTF（20260524.rtf）",
+    "themes": [
+      "インターネット育ち",
+      "ネット特有の一過性と土着性",
+      "ネット土着のフォークアート",
+      "ミームの物質化",
+      "刹那的なネット文化をリアルへ引き出し、保存・再提示する"
+    ],
+    "version": "2026-05-24",
+    "note_url": "https://note.com/kiyunamura/n/n2225038f3307",
+    "note_title": "はじめまして、南村杞憂と申します",
+    "themes_en": [
+      "Raised on the internet",
+      "The transience and local rootedness peculiar to the net",
+      "Net-native folk art",
+      "Materializing memes",
+      "Drawing out fleeting net culture into the real world, preserving and re-presenting it"
+    ],
+    "themes_zh": [
+      "在互联网中长大",
+      "网络特有的短暂性与本土性",
+      "网络本土的民间艺术",
+      "将模因物质化",
+      "将短暂的网络文化带到现实中，保存并重新呈现"
+    ],
+    "recentInterests_en": "Spontaneous creativity at the sites of demonstrations and protests. She focuses on decentralized expressive practices by citizens — placards shared and spread on SNS, penlights, calls, and meme-like humor — as participatory vernacular expression / social interfaces.",
+    "recentInterests_zh": "示威与抗议现场的自发创意。她关注市民的非中心化表达实践，如在社交媒体上分享、扩散的标语牌、荧光棒、口号、模因式幽默等，将其视为参与式本土表达／社会界面。"
+  },
+  "summary": "独学でデジタルファブリケーションの手法を駆使し、インターネットカルチャーやSNS等をテーマに日々けったいなものを制作しています。",
+  "artist_photos": [
+    "data/artist-4.jpg",
+    "data/artist-5.jpg",
+    "data/artist-1.jpg",
+    "data/artist-2.jpg",
+    "data/artist-3.jpg",
+    "data/artist-6.jpg"
+  ],
+  "artist_photos_note": "本人が2026-12-03に追加で送ったアー写6点。うち1点はヒーロー使用中の現場写真と同一。",
+  "summary_en": "Self-taught in digital fabrication methods, she makes odd things every day on themes such as internet culture and SNS.",
+  "summary_zh": "自学数字制造手法，以互联网文化和社交媒体等为主题，每天制作各种稀奇古怪的东西。",
+  "origin_en": "From Tokushima Prefecture, based in Kansai",
+  "origin_zh": "德岛县出身，居住在关西",
+  "education_en": [
+    "Graduated from the Philosophy and Ethics Program, School of Letters, Kwansei Gakuin University",
+    "Completed the Master's Program at the Graduate School of Intercultural Studies, Kobe University"
+  ],
+  "education_zh": [
+    "关西学院大学文学部哲学伦理学专修毕业",
+    "神户大学大学院国际文化学研究科博士课程前期课程修了"
+  ],
+  "radio_en": [
+    "FM MOOV 「Cinemarnaissance」 (April 2018 – March 2019)",
+    "FM MOOV 「Sekai no Ongaku」, every Wednesday 18:35–18:45, appearing as assistant personality"
+  ],
+  "radio_zh": [
+    "FM MOOV「シネマルネサンス」（2018年4月～2019年3月）",
+    "FM MOOV「世界音乐」每周三18:35～18:45 作为助理主持人出演"
+  ]
 }

@@ -1,333 +1,469 @@
 {
- "circle_crash_covers": {
-  "client": "京都大学サークルクラッシュ同好会（現・サークルクラッシュ研究所）",
-  "note": "サークルクラッシュ同好会 会誌表紙デザイン（2018年Vol.6.5〜2026年Vol.15、全号の表紙画像つき）は work-history.json に収録済みのため、ここでは参照のみ（複製しない）。本人の平面グラフィック仕事の中心のひとつ。",
-  "reference_entry_title": "サークルクラッシュ同好会 会誌表紙デザイン",
-  "reference_file": "work-history.json"
- },
- "commissions": [
-  {
-   "client": "アトリエ三月",
-   "date": "2026-09-11",
-   "description": "アトリエ三月恒例コンペ「FLAG2026」（2026-09-11〜09-27）のメインビジュアル／DMデザインを担当。ドット文字のタイトルと幾何学立体・星のモチーフは、自身がデザインしたSwimmy 2025／FLAG2025と対になるシリーズのデザイン言語。",
-   "image_urls": [
-    "https://flag2026.netlify.app/FLAG2026_1_web.jpg"
-   ],
-   "source": "FLAG2026公式サイト（flag2026.netlify.app）のメインビジュアルを目視確認。本人のデザイン担当は本人が2026-12-03に確認（本人のX／Instagramでは担当を明言した投稿は見つかっていない）",
-   "title": "アトリエ三月 art competition「FLAG2026」メインビジュアル／DM",
-   "year": 2026
+  "circle_crash_covers": {
+    "client": "京都大学サークルクラッシュ同好会（現・サークルクラッシュ研究所）",
+    "note": "サークルクラッシュ同好会 会誌表紙デザイン（2018年Vol.6.5〜2026年Vol.15、全号の表紙画像つき）は work-history.json に収録済みのため、ここでは参照のみ（複製しない）。本人の平面グラフィック仕事の中心のひとつ。",
+    "reference_entry_title": "サークルクラッシュ同好会 会誌表紙デザイン",
+    "reference_file": "work-history.json"
   },
-  {
-   "client": "",
-   "date": "2026-04-19",
-   "description": "2026年4月19日（日）14:00〜15:00、ヨドバシカメラ梅田前でのスタンディング（国会正門前大行動に連帯）のフライヤーデザイン作成を担当。通常版と「やさしい日本語」版の2種がある。朱文字のロゴ的な「デモに意味はある」の文字は、主催側が作字したデザインを使用したと本人が述べている。",
-   "image_urls": [
-    "https://pbs.twimg.com/media/HGGUwc9asAA0coe.jpg",
-    "https://pbs.twimg.com/media/HGGUwczaAAA2iue.jpg"
-   ],
-   "source": "本人のX投稿 2026-04-17（「4/19の梅田スタンディングのフライヤーデザイン作成担当しました」）。画像2点とも目視確認済み（1枚目＝通常版、2枚目＝やさしい日本語版）",
-   "title": "「平和憲法を守る0419 in大阪梅田」フライヤー",
-   "year": 2026,
-   "note": "掲載可。ただし呼び掛け人の名前・団体表記は表示しない（本人が2026-12-03に「名前のせんでいい」と指示）。",
-   "client_display_hidden": true
-  },
-  {
-   "client": "アトリエ三月",
-   "date": "2025-12-19",
-   "description": "アトリエ三月年末展KOBO2025（2025-12-19〜12-28）のDMデザインを担当。本人も作品を出展。今回はBlenderで簡単な3Dアニメーション動画仕様のDMも制作し、Instagram用のタテ型動画も作ったと本人が述べている。",
-   "image_urls": [
-    "https://pbs.twimg.com/amplify_video_thumb/2001244209647583232/img/odtthwKU704wVKKP.jpg"
-   ],
-   "note": "紙DM自体の静止画は未取得。画像は本人が投稿した3Dアニメーション版のサムネイル。本デザインは本来Blender制作の3Dアニメーション（動画）仕様。原動画（600×1080・約3.4秒）をXアーカイブの本人投稿（2025-12-17）から取得し、data/kobo2025-anim.mp4 に保存。ループGIF版 data/kobo2025-anim.gif（600×1080・20fps・約7MB）も作成し、サイト上ではGIFで動かす想定。 本人が2026-12-03に訂正：紙DMは作っていない。これはDMではなく告知ビジュアル（アニメーション）。",
-   "source": "本人のX投稿 2025-12-17（「『アトリエ三月年末展KOBO2025』のDM(？)デザイン担当しました」）／Instagramリール（2025-12-17、DMデザインも担当と記録）。画像は動画サムネイル（KOBO 2025の3D文字デザインのフレーム）を目視確認",
-   "title": "アトリエ三月年末展「KOBO2025」告知ビジュアル（アニメーション）",
-   "year": 2025,
-   "animation_video": "data/kobo2025-anim.mp4",
-   "animation_gif": "data/kobo2025-anim.gif",
-   "animation_source_url": "https://video.twimg.com/amplify_video/2001244209647583232/vid/avc1/600x1080/vL2LnaI4T9ydbcaT.mp4"
-  },
-  {
-   "client": "アトリエ三月",
-   "date": "2025-08-29",
-   "description": "アトリエ三月恒例コンペ「FLAG2025」（2025-08-29〜09-14）のDMデザインを担当。表面は一部メタリック印刷を使用。小作品コンペ「Swimmy」（2025）と対になるイメージのデザイン。本人はFLAG2025の審査員も務めた。",
-   "image_urls": [
-    "https://pbs.twimg.com/media/G0JLYH-bEAASfsB.jpg",
-    "https://pbs.twimg.com/media/G0JLYH4bUAM2tqr.jpg",
-    "https://pbs.twimg.com/media/G0JKTJgb0AAsvNB.jpg"
-   ],
-   "source": "本人のX投稿 2025-09-06（「アトリエ三月さんのDMをまたデザインさしてもらいました。今回はFLAG2025のDM」）。画像3点とも目視確認済み（表面／裏面／DM実物の写真）",
-   "title": "アトリエ三月 art competition「FLAG2025」DM",
-   "year": 2025
-  },
-  {
-   "client": "アトリエ三月",
-   "date": "2025-07-04",
-   "description": "アトリエ三月10周年企画の最後の企画としての小作品展「Swimmy Born after 2000」（2025-07-04〜07-15）のDMを1からデザイン。グラフィック社のメタリック印刷（シルバー系）を使用した。本人が「思ったよりコストかからないのに色数いっぱい使えてたのしい」と述べている。",
-   "image_urls": [
-    "https://pbs.twimg.com/media/GucRYRQboAE3tLU.jpg",
-    "https://pbs.twimg.com/media/GucRYRabgAABydm.jpg",
-    "https://pbs.twimg.com/media/GuXqsCvaMAAXWIK.jpg"
-   ],
-   "note": "表面・裏面は本人のX投稿（2025-06-27「この展示のDMです」）の画像で目視確認済み（1枚目=表面キービジュアル／2枚目=裏面・開催概要）。3枚目は2025-06-26投稿のDM実物写真（裏面）。",
-   "source": "本人のX投稿 2025-06-26（DM実物写真・動画つき）および2025-06-27（「この展示のDMです かわいいね」、表面・裏面の画像つき）",
-   "title": "小作品コンペ「Swimmy」2025 DM（Swimmy Born after 2000）",
-   "year": 2025
-  },
-  {
-   "client": "アトリエ三月",
-   "date": "2023-04-21",
-   "description": "アトリエ三月の小作品コンペ「Swimmy」（2023-04-21〜05-07）の告知ビジュアル。本人は招待作家として出展もした。画像2点は本人の出展告知投稿に添付されたもの（表面のキービジュアル／裏面の開催概要）。",
-   "design_credit_confirmed": false,
-   "image_urls": [
-    "https://pbs.twimg.com/media/FuCOtOqaUAIsImw.jpg",
-    "https://pbs.twimg.com/media/FuCOtPDaMAECm_b.jpg"
-   ],
-   "note": "要確認：2023年版について本人がデザイン担当と明言した投稿は見つかっていない。FLAG2025投稿の「前回の小作品コンペSwimmy」は時期的に2025年版を指すとみられるため、2023年版のデザイン担当は本人確認待ち",
-   "source": "本人のX投稿 2023-04-18（出展告知、画像2点とも目視確認済み）",
-   "title": "小作品コンペ「Swimmy」2023 キービジュアル",
-   "year": 2023
-  },
-  {
-   "client": "クラウドファンディング企画",
-   "date": "2020-04",
-   "description": "アートアプリ開発のクラウドファンディング企画のリターン品として、プライスタグ柄（本人の呼び方では「バグった値札柄」「バグった食品ラベル柄」）の限定オリジナルグッズ10点セットをデザイン。リターンはCAMPFIREで提供され、グッズBOXの説明では「Tシャツ・アクリルキーホルダー・バッジ・ポストカードの様な基本的なアイテムにプラスしてアクリルフィギュア（ミニ置き時計）やマグカップや缶のペンケースなど様々な10個のアイテム」と案内された。Tシャツは単品リターン「限定アートワークプリントTシャツ」（5,000円）もあった。事前予約は2020-04-23までで、目標100万円を100%達成した。",
-   "image_urls": [
-    "data/cf-goods-1.jpg",
-    "data/cf-goods-2.jpg",
-    "data/cf-goods-3.jpg",
-    "data/cf-goods-4.jpg",
-    "data/cf-goods-5.jpg",
-    "data/cf-goods-6.jpg"
-   ],
-   "source": "Facebook（本人の投稿 2020-04-20／2020-04-22）、X（本人の投稿 2020-04-17／04-21／04-23／04-27／04-28、CAMPFIREリターン画面のスクリーンショット含む）",
-   "title": "クラウドファンディング限定オリジナルグッズデザイン（プライスタグ柄）",
-   "year": 2020,
-   "client_display_hidden": true,
-   "note": "本人の指示（2026-12-03）：クライアント名は表示しない。リンクのみ可とのことだが、該当クラウドファンディング企画ページのURLは未確認のためリンクなし。 画像は本人のX投稿（2020-04-17の商品写真、04-21の着用写真、04-27のCAMPFIREリターン画面）から取得し原寸でローカル保存（data/cf-goods-1〜6.jpg）。アイテム名は本人が投稿したリターン説明文の表記のまま。グッズBOX自体の価格表記は出典内で揺れるため記載していない。",
-   "items": [
-    "限定アートワークプリントTシャツ（単品リターン・5,000円）",
-    "Tシャツ",
-    "アクリルキーホルダー",
-    "バッジ",
-    "ポストカード",
-    "アクリルフィギュア（ミニ置き時計）",
-    "マグカップ",
-    "缶のペンケース"
-   ]
-  },
-  {
-   "client": "元町映画館・シネマルネサンス",
-   "date": "2019-02-09",
-   "description": "元町映画館とラジオ番組『シネマルネサンス』（FM MOOV）の共催イベント『松永天馬映画祭2019 〜神戸編〜』（2019年2月9日、元町映画館）のフライヤーデザイン。音楽談義・映画談義のトークと映画『松永天馬殺人事件』の上映などで構成された1日イベント。本人はシネマルネサンスのアシスタントパーソナリティとして、イベントの司会進行も務めた。",
-   "image_urls": [
-    "data/gd-matsunaga-tenma-flyer.jpg"
-   ],
-   "source": "本人のX投稿 2019-01-25（フライヤー画像添付、目視確認済み）。デザイン担当は本人が2026-12-04に申告",
-   "title": "「松永天馬映画祭2019 〜神戸編〜」フライヤー",
-   "year": 2019,
-   "note": "同じ投稿の2枚目は、同じフライヤーに本人が赤字でチェックを入れた版（限定ポストカードの案内部分を丸で囲んだもの）のため、掲載画像は通常版1点のみ。"
-  },
-  {
-   "client": "関西学院大学絵画部弦月会",
-   "date": "2018-12-18",
-   "description": "第95回弦月会展（2018-12-18〜12-23、原田の森ギャラリー東館1・2階展示室）のDMデザイン。本人が2019年の投稿で「これまでに作成したパンフやDMデザイン」の1点として紹介した。",
-   "image_urls": [
-    "https://pbs.twimg.com/media/DzxHV03UcAALLbT.jpg"
-   ],
-   "source": "本人のX投稿 2019-02-19。画像は目視確認済み（会期・会場はDM記載から）",
-   "title": "第95回弦月会展 DM",
-   "year": 2018
-  },
-  {
-   "client": "合同野外展（大阪市立大学・神戸大学・大阪府立大学・関西学院大学）",
-   "date": "2018-08-30",
-   "description": "4大学合同の野外展（2018-08-30〜09-03、神戸・東遊園地、入場無料）のDMデザイン。本人が2019年の投稿で「これまでに作成したパンフやDMデザイン」の1点として紹介した。本人は関西学院大学絵画部弦月会として参加。",
-   "image_urls": [
-    "https://pbs.twimg.com/media/DzxHV04UcAAHU_W.jpg"
-   ],
-   "source": "本人のX投稿 2019-02-19。画像は目視確認済み（会期・会場はDM記載から）",
-   "title": "合同野外展 DM",
-   "year": 2018
-  },
-  {
-   "client": "関西学院大学混声合唱団エゴラド",
-   "date": null,
-   "description": "関西学院大学混声合唱団エゴラドの創立60周年記念・第53回定期演奏会のパンフレット／ポスターのデザイン。本人が2019年の投稿で「これまでに作成したパンフやDMデザイン」の1点として紹介した。",
-   "image_urls": [
-    "https://pbs.twimg.com/media/DzxHV03UcAEvY-j.jpg"
-   ],
-   "note": "演奏会の開催年は画像・投稿から特定できなかったため日付は空欄",
-   "source": "本人のX投稿 2019-02-19（作成したパンフやDMデザインのまとめ画像）。画像は目視確認済み",
-   "title": "関西学院大学混声合唱団エゴラド 創立六十周年記念 第五十三回定期演奏会 パンフレット",
-   "year": null
-  }
- ],
- "note": "グラフィックデザインの仕事履歴（2026-12-03 本人の希望で新設）。区分：commissions＝他者・他団体のためのDM／フライヤー等のデザイン、own_exhibition_flyers＝本人の展示フライヤー（全て自作。画像は exhibition-visuals.json を参照し、ここには複製しない）、circle_crash_covers＝サークルクラッシュ同好会 会誌表紙（work-history.json に画像つきで収録済みのため参照のみ）。説明文は出典で確認できる事実のみ。日付・クライアントが確認できない項目は空欄にし、noteに理由を書いた。",
- "own_exhibition_flyers": {
-  "exhibitions": [
-   {
-    "title": "kiyunamura_anmn_2026.zip",
-    "year": 2026
-   },
-   {
-    "title": "インターネットやめろ",
-    "year": 2026
-   },
-   {
-    "title": "kiyunamura_anmn.zip",
-    "year": 2025
-   },
-   {
-    "title": "kiyunamura_ytr.zip",
-    "year": 2025
-   },
-   {
-    "title": "kiyunamura_yrgkt.zip",
-    "year": 2025
-   },
-   {
-    "title": "ローカルディスク(D:)",
-    "year": 2025,
-    "design_credit": "not_by_artist",
-    "note": "本人の発言（2026-12-03）：この展示のDMは本人のデザインではない。GRAPHICページの自作DM一覧には載せない。展示ビジュアル自体は展示歴用として保持。"
-   },
-   {
-    "title": "kiyunamura_fuk.zip",
-    "year": 2025
-   },
-   {
-    "title": "kiyunamura_kyt.zip",
-    "year": 2024
-   },
-   {
-    "title": "kiyunamura_tksm.zip",
-    "year": 2024
-   },
-   {
-    "title": "kiyunamura_osk.zip",
-    "year": 2024
-   },
-   {
-    "title": "kiyunamura_ngy.zip",
-    "year": 2024
-   },
-   {
-    "title": "ちくわ大明神",
-    "year": 2023,
-    "note": "裏面のデザインはカフェギャラリーきのねのまことさんによる（2026-12-03本人確認）。表面は本人のデザイン。"
-   },
-   {
-    "title": "インターネット・キッチュ",
-    "year": 2023,
-    "note": "DMはトレーシングペーパーに印刷した表面と、情報面のカードを組み合わせたもの。トレーシングペーパーの発案と裏面のデザインはカフェギャラリーきのねのまことさんによる（2026-12-03本人確認）。表面は本人のデザイン。"
-   },
-   {
-    "title": "Nudge Nudge",
-    "year": 2023
-   },
-   {
-    "title": "自発的対称性びりびり",
-    "year": 2022
-   },
-   {
-    "title": "第42回全国オンライン乱痴気外来爆破ツアー",
-    "year": 2021
-   },
-   {
-    "title": "インターネット葬 東京巡回展",
-    "year": 2020,
-    "kind": "告知ビジュアル（アニメーション）",
-    "note": "紙のDMは作らず、告知はグリッチアニメーションのキービジュアルで行った（2026-12-03 本人の指摘でGD-01に追加）。"
-   },
-   {
-    "title": "インターネット葬",
-    "year": 2020
-   },
-   {
-    "title": "テレパシー英会話教室",
-    "year": 2019,
-    "section": "group",
-    "kind": "DM",
-    "note": "木村友南・谷崎壮太朗の2人展（2019-12-05〜11、DESIGN FESTA GALLERY原宿 WEST 2-C）のDM。本人の自作デザイン（2026-12-03本人確認・本人が画像を提供）。"
-   },
-   {
-    "title": "ERROR302",
-    "year": 2019
-   },
-   {
-    "title": "シールドコイル探査日誌",
-    "year": 2018
-   },
-   {
-    "title": "赤信号の真ん中で",
-    "year": 2018,
-    "section": "group",
-    "kind": "DM",
-    "note": "グループ展「赤信号の真ん中で」（2018-01-17〜22、大阪・イロリムラ）のDM。本人も出展作家として参加。本人が2019年の投稿で「これまでに作成したパンフやDMデザイン」の1点として紹介した。GD-04（受注デザイン）にも掲載。"
-   },
-   {
-    "title": "問題のある私たち",
-    "year": 2016,
-    "section": "group",
-    "kind": "DM",
-    "note": "2人展「問題のある私たち」（2016-09-03〜09、レンタルギャラリーパサージュ）のDM。本人の自作デザイン（2026-12-04本人確認）。画像は本人が提供。"
-   },
-   {
-    "title": "メシベノ解剖学",
-    "year": 2015,
-    "section": "group",
-    "kind": "DM",
-    "note": "有志展「メシベノ解剖学」（2015-06-14〜21、金魚カフェ）のDM。本人の自作デザイン（2026-12-03本人確認）。画像は本人のFacebook投稿（2015-06-21）からサルベージ。"
-   }
+  "commissions": [
+    {
+      "client": "アトリエ三月",
+      "date": "2026-09-11",
+      "description": "アトリエ三月恒例コンペ「FLAG2026」（2026-09-11〜09-27）のメインビジュアル／DMデザインを担当。ドット文字のタイトルと幾何学立体・星のモチーフは、自身がデザインしたSwimmy 2025／FLAG2025と対になるシリーズのデザイン言語。",
+      "image_urls": [
+        "https://flag2026.netlify.app/FLAG2026_1_web.jpg"
+      ],
+      "source": "FLAG2026公式サイト（flag2026.netlify.app）のメインビジュアルを目視確認。本人のデザイン担当は本人が2026-12-03に確認（本人のX／Instagramでは担当を明言した投稿は見つかっていない）",
+      "title": "アトリエ三月 art competition「FLAG2026」メインビジュアル／DM",
+      "year": 2026,
+      "title_en": "Atelier Sangatsu Art Competition 「FLAG2026」 Main Visual / DM",
+      "title_zh": "Atelier Sangatsu艺术竞赛「FLAG2026」主视觉／DM",
+      "description_en": "In charge of the main visual / DM design for Atelier Sangatsu's regular competition 「FLAG2026」 (September 11–27, 2026). The dotted-letter title and the motifs of geometric solids and stars form a design language paired with Swimmy 2025 / FLAG2025, which she also designed.",
+      "description_zh": "负责Atelier Sangatsu例行竞赛「FLAG2026」（2026年9月11日～27日）的主视觉／DM设计。点阵字标题与几何立体、星星的主题，与她设计的Swimmy 2025／FLAG2025构成成对的系列设计语言。"
+    },
+    {
+      "client": "",
+      "date": "2026-04-19",
+      "description": "2026年4月19日（日）14:00〜15:00、ヨドバシカメラ梅田前でのスタンディング（国会正門前大行動に連帯）のフライヤーデザイン作成を担当。通常版と「やさしい日本語」版の2種がある。朱文字のロゴ的な「デモに意味はある」の文字は、主催側が作字したデザインを使用したと本人が述べている。",
+      "image_urls": [
+        "https://pbs.twimg.com/media/HGGUwc9asAA0coe.jpg",
+        "https://pbs.twimg.com/media/HGGUwczaAAA2iue.jpg"
+      ],
+      "source": "本人のX投稿 2026-04-17（「4/19の梅田スタンディングのフライヤーデザイン作成担当しました」）。画像2点とも目視確認済み（1枚目＝通常版、2枚目＝やさしい日本語版）",
+      "title": "「平和憲法を守る0419 in大阪梅田」フライヤー",
+      "year": 2026,
+      "note": "掲載可。ただし呼び掛け人の名前・団体表記は表示しない（本人が2026-12-03に「名前のせんでいい」と指示）。",
+      "client_display_hidden": true,
+      "title_en": "Flyer for 「Protect the Peace Constitution 0419 in Osaka Umeda」",
+      "title_zh": "「守护和平宪法0419 in大阪梅田」传单",
+      "description_en": "In charge of creating the flyer design for the standing protest in front of Yodobashi Camera Umeda on Sunday, April 19, 2026, 14:00–15:00 (in solidarity with the large action in front of the main gate of the National Diet). There are two versions: a standard version and an 「Easy Japanese」 version. The vermilion logo-like lettering 「Demo ni Imi wa Aru」 uses lettering designed by the organizers.",
+      "description_zh": "负责2026年4月19日（周日）14:00～15:00在友都八喜梅田店前举行的站立抗议（声援国会正门前大行动）的传单设计。共有普通版与「简明日语」版两种。朱红色Logo式的「デモに意味はある」字样，使用了主办方制作的字体设计。"
+    },
+    {
+      "client": "アトリエ三月",
+      "date": "2025-12-19",
+      "description": "アトリエ三月年末展KOBO2025（2025-12-19〜12-28）のDMデザインを担当。本人も作品を出展。今回はBlenderで簡単な3Dアニメーション動画仕様のDMも制作し、Instagram用のタテ型動画も作ったと本人が述べている。",
+      "image_urls": [
+        "https://pbs.twimg.com/amplify_video_thumb/2001244209647583232/img/odtthwKU704wVKKP.jpg"
+      ],
+      "note": "紙DM自体の静止画は未取得。画像は本人が投稿した3Dアニメーション版のサムネイル。本デザインは本来Blender制作の3Dアニメーション（動画）仕様。原動画（600×1080・約3.4秒）をXアーカイブの本人投稿（2025-12-17）から取得し、data/kobo2025-anim.mp4 に保存。ループGIF版 data/kobo2025-anim.gif（600×1080・20fps・約7MB）も作成し、サイト上ではGIFで動かす想定。 本人が2026-12-03に訂正：紙DMは作っていない。これはDMではなく告知ビジュアル（アニメーション）。",
+      "source": "本人のX投稿 2025-12-17（「『アトリエ三月年末展KOBO2025』のDM(？)デザイン担当しました」）／Instagramリール（2025-12-17、DMデザインも担当と記録）。画像は動画サムネイル（KOBO 2025の3D文字デザインのフレーム）を目視確認",
+      "title": "アトリエ三月年末展「KOBO2025」告知ビジュアル（アニメーション）",
+      "year": 2025,
+      "animation_video": "data/kobo2025-anim.mp4",
+      "animation_gif": "data/kobo2025-anim.gif",
+      "animation_source_url": "https://video.twimg.com/amplify_video/2001244209647583232/vid/avc1/600x1080/vL2LnaI4T9ydbcaT.mp4",
+      "title_en": "Announcement Visual (Animation) for the Atelier Sangatsu Year-End Exhibition 「KOBO2025」",
+      "title_zh": "Atelier Sangatsu年末展「KOBO2025」告知视觉（动画）",
+      "description_en": "In charge of the DM design for the Atelier Sangatsu year-end exhibition KOBO2025 (December 19–28, 2025). She also exhibited her own work. This time she also made a DM in the form of a simple 3D animation video using Blender, as well as a vertical video for Instagram.",
+      "description_zh": "负责Atelier Sangatsu年末展KOBO2025（2025年12月19日～28日）的DM设计。她本人也参展。这次还用Blender制作了简单的3D动画视频版DM，并制作了Instagram用的竖版视频。"
+    },
+    {
+      "client": "アトリエ三月",
+      "date": "2025-08-29",
+      "description": "アトリエ三月恒例コンペ「FLAG2025」（2025-08-29〜09-14）のDMデザインを担当。表面は一部メタリック印刷を使用。小作品コンペ「Swimmy」（2025）と対になるイメージのデザイン。本人はFLAG2025の審査員も務めた。",
+      "image_urls": [
+        "https://pbs.twimg.com/media/G0JLYH-bEAASfsB.jpg",
+        "https://pbs.twimg.com/media/G0JLYH4bUAM2tqr.jpg",
+        "https://pbs.twimg.com/media/G0JKTJgb0AAsvNB.jpg"
+      ],
+      "source": "本人のX投稿 2025-09-06（「アトリエ三月さんのDMをまたデザインさしてもらいました。今回はFLAG2025のDM」）。画像3点とも目視確認済み（表面／裏面／DM実物の写真）",
+      "title": "アトリエ三月 art competition「FLAG2025」DM",
+      "year": 2025,
+      "title_en": "Atelier Sangatsu Art Competition 「FLAG2025」 DM",
+      "title_zh": "Atelier Sangatsu艺术竞赛「FLAG2025」DM",
+      "description_en": "In charge of the DM design for Atelier Sangatsu's regular competition 「FLAG2025」 (August 29 – September 14, 2025). Part of the front uses metallic printing. The design forms a paired image with the small-works competition 「Swimmy」 (2025). She also served as a judge for FLAG2025.",
+      "description_zh": "负责Atelier Sangatsu例行竞赛「FLAG2025」（2025年8月29日～9月14日）的DM设计。正面部分使用了金属印刷。设计与小作品竞赛「Swimmy」（2025）形成成对的意象。她还担任了FLAG2025的评审。"
+    },
+    {
+      "client": "アトリエ三月",
+      "date": "2025-07-04",
+      "description": "アトリエ三月10周年企画の最後の企画としての小作品展「Swimmy Born after 2000」（2025-07-04〜07-15）のDMを1からデザイン。グラフィック社のメタリック印刷（シルバー系）を使用した。本人が「思ったよりコストかからないのに色数いっぱい使えてたのしい」と述べている。",
+      "image_urls": [
+        "https://pbs.twimg.com/media/GucRYRQboAE3tLU.jpg",
+        "https://pbs.twimg.com/media/GucRYRabgAABydm.jpg",
+        "https://pbs.twimg.com/media/GuXqsCvaMAAXWIK.jpg"
+      ],
+      "note": "表面・裏面は本人のX投稿（2025-06-27「この展示のDMです」）の画像で目視確認済み（1枚目=表面キービジュアル／2枚目=裏面・開催概要）。3枚目は2025-06-26投稿のDM実物写真（裏面）。",
+      "source": "本人のX投稿 2025-06-26（DM実物写真・動画つき）および2025-06-27（「この展示のDMです かわいいね」、表面・裏面の画像つき）",
+      "title": "小作品コンペ「Swimmy」2025 DM（Swimmy Born after 2000）",
+      "year": 2025,
+      "title_en": "Small-Works Competition 「Swimmy」 2025 DM (Swimmy Born after 2000)",
+      "title_zh": "小作品竞赛「Swimmy」2025 DM（Swimmy Born after 2000）",
+      "description_en": "Designed the DM from scratch for the small-works exhibition 「Swimmy Born after 2000」 (July 4–15, 2025), held as the final project of Atelier Sangatsu's 10th anniversary program. It used metallic printing (silver range) by Graphics Inc. She found it fun that many colors could be used without costing as much as expected.",
+      "description_zh": "从零设计了作为Atelier Sangatsu 10周年企划最后一个企划的小作品展「Swimmy Born after 2000」（2025年7月4日～15日）的DM。使用了Graphics公司的金属印刷（银色系）。她表示，没想到成本不高却能用很多颜色，很有趣。"
+    },
+    {
+      "client": "アトリエ三月",
+      "date": "2023-04-21",
+      "description": "アトリエ三月の小作品コンペ「Swimmy」（2023-04-21〜05-07）の告知ビジュアル。本人は招待作家として出展もした。画像2点は本人の出展告知投稿に添付されたもの（表面のキービジュアル／裏面の開催概要）。",
+      "design_credit_confirmed": false,
+      "image_urls": [
+        "https://pbs.twimg.com/media/FuCOtOqaUAIsImw.jpg",
+        "https://pbs.twimg.com/media/FuCOtPDaMAECm_b.jpg"
+      ],
+      "note": "要確認：2023年版について本人がデザイン担当と明言した投稿は見つかっていない。FLAG2025投稿の「前回の小作品コンペSwimmy」は時期的に2025年版を指すとみられるため、2023年版のデザイン担当は本人確認待ち",
+      "source": "本人のX投稿 2023-04-18（出展告知、画像2点とも目視確認済み）",
+      "title": "小作品コンペ「Swimmy」2023 キービジュアル",
+      "year": 2023,
+      "title_en": "Small-Works Competition 「Swimmy」 2023 Key Visual",
+      "title_zh": "小作品竞赛「Swimmy」2023 主视觉",
+      "description_en": "Announcement visual for Atelier Sangatsu's small-works competition 「Swimmy」 (April 21 – May 7, 2023). She also exhibited as an invited artist. The two images are from her own exhibition announcement post (front: key visual / back: event outline).",
+      "description_zh": "Atelier Sangatsu小作品竞赛「Swimmy」（2023年4月21日～5月7日）的告知视觉。她还作为受邀艺术家参展。两张图片来自她本人的参展公告帖子（正面：主视觉／背面：举办概要）。"
+    },
+    {
+      "client": "クラウドファンディング企画",
+      "date": "2020-04",
+      "description": "アートアプリ開発のクラウドファンディング企画のリターン品として、プライスタグ柄（本人の呼び方では「バグった値札柄」「バグった食品ラベル柄」）の限定オリジナルグッズ10点セットをデザイン。リターンはCAMPFIREで提供され、グッズBOXの説明では「Tシャツ・アクリルキーホルダー・バッジ・ポストカードの様な基本的なアイテムにプラスしてアクリルフィギュア（ミニ置き時計）やマグカップや缶のペンケースなど様々な10個のアイテム」と案内された。Tシャツは単品リターン「限定アートワークプリントTシャツ」（5,000円）もあった。事前予約は2020-04-23までで、目標100万円を100%達成した。",
+      "image_urls": [
+        "data/cf-goods-1.jpg",
+        "data/cf-goods-2.jpg",
+        "data/cf-goods-3.jpg",
+        "data/cf-goods-4.jpg",
+        "data/cf-goods-5.jpg",
+        "data/cf-goods-6.jpg"
+      ],
+      "source": "Facebook（本人の投稿 2020-04-20／2020-04-22）、X（本人の投稿 2020-04-17／04-21／04-23／04-27／04-28、CAMPFIREリターン画面のスクリーンショット含む）",
+      "title": "クラウドファンディング限定オリジナルグッズデザイン（プライスタグ柄）",
+      "year": 2020,
+      "client_display_hidden": true,
+      "note": "本人の指示（2026-12-03）：クライアント名は表示しない。リンクのみ可とのことだが、該当クラウドファンディング企画ページのURLは未確認のためリンクなし。 画像は本人のX投稿（2020-04-17の商品写真、04-21の着用写真、04-27のCAMPFIREリターン画面）から取得し原寸でローカル保存（data/cf-goods-1〜6.jpg）。アイテム名は本人が投稿したリターン説明文の表記のまま。グッズBOX自体の価格表記は出典内で揺れるため記載していない。",
+      "items": [
+        "限定アートワークプリントTシャツ（単品リターン・5,000円）",
+        "Tシャツ",
+        "アクリルキーホルダー",
+        "バッジ",
+        "ポストカード",
+        "アクリルフィギュア（ミニ置き時計）",
+        "マグカップ",
+        "缶のペンケース"
+      ],
+      "title_en": "Crowdfunding-Exclusive Original Goods Design (Price Tag Pattern)",
+      "title_zh": "众筹限定原创商品设计（价签图案）",
+      "description_en": "Designed a set of 10 limited original goods with a price tag pattern (in her words, a 「glitched price tag pattern」 / 「glitched food label pattern」) as a return for an art app development crowdfunding project. The return was offered on CAMPFIRE, and the goods box was described as containing various items: basic items such as a T-shirt, acrylic keychain, badge, and postcards, plus an acrylic figure (mini table clock), a mug, and a tin pen case, for a total of 10 items. The T-shirt was also available as a standalone return, the 「Limited Artwork Print T-Shirt」 (¥5,000). Pre-orders ran until April 23, 2020, and the ¥1,000,000 goal was 100% achieved.",
+      "description_zh": "为艺术应用开发众筹企划的回礼，设计了价签图案（按她的说法是「故障价签图案」「故障食品标签图案」）的限定原创商品10件套。回礼在CAMPFIRE上提供，商品盒说明中介绍为：在T恤、丙烯钥匙扣、徽章、明信片等基本物品之外，还有丙烯手办（迷你座钟）、马克杯、铁盒笔盒等各种共10件物品。T恤也有单品回礼「限定艺术印花T恤」（5,000日元）。预订截至2020年4月23日，100万日元目标达成了100%。",
+      "items_en": [
+        "Limited Artwork Print T-Shirt (standalone return, ¥5,000)",
+        "T-Shirt",
+        "Acrylic Keychain",
+        "Badge",
+        "Postcard",
+        "Acrylic Figure (Mini Table Clock)",
+        "Mug",
+        "Tin Pen Case"
+      ],
+      "items_zh": [
+        "限定艺术印花T恤（单品回礼，5,000日元）",
+        "T恤",
+        "丙烯钥匙扣",
+        "徽章",
+        "明信片",
+        "丙烯手办（迷你座钟）",
+        "马克杯",
+        "铁盒笔盒"
+      ]
+    },
+    {
+      "client": "元町映画館・シネマルネサンス",
+      "date": "2019-02-09",
+      "description": "元町映画館とラジオ番組『シネマルネサンス』（FM MOOV）の共催イベント『松永天馬映画祭2019 〜神戸編〜』（2019年2月9日、元町映画館）のフライヤーデザイン。音楽談義・映画談義のトークと映画『松永天馬殺人事件』の上映などで構成された1日イベント。本人はシネマルネサンスのアシスタントパーソナリティとして、イベントの司会進行も務めた。",
+      "image_urls": [
+        "data/gd-matsunaga-tenma-flyer.jpg"
+      ],
+      "source": "本人のX投稿 2019-01-25（フライヤー画像添付、目視確認済み）。デザイン担当は本人が2026-12-04に申告",
+      "title": "「松永天馬映画祭2019 〜神戸編〜」フライヤー",
+      "year": 2019,
+      "note": "同じ投稿の2枚目は、同じフライヤーに本人が赤字でチェックを入れた版（限定ポストカードの案内部分を丸で囲んだもの）のため、掲載画像は通常版1点のみ。",
+      "title_en": "Flyer for 「Tenma Matsunaga Film Festival 2019 – Kobe Edition」",
+      "title_zh": "「松永天马电影节2019 ～神户篇～」传单",
+      "description_en": "Flyer design for 『Tenma Matsunaga Film Festival 2019 – Kobe Edition』 (February 9, 2019, Motomachi Eigakan), a one-day event co-hosted by Motomachi Eigakan and the radio program 『Cinemarnaissance』 (FM MOOV), consisting of talks on music and film and a screening of the film 『The Murder Case of Tenma Matsunaga』. As assistant personality of Cinemarnaissance, she also served as MC for the event.",
+      "description_zh": "为元町电影院与广播节目『シネマルネサンス』（FM MOOV）共同主办的活动『松永天马电影节2019 ～神户篇～』（2019年2月9日，元町电影院）设计传单。这是一场由音乐谈、电影谈以及电影『松永天马杀人事件』放映等构成的一日活动。她作为シネマルネサンス的助理主持人，还担任了活动的主持。"
+    },
+    {
+      "client": "関西学院大学絵画部弦月会",
+      "date": "2018-12-18",
+      "description": "第95回弦月会展（2018-12-18〜12-23、原田の森ギャラリー東館1・2階展示室）のDMデザイン。本人が2019年の投稿で「これまでに作成したパンフやDMデザイン」の1点として紹介した。",
+      "image_urls": [
+        "https://pbs.twimg.com/media/DzxHV03UcAALLbT.jpg"
+      ],
+      "source": "本人のX投稿 2019-02-19。画像は目視確認済み（会期・会場はDM記載から）",
+      "title": "第95回弦月会展 DM",
+      "year": 2018,
+      "title_en": "95th Gengetsukai Exhibition DM",
+      "title_zh": "第95届弦月会展 DM",
+      "description_en": "DM design for the 95th Gengetsukai Exhibition (December 18–23, 2018, Harada no Mori Gallery, East Building, 1st and 2nd floor exhibition rooms). She introduced it in a 2019 post as one of the pamphlets and DMs she had designed.",
+      "description_zh": "第95届弦月会展（2018年12月18日～23日，原田之森画廊东馆1、2楼展厅）的DM设计。她在2019年的帖子中将其作为自己制作过的宣传册与DM设计之一进行了介绍。"
+    },
+    {
+      "client": "合同野外展（大阪市立大学・神戸大学・大阪府立大学・関西学院大学）",
+      "date": "2018-08-30",
+      "description": "4大学合同の野外展（2018-08-30〜09-03、神戸・東遊園地、入場無料）のDMデザイン。本人が2019年の投稿で「これまでに作成したパンフやDMデザイン」の1点として紹介した。本人は関西学院大学絵画部弦月会として参加。",
+      "image_urls": [
+        "https://pbs.twimg.com/media/DzxHV04UcAAHU_W.jpg"
+      ],
+      "source": "本人のX投稿 2019-02-19。画像は目視確認済み（会期・会場はDM記載から）",
+      "title": "合同野外展 DM",
+      "year": 2018,
+      "title_en": "Joint Outdoor Exhibition DM",
+      "title_zh": "联合户外展 DM",
+      "description_en": "DM design for a four-university joint outdoor exhibition (August 30 – September 3, 2018, Higashi Yuenchi, Kobe, free admission). She introduced it in a 2019 post as one of the pamphlets and DMs she had designed. She participated as a member of the Kwansei Gakuin University Painting Club Gengetsukai.",
+      "description_zh": "四所大学联合户外展（2018年8月30日～9月3日，神户・东游园地，免费入场）的DM设计。她在2019年的帖子中将其作为自己制作过的宣传册与DM设计之一进行了介绍。她作为关西学院大学绘画部弦月会成员参加。"
+    },
+    {
+      "client": "関西学院大学混声合唱団エゴラド",
+      "date": null,
+      "description": "関西学院大学混声合唱団エゴラドの創立60周年記念・第53回定期演奏会のパンフレット／ポスターのデザイン。本人が2019年の投稿で「これまでに作成したパンフやDMデザイン」の1点として紹介した。",
+      "image_urls": [
+        "https://pbs.twimg.com/media/DzxHV03UcAEvY-j.jpg"
+      ],
+      "note": "演奏会の開催年は画像・投稿から特定できなかったため日付は空欄",
+      "source": "本人のX投稿 2019-02-19（作成したパンフやDMデザインのまとめ画像）。画像は目視確認済み",
+      "title": "関西学院大学混声合唱団エゴラド 創立六十周年記念 第五十三回定期演奏会 パンフレット",
+      "year": null,
+      "title_en": "Pamphlet for the Kwansei Gakuin University Mixed Choir Eglad 60th Anniversary 53rd Regular Concert",
+      "title_zh": "关西学院大学混声合唱团Eglad 创立六十周年纪念 第五十三届定期演奏会 宣传册",
+      "description_en": "Design of the pamphlet / poster for the Kwansei Gakuin University Mixed Choir Eglad's 60th anniversary 53rd regular concert. She introduced it in a 2019 post as one of the pamphlets and DMs she had designed.",
+      "description_zh": "关西学院大学混声合唱团Eglad创立60周年纪念・第53届定期演奏会的宣传册／海报设计。她在2019年的帖子中将其作为自己制作过的宣传册与DM设计之一进行了介绍。"
+    }
   ],
-  "note": "本人の個展・参加展示のフライヤー／DMは全て本人のデザイン。画像データは exhibition-visuals.json に収録済みのため、ここでは展示タイトルで参照するのみ（画像の複製はしない）。 GRAPHICページ（GD-01）の拡大表示ではデザイン画像（フライヤー表面・裏面、キービジュアル、DM実物の写真）のみを表示する。会場風景・展示作品の写真などの展示アーカイブ画像は exhibition-visuals.json の graphic_images から除外し、展示歴側のギャラリーでのみ表示する（2026-12-03 本人の指示で分離）。GD-01内は個展とグループ展・2人展で小見出しを分けて表示する（2026-12-03 本人の指示）。グループ展・2人展のエントリには section: 「group」を付け、個展は無印。",
-  "reference_file": "exhibition-visuals.json"
- },
- "unconfirmed": [
-  "Swimmy 2023のキービジュアル：デザイン担当の明言がなく本人確認待ち（commissions内に design_credit_confirmed: false で収録）",
-  "2018-10-26の本人の投稿「DMデザイン担当させていただきました。12月も気がつくと展示予定が沢山あります」は画像なし・対象の展示名なしのため、どの展示のDMか特定できず未収録",
-  "関西学院大学混声合唱団エゴラド定期演奏会パンフレット：開催年が特定できず日付は空欄"
- ],
- "own_workshop_flyers": {
-  "note": "HONJO FACTOR×南村杞憂ワークショップ企画「ここでなにつくる？」シリーズのフライヤー／告知ビジュアル。本人が2026-12-03に「ワークショップのビジュアルは自作」と明言したため自作デザインとして登録。なお「短歌のアクキーワークショップ」「アクリル短歌会」のビジュアルは本人の自作ではないためここには含めない（告知画像はexhibitions.json側に登録）。",
-  "workshops": [
-   {
-    "title": "HONJO FACTOR×南村杞憂 ワークショップ「ここでなにつくる？」第1回",
-    "date": "2025-07-13",
-    "venue": "HONJO FACTOR",
-    "image": "ws-flyer-no1.jpg",
-    "source": "本人のX告知投稿（2025-06-30）https://x.com/kiyunamura/status/1939672154121134456"
-   },
-   {
-    "title": "HONJO FACTOR×南村杞憂 ワークショップ「ここでなにつくる？」No.2 異素材本（アクリル製ZINE）",
-    "date": "2025-08-30",
-    "venue": "HONJO FACTOR",
-    "image": "ws-flyer-no2.jpg",
-    "source": "本人のX告知投稿（2025-08-16）https://x.com/kiyunamura/status/1956717653059608651"
-   },
-   {
-    "title": "HONJO FACTOR×南村杞憂 ワークショップ「ここでなにつくる？」No.3 オリジナルペンライト＆オリジナルバングル＆リング＆more...",
-    "date": "2025-09-27",
-    "venue": "HONJO FACTOR",
-    "image": "ws-flyer-no3.jpg",
-    "source": "本人のX告知投稿（2025-09-21）https://x.com/kiyunamura/status/1969757130174665186"
-   },
-   {
-    "title": "HONJO FACTOR×南村杞憂 ワークショップ「ここでなにつくる？」No.04 カスタムキーホルダー＆more...",
-    "date": "2025-10-12",
-    "venue": "HONJO FACTOR",
-    "image": "ws-flyer-no4.jpg",
-    "source": "本人のX告知投稿（2025-10-11）https://x.com/kiyunamura/status/1976948040327160190"
-   },
-   {
-    "title": "HONJO FACTOR×南村杞憂 ワークショップ「ここでなにつくる？」No.5 オリジナルスタンプ＆more...",
-    "date": "2026-03-29",
-    "venue": "HONJO FACTOR",
-    "image": "ws-flyer-no5.jpg",
-    "source": "本人のX告知投稿（2026-03-28）https://x.com/kiyunamura/status/2037738411377725651"
-   }
+  "note": "グラフィックデザインの仕事履歴（2026-12-03 本人の希望で新設）。区分：commissions＝他者・他団体のためのDM／フライヤー等のデザイン、own_exhibition_flyers＝本人の展示フライヤー（全て自作。画像は exhibition-visuals.json を参照し、ここには複製しない）、circle_crash_covers＝サークルクラッシュ同好会 会誌表紙（work-history.json に画像つきで収録済みのため参照のみ）。説明文は出典で確認できる事実のみ。日付・クライアントが確認できない項目は空欄にし、noteに理由を書いた。",
+  "own_exhibition_flyers": {
+    "exhibitions": [
+      {
+        "title": "kiyunamura_anmn_2026.zip",
+        "year": 2026,
+        "title_en": "kiyunamura_anmn_2026.zip",
+        "title_zh": "kiyunamura_anmn_2026.zip"
+      },
+      {
+        "title": "インターネットやめろ",
+        "year": 2026,
+        "title_en": "Quit the Internet",
+        "title_zh": "戒掉互联网"
+      },
+      {
+        "title": "kiyunamura_anmn.zip",
+        "year": 2025,
+        "title_en": "kiyunamura_anmn.zip",
+        "title_zh": "kiyunamura_anmn.zip"
+      },
+      {
+        "title": "kiyunamura_ytr.zip",
+        "year": 2025,
+        "title_en": "kiyunamura_ytr.zip",
+        "title_zh": "kiyunamura_ytr.zip"
+      },
+      {
+        "title": "kiyunamura_yrgkt.zip",
+        "year": 2025,
+        "title_en": "kiyunamura_yrgkt.zip",
+        "title_zh": "kiyunamura_yrgkt.zip"
+      },
+      {
+        "title": "ローカルディスク(D:)",
+        "year": 2025,
+        "design_credit": "not_by_artist",
+        "note": "本人の発言（2026-12-03）：この展示のDMは本人のデザインではない。GRAPHICページの自作DM一覧には載せない。展示ビジュアル自体は展示歴用として保持。",
+        "title_en": "Local Disk (D:)",
+        "title_zh": "本地磁盘 (D:)"
+      },
+      {
+        "title": "kiyunamura_fuk.zip",
+        "year": 2025,
+        "title_en": "kiyunamura_fuk.zip",
+        "title_zh": "kiyunamura_fuk.zip"
+      },
+      {
+        "title": "kiyunamura_kyt.zip",
+        "year": 2024,
+        "title_en": "kiyunamura_kyt.zip",
+        "title_zh": "kiyunamura_kyt.zip"
+      },
+      {
+        "title": "kiyunamura_tksm.zip",
+        "year": 2024,
+        "title_en": "kiyunamura_tksm.zip",
+        "title_zh": "kiyunamura_tksm.zip"
+      },
+      {
+        "title": "kiyunamura_osk.zip",
+        "year": 2024,
+        "title_en": "kiyunamura_osk.zip",
+        "title_zh": "kiyunamura_osk.zip"
+      },
+      {
+        "title": "kiyunamura_ngy.zip",
+        "year": 2024,
+        "title_en": "kiyunamura_ngy.zip",
+        "title_zh": "kiyunamura_ngy.zip"
+      },
+      {
+        "title": "ちくわ大明神",
+        "year": 2023,
+        "note": "裏面のデザインはカフェギャラリーきのねのまことさんによる（2026-12-03本人確認）。表面は本人のデザイン。",
+        "title_en": "Chikuwa Daimyojin",
+        "title_zh": "竹轮大明神"
+      },
+      {
+        "title": "インターネット・キッチュ",
+        "year": 2023,
+        "note": "DMはトレーシングペーパーに印刷した表面と、情報面のカードを組み合わせたもの。トレーシングペーパーの発案と裏面のデザインはカフェギャラリーきのねのまことさんによる（2026-12-03本人確認）。表面は本人のデザイン。",
+        "title_en": "Internet Kitsch",
+        "title_zh": "互联网媚俗"
+      },
+      {
+        "title": "Nudge Nudge",
+        "year": 2023,
+        "title_en": "Nudge Nudge",
+        "title_zh": "Nudge Nudge"
+      },
+      {
+        "title": "自発的対称性びりびり",
+        "year": 2022,
+        "title_en": "Spontaneous Symmetry Biri-Biri",
+        "title_zh": "自发对称性哔哩哔哩"
+      },
+      {
+        "title": "第42回全国オンライン乱痴気外来爆破ツアー",
+        "year": 2021,
+        "title_en": "The 42nd National Online Revelry Outpatient Explosion Tour",
+        "title_zh": "第42届全国在线狂欢门诊爆炸巡回展"
+      },
+      {
+        "title": "インターネット葬 東京巡回展",
+        "year": 2020,
+        "kind": "告知ビジュアル（アニメーション）",
+        "note": "紙のDMは作らず、告知はグリッチアニメーションのキービジュアルで行った（2026-12-03 本人の指摘でGD-01に追加）。",
+        "title_en": "Internet Funeral: Tokyo Touring Exhibition",
+        "title_zh": "互联网葬礼 东京巡回展",
+        "kind_en": "Announcement Visual (Animation)",
+        "kind_zh": "告知视觉（动画）"
+      },
+      {
+        "title": "インターネット葬",
+        "year": 2020,
+        "title_en": "Internet Funeral",
+        "title_zh": "互联网葬礼"
+      },
+      {
+        "title": "テレパシー英会話教室",
+        "year": 2019,
+        "section": "group",
+        "kind": "DM",
+        "note": "木村友南・谷崎壮太朗の2人展（2019-12-05〜11、DESIGN FESTA GALLERY原宿 WEST 2-C）のDM。本人の自作デザイン（2026-12-03本人確認・本人が画像を提供）。",
+        "title_en": "Telepathy English Conversation School",
+        "title_zh": "心灵感应英语会话教室",
+        "kind_en": "DM",
+        "kind_zh": "DM"
+      },
+      {
+        "title": "ERROR302",
+        "year": 2019,
+        "title_en": "ERROR302",
+        "title_zh": "ERROR302"
+      },
+      {
+        "title": "シールドコイル探査日誌",
+        "year": 2018,
+        "title_en": "Shield Coil Exploration Log",
+        "title_zh": "屏蔽线圈探查日志"
+      },
+      {
+        "title": "赤信号の真ん中で",
+        "year": 2018,
+        "section": "group",
+        "kind": "DM",
+        "note": "グループ展「赤信号の真ん中で」（2018-01-17〜22、大阪・イロリムラ）のDM。本人も出展作家として参加。本人が2019年の投稿で「これまでに作成したパンフやDMデザイン」の1点として紹介した。GD-04（受注デザイン）にも掲載。",
+        "title_en": "In the Middle of a Red Light",
+        "title_zh": "在红灯中央",
+        "kind_en": "DM",
+        "kind_zh": "DM"
+      },
+      {
+        "title": "問題のある私たち",
+        "year": 2016,
+        "section": "group",
+        "kind": "DM",
+        "note": "2人展「問題のある私たち」（2016-09-03〜09、レンタルギャラリーパサージュ）のDM。本人の自作デザイン（2026-12-04本人確認）。画像は本人が提供。",
+        "title_en": "We, the Problematic",
+        "title_zh": "有问题的我们",
+        "kind_en": "DM",
+        "kind_zh": "DM"
+      },
+      {
+        "title": "メシベノ解剖学",
+        "year": 2015,
+        "section": "group",
+        "kind": "DM",
+        "note": "有志展「メシベノ解剖学」（2015-06-14〜21、金魚カフェ）のDM。本人の自作デザイン（2026-12-03本人確認）。画像は本人のFacebook投稿（2015-06-21）からサルベージ。",
+        "title_en": "Anatomy of the Pistil",
+        "title_zh": "雌蕊解剖学",
+        "kind_en": "DM",
+        "kind_zh": "DM"
+      }
+    ],
+    "note": "本人の個展・参加展示のフライヤー／DMは全て本人のデザイン。画像データは exhibition-visuals.json に収録済みのため、ここでは展示タイトルで参照するのみ（画像の複製はしない）。 GRAPHICページ（GD-01）の拡大表示ではデザイン画像（フライヤー表面・裏面、キービジュアル、DM実物の写真）のみを表示する。会場風景・展示作品の写真などの展示アーカイブ画像は exhibition-visuals.json の graphic_images から除外し、展示歴側のギャラリーでのみ表示する（2026-12-03 本人の指示で分離）。GD-01内は個展とグループ展・2人展で小見出しを分けて表示する（2026-12-03 本人の指示）。グループ展・2人展のエントリには section: 「group」を付け、個展は無印。",
+    "reference_file": "exhibition-visuals.json"
+  },
+  "unconfirmed": [
+    "Swimmy 2023のキービジュアル：デザイン担当の明言がなく本人確認待ち（commissions内に design_credit_confirmed: false で収録）",
+    "2018-10-26の本人の投稿「DMデザイン担当させていただきました。12月も気がつくと展示予定が沢山あります」は画像なし・対象の展示名なしのため、どの展示のDMか特定できず未収録",
+    "関西学院大学混声合唱団エゴラド定期演奏会パンフレット：開催年が特定できず日付は空欄"
   ],
-  "section_lead": "HONJO FACTOR（大阪）で開催していたワークショップ「ここでなにつくる？」のフライヤーデザイン。"
- },
- "contact_note": "グラフィックデザインのご依頼・ご相談は、SNSのDMまたはお問い合わせフォームからご連絡ください。"
+  "own_workshop_flyers": {
+    "note": "HONJO FACTOR×南村杞憂ワークショップ企画「ここでなにつくる？」シリーズのフライヤー／告知ビジュアル。本人が2026-12-03に「ワークショップのビジュアルは自作」と明言したため自作デザインとして登録。なお「短歌のアクキーワークショップ」「アクリル短歌会」のビジュアルは本人の自作ではないためここには含めない（告知画像はexhibitions.json側に登録）。",
+    "workshops": [
+      {
+        "title": "HONJO FACTOR×南村杞憂 ワークショップ「ここでなにつくる？」第1回",
+        "date": "2025-07-13",
+        "venue": "HONJO FACTOR",
+        "image": "ws-flyer-no1.jpg",
+        "source": "本人のX告知投稿（2025-06-30）https://x.com/kiyunamura/status/1939672154121134456",
+        "title_en": "HONJO FACTOR × Kiyu Namura Workshop 「What Shall We Make Here?」 No.1",
+        "title_zh": "HONJO FACTOR×南村杞忧 工作坊「在这里做什么？」第1回"
+      },
+      {
+        "title": "HONJO FACTOR×南村杞憂 ワークショップ「ここでなにつくる？」No.2 異素材本（アクリル製ZINE）",
+        "date": "2025-08-30",
+        "venue": "HONJO FACTOR",
+        "image": "ws-flyer-no2.jpg",
+        "source": "本人のX告知投稿（2025-08-16）https://x.com/kiyunamura/status/1956717653059608651",
+        "title_en": "HONJO FACTOR × Kiyu Namura Workshop 「What Shall We Make Here?」 No.2: Mixed-Material Book (Acrylic ZINE)",
+        "title_zh": "HONJO FACTOR×南村杞忧 工作坊「在这里做什么？」No.2 异素材书（丙烯ZINE）"
+      },
+      {
+        "title": "HONJO FACTOR×南村杞憂 ワークショップ「ここでなにつくる？」No.3 オリジナルペンライト＆オリジナルバングル＆リング＆more...",
+        "date": "2025-09-27",
+        "venue": "HONJO FACTOR",
+        "image": "ws-flyer-no3.jpg",
+        "source": "本人のX告知投稿（2025-09-21）https://x.com/kiyunamura/status/1969757130174665186",
+        "title_en": "HONJO FACTOR × Kiyu Namura Workshop 「What Shall We Make Here?」 No.3: Original Penlight & Original Bangle & Ring & More...",
+        "title_zh": "HONJO FACTOR×南村杞忧 工作坊「在这里做什么？」No.3 原创荧光棒＆原创手镯＆戒指＆more..."
+      },
+      {
+        "title": "HONJO FACTOR×南村杞憂 ワークショップ「ここでなにつくる？」No.04 カスタムキーホルダー＆more...",
+        "date": "2025-10-12",
+        "venue": "HONJO FACTOR",
+        "image": "ws-flyer-no4.jpg",
+        "source": "本人のX告知投稿（2025-10-11）https://x.com/kiyunamura/status/1976948040327160190",
+        "title_en": "HONJO FACTOR × Kiyu Namura Workshop 「What Shall We Make Here?」 No.04: Custom Keychain & More...",
+        "title_zh": "HONJO FACTOR×南村杞忧 工作坊「在这里做什么？」No.04 定制钥匙扣＆more..."
+      },
+      {
+        "title": "HONJO FACTOR×南村杞憂 ワークショップ「ここでなにつくる？」No.5 オリジナルスタンプ＆more...",
+        "date": "2026-03-29",
+        "venue": "HONJO FACTOR",
+        "image": "ws-flyer-no5.jpg",
+        "source": "本人のX告知投稿（2026-03-28）https://x.com/kiyunamura/status/2037738411377725651",
+        "title_en": "HONJO FACTOR × Kiyu Namura Workshop 「What Shall We Make Here?」 No.5: Original Stamp & More...",
+        "title_zh": "HONJO FACTOR×南村杞忧 工作坊「在这里做什么？」No.5 原创印章＆more..."
+      }
+    ],
+    "section_lead": "HONJO FACTOR（大阪）で開催していたワークショップ「ここでなにつくる？」のフライヤーデザイン。",
+    "section_lead_en": "Flyer designs for the workshop 「What Shall We Make Here?」 held at HONJO FACTOR (Osaka).",
+    "section_lead_zh": "在HONJO FACTOR（大阪）举办的工作坊「在这里做什么？」的传单设计。"
+  },
+  "contact_note": "グラフィックデザインのご依頼・ご相談は、SNSのDMまたはお問い合わせフォームからご連絡ください。",
+  "contact_note_en": "For graphic design commissions and inquiries, please contact via SNS DM or the inquiry form.",
+  "contact_note_zh": "平面设计的委托与咨询，请通过社交媒体私信或咨询表单联系。"
 }
