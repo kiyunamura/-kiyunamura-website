@@ -1,51 +1,57 @@
 {
- "note": "CAMPFIRE企画の趣旨はユーザー提供のnote記事（2020-12-06公開）が一次資料。公開版は審査でリジェクトされた初案を再構成した『健全なアートクラファン』であり、本来のコンセプトは別タイトルだった。サイト掲載時はセンシティブな経緯のため、本人のnoteへのリンクを正とし、要約は下記の範囲に留める。",
- "projects": [
-  {
-   "amountRaised": 488880,
-   "conceptSummary": "ストーカー被害で自宅に帰れず転々とした経験そのものを記録・作品化して清算し、引越し費用を工面するための企画。活動を休止するよう勧められても休まない、という抵抗／アンチテーゼの意図があり、『負の案件を素材に、一緒に盛り上がってくれる人と囲むキャンプファイヤー』として設計された。タイトルはモンティ・パイソン『Dead Parrot』の ex-parrot と campfire の掛け言葉。",
-   "coreWork": "《whereabouts_of_me》(2020) — 転々としていた期間の食料・日用品のレシートを1枚にした塩ビ製ポスター作品。whereabouts＝所在、『私の所在』。",
-   "fundsUse": "目標25万円＝引越し初期費用の準備 約20万円＋リターン制作費 約5万円。超過分の一部は、再発時に民間調査機関へ依頼する費用に充てる想定だった。",
-   "originalConceptTitle": "ストーカーに遭ったのでクラファンします",
-   "platform": "CAMPFIRE",
-   "returnsIncludeWorks": [
-    "《透過銃 whereabouts_of_me形式》(2020) エディション付き",
-    "塩ビ製ポスター作品《whereabouts_of_me》(2020) エディション付き",
-    "《16220-2575141式透過機関銃》(2020) 先行受注生産",
-    "whereabouts_of_me シリーズのグッズ（ネックレス／マグカップ／Tシャツ／パーカー等）"
-   ],
-   "sourceNote": "https://note.com/1110101/n/n1b1824c2b39c",
-   "status": "SUCCESS（終了）",
-   "supporters": 78,
-   "targetAmount": 250000,
-   "title": "南村杞憂制作生活支援",
-   "type": "プロジェクト作品 / クラウドファンディング",
-   "url": "https://camp-fire.jp/projects/351345/view",
-   "year": 2020,
-   "images": [
-    "data/campfire-main.jpg",
-    "data/campfire-keyvisual.jpg",
-    "data/work-campfire-poster.jpg"
-   ],
-   "image_sources": [
+  "note": "CAMPFIRE企画の趣旨はユーザー提供のnote記事（2020-12-06公開）が一次資料。公開版は審査でリジェクトされた初案を再構成した『健全なアートクラファン』であり、本来のコンセプトは別タイトルだった。サイト掲載時はセンシティブな経緯のため、本人のnoteへのリンクを正とし、要約は下記の範囲に留める。",
+  "projects": [
     {
-     "file": "data/campfire-main.jpg",
-     "url": "https://static.camp-fire.jp/uploads/editor_uploaded_image/image/1165238/3ED40364-26B4-48E2-8E5A-0CF773BA6E67.png",
-     "description": "CAMPFIREプロジェクトページ冒頭の画像（ランタン型作品を持つ本人、1280×591の横長フォーマット）"
-    },
-    {
-     "file": "data/campfire-keyvisual.jpg",
-     "url": "https://static.camp-fire.jp/uploads/editor_uploaded_image/image/1170784/D0F0321B-0266-438E-8690-06665DDEA38E.jpeg",
-     "description": "CAMPFIREプロジェクトページ掲載のプロジェクトタイトル入りデザイン画像（「This_is_an_ex-xxxxfire」エラーダイアログ風グラフィック、背景はポスター作品《whereabouts_of_me》）"
-    },
-    {
-     "file": "data/work-campfire-poster.jpg",
-     "url": "https://static.camp-fire.jp/uploads/editor_uploaded_image/image/1165284/561D67D6-8887-42BB-BAB6-76D1F5902AF3.jpeg",
-     "description": "ポスター作品《whereabouts_of_me》現物写真。作品側（works.json）にも登録"
+      "amountRaised": 488880,
+      "conceptSummary": "ストーカー被害で自宅に帰れず転々とした経験そのものを記録・作品化して清算し、引越し費用を工面するための企画。活動を休止するよう勧められても休まない、という抵抗／アンチテーゼの意図があり、『負の案件を素材に、一緒に盛り上がってくれる人と囲むキャンプファイヤー』として設計された。タイトルはモンティ・パイソン『Dead Parrot』の ex-parrot と campfire の掛け言葉。",
+      "coreWork": "《whereabouts_of_me》(2020) — 転々としていた期間の食料・日用品のレシートを1枚にした塩ビ製ポスター作品。whereabouts＝所在、『私の所在』。",
+      "fundsUse": "目標25万円＝引越し初期費用の準備 約20万円＋リターン制作費 約5万円。超過分の一部は、再発時に民間調査機関へ依頼する費用に充てる想定だった。",
+      "originalConceptTitle": "ストーカーに遭ったのでクラファンします",
+      "platform": "CAMPFIRE",
+      "returnsIncludeWorks": [
+        "《透過銃 whereabouts_of_me形式》(2020) エディション付き",
+        "塩ビ製ポスター作品《whereabouts_of_me》(2020) エディション付き",
+        "《16220-2575141式透過機関銃》(2020) 先行受注生産",
+        "whereabouts_of_me シリーズのグッズ（ネックレス／マグカップ／Tシャツ／パーカー等）"
+      ],
+      "sourceNote": "https://note.com/1110101/n/n1b1824c2b39c",
+      "status": "SUCCESS（終了）",
+      "supporters": 78,
+      "targetAmount": 250000,
+      "title": "南村杞憂制作生活支援",
+      "type": "プロジェクト作品 / クラウドファンディング",
+      "url": "https://camp-fire.jp/projects/351345/view",
+      "year": 2020,
+      "images": [
+        "data/campfire-main.jpg",
+        "data/campfire-keyvisual.jpg",
+        "data/work-campfire-poster.jpg"
+      ],
+      "image_sources": [
+        {
+          "file": "data/campfire-main.jpg",
+          "url": "https://static.camp-fire.jp/uploads/editor_uploaded_image/image/1165238/3ED40364-26B4-48E2-8E5A-0CF773BA6E67.png",
+          "description": "CAMPFIREプロジェクトページ冒頭の画像（ランタン型作品を持つ本人、1280×591の横長フォーマット）"
+        },
+        {
+          "file": "data/campfire-keyvisual.jpg",
+          "url": "https://static.camp-fire.jp/uploads/editor_uploaded_image/image/1170784/D0F0321B-0266-438E-8690-06665DDEA38E.jpeg",
+          "description": "CAMPFIREプロジェクトページ掲載のプロジェクトタイトル入りデザイン画像（「This_is_an_ex-xxxxfire」エラーダイアログ風グラフィック、背景はポスター作品《whereabouts_of_me》）"
+        },
+        {
+          "file": "data/work-campfire-poster.jpg",
+          "url": "https://static.camp-fire.jp/uploads/editor_uploaded_image/image/1165284/561D67D6-8887-42BB-BAB6-76D1F5902AF3.jpeg",
+          "description": "ポスター作品《whereabouts_of_me》現物写真。作品側（works.json）にも登録"
+        }
+      ],
+      "images_note": "CAMPFIREのメイン画像（og:image）はテキスト取得では抽出できなかったため、本人の指示（「メイン画像とかページのスクショとかを画像に」）に基づき、プロジェクトページ自体に掲載されている画像を登録した。ページの実スクリーンショットは未取得。",
+      "form": "その他",
+      "title_en": "Support for Kiyu Namura's Creative Life",
+      "title_zh": "南村杞忧创作生活支援",
+      "conceptSummary_en": "A project to record and turn into work the experience itself of being unable to return home due to stalking and moving from place to place, to settle it, and to raise moving expenses. It was intended as resistance / an antithesis — refusing to stop activities even when advised to — and designed as a 『campfire to gather around with people who would get excited together, using a negative case as material』. The title is a pun on the ex-parrot from Monty Python's 『Dead Parrot』 and campfire.",
+      "conceptSummary_zh": "将因跟踪骚扰而无法回家、四处辗转的经历本身记录下来并作品化，以此清算，并筹措搬家费用的企划。其中包含即使被劝休止活动也不停下的抵抗／反命题意图，并设计为『以负面案件为素材，与愿意一起热闹起来的人围坐的篝火』。标题是Monty Python『Dead Parrot』中的ex-parrot与campfire的双关。",
+      "fundsUse_en": "The ¥250,000 goal consisted of about ¥200,000 to prepare initial moving costs plus about ¥50,000 for return production costs. Part of any excess was intended to cover the cost of hiring a private investigation agency if the problem recurred.",
+      "fundsUse_zh": "目标25万日元＝搬家初期费用准备约20万日元＋回礼制作费约5万日元。超出部分的一部分原计划用于再次发生时委托民间调查机构的费用。"
     }
-   ],
-   "images_note": "CAMPFIREのメイン画像（og:image）はテキスト取得では抽出できなかったため、本人の指示（「メイン画像とかページのスクショとかを画像に」）に基づき、プロジェクトページ自体に掲載されている画像を登録した。ページの実スクリーンショットは未取得。",
-   "form": "その他"
-  }
- ]
+  ]
 }

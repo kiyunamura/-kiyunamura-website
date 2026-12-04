@@ -1,19 +1,25 @@
 {
- "additions": [
-  {
-   "description": null,
-   "image_local": "data/work-nbon-sonshitsu.jpg",
-   "medium": "ビデオ",
-   "note": "本人のYouTubeに上げられている映像作品（本人が追加を提案、2026-12-03）。初めて作品として制作した動画作品で、2020-05-05の whereabouts online interview（アトリエ三月YouTubeチャンネル）で公開。本人のX投稿（2020-08-13）にYouTubeリンクあり。旧名義キムラユウナ時代の作品",
-   "source": "本人のX投稿（2020-05-05告知／2020-08-13リンク）",
-   "title": "n本分の喪失",
-   "type": "映像作品",
-   "year": 2020,
-   "youtube_url": "https://youtu.be/SsMFY2LT7cQ",
-   "youtube_title": "キムラユウナ　映像作品：n本分の喪失",
-   "youtube_channel": "アトリエ三月",
-   "published": "2020-05-05",
-   "form": "動画"
-  }
- ]
+  "additions": [
+    {
+      "description": "YouTubeで公開されている映像作品。初めて作品として制作した動画作品で、2020-05-05の whereabouts online interview（アトリエ三月YouTubeチャンネル）で公開。旧名義キムラユウナ時代の作品",
+      "image_local": "data/work-nbon-sonshitsu.jpg",
+      "medium": "ビデオ",
+      "note": "本人のYouTubeに上げられている映像作品（本人が追加を提案、2026-12-03）。初めて作品として制作した動画作品で、2020-05-05の whereabouts online interview（アトリエ三月YouTubeチャンネル）で公開。本人のX投稿（2020-08-13）にYouTubeリンクあり。旧名義キムラユウナ時代の作品",
+      "source": "本人のX投稿（2020-05-05告知／2020-08-13リンク）",
+      "title": "n本分の喪失",
+      "type": "映像作品",
+      "year": 2020,
+      "youtube_url": "https://youtu.be/SsMFY2LT7cQ",
+      "youtube_title": "キムラユウナ　映像作品：n本分の喪失",
+      "youtube_channel": "アトリエ三月",
+      "published": "2020-05-05",
+      "form": "動画",
+      "description_en": "A video work published on YouTube. The first video work created as an artwork, released on 2020-05-05 in the whereabouts online interview (Atelier Sangatsu YouTube channel). A work from the former name Yuna Kimura era",
+      "description_zh": "在 YouTube 上公开的影像作品。作为作品制作的第一件视频作品，于 2020-05-05 在 whereabouts online interview（Atelier Sangatsu 的 YouTube 频道）公开。旧名义 Yuna Kimura 时期的作品",
+      "medium_en": "Video",
+      "medium_zh": "视频",
+      "title_en": "Loss of n Books",
+      "title_zh": "n本书的丧失"
+    }
+  ]
 }
