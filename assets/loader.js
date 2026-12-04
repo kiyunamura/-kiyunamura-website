@@ -147,6 +147,7 @@ dt: fmtDt(e.start, e.end, e.date, e.year),
 sk: sortKey(e.start, e.date, e.year)
 };
 if (e.category === "モデル・出演" && e.note) o.n = e.note;
+if (e.display_note && e.note) o.dn = e.note;
 if (e.statement) o.st = e.statement;
 if (e.current) o.cur = 1;
 return o;

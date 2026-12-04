@@ -580,6 +580,12 @@
      「ステートメント」 heading when the exhibition has one */
   var EX_STATEMENTS={};
   EXHIBITIONS_ALL.forEach(function(x){ if(x.st) EX_STATEMENTS[x.t]=x.st; });
+  /* per-exhibition display notes (exhibitions.json `note` + `display_note: true`,
+     via loader's dn field): a short factual note shown in the flyer/detail
+     dialog. Only entries flagged display_note surface their note; the other
+     entries' notes are internal records and stay off the page. */
+  var EX_NOTES={};
+  EXHIBITIONS_ALL.forEach(function(x){ if(x.dn) EX_NOTES[x.t]=x.dn; });
   /* GRAPHIC (GD-01) design-only image subsets + their dialog notes
      (built in loader.js from exhibition-visuals.json graphic_images):
      venue scenes / work photos stay in the exhibition history only */
@@ -683,6 +689,19 @@
       }else{
         stmtBody.innerHTML="";
         stmtSec.style.display="none";
+      }
+    }
+    /* display note: short factual note, only for exhibitions flagged
+       display_note in exhibitions.json (EX_NOTES) */
+    var exNoteEl=document.getElementById("flyerExNote");
+    if(exNoteEl){
+      var exNote=EX_NOTES[title];
+      if(exNote){
+        exNoteEl.textContent=exNote;
+        exNoteEl.style.display="";
+      }else{
+        exNoteEl.textContent="";
+        exNoteEl.style.display="none";
       }
     }
     show(start||0);

@@ -1680,6 +1680,8 @@
   /* flyer dialog: exhibition statement (full text) under its own heading,
      same band style as the venue & details gallery */
   .flyer-stmt{margin-top:20px;border-top:1.5px solid var(--line-soft);padding-top:14px}
+  /* flyer dialog: short factual display note (exhibitions.json display_note) */
+  .flyer-exnote{margin:16px 0 0;font-size:14px;line-height:1.85;color:var(--ink-dim)}
   .flyer-stmt-body p{font-size:14.5px;line-height:1.95;margin:0 0 1em;text-align:justify}
   .flyer-stmt-body p:last-child{margin-bottom:0}
   .fg-title{margin:0 0 10px;font-family:var(--font-display-en);font-weight:700;font-size:15px;letter-spacing:.03em}
