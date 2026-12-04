@@ -820,7 +820,7 @@
   [2026,2025,2024,2023,2022,2021,2020,2019,2018,2017,2016,2015].forEach(function(y){
     var b=document.createElement("button");
     b.type="button"; b.textContent=y;
-    b.setAttribute("aria-label", y+"年の展示歴へ移動");
+    b.setAttribute("aria-label", y+"年の活動歴へ移動");
     b.addEventListener("click",function(){
       var t=document.getElementById("exy-"+y);
       if(t) t.scrollIntoView();
