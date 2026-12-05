@@ -1343,6 +1343,14 @@
     if(h==="#/graphic"){ showView("view-graphic"); window.scrollTo(0,0); return; }
     if(h==="#/media"){ showView("view-media"); window.scrollTo(0,0); return; }
     if(h==="#/viral"){ showView("view-viral"); window.scrollTo(0,0); return; }
+    /* in-page anchors whose target lives inside a view (e.g. the
+       GRAPHIC section index chips, #gd-01…#gd-05): show that view and
+       scroll to the target instead of falling back to the home view. */
+    if(h && h!=="#top"){
+      var t0=null; try{ t0=document.querySelector(h); }catch(e){}
+      var vw0=(t0 && t0.closest) ? t0.closest(".view") : null;
+      if(vw0){ showView(vw0.id); setTimeout(function(){ t0.scrollIntoView(); },30); return; }
+    }
     showView("view-home");
     if(h && h!=="#top"){
       var t=null; try{ t=document.querySelector(h); }catch(e){}

@@ -1509,7 +1509,7 @@
   .gd-head .en{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.2em;color:var(--blue);font-weight:600}
   .gd-head .right{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--ink-dim)}
   .gd-lead{font-size:14.5px;line-height:1.9;color:var(--ink-dim);margin:0 0 20px;max-width:46em}
-  .gd-sub{display:flex;align-items:baseline;gap:12px;margin:30px 0 14px}
+  .gd-sub{display:flex;align-items:baseline;gap:12px;margin:30px 0 14px;scroll-margin-top:70px}
   .gd-sub .no{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;color:var(--blue);letter-spacing:.1em}
   .gd-sub h4{margin:0;font-family:var(--font-display);font-weight:400;font-size:19px;letter-spacing:.03em}
   .gd-sub .ln{flex:1;border-top:1.5px solid var(--line-soft);transform:translateY(-4px)}
@@ -1554,7 +1554,8 @@
   @media (max-width:820px){.gd-grid{grid-template-columns:1fr}.gd-stage{height:260px}.gd-stage.tall{height:400px}}
   /* GRAPHIC page (standalone) */
   .gd-stats{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 8px}
-  .gd-stats span{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.05em;border:1.5px solid var(--line);background:var(--panel2);padding:7px 12px;line-height:1.6}
+  .gd-stats a{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.05em;border:1.5px solid var(--line);background:var(--panel2);padding:7px 12px;line-height:1.6;text-decoration:none;color:inherit}
+  .gd-stats a:hover{background:var(--btn-grad-hover)}
   .gd-stats b{font-family:var(--font-display);font-weight:400;font-size:15px;margin-right:6px}
 
   /* hero candidate comparison: PC + smartphone previews side by side */
