@@ -1,6 +1,6 @@
 {
- "note": "本人のXアーカイブ（エクスポート時点）から、本人のオリジナル投稿を選出。構成は、作品・制作に関する投稿（category「作品」）のいいね数上位30件と、文章主体の投稿（category「テキスト」）のいいね数上位10件（「肉あぶく」投稿と「ちみちみのはむちゃん」投稿は本人の意向で除外）の計40件で、一覧はいいね数の多い順。リツイートは除外。いいね数・リポスト数はアーカイブ記録時点の値。work_titleは作品アーカイブ（works.json）に実在するタイトルと一致する場合のみ記載。",
- "count": 40,
+ "note": "本人のXアーカイブ（エクスポート時点）から、本人のオリジナル投稿を選出。構成は、作品・制作に関する投稿（category「作品」）のいいね数上位30件と、文章主体の投稿（category「テキスト」）のいいね数上位10件（「肉あぶく」投稿と「ちみちみのはむちゃん」投稿は本人の意向で除外）に、本人の意向で「透明な牛乳パック」の投稿（いいね2,773）を加えた計41件で、一覧はいいね数の多い順。リツイートは除外。いいね数・リポスト数はアーカイブ記録時点の値。work_titleは作品アーカイブ（works.json）に実在するタイトルと一致する場合のみ記載。",
+ "count": 41,
  "posts": [
   {
    "date": "2020-12-24",
@@ -399,6 +399,16 @@
    "retweet_count": 674,
    "url": "https://x.com/kiyunamura/status/2027326959341236584",
    "media_url": "https://pbs.twimg.com/media/HCKDH0MbsAAXhL3.jpg",
+   "work_title": null,
+   "category": "作品"
+  },
+  {
+   "date": "2019-02-16",
+   "text": "透明な牛乳パックかなり近未来的だから見て\n成分表とバーコードもちゃんとついてる\n\n#牛乳パック展 https://t.co/WQ3VCdxKLi",
+   "favorite_count": 2773,
+   "retweet_count": 694,
+   "url": "https://x.com/kiyunamura/status/1096705018873315329",
+   "media_url": "https://pbs.twimg.com/media/DzhHZT9VYAAWgUc.jpg",
    "work_title": null,
    "category": "作品"
   }
