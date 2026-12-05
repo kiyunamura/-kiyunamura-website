@@ -751,7 +751,8 @@
   flyerDlg.addEventListener("click",function(e){ if(e.target===flyerDlg) flyerDlg.close(); });
   /* CLIENT WORK: every photo in the job cards opens the same enlarge
      dialog (flyerDlg / openFlyer), grouped per card in DOM order.
-     notesMap is {} so no per-photo captions appear. */
+     notesMap is {} so no per-photo captions appear.
+     (19 job entries as of 2026-12-05, incl. the kabuto 'Sorabikari'.) */
   (function(){
     var jobsView=document.getElementById("view-jobs");
     if(!jobsView) return;
