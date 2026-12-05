@@ -1129,7 +1129,10 @@
            no separate year line is rendered (the title already carries
            the year; artist decision 2026-12-05), just one plain
            material line (material fields, artist-confirmed 2026-12-05),
-           and the notes map is {} so no captions appear. */
+           and the notes map is {} so no captions appear. The same
+           localized material is also passed as the dialog sub line so
+           it shows in the enlarge dialog too (artist request
+           2026-12-05). */
         if(!ownCardsEl || !o.imgs || !o.imgs.length) return;
         var mb=document.createElement("button");
         mb.type="button"; mb.className="gd-flyer";
@@ -1137,7 +1140,7 @@
         mb.innerHTML='<span class="stage"><img src="'+o.imgs[0]+'" alt="'+esc(o.td || o.t)+'" loading="lazy"></span>'
           +'<span class="cap"><span class="tt">'+esc(o.td || o.t)+'</span>'
           +(o.mt? '<span class="mat">'+esc(o.mt)+'</span>': "")+'</span>';
-        mb.addEventListener("click",function(){ openFlyer(o.td || o.t, "", o.imgs, 0, "BUSINESS CARDS", {}, '<span class="mono">'+esc(LANG === "en" ? "GALLERY" : T("dlg_photos_head"))+'</span>PHOTOS'); });
+        mb.addEventListener("click",function(){ openFlyer(o.td || o.t, o.mt || "", o.imgs, 0, "BUSINESS CARDS", {}, '<span class="mono">'+esc(LANG === "en" ? "GALLERY" : T("dlg_photos_head"))+'</span>PHOTOS'); });
         ownCardsEl.appendChild(mb);
         return;
       }
