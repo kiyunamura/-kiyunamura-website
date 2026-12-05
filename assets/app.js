@@ -1102,15 +1102,34 @@
      「ローカルディスク(D:)」(2025) is NOT listed: its DM was not designed
      by the artist (design_credit: not_by_artist in design-work.json,
      confirmed by the artist 2026-12-03). Its visuals stay in EX_VISUALS
-     for the exhibition history only. GD-01 is split into two subsections
+     for the exhibition history only. GD-01 is split into subsections
      (artist, 2026-12-03): solo shows go to #gdOwnFlyersSolo, group /
      two-person shows (section: "group" in design-work.json) go to
-     #gdOwnFlyersGroup. */
+     #gdOwnFlyersGroup. Between them sits her own business cards
+     (section: "meishi", added 2026-12-05) in #gdOwnFlyersMeishi. */
   var OWN_FLYERS=window.__D.OWN_FLYERS;
   var ownSoloEl=document.getElementById("gdOwnFlyersSolo");
   var ownGroupEl=document.getElementById("gdOwnFlyersGroup");
+  var ownMeishiEl=document.getElementById("gdOwnFlyersMeishi");
   if(ownSoloEl&&ownGroupEl){
     OWN_FLYERS.forEach(function(o){
+      if(o.sec==="meishi"){
+        /* her own business cards (section: "meishi" in design-work.json,
+           added 2026-12-05 at the artist's request, between the solo and
+           group DM subsections): the images live on the entry itself,
+           not in the exhibition visuals. No year is shown — the two
+           photos are from different years (2019 / 2021) — and the
+           notes map is {} so no captions appear. */
+        if(!ownMeishiEl || !o.imgs || !o.imgs.length) return;
+        var mb=document.createElement("button");
+        mb.type="button"; mb.className="gd-flyer";
+        mb.setAttribute("aria-label", o.td || o.t);
+        mb.innerHTML='<span class="stage"><img src="'+o.imgs[0]+'" alt="'+esc(o.td || o.t)+'" loading="lazy"></span>'
+          +'<span class="cap"><span class="tt">'+esc(o.td || o.t)+'</span></span>';
+        mb.addEventListener("click",function(){ openFlyer(o.td || o.t, "", o.imgs, 0, "BUSINESS CARDS", {}, '<span class="mono">'+esc(LANG === "en" ? "GALLERY" : T("dlg_photos_head"))+'</span>PHOTOS'); });
+        ownMeishiEl.appendChild(mb);
+        return;
+      }
       if(!exMain(o.t)) return;
       var b=document.createElement("button");
       b.type="button"; b.className="gd-flyer";

@@ -329,7 +329,7 @@ return out;
 function buildOwnFlyers(dwJ) {
 var list = ((dwJ.own_exhibition_flyers || {}).exhibitions || [])
 .filter(function (e) { return e.design_credit!== "not_by_artist";})
-.map(function (e) { var o = { y: e.year, t: e.title, td: LZ(e.title, e.title_en, e.title_zh)}; if (e.kind) o.kind = LZ(e.kind, e.kind_en, e.kind_zh); if (e.section) o.sec = e.section; return o;});
+.map(function (e) { var o = { y: e.year, t: e.title, td: LZ(e.title, e.title_en, e.title_zh)}; if (e.kind) o.kind = LZ(e.kind, e.kind_en, e.kind_zh); if (e.section) o.sec = e.section; if (e.images) o.imgs = e.images; return o;});
 /* the data array is stored in display order, newest first (the
 artist's chosen order: kiyunamura_anmn_2026.zip (Osaka) before
 インターネットやめろ (Fukuoka)); no reordering here. */
