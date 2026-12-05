@@ -205,14 +205,14 @@
     },
     {
       "client": "",
-      "description": "詩人・浪市すいかからの依頼で、詩二篇を透明アクリルにレーザー彫刻で透過させた制作物を製作した。",
+      "description": "浪市すいか様（詩人）からの依頼で、詩二篇を透明アクリルにレーザー彫刻で透過させた制作物を製作した。",
       "photo_url": "data/job-suika-1.jpg",
       "photos": [
         "data/job-suika-1.jpg"
       ],
       "role": "アクリル制作",
       "source": "本人のX投稿 2020-03-04（「浪市すいかさんの二篇の詩を透過させていただきました。ご依頼ありがとうございました！」、写真1点を使用）。詩人・浪市すいかからの依頼による制作。クライアントは個人のため、JSONのclientは空欄とし、HTMLでもクライアント行を表示しない。",
-      "title": "浪市すいかの詩のアクリル制作",
+      "title": "浪市すいか様の詩のアクリル制作",
       "year": 2020,
       "title_en": "Acrylic Production of Poems by Suika Namiichi",
       "title_zh": "浪市すいか诗歌的亚克力制作",
@@ -262,7 +262,7 @@
     },
     {
       "client": "",
-      "description": "ネオ幕府アキノリ党のアキノリ将軍未満からの依頼で制作した兜。正式名称は透過合成樹脂亀甲筋兜「そらびかり」で、オールクリアの素材で制作し、2023年8月に納品した。ネオ幕府のYouTubeチャンネルで紹介動画「サイバー兜の解説──ネオ幕府と芸術」が公開されている。",
+      "description": "アキノリ将軍未満（ネオ幕府アキノリ党）からの依頼で制作した兜。正式名称は透過合成樹脂亀甲筋兜「そらびかり」で、オールクリアの素材で制作し、2023年8月に納品した。ネオ幕府のYouTubeチャンネルで紹介動画「サイバー兜の解説──ネオ幕府と芸術」が公開されている。",
       "photo_url": "data/job-kabuto-1.jpg",
       "photos": [
         "data/job-kabuto-1.jpg",
@@ -282,7 +282,7 @@
     },
     {
       "client": "",
-      "description": "作家kuuaからの依頼で、個展「生前葬」に合わせてクリアピンクの御位牌を製作した。会場にも展示された。",
+      "description": "kuua様（イラストレーター）からの依頼で、個展「生前葬」に合わせてクリアピンクの御位牌を製作した。会場にも展示された。",
       "photo_url": "data/job-kuua-ihai-1.jpg",
       "photos": [
         "data/job-kuua-ihai-1.jpg",
@@ -319,7 +319,7 @@
     },
     {
       "client": "",
-      "description": "岡本健作（アーティスト）のレシピ本ZINE『絵描きメシ』（2024-05-18発行）の編集・製本・装丁監修を担当。岡本健作による13レシピを収録。表紙はキャンバス布に絵の具で一点ずつ描かれた手描き仕様で、布製のタイトルタグと金属リング綴じによる手製本。素材は絵の具、キャンバス布、ボール紙、画用紙、金具（製品ラベル記載）。本人が「絵画作品とZINEのちょうど真ん中くらいの少し特別感のあるプロダクトに仕上がりました」と述べている。本人いわく、編集だけでなく製本・監修までかなり深く関わった仕事（2026-12-03本人の発言）。",
+      "description": "岡本健作様（アーティスト）のレシピ本ZINE『絵描きメシ』（2024-05-18発行）の編集・製本・装丁監修を担当。岡本健作様（アーティスト）による13レシピを収録。表紙はキャンバス布に絵の具で一点ずつ描かれた手描き仕様で、布製のタイトルタグと金属リング綴じによる手製本。素材は絵の具、キャンバス布、ボール紙、画用紙、金具（製品ラベル記載）。本人が「絵画作品とZINEのちょうど真ん中くらいの少し特別感のあるプロダクトに仕上がりました」と述べている。本人いわく、編集だけでなく製本・監修までかなり深く関わった仕事（2026-12-03本人の発言）。",
       "photo_url": "data/job-egakimeshi-1.jpg",
       "role": "編集・製本・装丁監修",
       "source": "本人のX投稿 2024-05-18（「【ZINEを編集しました】画家によるレシピ本、岡本健作著『絵描きメシ』の編集&装丁監修をしました」、https://x.com/kiyunamura/status/1791738221443137930）。画像3点は同投稿の写真を原寸で取得しdata/に保存（1点目＝パッケージ状態の完成品、発行日ラベルに2024年5月18日と記載。2点目＝開いた状態の中面・タイトルページ。3点目＝完成品の集合写真）。仕様（素材・発行日）は製品ラベルの記載による。製本への関与は本人の発言（2026-12-03「かなり編集とか製本とか監修した」）による。元の画像URL: https://pbs.twimg.com/media/GN2IaRMWgAEYzZ_.jpg / https://pbs.twimg.com/media/GN2IaROWsAAznBX.jpg / https://pbs.twimg.com/media/GN2IaROW0AEjUI-.jpg",
@@ -380,23 +380,23 @@
     },
     {
       "client": "",
-      "description": "からんころんの「poolside sanatorium」のロゴをネオンサインとして製作した。",
+      "description": "からんころんちゃん（イラストレーター）の「poolside sanatorium」のロゴをネオン風ライトとして製作した。",
       "photo_url": "data/work-karan-neon-hires.jpg",
       "photos": [
         "data/work-karan-neon-hires.jpg",
         "data/work-karan-neon-angle.jpg",
         "data/work-karan-neon-unlit.jpg"
       ],
-      "role": "ネオンサイン製作",
+      "role": "ネオン風ライト製作",
       "source": "からんころんとの合同展「404 Not Found」（2025-07-26〜27、rental gallery space albino、神戸）のために制作。写真はからんころん本人のX投稿（2025-08-04）の原寸写真で、作品アーカイブの《poolside sanatorium ロゴのネオンサイン》と同一の3点を使用。作品としても登録されているが、本人の判断により仕事履歴にも掲載。クライアントは個人のため、JSONのclientは空欄とし、HTMLでもクライアント行を表示しない。",
-      "title": "poolside sanatorium ロゴのネオンサイン製作",
+      "title": "「poolside sanatorium」ロゴのネオン風ライト製作",
       "year": 2025,
-      "title_en": "Neon Sign Production of the poolside sanatorium Logo",
-      "title_zh": "poolside sanatorium 标志霓虹灯牌制作",
-      "description_en": "A neon sign made of the logo of Karan Koron's 'poolside sanatorium'.",
-      "description_zh": "将からんころん的「poolside sanatorium」标志制作成霓虹灯牌。",
-      "role_en": "Neon Sign Production",
-      "role_zh": "霓虹灯牌制作"
+      "title_en": "Neon-Style Light Production of the poolside sanatorium Logo",
+      "title_zh": "poolside sanatorium 标志霓虹风灯制作",
+      "description_en": "A neon-style light made of the logo of Karan Koron's 'poolside sanatorium'.",
+      "description_zh": "将からんころん的「poolside sanatorium」标志制作成霓虹风灯。",
+      "role_en": "Neon-Style Light Production",
+      "role_zh": "霓虹风灯制作"
     },
     {
       "title": "OUOU廊 書籍商プレート製作",

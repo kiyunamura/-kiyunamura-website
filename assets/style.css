@@ -1462,10 +1462,12 @@
   .job-ph{margin:0;border:2px solid var(--line);background:var(--panel2)}
   /* client-work photos: shown whole at natural aspect — never cropped
      (the old 4/3 + object-fit:cover box cut the bottom off portrait
-     shots such as the dfloor cassette stand photo) */
-  .job-ph img{width:100%;height:auto}
+     shots such as the dfloor cassette stand photo). Tall portrait
+     shots are height-capped and letterboxed on the pale panel colour
+     (object-fit:contain) so they no longer stretch the card. */
+  .job-ph>img{display:block;width:100%;height:auto;max-height:460px;object-fit:contain;background:var(--bg2)}
   .job-ph-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px;align-items:start}
-  .job-ph-row img{width:100%;height:auto;border:1.5px solid var(--line-soft)}
+  .job-ph-row img{width:100%;height:auto;max-height:200px;object-fit:contain;background:var(--bg2);border:1.5px solid var(--line-soft)}
   .job-ph-row.r3{grid-template-columns:repeat(3,1fr)}
   .covers{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:12px;margin-top:16px}
   .cover{border:1.5px solid var(--line);background:var(--panel2);margin:0}
@@ -1501,7 +1503,7 @@
   .consign figcaption span{display:block;margin-top:5px;font-family:"IBM Plex Mono",monospace;font-size:11.5px;line-height:1.7;color:var(--ink-dim)}
   .consign figcaption a{color:var(--blue);font-weight:700}
   @media (max-width:820px){.consign{grid-template-columns:1fr}.consign img{height:240px}}
-  @media (max-width:820px){.job-grid{grid-template-columns:1fr}.job-cards{grid-template-columns:1fr}}
+  @media (max-width:820px){.job-grid{grid-template-columns:1fr}.job-cards{grid-template-columns:1fr}.job-ph>img{max-height:400px}}
 
   /* GRAPHIC DESIGN (inside CLIENT WORK) */
   .gd-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:38px 0 6px;padding-top:26px;border-top:2px solid var(--line)}
