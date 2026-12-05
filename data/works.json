@@ -2802,7 +2802,7 @@
       "material": "塩ビ",
       "size": null,
       "price": null,
-      "sold_out": null,
+      "sold_out": true,
       "images": [
         "https://static.camp-fire.jp/uploads/editor_uploaded_image/image/1165284/561D67D6-8887-42BB-BAB6-76D1F5902AF3.jpeg"
       ],
@@ -2976,7 +2976,7 @@
       "material": "アクリル材、ねじ",
       "size": null,
       "price": 38500,
-      "sold_out": false,
+      "sold_out": true,
       "images": [
         "https://baseec-img-mng.akamaized.net/images/item/origin/256d6df5e3cd7ec27b4870bcee7b8930.jpg",
         "https://baseec-img-mng.akamaized.net/images/item/origin/9c28eec648e503c468f1edaa8c68c222.jpg",
@@ -3013,7 +3013,7 @@
       "material": null,
       "size": null,
       "price": null,
-      "sold_out": null,
+      "sold_out": true,
       "images": [
         "data/work-touka-ju-whereabouts.jpg"
       ],
