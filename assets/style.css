@@ -1911,7 +1911,6 @@
   .viral-card .v-ph img{width:100%;height:100%;object-fit:contain;background:var(--panel);display:block;aspect-ratio:4/3}
   .viral-body{padding:16px 18px;display:flex;flex-direction:column;gap:10px;min-width:0}
   .viral-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--ink-dim)}
-  .viral-rank{font-family:var(--font-display-en);font-weight:700;color:var(--ink);font-size:15px}
   .viral-cat{border:1px solid var(--line);padding:1px 8px;color:var(--ink)}
   .viral-text{font-size:16px;line-height:1.85;white-space:pre-line;margin:0}
   .viral-stats{display:flex;flex-wrap:wrap;gap:20px;font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--ink-dim)}

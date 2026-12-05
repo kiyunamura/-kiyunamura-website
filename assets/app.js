@@ -1309,7 +1309,7 @@
       var links='<a class="btn" href="'+p.u+'" target="_blank" rel="noopener">'+esc(T("viral_on_x"))+'</a>'
         +(wid?'<a class="btn primary" href="#/work/'+wid+'">'+esc(T("viral_related"))+esc(DTitle(p.w))+' →</a>':"");
       card.innerHTML=ph+'<div class="viral-body">'
-        +'<div class="viral-top"><span class="viral-rank">No.'+(i+1)+'</span><span>'+p.d+'</span><span class="viral-cat">'+esc(p.c === "作品" ? T("cat_work") : p.c === "テキスト" ? T("cat_text") : p.c)+'</span></div>'
+        +'<div class="viral-top"><span>'+p.d+'</span><span class="viral-cat">'+esc(p.c === "作品" ? T("cat_work") : p.c === "テキスト" ? T("cat_text") : p.c)+'</span></div>'
         +'<p class="viral-text">'+esc(text)+'</p>'
         +'<div class="viral-stats"><span>'+esc(T("viral_likes"))+'<b>'+fmt(p.f)+'</b></span><span>'+esc(T("viral_reposts"))+'<b>'+fmt(p.r)+'</b></span></div>'
         +'<div class="viral-links">'+links+'</div></div>';
