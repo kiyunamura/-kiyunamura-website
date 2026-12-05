@@ -94,7 +94,10 @@
       "description_en": "A three-dimensional trophy based on a blue cursor motif. Transparent acrylic plates are layered and bolted together, with a blue cursor placed inside a pixelated cursor shape, and the words 「2026」 and 「映像作家100人」 engraved. Each recipient's name is engraved in silver (in the 「awardee name:」 field). On the sample, a placeholder name in garbled characters was engraved as a dummy. She was in charge of design and digital fabrication. 100 Japanese Film Artists is an archive project marking its 20th year in 2026.",
       "description_zh": "以蓝色光标为主题的立体奖杯。结构为透明丙烯板层叠并以螺栓固定，在像素状光标内侧配置蓝色光标，并刻印「2026」「映像作家100人」文字。以银色为每位获奖者刻名（刻在「awardee name:」栏）。样品上刻的是乱码的假名。她负责设计与数字制造。映像作家100人是2026年迎来第20年的档案项目。",
       "role_en": "Trophy Production (Design and Fabrication)",
-      "role_zh": "奖杯制作（设计・制作）"
+      "role_zh": "奖杯制作（设计・制作）",
+      "category": "特注制作",
+      "category_en": "Custom Fabrication",
+      "category_zh": "定制制作"
     },
     {
       "client": "アトリエ「空白」",
@@ -115,7 +118,10 @@
       "description_en": "Art cooperation for the open-call group exhibition 「Alice in the Land of Ice Crystals: A Story No One Knows」.",
       "description_zh": "为公开征集企划展「冰晶之国Alice ～无人知晓的故事～」提供美术协助。",
       "role_en": "Art Cooperation",
-      "role_zh": "美术协助"
+      "role_zh": "美术协助",
+      "category": "美術協力",
+      "category_en": "Art Cooperation",
+      "category_zh": "美术合作"
     },
     {
       "client": "青本舎",
@@ -133,7 +139,10 @@
       "description_en": "Contributed 「I'd Rather Be Consumed Than Not Be Consumed at All」 (p.105) under the name Kiyuchan / Chijoko. Published in the literary magazine 『Internet Great Ethics Literature Vol.2: Problem Children』 (published by Seihonsha, edited by Fukusosu Taro). Issued on January 21, 2018.",
       "description_zh": "以杞忧酱／Chijoko的名义投稿「与其不被消费，不如被消费」（p.105）。收录于文学杂志『互联网大伦理文学 第2卷 问题之子』（发行：青本舍，编辑：复素数太郎）。2018年1月21日发行。",
       "role_en": "Contribution",
-      "role_zh": "投稿"
+      "role_zh": "投稿",
+      "category": "寄稿",
+      "category_en": "Contribution",
+      "category_zh": "投稿"
     },
     {
       "client": "舞妓アンティークス（京都祇園）",
@@ -147,7 +156,10 @@
       "description_en": "Cooperation in producing a shop signboard.",
       "description_zh": "协助制作店铺招牌。",
       "role_en": "Signboard Production Cooperation",
-      "role_zh": "招牌制作协助"
+      "role_zh": "招牌制作协助",
+      "category": "看板・プレート",
+      "category_en": "Signs & Plates",
+      "category_zh": "招牌・牌匾"
     },
     {
       "title": "同人誌『メンヘラ批評 Vol.1』エッセイ「変わっていたいと不健全を夢見ることはとっても健全だ」寄稿",
@@ -165,7 +177,10 @@
       "description_en": "Contributed a short essay under the name Kiyu Namura. Published in the doujinshi 『Menhera Criticism Vol.1』 (edited by Holly Sen and Hiyori Geta) and sold at the 28th Bungaku Furima Tokyo on May 6, 2019.",
       "description_zh": "以南村杞忧的名义投稿了一篇短随笔。收录于同人志『Menhera批评 Vol.1』（ホリィ・セン、日和下駄 编），并于2019年5月6日的第28届文学Furima东京上销售。",
       "role_en": "Contribution",
-      "role_zh": "投稿"
+      "role_zh": "投稿",
+      "category": "寄稿",
+      "category_en": "Contribution",
+      "category_zh": "投稿"
     },
     {
       "title": "『インターネット大倫理文学 第3巻 インターネットの神様』エッセイ「「ちじょこ」が死んだ日」寄稿",
@@ -183,7 +198,10 @@
       "description_en": "Contributed the essay 「The Day 'Chijoko' Died」 (p.68) under the name Kiyuchan. Published in the literary magazine 『Internet Great Ethics Literature Vol.3: God of the Internet』 (published by Seihonsha, edited by Fukusosu Taro). Issued on September 9, 2018, and sold at Bungaku Furima Osaka.",
       "description_zh": "以杞忧酱的名义投稿随笔「「Chijoko」死去的那一天」（p.68）。收录于文学杂志『互联网大伦理文学 第3卷 互联网之神』（发行：青本舍，编辑：复素数太郎）。2018年9月9日发行，在文学Furima大阪销售。",
       "role_en": "Contribution",
-      "role_zh": "投稿"
+      "role_zh": "投稿",
+      "category": "寄稿",
+      "category_en": "Contribution",
+      "category_zh": "投稿"
     },
     {
       "title": "『インターネット大倫理文学 第4巻 ノット救済エンド』写真「n本分の喪失」寄稿",
@@ -201,7 +219,10 @@
       "description_en": "Contributed the photograph 「Loss Worth n Items」 (p.67) under the name Kiyu Namura. Published on the photography page of the literary magazine 『Internet Great Ethics Literature Vol.4: Not-Salvation End』 (published by Seihonsha, edited by Fukusosu Taro). Issued on May 23, 2020.",
       "description_zh": "以南村杞忧的名义投稿照片「n份的丧失」（p.67）。刊载于文学杂志『互联网大伦理文学 第4卷 非救赎结局』（发行：青本舍，编辑：复素数太郎）的照片页。2020年5月23日发行。",
       "role_en": "Contribution",
-      "role_zh": "投稿"
+      "role_zh": "投稿",
+      "category": "寄稿",
+      "category_en": "Contribution",
+      "category_zh": "投稿"
     },
     {
       "client": "",
@@ -219,7 +240,10 @@
       "description_en": "Commissioned by the poet Suika Namiichi, this piece renders two of his poems into transparent acrylic by laser engraving.",
       "description_zh": "受诗人浪市すいか委托，将其两首诗用激光雕刻透印到透明亚克力上制作的作品。",
       "role_en": "Acrylic Production",
-      "role_zh": "亚克力制作"
+      "role_zh": "亚克力制作",
+      "category": "特注制作",
+      "category_en": "Custom Fabrication",
+      "category_zh": "定制制作"
     },
     {
       "client": "カフェギャラリーきのね",
@@ -238,7 +262,10 @@
       "description_en": "Involved in producing the signboard for Cafe Gallery Kinone's new shop. A simple signboard with the logo cut out by laser processing; the owner handled the paint coloring. The cut-out parts are also placed at the entrance.",
       "description_zh": "参与制作咖啡画廊Kinone新店铺的招牌。这是一块以激光加工镂空Logo的简约招牌，涂装配色由店主负责。切割下来的部件也摆放在玄关入口处。",
       "role_en": "Signboard Production",
-      "role_zh": "招牌制作"
+      "role_zh": "招牌制作",
+      "category": "看板・プレート",
+      "category_en": "Signs & Plates",
+      "category_zh": "招牌・牌匾"
     },
     {
       "client": "テクノバーdfloor",
@@ -258,7 +285,10 @@
       "description_en": "A cassette tape stand made and delivered on commission from Techno Bar dfloor. The design features the words “Cassette Tape” and “Now Playing” throughout, and it can hold not only single tapes but also double and triple sets. Commissions for production are also accepted.",
       "description_zh": "受Techno Bar dfloor委托制作并交付的磁带架。设计上整体装饰有“Cassette Tape”和“Now Playing”字样，不仅能放单盒磁带，也能放双盒、三盒套装。也接受定制制作。",
       "role_en": "Stand Production",
-      "role_zh": "支架制作"
+      "role_zh": "支架制作",
+      "category": "店舗備品",
+      "category_en": "Store Fixtures",
+      "category_zh": "店铺用品"
     },
     {
       "client": "",
@@ -278,7 +308,10 @@
       "description_en": "A kabuto made on commission from Akinori Shogun Miman of the Neo-Bakufu Akinori Party. Its formal name is the transparent synthetic-resin kikkō-suji kabuto 'Sorabikari'; it was made entirely from clear materials and delivered in August 2023. An introduction video, 'The Cyber Kabuto Explained — Neo-Bakufu and Art', is available on Neo-Bakufu's YouTube channel.",
       "description_zh": "受新幕府アキノリ党的アキノリ将軍未満委托制作的头盔。正式名称为透过合成树脂龟甲筋兜「そらびかり」，全部使用透明材料制作，2023年8月交付。介绍视频《赛博头盔解说──新幕府与艺术》已在新幕府的YouTube频道公开。",
       "role_en": "Kabuto Production",
-      "role_zh": "头盔制作"
+      "role_zh": "头盔制作",
+      "category": "特注制作",
+      "category_en": "Custom Fabrication",
+      "category_zh": "定制制作"
     },
     {
       "client": "",
@@ -297,7 +330,10 @@
       "description_en": "Commissioned by the artist kuua, this clear-pink memorial tablet (ihai) was made for her solo exhibition 'Seizen-sō' and was displayed at the venue.",
       "description_zh": "受艺术家kuua委托，为其个展「生前葬」制作的透明粉色御位牌。也在展览会场展出。",
       "role_en": "Memorial Tablet Production",
-      "role_zh": "御位牌制作"
+      "role_zh": "御位牌制作",
+      "category": "特注制作",
+      "category_en": "Custom Fabrication",
+      "category_zh": "定制制作"
     },
     {
       "client": "カフェギャラリーきのね",
@@ -315,7 +351,10 @@
       "description_en": "Collaboration goods provided as a reward for Cafe Gallery Kinone's new shop renovation crowdfunding campaign. Socks featuring the Kinone logo; the issue label on the packaging states September 2023. She also made one-point socks with custom letter orders for the same campaign (announced February–March 2023).",
       "description_zh": "作为咖啡画廊Kinone新店铺改装众筹的回礼品提供的联名商品。印有Kinone Logo的袜子，包装上的发行标签标注为2023年9月。她还在同一众筹中制作了文字定制的单点袜子（2023年2月～3月公告）。",
       "role_en": "Collaboration Goods Production (Crowdfunding Reward)",
-      "role_zh": "联名商品制作（众筹回礼品）"
+      "role_zh": "联名商品制作（众筹回礼品）",
+      "category": "グッズ",
+      "category_en": "Goods",
+      "category_zh": "商品"
     },
     {
       "client": "",
@@ -335,7 +374,10 @@
       "description_en": "In charge of editing, binding, and design supervision for the artist Kensaku Okamoto's recipe book zine 『Ekaki Meshi』 (issued May 18, 2024), containing 13 recipes by Kensaku Okamoto. The cover is hand-painted, with each copy drawn in paint on canvas cloth, and the book is hand-bound with a cloth title tag and metal ring binding. Materials listed on the product label: paint, canvas cloth, cardboard, drawing paper, and metal fittings. The finished product sits right between a painting and a zine, with a somewhat special feel. The work involved deep involvement not only in editing but also in binding and supervision (statement from December 3, 2026).",
       "description_zh": "负责艺术家冈本健作的食谱书ZINE『画家饭』（2024年5月18日发行）的编辑、制本与装帧监修。书中收录冈本健作的13道食谱。封面为手绘规格，在画布上逐件以颜料绘制，并以布制标题标签和金属环装订手工制本。材料为颜料、画布、硬纸板、水彩纸、金属件（产品标签记载）。成品介于绘画作品与ZINE正中间，是一件略带特别感的产品。这项工作不仅涉及编辑，还深入参与了制本与监修（2026年12月3日本人发言）。",
       "role_en": "Editing, Binding, and Design Supervision",
-      "role_zh": "编辑・制本・装帧监修"
+      "role_zh": "编辑・制本・装帧监修",
+      "category": "編集・装丁監修",
+      "category_en": "Editing & Book Design Supervision",
+      "category_zh": "编辑・装帧监修"
     },
     {
       "title": "食品衛生責任者プレート製作",
@@ -356,7 +398,10 @@
       "description_en": "A black acrylic plate modeled on a food sanitation manager sign. It bears text such as 「YaMaO」 and 「June 6, Reiwa 6, No. 666」.",
       "description_zh": "仿食品卫生负责人标识的黑色丙烯牌。上面有「YaMaO」「令和6年6月6日 第666号」等文字。",
       "role_en": "Plate Production",
-      "role_zh": "牌制作"
+      "role_zh": "牌制作",
+      "category": "看板・プレート",
+      "category_en": "Signs & Plates",
+      "category_zh": "招牌・牌匾"
     },
     {
       "title": "ゆとりちゃん5周年グッズ「ゆとりちゃんのかけらキーホルダー」監修・制作協力",
@@ -376,7 +421,10 @@
       "description_en": "In charge of supervision and production cooperation for 「Yutorichan no Kakera Keychain」, the 5th anniversary goods of the bar Yutorichan in Nishitenma, Osaka. She proposed the materials, combinations, and pricing: stones from Yutorichan's walls and colorful acrylic fragments cut from offcuts, each packed into a clear pouch. Production used equipment at HONJO FACTOR.",
       "description_zh": "负责大阪西天满酒吧「Yutorichan」5周年商品「Yutorichan的碎片钥匙扣」的监修与制作协助。她提出了材料、组合与价格方案：将Yutorichan墙壁的石头与从边角料切出的彩色丙烯碎片逐件装入透明小袋。制作使用了HONJO FACTOR的设备。",
       "role_en": "Supervision and Production Cooperation",
-      "role_zh": "监修・制作协助"
+      "role_zh": "监修・制作协助",
+      "category": "グッズ",
+      "category_en": "Goods",
+      "category_zh": "商品"
     },
     {
       "client": "",
@@ -396,7 +444,10 @@
       "description_en": "A neon-style light made of the logo of Karan Koron's 'poolside sanatorium'.",
       "description_zh": "将からんころん的「poolside sanatorium」标志制作成霓虹风灯。",
       "role_en": "Neon-Style Light Production",
-      "role_zh": "霓虹风灯制作"
+      "role_zh": "霓虹风灯制作",
+      "category": "特注制作",
+      "category_en": "Custom Fabrication",
+      "category_zh": "定制制作"
     },
     {
       "title": "OUOU廊 書籍商プレート製作",
@@ -417,7 +468,10 @@
       "description_en": "Produced the secondhand dealer license sign for the art space OUOU Gallery (gallery and cafe on the 1st floor, bookshop on the 2nd floor). The sign bears the license number required to run a secondhand bookshop, and both she and OUOU Gallery call it a 「bookseller plate」. The finish resembles her usual acrylic works, and it can be installed in two ways: hung on a wall or placed on a shelf. It was installed in June 2026, ahead of the gallery's pre-opening, and placed at the front of the bookshop area.",
       "description_zh": "为艺术空间OUOU廊（1楼画廊・咖啡，2楼书店）制作了古物商许可标识。这块标识带有经营旧书店所需的许可编号，本人与OUOU廊都称之为「书籍商牌」。成品风格与她平时的丙烯作品相似，可采用挂墙与置于架上两种安装方式。2026年6月，在该廊预开业前安装，并放置在书店区域店头。",
       "role_en": "Plate Production",
-      "role_zh": "牌制作"
+      "role_zh": "牌制作",
+      "category": "看板・プレート",
+      "category_en": "Signs & Plates",
+      "category_zh": "招牌・牌匾"
     },
     {
       "title": "図面柄グッズ制作（図面アクリルキーホルダー）",
@@ -432,7 +486,10 @@
       "title_en": "Blueprint-Pattern Goods Production (Blueprint Acrylic Keychain)",
       "title_zh": "图纸图案商品制作（图纸丙烯钥匙扣）",
       "description_en": "Goods sold on consignment at 「Kiyu Agency」. Currently sold out. Although not her own work, she was involved in its production, so it is recorded in the work history.",
-      "description_zh": "在「杞忧代理店」寄售的商品。目前已售罄。虽然不是她本人的作品，但因参与了制作，故记录在工作履历中。"
+      "description_zh": "在「杞忧代理店」寄售的商品。目前已售罄。虽然不是她本人的作品，但因参与了制作，故记录在工作履历中。",
+      "category": "グッズ",
+      "category_en": "Goods",
+      "category_zh": "商品"
     },
     {
       "title": "図面柄グッズ制作（図面柄Tシャツ）",
@@ -449,7 +506,10 @@
       "title_en": "Blueprint-Pattern Goods Production (Blueprint-Pattern T-Shirt)",
       "title_zh": "图纸图案商品制作（图纸图案T恤）",
       "description_en": "Goods sold on consignment at 「Kiyu Agency」. Currently sold out. Although not her own work, she was involved in its production, so it is recorded in the work history.",
-      "description_zh": "在「杞忧代理店」寄售的商品。目前已售罄。虽然不是她本人的作品，但因参与了制作，故记录在工作履历中。"
+      "description_zh": "在「杞忧代理店」寄售的商品。目前已售罄。虽然不是她本人的作品，但因参与了制作，故记录在工作履历中。",
+      "category": "グッズ",
+      "category_en": "Goods",
+      "category_zh": "商品"
     },
     {
       "title": "図面柄グッズ制作（図面柄iPhoneケース(ノズル柄)）",
@@ -465,7 +525,10 @@
       "title_en": "Blueprint-Pattern Goods Production (Blueprint-Pattern iPhone Case (Nozzle Pattern))",
       "title_zh": "图纸图案商品制作（图纸图案iPhone手机壳（喷嘴图案））",
       "description_en": "Goods sold on consignment at 「Kiyu Agency」. Currently sold out. Although not her own work, she was involved in its production, so it is recorded in the work history.",
-      "description_zh": "在「杞忧代理店」寄售的商品。目前已售罄。虽然不是她本人的作品，但因参与了制作，故记录在工作履历中。"
+      "description_zh": "在「杞忧代理店」寄售的商品。目前已售罄。虽然不是她本人的作品，但因参与了制作，故记录在工作履历中。",
+      "category": "グッズ",
+      "category_en": "Goods",
+      "category_zh": "商品"
     }
   ]
 }

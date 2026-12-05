@@ -780,6 +780,34 @@
       });
     });
   })();
+  /* CLIENT WORK: category filter chips above the jobs list. The static
+     job articles / cards carry data-category attributes; categories are
+     by deliverable (看板・プレート / 店舗備品 / グッズ / 特注制作 /
+     美術協力 / 編集・装丁監修). The GRAPHIC guidance card and the
+     WRITINGS (寄稿) section below carry no data-category and are never
+     filtered. No per-category counts (totals-only display rule). */
+  var jobFEl=document.getElementById("jobFilters");
+  function jobCatLabel(cat){
+    var k="jobcat_"+cat, v=T(k);
+    return v===k?cat:v;
+  }
+  if(jobFEl){
+    ["all","看板・プレート","店舗備品","グッズ","特注制作","美術協力","編集・装丁監修"].forEach(function(cat,i){
+      var b=document.createElement("button");
+      b.type="button";
+      b.textContent=cat==="all"?T("all_label"):jobCatLabel(cat);
+      b.dataset.cat=cat;
+      b.setAttribute("aria-pressed", i===0?"true":"false");
+      b.addEventListener("click",function(){
+        jobFEl.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed","false");});
+        b.setAttribute("aria-pressed","true");
+        document.querySelectorAll("#view-jobs [data-category]").forEach(function(el){
+          el.style.display=(cat==="all"||el.getAttribute("data-category")===cat)?"":"none";
+        });
+      });
+      jobFEl.appendChild(b);
+    });
+  }
   /* NOW section: current exhibition flyer (main) + collabo menu (2nd image).
      Sub lines are composed from the exhibition data so they localize. */
   function exSub(x){ return x ? x.dt+"／"+(x.v||"")+(x.ci?"（"+x.ci+"）":"") : ""; }
