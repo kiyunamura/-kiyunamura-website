@@ -1529,6 +1529,9 @@
   .gd-thumbs button{border:1.5px solid var(--line-soft);background:var(--panel2);padding:0;width:44px;height:44px;cursor:pointer;line-height:0;overflow:hidden}
   .gd-thumbs button img{width:100%;height:100%;object-fit:contain;background:var(--bg2)}
   .gd-thumbs button.on{border-color:var(--ink);box-shadow:2px 2px 0 var(--line-soft)}
+  #view-graphic .gd-stage img.zoomable{cursor:zoom-in}
+  #view-graphic .gd-stage img.zoomable:hover{outline:2px solid var(--line);outline-offset:-2px}
+  #view-graphic .gd-stage img.zoomable:focus-visible{outline:2px solid var(--line);outline-offset:2px}
   .gd-body{padding:14px 18px 18px}
   .gd-body .yr{font-family:"IBM Plex Mono",monospace;color:var(--blue);font-weight:600;font-size:12.5px;letter-spacing:.06em}
   .gd-body h5{margin:3px 0 4px;font-family:var(--font-display);font-weight:400;font-size:17.5px;line-height:1.55;letter-spacing:.02em}

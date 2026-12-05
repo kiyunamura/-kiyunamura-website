@@ -1067,8 +1067,8 @@
       card.className="gd-card";
       var thumbs="";
       if(c.imgs.length>1){
-        thumbs='<div class="gd-thumbs" role="group" aria-label="画像切り替え">'
-          +c.imgs.map(function(u,i){ return '<button type="button" class="'+(i===0?"on":"")+'" data-i="'+i+'" aria-label="画像'+(i+1)+'を表示"><img src="'+u+'" alt="" loading="lazy"></button>'; }).join("")
+        thumbs='<div class="gd-thumbs" role="group" aria-label="画像を拡大表示">'
+          +c.imgs.map(function(u,i){ return '<button type="button" class="'+(i===0?"on":"")+'" data-i="'+i+'" aria-label="'+esc(Tf("job_photo_aria2", {title: c.t, i: i+1, n: c.imgs.length}))+'"><img src="'+u+'" alt="" loading="lazy"></button>'; }).join("")
           +'</div>';
       }
       var stageHtml = c.imgs.length
@@ -1081,14 +1081,27 @@
         +'<p class="desc">'+esc(c.d)+'</p>'
         +(c.items?'<div class="items"><span class="items-h">'+esc(T("gd_items_head"))+'</span><ul>'+c.items.map(function(it){ return '<li>'+esc(it)+'</li>'; }).join("")+'</ul></div>':"")
         +(c.note?'<p class="note">'+esc(c.note)+'</p>':"")+'</div>';
-      if(c.imgs.length>1){
-        var mainImg=card.querySelector(".gd-stage img");
+      if(c.imgs.length){
+        /* every image in the card (stage + thumbnails) opens the shared
+           enlarge dialog (openFlyer / flyerDlg) with the entry's full
+           image set, starting at the clicked image — the same pattern
+           as Client Work and GD-02 (artist request, 2026-12-05: the
+           GD-05 images were not clickable). notesMap is {} so no
+           per-photo captions appear. */
+        var gdSub=c.y? Tf("flyer_sub_nk", {y: c.y}) : "";
+        var gdGalHead='<span class="mono">'+esc(LANG === "en" ? "GALLERY" : T("dlg_photos_head"))+'</span>PHOTOS';
+        function openGd(i){ openFlyer(c.t, gdSub, c.imgs, i, "COMMISSIONED DESIGN", {}, gdGalHead); }
+        var stageImg=card.querySelector(".gd-stage img");
+        if(stageImg){
+          stageImg.classList.add("zoomable");
+          stageImg.setAttribute("role","button");
+          stageImg.setAttribute("tabindex","0");
+          stageImg.setAttribute("aria-label", c.imgs.length>1 ? Tf("job_photo_aria2", {title: c.t, i: 1, n: c.imgs.length}) : Tf("job_photo_aria1", {title: c.t}));
+          stageImg.addEventListener("click",function(){ openGd(0); });
+          stageImg.addEventListener("keydown",function(e){ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); openGd(0); } });
+        }
         card.querySelectorAll(".gd-thumbs button").forEach(function(b){
-          b.addEventListener("click",function(){
-            var i=Number(b.getAttribute("data-i"));
-            mainImg.src=c.imgs[i]; mainImg.alt=c.alts[i];
-            card.querySelectorAll(".gd-thumbs button").forEach(function(x){ x.classList.toggle("on", x===b); });
-          });
+          b.addEventListener("click",function(){ openGd(Number(b.getAttribute("data-i"))); });
         });
       }
       gdEl.appendChild(card);
