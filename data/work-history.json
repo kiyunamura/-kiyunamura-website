@@ -243,6 +243,26 @@
       "role_zh": "支架制作"
     },
     {
+      "client": "",
+      "description": "アキノリ将軍未満からの依頼で制作した兜。正式名称は透過合成樹脂亀甲筋兜「そらびかり」で、オールクリアの素材で制作し、2023年8月に納品した。",
+      "photo_url": "data/job-kabuto-1.jpg",
+      "photos": [
+        "data/job-kabuto-1.jpg",
+        "data/job-kabuto-2.jpg",
+        "data/job-kabuto-3.jpg"
+      ],
+      "role": "兜製作",
+      "source": "本人のX投稿 2023-08-17（納品報告、写真3点すべてを使用）。2022年末にアキノリ将軍未満から対面で依頼を受けて制作。正式名称は透過合成樹脂亀甲筋兜「そらびかり」。公式投稿の1件では「六角筋兜」と表記されているが、表記ゆれのため記録のみとし、表示は亀甲筋兜で統一。クライアントは個人のため、JSONのclientは空欄とし、HTMLでもクライアント行を表示しない。",
+      "title": "アキノリ将軍未満の兜「そらびかり」製作",
+      "year": 2023,
+      "title_en": "Kabuto 'Sorabikari' for Akinori Shogun Miman",
+      "title_zh": "为アキノリ将軍未満制作头盔「そらびかり」",
+      "description_en": "A kabuto made on commission from Akinori Shogun Miman. Its formal name is the transparent synthetic-resin kikkō-suji kabuto 'Sorabikari'; it was made entirely from clear materials and delivered in August 2023.",
+      "description_zh": "受アキノリ将軍未満委托制作的头盔。正式名称为透过合成树脂龟甲筋兜「そらびかり」，全部使用透明材料制作，2023年8月交付。",
+      "role_en": "Kabuto Production",
+      "role_zh": "头盔制作"
+    },
+    {
       "client": "カフェギャラリーきのね",
       "description": "カフェギャラリーきのねの新店舗改装クラウドファンディングの返礼品として提供されたコラボグッズ。きのねのロゴをあしらったソックスで、パッケージの発行ラベルには2023年9月と記載。本人は同クラファンで文字オーダーのワンポイントソックス制作も実施した（2023-02〜03告知）。",
       "photo_url": "data/job-kinone-socks-2.jpg",
