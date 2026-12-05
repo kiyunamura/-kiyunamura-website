@@ -204,6 +204,24 @@
       "role_zh": "投稿"
     },
     {
+      "client": "",
+      "description": "詩人・浪市すいかからの依頼で、詩二篇を透明アクリルにレーザー彫刻で透過させた制作物を製作した。",
+      "photo_url": "data/job-suika-1.jpg",
+      "photos": [
+        "data/job-suika-1.jpg"
+      ],
+      "role": "アクリル制作",
+      "source": "本人のX投稿 2020-03-04（「浪市すいかさんの二篇の詩を透過させていただきました。ご依頼ありがとうございました！」、写真1点を使用）。詩人・浪市すいかからの依頼による制作。クライアントは個人のため、JSONのclientは空欄とし、HTMLでもクライアント行を表示しない。",
+      "title": "浪市すいかの詩のアクリル制作",
+      "year": 2020,
+      "title_en": "Acrylic Production of Poems by Suika Namiichi",
+      "title_zh": "浪市すいか诗歌的亚克力制作",
+      "description_en": "Commissioned by the poet Suika Namiichi, this piece renders two of his poems into transparent acrylic by laser engraving.",
+      "description_zh": "受诗人浪市すいか委托，将其两首诗用激光雕刻透印到透明亚克力上制作的作品。",
+      "role_en": "Acrylic Production",
+      "role_zh": "亚克力制作"
+    },
+    {
       "client": "カフェギャラリーきのね",
       "description": "カフェギャラリーきのね新店舗の看板制作に携わった。レーザー加工でロゴを抜き加工したシンプルな看板で、塗装のカラーリングはオーナーに任せた。切り抜いてできたパーツも玄関口に置かれている。",
       "photo_url": "data/job-kinone-sign-full.jpg",
@@ -261,6 +279,25 @@
       "description_zh": "受アキノリ将軍未満委托制作的头盔。正式名称为透过合成树脂龟甲筋兜「そらびかり」，全部使用透明材料制作，2023年8月交付。",
       "role_en": "Kabuto Production",
       "role_zh": "头盔制作"
+    },
+    {
+      "client": "",
+      "description": "作家kuuaからの依頼で、個展「生前葬」に合わせてクリアピンクの御位牌を製作した。会場にも展示された。",
+      "photo_url": "data/job-kuua-ihai-1.jpg",
+      "photos": [
+        "data/job-kuua-ihai-1.jpg",
+        "data/job-kuua-ihai-2.jpg"
+      ],
+      "role": "御位牌製作",
+      "source": "本人のX投稿 2023-03-28（写真2点を使用。1点目＝御位牌本体、2点目＝個展「生前葬」の会場での展示風景）。作家kuuaからの依頼で、個展のテーマ「生前葬」に合わせて製作。クライアントは個人のため、JSONのclientは空欄とし、HTMLでもクライアント行を表示しない。",
+      "title": "kuuaのクリアピンク御位牌 製作",
+      "year": 2023,
+      "title_en": "Clear-Pink Memorial Tablet for kuua",
+      "title_zh": "为kuua制作透明粉色御位牌",
+      "description_en": "Commissioned by the artist kuua, this clear-pink memorial tablet (ihai) was made for her solo exhibition 'Seizen-sō' and was displayed at the venue.",
+      "description_zh": "受艺术家kuua委托，为其个展「生前葬」制作的透明粉色御位牌。也在展览会场展出。",
+      "role_en": "Memorial Tablet Production",
+      "role_zh": "御位牌制作"
     },
     {
       "client": "カフェギャラリーきのね",
@@ -340,6 +377,26 @@
       "description_zh": "负责大阪西天满酒吧「Yutorichan」5周年商品「Yutorichan的碎片钥匙扣」的监修与制作协助。她提出了材料、组合与价格方案：将Yutorichan墙壁的石头与从边角料切出的彩色丙烯碎片逐件装入透明小袋。制作使用了HONJO FACTOR的设备。",
       "role_en": "Supervision and Production Cooperation",
       "role_zh": "监修・制作协助"
+    },
+    {
+      "client": "",
+      "description": "からんころんの「poolside sanatorium」のロゴをネオンサインとして製作した。",
+      "photo_url": "data/work-karan-neon-hires.jpg",
+      "photos": [
+        "data/work-karan-neon-hires.jpg",
+        "data/work-karan-neon-angle.jpg",
+        "data/work-karan-neon-unlit.jpg"
+      ],
+      "role": "ネオンサイン製作",
+      "source": "からんころんとの合同展「404 Not Found」（2025-07-26〜27、rental gallery space albino、神戸）のために制作。写真はからんころん本人のX投稿（2025-08-04）の原寸写真で、作品アーカイブの《poolside sanatorium ロゴのネオンサイン》と同一の3点を使用。作品としても登録されているが、本人の判断により仕事履歴にも掲載。クライアントは個人のため、JSONのclientは空欄とし、HTMLでもクライアント行を表示しない。",
+      "title": "poolside sanatorium ロゴのネオンサイン製作",
+      "year": 2025,
+      "title_en": "Neon Sign Production of the poolside sanatorium Logo",
+      "title_zh": "poolside sanatorium 标志霓虹灯牌制作",
+      "description_en": "A neon sign made of the logo of Karan Koron's 'poolside sanatorium'.",
+      "description_zh": "将からんころん的「poolside sanatorium」标志制作成霓虹灯牌。",
+      "role_en": "Neon Sign Production",
+      "role_zh": "霓虹灯牌制作"
     },
     {
       "title": "OUOU廊 書籍商プレート製作",

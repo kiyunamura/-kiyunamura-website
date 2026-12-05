@@ -752,7 +752,9 @@
   /* CLIENT WORK: every photo in the job cards opens the same enlarge
      dialog (flyerDlg / openFlyer), grouped per card in DOM order.
      notesMap is {} so no per-photo captions appear.
-     (19 job entries as of 2026-12-05, incl. the kabuto 'Sorabikari'.) */
+     (22 job entries as of 2026-12-05, incl. the kabuto 'Sorabikari',
+     the Suika Namiichi acrylic poems, the kuua clear-pink ihai, and
+     the poolside sanatorium neon sign.) */
   (function(){
     var jobsView=document.getElementById("view-jobs");
     if(!jobsView) return;
