@@ -1116,16 +1116,19 @@
       if(o.sec==="meishi"){
         /* her own business cards (section: "meishi" in design-work.json,
            added 2026-12-05 at the artist's request, between the solo and
-           group DM subsections): the images live on the entry itself,
-           not in the exhibition visuals. No year is shown — the two
-           photos are from different years (2019 / 2021) — and the
-           notes map is {} so no captions appear. */
+           group DM subsections): the images live on the entries
+           themselves, not in the exhibition visuals. One entry per
+           design, titled by year ("2019年制作" / "2020年制作" — split
+           2026-12-05 after the artist pointed out they are different
+           cards); each card shows its
+           year like the flyer cards, and the notes map is {} so no
+           captions appear. */
         if(!ownMeishiEl || !o.imgs || !o.imgs.length) return;
         var mb=document.createElement("button");
         mb.type="button"; mb.className="gd-flyer";
         mb.setAttribute("aria-label", o.td || o.t);
         mb.innerHTML='<span class="stage"><img src="'+o.imgs[0]+'" alt="'+esc(o.td || o.t)+'" loading="lazy"></span>'
-          +'<span class="cap"><span class="tt">'+esc(o.td || o.t)+'</span></span>';
+          +'<span class="cap">'+(o.y? '<b>'+o.y+'</b>': "")+'<span class="tt">'+esc(o.td || o.t)+'</span></span>';
         mb.addEventListener("click",function(){ openFlyer(o.td || o.t, "", o.imgs, 0, "BUSINESS CARDS", {}, '<span class="mono">'+esc(LANG === "en" ? "GALLERY" : T("dlg_photos_head"))+'</span>PHOTOS'); });
         ownMeishiEl.appendChild(mb);
         return;
