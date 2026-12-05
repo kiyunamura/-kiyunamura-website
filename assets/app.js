@@ -1284,8 +1284,9 @@
     document.title = DT(w)+T("work_title_suffix");
   }
 
-  /* viral posts: top 30 of the artist's own X posts by likes, from the X archive
-     export (viral-tweets.json, 2026-12-03). Photos are self-hosted copies of the
+  /* viral posts: 40 of the artist's own X posts from the X archive export
+     (viral-tweets.json; rebuilt 2026-12-05) — the top 30 work posts and top 10
+     text posts by likes, merged in descending order of likes. Photos are the
      posts' attached images. Counts are the values recorded in the archive export.
      Fields: d date / t text / f likes / r reposts / u post URL / im photo /
      w related work title (exact match in WORKS_ALL) / c category. */
