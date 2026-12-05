@@ -782,7 +782,7 @@
   })();
   /* CLIENT WORK: category filter chips above the jobs list. The static
      job articles / cards carry data-category attributes; categories are
-     by deliverable (看板・プレート / 店舗備品 / グッズ / 特注制作 /
+     by deliverable (店舗備品製作 / グッズ製作 / 特注製作 /
      美術協力 / 編集・装丁監修). The GRAPHIC guidance card and the
      WRITINGS (寄稿) section below carry no data-category and are never
      filtered. No per-category counts (totals-only display rule). */
@@ -792,7 +792,7 @@
     return v===k?cat:v;
   }
   if(jobFEl){
-    ["all","看板・プレート","店舗備品","グッズ","特注制作","美術協力","編集・装丁監修"].forEach(function(cat,i){
+    ["all","店舗備品製作","グッズ製作","特注製作","美術協力","編集・装丁監修"].forEach(function(cat,i){
       var b=document.createElement("button");
       b.type="button";
       b.textContent=cat==="all"?T("all_label"):jobCatLabel(cat);

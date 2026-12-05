@@ -95,7 +95,7 @@
       "description_zh": "以蓝色光标为主题的立体奖杯。结构为透明丙烯板层叠并以螺栓固定，在像素状光标内侧配置蓝色光标，并刻印「2026」「映像作家100人」文字。以银色为每位获奖者刻名（刻在「awardee name:」栏）。样品上刻的是乱码的假名。她负责设计与数字制造。映像作家100人是2026年迎来第20年的档案项目。",
       "role_en": "Trophy Production (Design and Fabrication)",
       "role_zh": "奖杯制作（设计・制作）",
-      "category": "特注制作",
+      "category": "特注製作",
       "category_en": "Custom Fabrication",
       "category_zh": "定制制作"
     },
@@ -157,9 +157,9 @@
       "description_zh": "协助制作店铺招牌。",
       "role_en": "Signboard Production Cooperation",
       "role_zh": "招牌制作协助",
-      "category": "看板・プレート",
-      "category_en": "Signs & Plates",
-      "category_zh": "招牌・牌匾"
+      "category": "店舗備品製作",
+      "category_en": "Store Fixture Production",
+      "category_zh": "店铺用品制作"
     },
     {
       "title": "同人誌『メンヘラ批評 Vol.1』エッセイ「変わっていたいと不健全を夢見ることはとっても健全だ」寄稿",
@@ -241,7 +241,7 @@
       "description_zh": "受诗人浪市すいか委托，将其两首诗用激光雕刻透印到透明亚克力上制作的作品。",
       "role_en": "Acrylic Production",
       "role_zh": "亚克力制作",
-      "category": "特注制作",
+      "category": "特注製作",
       "category_en": "Custom Fabrication",
       "category_zh": "定制制作"
     },
@@ -263,9 +263,9 @@
       "description_zh": "参与制作咖啡画廊Kinone新店铺的招牌。这是一块以激光加工镂空Logo的简约招牌，涂装配色由店主负责。切割下来的部件也摆放在玄关入口处。",
       "role_en": "Signboard Production",
       "role_zh": "招牌制作",
-      "category": "看板・プレート",
-      "category_en": "Signs & Plates",
-      "category_zh": "招牌・牌匾"
+      "category": "店舗備品製作",
+      "category_en": "Store Fixture Production",
+      "category_zh": "店铺用品制作"
     },
     {
       "client": "テクノバーdfloor",
@@ -286,9 +286,9 @@
       "description_zh": "受Techno Bar dfloor委托制作并交付的磁带架。设计上整体装饰有“Cassette Tape”和“Now Playing”字样，不仅能放单盒磁带，也能放双盒、三盒套装。也接受定制制作。",
       "role_en": "Stand Production",
       "role_zh": "支架制作",
-      "category": "店舗備品",
-      "category_en": "Store Fixtures",
-      "category_zh": "店铺用品"
+      "category": "店舗備品製作",
+      "category_en": "Store Fixture Production",
+      "category_zh": "店铺用品制作"
     },
     {
       "client": "",
@@ -309,7 +309,7 @@
       "description_zh": "受新幕府アキノリ党的アキノリ将軍未満委托制作的头盔。正式名称为透过合成树脂龟甲筋兜「そらびかり」，全部使用透明材料制作，2023年8月交付。介绍视频《赛博头盔解说──新幕府与艺术》已在新幕府的YouTube频道公开。",
       "role_en": "Kabuto Production",
       "role_zh": "头盔制作",
-      "category": "特注制作",
+      "category": "特注製作",
       "category_en": "Custom Fabrication",
       "category_zh": "定制制作"
     },
@@ -331,7 +331,7 @@
       "description_zh": "受艺术家kuua委托，为其个展「生前葬」制作的透明粉色御位牌。也在展览会场展出。",
       "role_en": "Memorial Tablet Production",
       "role_zh": "御位牌制作",
-      "category": "特注制作",
+      "category": "特注製作",
       "category_en": "Custom Fabrication",
       "category_zh": "定制制作"
     },
@@ -352,9 +352,9 @@
       "description_zh": "作为咖啡画廊Kinone新店铺改装众筹的回礼品提供的联名商品。印有Kinone Logo的袜子，包装上的发行标签标注为2023年9月。她还在同一众筹中制作了文字定制的单点袜子（2023年2月～3月公告）。",
       "role_en": "Collaboration Goods Production (Crowdfunding Reward)",
       "role_zh": "联名商品制作（众筹回礼品）",
-      "category": "グッズ",
-      "category_en": "Goods",
-      "category_zh": "商品"
+      "category": "グッズ製作",
+      "category_en": "Goods Production",
+      "category_zh": "商品制作"
     },
     {
       "client": "",
@@ -399,9 +399,9 @@
       "description_zh": "仿食品卫生负责人标识的黑色丙烯牌。上面有「YaMaO」「令和6年6月6日 第666号」等文字。",
       "role_en": "Plate Production",
       "role_zh": "牌制作",
-      "category": "看板・プレート",
-      "category_en": "Signs & Plates",
-      "category_zh": "招牌・牌匾"
+      "category": "店舗備品製作",
+      "category_en": "Store Fixture Production",
+      "category_zh": "店铺用品制作"
     },
     {
       "title": "ゆとりちゃん5周年グッズ「ゆとりちゃんのかけらキーホルダー」監修・制作協力",
@@ -422,9 +422,9 @@
       "description_zh": "负责大阪西天满酒吧「Yutorichan」5周年商品「Yutorichan的碎片钥匙扣」的监修与制作协助。她提出了材料、组合与价格方案：将Yutorichan墙壁的石头与从边角料切出的彩色丙烯碎片逐件装入透明小袋。制作使用了HONJO FACTOR的设备。",
       "role_en": "Supervision and Production Cooperation",
       "role_zh": "监修・制作协助",
-      "category": "グッズ",
-      "category_en": "Goods",
-      "category_zh": "商品"
+      "category": "グッズ製作",
+      "category_en": "Goods Production",
+      "category_zh": "商品制作"
     },
     {
       "client": "",
@@ -445,7 +445,7 @@
       "description_zh": "将からんころん的「poolside sanatorium」标志制作成霓虹风灯。",
       "role_en": "Neon-Style Light Production",
       "role_zh": "霓虹风灯制作",
-      "category": "特注制作",
+      "category": "特注製作",
       "category_en": "Custom Fabrication",
       "category_zh": "定制制作"
     },
@@ -469,9 +469,9 @@
       "description_zh": "为艺术空间OUOU廊（1楼画廊・咖啡，2楼书店）制作了古物商许可标识。这块标识带有经营旧书店所需的许可编号，本人与OUOU廊都称之为「书籍商牌」。成品风格与她平时的丙烯作品相似，可采用挂墙与置于架上两种安装方式。2026年6月，在该廊预开业前安装，并放置在书店区域店头。",
       "role_en": "Plate Production",
       "role_zh": "牌制作",
-      "category": "看板・プレート",
-      "category_en": "Signs & Plates",
-      "category_zh": "招牌・牌匾"
+      "category": "店舗備品製作",
+      "category_en": "Store Fixture Production",
+      "category_zh": "店铺用品制作"
     },
     {
       "title": "図面柄グッズ制作（図面アクリルキーホルダー）",
@@ -487,9 +487,9 @@
       "title_zh": "图纸图案商品制作（图纸丙烯钥匙扣）",
       "description_en": "Goods sold on consignment at 「Kiyu Agency」. Currently sold out. Although not her own work, she was involved in its production, so it is recorded in the work history.",
       "description_zh": "在「杞忧代理店」寄售的商品。目前已售罄。虽然不是她本人的作品，但因参与了制作，故记录在工作履历中。",
-      "category": "グッズ",
-      "category_en": "Goods",
-      "category_zh": "商品"
+      "category": "グッズ製作",
+      "category_en": "Goods Production",
+      "category_zh": "商品制作"
     },
     {
       "title": "図面柄グッズ制作（図面柄Tシャツ）",
@@ -507,9 +507,9 @@
       "title_zh": "图纸图案商品制作（图纸图案T恤）",
       "description_en": "Goods sold on consignment at 「Kiyu Agency」. Currently sold out. Although not her own work, she was involved in its production, so it is recorded in the work history.",
       "description_zh": "在「杞忧代理店」寄售的商品。目前已售罄。虽然不是她本人的作品，但因参与了制作，故记录在工作履历中。",
-      "category": "グッズ",
-      "category_en": "Goods",
-      "category_zh": "商品"
+      "category": "グッズ製作",
+      "category_en": "Goods Production",
+      "category_zh": "商品制作"
     },
     {
       "title": "図面柄グッズ制作（図面柄iPhoneケース(ノズル柄)）",
@@ -526,9 +526,9 @@
       "title_zh": "图纸图案商品制作（图纸图案iPhone手机壳（喷嘴图案））",
       "description_en": "Goods sold on consignment at 「Kiyu Agency」. Currently sold out. Although not her own work, she was involved in its production, so it is recorded in the work history.",
       "description_zh": "在「杞忧代理店」寄售的商品。目前已售罄。虽然不是她本人的作品，但因参与了制作，故记录在工作履历中。",
-      "category": "グッズ",
-      "category_en": "Goods",
-      "category_zh": "商品"
+      "category": "グッズ製作",
+      "category_en": "Goods Production",
+      "category_zh": "商品制作"
     }
   ]
 }
