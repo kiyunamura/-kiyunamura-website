@@ -1055,8 +1055,9 @@
      市民グループの集会 / グループ展主催者 were also dropped at the
      artist's request, 2026-12-03). The flyer's design credit is
      confirmed by the artist (2026-12-03); only the name is withheld.
-     (The 2018 「赤信号の真ん中で」 DM was removed from GD-04 at
-     the artist's request, 2026-12-04; it remains in GD-01's group
+     (The 2018 「赤信号の真ん中で」 DM was removed from the
+     commissions section (GD-05; GD-04 until 2026-12-05) at the
+     artist's request, 2026-12-04; it remains in GD-01's group
      subsection, since she exhibited in it.) */
   var DESIGN_COMMISSIONS=window.__D.DESIGN_COMMISSIONS;
   var gdEl=document.getElementById("gdCommissions");
@@ -1105,32 +1106,35 @@
      for the exhibition history only. GD-01 is split into subsections
      (artist, 2026-12-03): solo shows go to #gdOwnFlyersSolo, group /
      two-person shows (section: "group" in design-work.json) go to
-     #gdOwnFlyersGroup. Between them sits her own business cards
-     (section: "meishi", added 2026-12-05) in #gdOwnFlyersMeishi. */
+     #gdOwnFlyersGroup. Her own business cards (section: "meishi",
+     added 2026-12-05) were first placed between the two subsections,
+     then moved the same day into their own section GD-02
+     (#gdBusinessCards) directly after GD-01. */
   var OWN_FLYERS=window.__D.OWN_FLYERS;
   var ownSoloEl=document.getElementById("gdOwnFlyersSolo");
   var ownGroupEl=document.getElementById("gdOwnFlyersGroup");
-  var ownMeishiEl=document.getElementById("gdOwnFlyersMeishi");
+  var ownCardsEl=document.getElementById("gdBusinessCards");
   if(ownSoloEl&&ownGroupEl){
     OWN_FLYERS.forEach(function(o){
       if(o.sec==="meishi"){
         /* her own business cards (section: "meishi" in design-work.json,
-           added 2026-12-05 at the artist's request, between the solo and
-           group DM subsections): the images live on the entries
-           themselves, not in the exhibition visuals. One entry per
-           design, titled by year ("2019年制作" / "2020年制作" — split
-           2026-12-05 after the artist pointed out they are different
-           cards); each card shows its
-           year like the flyer cards, and the notes map is {} so no
+           added 2026-12-05 at the artist's request; first placed between
+           the solo and group DM subsections, then moved the same day
+           into their own section GD-02, rendered into #gdBusinessCards):
+           the images live on the entries themselves, not in the
+           exhibition visuals. One entry per design, titled by year
+           ("2019年制作" / "2020年制作" — split 2026-12-05 after the
+           artist pointed out they are different cards); each card shows
+           its year like the flyer cards, and the notes map is {} so no
            captions appear. */
-        if(!ownMeishiEl || !o.imgs || !o.imgs.length) return;
+        if(!ownCardsEl || !o.imgs || !o.imgs.length) return;
         var mb=document.createElement("button");
         mb.type="button"; mb.className="gd-flyer";
         mb.setAttribute("aria-label", o.td || o.t);
         mb.innerHTML='<span class="stage"><img src="'+o.imgs[0]+'" alt="'+esc(o.td || o.t)+'" loading="lazy"></span>'
           +'<span class="cap">'+(o.y? '<b>'+o.y+'</b>': "")+'<span class="tt">'+esc(o.td || o.t)+'</span></span>';
         mb.addEventListener("click",function(){ openFlyer(o.td || o.t, "", o.imgs, 0, "BUSINESS CARDS", {}, '<span class="mono">'+esc(LANG === "en" ? "GALLERY" : T("dlg_photos_head"))+'</span>PHOTOS'); });
-        ownMeishiEl.appendChild(mb);
+        ownCardsEl.appendChild(mb);
         return;
       }
       if(!exMain(o.t)) return;
