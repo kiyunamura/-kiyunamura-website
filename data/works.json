@@ -2976,7 +2976,7 @@
       "material": "アクリル材、ねじ",
       "size": null,
       "price": 38500,
-      "sold_out": true,
+      "sold_out": false,
       "images": [
         "https://baseec-img-mng.akamaized.net/images/item/origin/256d6df5e3cd7ec27b4870bcee7b8930.jpg",
         "https://baseec-img-mng.akamaized.net/images/item/origin/9c28eec648e503c468f1edaa8c68c222.jpg",
@@ -2997,7 +2997,7 @@
       "aliases": [
         "16220-2575141式透過機関銃"
       ],
-      "note": "CAMPFIRE「南村杞憂制作生活支援」のリターン「16220-2575141式透過機関銃」と同一作品（本人が同一と確認 2026-12-03）。",
+      "note": "CAMPFIRE「南村杞憂制作生活支援」のリターン「16220-2575141式透過機関銃」と同一作品（本人が同一と確認 2026-12-03）。CAMPFIREリターン分は完売だが、BASE販売分は在庫あり（本人確認 2026-12-05）。",
       "form": "作品",
       "title_en": "《Transparent Machine Gun》(2020)",
       "title_zh": "《透明机关枪》(2020)",
