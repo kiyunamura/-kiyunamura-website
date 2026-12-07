@@ -1726,6 +1726,9 @@
   .flyer-stmt{margin-top:20px;border-top:1.5px solid var(--line-soft);padding-top:14px}
   /* flyer dialog: short factual display note (exhibitions.json display_note) */
   .flyer-exnote{margin:16px 0 0;font-size:14px;line-height:1.85;color:var(--ink-dim)}
+  .flyer-exlink{margin:16px 0 0;font-size:14px;line-height:1.85}
+  .flyer-exlink a{color:var(--blue);font-weight:600}
+  .ex-list .ex-link{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--blue);font-weight:600;white-space:nowrap}
   .flyer-stmt-body p{font-size:14.5px;line-height:1.95;margin:0 0 1em;text-align:justify}
   .flyer-stmt-body p:last-child{margin-bottom:0}
   .fg-title{margin:0 0 10px;font-family:var(--font-display-en);font-weight:700;font-size:15px;letter-spacing:.03em}

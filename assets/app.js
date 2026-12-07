@@ -626,6 +626,11 @@
      entries' notes are internal records and stay off the page. */
   var EX_NOTES={};
   EXHIBITIONS_ALL.forEach(function(x){ if(x.dn) EX_NOTES[x.t]=x.dn; });
+  /* per-exhibition detail URL (exhibitions.json `url`, via loader's u
+     field): shown as a 「詳細 ↗」 link in the flyer/detail dialog and
+     in the list rows, only for entries that carry one. */
+  var EX_URLS={};
+  EXHIBITIONS_ALL.forEach(function(x){ if(x.u) EX_URLS[x.t]=x.u; });
   /* GRAPHIC (GD-01) design-only image subsets + their dialog notes
      (built in loader.js from exhibition-visuals.json graphic_images):
      venue scenes / work photos stay in the exhibition history only */
@@ -744,6 +749,20 @@
         exNoteEl.style.display="none";
       }
     }
+    /* detail link: only for exhibitions carrying a `url` in
+       exhibitions.json (EX_URLS) */
+    var exLinkEl=document.getElementById("flyerExLink");
+    if(exLinkEl){
+      var exLink=EX_URLS[title];
+      if(exLink){
+        var exLinkA=exLinkEl.querySelector("a");
+        exLinkA.href=exLink;
+        exLinkA.textContent=T("ex_detail_link");
+        exLinkEl.style.display="";
+      }else{
+        exLinkEl.style.display="none";
+      }
+    }
     show(start||0);
     if(flyerDlg.showModal) flyerDlg.showModal();
   }
@@ -843,7 +862,7 @@
     li.innerHTML='<span class="yr">'+x.yr+'</span><span class="dt">'+x.dt+'</span>'
       +'<span class="tt'+(hasFlyer?" tt-flex":"")+'">'
       +(hasFlyer?'<span class="ex-thumb-slot"></span>':"")
-      +'<span>'+esc(x.ttd || x.tt)+(place?' <span class="vn">'+place+'</span>':'')+'</span></span>'
+      +'<span>'+esc(x.ttd || x.tt)+(place?' <span class="vn">'+place+'</span>':'')+(x.u?' <a class="ex-link" href="'+x.u+'" target="_blank" rel="noopener">'+esc(T("ex_detail_link"))+'</a>':'')+'</span></span>'
       +'<span class="tp">'+x.tp+'</span>';
     if(hasFlyer) li.querySelector(".ex-thumb-slot").replaceWith(exThumb(x.tt, x.dt+"／"+(x.vn||"")+(x.city?"（"+x.city+"）":"")));
     return li;
@@ -855,7 +874,7 @@
      2026-11-07 インターネットやめろ → 2026-10-02 Tokyo Contemporary / tagboat */
   var el=document.getElementById("exList");
   EXHIBITIONS_ALL.slice().sort(function(a,b){ return a.sk<b.sk?1:(a.sk>b.sk?-1:0); }).slice(0,5).forEach(function(x){
-    el.appendChild(exRow({yr:String(x.y), dt:x.dt, tt:x.t, ttd:DT(x), vn:x.v, city:x.ci, tp:x.cur?T("tag_now"):typeLabel(x.ty), now:!!x.cur}));
+    el.appendChild(exRow({yr:String(x.y), dt:x.dt, tt:x.t, ttd:DT(x), vn:x.v, city:x.ci, u:x.u, tp:x.cur?T("tag_now"):typeLabel(x.ty), now:!!x.cur}));
   });
 
   /* exhibitions page: full archive (141 records), grouped by year, newest first */
@@ -875,7 +894,7 @@
     li.innerHTML='<span class="dt">'+esc(x.dt)+'</span>'
       +'<span class="tt'+(hasFlyer?" tt-flex":"")+'">'
       +(hasFlyer?'<span class="ex-thumb-slot"></span>':"")
-      +'<span>'+esc(DT(x))+(place?' <span class="vn">― '+place+'</span>':'')+'</span></span>'
+      +'<span>'+esc(DT(x))+(place?' <span class="vn">― '+place+'</span>':'')+(x.u?' <a class="ex-link" href="'+x.u+'" target="_blank" rel="noopener">'+esc(T("ex_detail_link"))+'</a>':'')+'</span></span>'
       +(x.cur?'<span class="tp">'+esc(T("tag_now"))+'</span>':'<span class="tp'+(x.c==="talk"||x.c==="ws"?" talk":"")+'">'+esc(typeLabel(x.ty))+'</span>')
       +(x.n?'<span class="ex-note">'+esc(x.n)+'</span>':'');
     if(hasFlyer) li.querySelector(".ex-thumb-slot").replaceWith(exThumb(x.t, x.dt+"／"+(x.v||"")+(x.ci?"（"+x.ci+"）":"")));

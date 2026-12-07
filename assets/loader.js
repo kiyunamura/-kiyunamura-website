@@ -157,6 +157,7 @@ sk: sortKey(e.start, e.date, e.year)
 if (e.category === "モデル・出演" && e.note) o.n = LZ(e.note, e.note_en, e.note_zh);
 if (e.display_note && e.note) o.dn = LZ(e.note, e.note_en, e.note_zh);
 if (e.statement) o.st = LZ(e.statement, e.statement_en, e.statement_zh);
+if (e.url) o.u = e.url;
 if (e.current) o.cur = 1;
 return o;
 });
