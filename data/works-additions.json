@@ -20,6 +20,41 @@
       "medium_zh": "视频",
       "title_en": "Loss of n Books",
       "title_zh": "n本书的丧失"
+    },
+    {
+      "description": "画像生成AIにひらがなの字母になった漢字（安以宇衣於など）を読ませ、AIに新解釈で字崩しをさせて作った新しいひらがな「ネオひらがな」のフォントデータ。無料で配布しており、商用・非商用問わず使用できる。同じ「ネオひらがな」から生まれた立体作品とプロトタイプは、別項目として掲載している。",
+      "description_en": "Font data for “Neo Hiragana”, new hiragana created by having image-generating AI read the kanji that became the origins of hiragana (such as 安以宇衣於) and reinterpret the characters with a fresh distortion. Distributed free of charge, for both commercial and non-commercial use. The three-dimensional work and prototypes made from the same “Neo Hiragana” are listed as separate entries.",
+      "description_zh": "「Neo Hiragana」的字体数据：让图像生成AI读取成为平假名之源的汉字（如安以宇衣於），以新的理解将字形打散重组而成的全新平假名。免费发布，商业与非商业用途均可使用。由同一「ネオひらがな」衍生的立体作品与原型，另有单独条目。",
+      "image_local": "data/work-neohiragana-font-1.jpg",
+      "images": [
+        "data/work-neohiragana-font-1.jpg",
+        "data/work-neohiragana-font-2.png",
+        "data/work-neohiragana-font-3.png"
+      ],
+      "material": "フォントデータ",
+      "material_en": "Font data",
+      "material_zh": "字体数据",
+      "note": "フォントファイル本体はユーザーが2026-12-08に送付したupload.zip（Neo_hiragana-Regular.otf/ttf入り）をdata/neohiragana-font.zipとして新サイトで直接配布。WixページのufontsのTTFはPixelMplus10で別フォントのため使っていない。カンパはBASE「ドネーション」¥500（items/38097243）。画像3点はWixページ（https://kiyunamura.wixsite.com/website/%E3%83%8D%E3%82%AA）から取得。制作日2024-04-10。formはユーザーの決定で「その他」。",
+      "source": "wix",
+      "sources": [
+        "wix"
+      ],
+      "source_url": "https://kiyunamura.wixsite.com/website/%E3%83%8D%E3%82%AA",
+      "download_url": "data/neohiragana-font.zip",
+      "title": "フリーフォント「ネオひらがな」",
+      "title_en": "Free Font “Neo Hiragana”",
+      "title_zh": "免费字体「ネオひらがな」",
+      "year": 2024,
+      "form": "その他",
+      "related": [
+        "ネオひらがな",
+        "ネオひらがな_prototype_01",
+        "ネオひらがな_prototype_02",
+        "ネオひらがな_prototype_03",
+        "ネオひらがな_prototype_04",
+        "ネオひらがな_prototype_05"
+      ],
+      "donation_url": "https://kiyunamura.thebase.in/items/38097243"
     }
   ]
 }

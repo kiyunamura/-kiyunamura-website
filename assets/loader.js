@@ -99,10 +99,11 @@ return vo;
 if (w.hidden) o.hidden = 1;
 return o;
 });
-/* video work from works-additions.json */
+/* works-additions.json: video works (youtube_url) and general additions */
 (additionsJ.additions || []).forEach(function (a) {
-if (!a.youtube_url) return;
-var ao = {
+var ao;
+if (a.youtube_url) {
+ao = {
 t: a.title, td: LZ(a.title, a.title_en, a.title_zh), y: a.year,
 d: LZ(a.description || LT("add_desc"), a.description_en, a.description_zh),
 m: LZ(a.medium || "ビデオ", a.medium_en, a.medium_zh),
@@ -110,6 +111,20 @@ form: a.form || "作品",
 src: ["youtube"],
 yt: a.youtube_url, ytt: a.youtube_title || "", ych: a.youtube_channel || ""
 };
+} else {
+ao = {
+t: a.title, td: LZ(a.title, a.title_en, a.title_zh), y: a.year,
+d: LZ(a.description || "", a.description_en, a.description_zh),
+m: LZ(a.material || "", a.material_en, a.material_zh),
+form: a.form || "作品",
+src: a.sources || []
+};
+if (a.size) ao.s = LZ(a.size, a.size_en, a.size_zh);
+if (a.source_url) ao.u = a.source_url;
+if (a.sold_out != null) ao.so = a.sold_out ? 1 : 0;
+if (a.related) ao.rel = a.related;
+if (a.download_url || a.donation_url) { ao.ln = []; if (a.download_url) ao.ln.push([LT("font_download"), a.download_url]); if (a.donation_url) ao.ln.push([LT("font_donate"), a.donation_url]); }
+}
 var aimgs = [];
 if (a.image_local) aimgs.push(norm(a.image_local));
 aimgs = normAll(aimgs.concat(a.images || []));
