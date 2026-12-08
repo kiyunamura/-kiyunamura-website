@@ -3334,16 +3334,17 @@
    "description": null,
    "material": null,
    "size": "W250×H200×D100mm",
-   "price": 221980,
+   "price": 220000,
    "sold_out": false,
    "images": [
     "https://www.tagboat.com/upload/save_image/09150554_6aa85f0deb8e5.jpg"
    ],
    "sources": [
+    "artas",
     "tagboat"
    ],
-   "source": "tagboat",
-   "source_url": "https://www.tagboat.com/products/detail.php?product_id=80744",
+   "source": "artas",
+   "source_url": "https://artasgallery.base.shop/items/165329849",
    "base_item_id": null,
    "tagboat_product_id": 80744,
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=80744",
@@ -3355,7 +3356,7 @@
    "title_zh": "A Shape of Violence That Is Mine Alone",
    "size_en": "W250×H200×D100mm",
    "size_zh": "W250×H200×D100mm",
-   "note": "Artas Galleryにも出品（¥220,000）。BASE「杞憂代理店」には出品なし（base-items.json 289件で確認）のため、表示はtagboat（¥221,980）のまま。BASE優先ルール（2026-12-08）はBASE出品がある場合のみ適用。"
+   "note": "価格・購入リンク表示は優先順位BASE「杞憂代理店」＞Artas Gallery＞tagboat（2026-12-08ユーザー指示）による。BASE出品なし（base-items.json 289件で確認）のためArtas（¥220,000、https://artasgallery.base.shop/items/165329849）を表示。tagboatでも出品あり（¥221,980、https://www.tagboat.com/products/detail.php?product_id=80744）。"
   },
   {
    "title": "ADSLの位牌",
@@ -3642,16 +3643,17 @@
    "description": null,
    "material": "アクリル材、塗料",
    "size": "W430×H300×D80mm",
-   "price": 46376,
+   "price": 44000,
    "sold_out": false,
    "images": [
     "https://www.tagboat.com/upload/save_image/09101504_6aa2486cd4392.png"
    ],
    "sources": [
+    "artas",
     "tagboat"
    ],
-   "source": "tagboat",
-   "source_url": "https://www.tagboat.com/products/detail.php?product_id=80730",
+   "source": "artas",
+   "source_url": "https://artasgallery.base.shop/items/165331667",
    "base_item_id": null,
    "tagboat_product_id": 80730,
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=80730",
@@ -3665,7 +3667,7 @@
    "size_zh": "W430×H300×D80mm",
    "material_en": "Acrylic, paint",
    "material_zh": "亚克力材、涂料",
-   "note": "素材はArtas Gallery通販の同シリーズ出品（anarchy-flag_transparent_02.png、2026-12-08確認）の表記により補完。 Artas Galleryにも出品（¥44,000）。BASE「杞憂代理店」には出品なし（base-items.json 289件で確認）のため、表示はtagboat（¥46,376）のまま。BASE優先ルール（2026-12-08）はBASE出品がある場合のみ適用。"
+   "note": "価格・購入リンク表示は優先順位BASE「杞憂代理店」＞Artas Gallery＞tagboat（2026-12-08ユーザー指示）による。BASE出品なし（base-items.json 289件で確認）のためArtas（¥44,000、https://artasgallery.base.shop/items/165331667）を表示。tagboatでも出品あり（¥46,376、https://www.tagboat.com/products/detail.php?product_id=80730）。"
   },
   {
    "title": "anonymous post",
@@ -6672,16 +6674,17 @@
    "description": null,
    "material": null,
    "size": "W760×H460×D150mm",
-   "price": 149160,
+   "price": 110000,
    "sold_out": false,
    "images": [
     "https://www.tagboat.com/upload/save_image/04012201_660ab044d1d02.png"
    ],
    "sources": [
+    "artas",
     "tagboat"
    ],
-   "source": "tagboat",
-   "source_url": "https://www.tagboat.com/products/detail.php?product_id=72508",
+   "source": "artas",
+   "source_url": "https://artasgallery.base.shop/items/165331618",
    "base_item_id": null,
    "tagboat_product_id": 72508,
    "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=72508",
@@ -6693,7 +6696,7 @@
    "title_zh": "弹窗_win_03",
    "size_en": "W760×H460×D150mm",
    "size_zh": "W760×H460×D150mm",
-   "note": "Artas Galleryにも出品（¥110,000）。BASE「杞憂代理店」には出品なし（base-items.json 289件で確認）のため、表示はtagboat（¥149,160）のまま。BASE優先ルール（2026-12-08）はBASE出品がある場合のみ適用。"
+   "note": "価格・購入リンク表示は優先順位BASE「杞憂代理店」＞Artas Gallery＞tagboat（2026-12-08ユーザー指示）による。BASE出品なし（base-items.json 289件で確認）のためArtas（¥110,000、https://artasgallery.base.shop/items/165331618）を表示。tagboatでも出品あり（¥149,160、https://www.tagboat.com/products/detail.php?product_id=72508）。"
   },
   {
    "title": "ポップアップ_win_04",
