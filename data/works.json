@@ -9683,14 +9683,14 @@
    "description": null,
    "material": null,
    "size": null,
-   "price": 66000,
+   "price": null,
    "sold_out": false,
    "images": [],
    "sources": [
     "sangatsu"
    ],
    "source": "sangatsu",
-   "source_url": "https://www.sangatsu.net/items/126707802",
+   "source_url": null,
    "base_item_id": null,
    "tagboat_product_id": null,
    "tagboat_url": null,
@@ -9703,7 +9703,11 @@
    "year_source": "初出：X post 2025-02-20 https://x.com/kiyunamura/status/1892550466204033433",
    "form": "作品",
    "title_en": "Winter-Coat Computer 02 (BSoD)",
-   "title_zh": "冬毛的电脑02(BSoD)"
+   "title_zh": "冬毛的电脑02(BSoD)",
+   "note": "2026-12-08に本人が応相談と設定。アトリエ三月通販（https://www.sangatsu.net/items/126707802、¥66,000）のURL・価格は内部記録のみで表示しない。",
+   "price_label": "応相談",
+   "price_label_en": "Price on request",
+   "price_label_zh": "价格面议"
   },
   {
    "title": "Windows10の位牌",
@@ -9792,7 +9796,7 @@
   {
    "title": "《エラーで表示されない位牌(404 Not Found)》",
    "year": 2025,
-   "description": "素材：アクリル材、ネジ\t\nサイズ：約60x100x220mm\t\n制作：2025年\nカラー：エッジバイオレット／ガラスカラー／クリアスモーク／クリアブルー\n\n存在しないページを示すエラーメッセージを、位牌のフォルムに重ね合わせた立体作品。\n情報が消失し、記録が途切れた瞬間に現れる「404 Not Found」を、忘却と追悼のシンボルとして立ち上げています。",
+   "description": "素材：アクリル材、ネジ\t\nサイズ：約60x100x220mm\t\n制作：2025年\nカラー：エッジバイオレット（完売）／ガラスカラー（販売中）／クリアスモーク（完売）／クリアブルー（完売）\n\n存在しないページを示すエラーメッセージを、位牌のフォルムに重ね合わせた立体作品。\n情報が消失し、記録が途切れた瞬間に現れる「404 Not Found」を、忘却と追悼のシンボルとして立ち上げています。",
    "material": "アクリル材、ネジ",
    "size": "約60x100x220mm",
    "price": 44000,
@@ -9803,7 +9807,8 @@
     "data/work-404-ihai-base-3.jpg",
     "https://baseec-img-mng.akamaized.net/images/item/origin/0e4cfaaf1da1c4010261d389d64be339.jpg?im=Resize,width=1600",
     "data/work-sangatsu-404-glass-color.jpg",
-    "data/work-sangatsu-404-mute-blue.jpg"
+    "data/work-sangatsu-404-mute-blue.jpg",
+    "data/work-error-ihai-glasscolor-1.jpg"
    ],
    "sources": [
     "base",
@@ -9818,34 +9823,35 @@
    "series": null,
    "photo_candidates": [],
    "variants": [
-    "エッジバイオレット",
-    "ガラスカラー",
-    "クリアスモーク",
-    "クリアブルー"
+    "エッジバイオレット（完売）",
+    "ガラスカラー（販売中）",
+    "クリアスモーク（完売）",
+    "クリアブルー（完売）"
    ],
    "variant_note": "カラーバリエーション全4色。色名は自家通販BASE（杞憂代理店）の商品ページ（items/117797553、2026-12-03公開確認）による：エッジバイオレット／ガラスカラー／クリアスモーク／クリアブルー。アトリエ三月通販では英語名で2色のみ確認できていた（glass-color＝ガラスカラー、mute-blue）。mute-blue がBASEの4色のどれに当たるかは名称からは断定できないため、三月掲載時の名称のまま記録する。",
    "image_source": "BASE（杞憂代理店）商品ページ（items/117797553）掲載写真3点（data/work-404-ihai-base-1〜3.jpg）。アトリエ三月通販の各色商品ページ掲載写真：mute-blue（items/126707808、data/work-sangatsu-404-mute-blue.jpg）／glass-color（items/126707807、data/work-sangatsu-404-glass-color.jpg。CDN原寸が削除されていたため同一ファイルのWayback Machine保存コピーから取得）。",
    "form": "作品",
    "title_en": "《Memorial Tablet That Cannot Be Displayed Due to an Error (404 Not Found)》",
    "title_zh": "《因错误无法显示的位牌(404 Not Found)》",
-   "description_en": "Material: Acrylic, screws\t\nSize: Approx. 60x100x220mm\t\nYear: 2025\nColor: Edge violet / Glass color / Clear smoke / Clear blue\n\nA three-dimensional work overlaying an error message indicating a nonexistent page onto the form of a memorial tablet.\n\"404 Not Found,\" which appears at the moment information disappears and records are cut off, is presented as a symbol of forgetting and mourning.",
-   "description_zh": "材质：亚克力材料、螺丝\t\n尺寸：约60x100x220mm\t\n制作：2025年\n颜色：边缘紫罗兰／玻璃色／透明烟灰／透明蓝\n\n将表示不存在页面的错误信息重叠到位牌形态上的立体作品。\n把在信息消失、记录中断的瞬间出现的\"404 Not Found\"，作为遗忘与追悼的象征呈现出来。",
+   "description_en": "Material: Acrylic, screws\t\nSize: Approx. 60x100x220mm\t\nYear: 2025\nColor: Edge violet (sold out) / Glass color (on sale) / Clear smoke (sold out) / Clear blue (sold out)\n\nA three-dimensional work overlaying an error message indicating a nonexistent page onto the form of a memorial tablet.\n\"404 Not Found,\" which appears at the moment information disappears and records are cut off, is presented as a symbol of forgetting and mourning.",
+   "description_zh": "材质：亚克力材料、螺丝\t\n尺寸：约60x100x220mm\t\n制作：2025年\n颜色：边缘紫罗兰（售罄）／玻璃色（销售中）／透明烟灰（售罄）／透明蓝（售罄）\n\n将表示不存在页面的错误信息重叠到位牌形态上的立体作品。\n把在信息消失、记录中断的瞬间出现的\"404 Not Found\"，作为遗忘与追悼的象征呈现出来。",
    "material_en": "Acrylic, screws",
    "material_zh": "亚克力材料、螺丝",
    "size_en": "Approx. 60x100x220mm",
    "size_zh": "约60x100x220mm",
    "variants_en": [
-    "Edge Violet",
-    "Glass Color",
-    "Clear Smoke",
-    "Clear Blue"
+    "Edge Violet (sold out)",
+    "Glass Color (on sale)",
+    "Clear Smoke (sold out)",
+    "Clear Blue (sold out)"
    ],
    "variants_zh": [
-    "边缘紫",
-    "玻璃色",
-    "透明烟灰",
-    "透明蓝"
-   ]
+    "边缘紫（售罄）",
+    "玻璃色（销售中）",
+    "透明烟灰（售罄）",
+    "透明蓝（售罄）"
+   ],
+   "note": "ガラスカラーはArtas Galleryにも出品（items/165331771、¥44,000）。2026-12-08に本人が「ガラスカラーのみ販売中、他色は完売」と確認。重複していたArtas単独項目《エラーで表示されない位牌_glasscolor(404 Not Found)》は削除し、その写真を本項目に追加。価格・購入リンクはBASE優先（¥44,000、BASE items/117797553）。"
   },
   {
    "title": "お気持ちソックス",
@@ -10385,6 +10391,8 @@
    "price": null,
    "sold_out": null,
    "images": [
+    "data/heisei-kyonen-front-flag2019.jpg",
+    "data/heisei-kyonen-front-artsoup2019.jpg",
     "data/work-heisei-kyonen-1.jpg",
     "data/work-heisei-kyonen-2.jpg"
    ],
@@ -10399,7 +10407,7 @@
    "campfire_url": null,
    "series": null,
    "photo_candidates": [],
-   "note": "出典：インターネット葬配布冊子（2020年個展「インターネット葬」、投げ銭配布。本人が2026-12-08に提供）。画像：本人のX投稿2020-08-12（本人と透明仏壇）／本人提供の展示風景。価格¥76,300（GalleryArtsoup公式投稿2019-11-07）だが現在の販売状態不明のため、価格は表示せず内部記録のみ（price=null、sold_out=false）。2026-12-08にサイトへ追加。 2026-12-08に本人がステータス表記なし（STATUS行自体を表示しない）と設定。¥76,300は内部記録のみ。",
+   "note": "出典：インターネット葬配布冊子（2020年個展「インターネット葬」、投げ銭配布。本人が2026-12-08に提供）。画像：本人のX投稿2020-08-12（本人と透明仏壇）／本人提供の展示風景。価格¥76,300（GalleryArtsoup公式投稿2019-11-07）だが現在の販売状態不明のため、価格は表示せず内部記録のみ（price=null、sold_out=false）。2026-12-08にサイトへ追加。 2026-12-08に本人がステータス表記なし（STATUS行自体を表示しない）と設定。¥76,300は内部記録のみ。 正面写真2枚を先頭に追加（本人のX投稿2019-06-17 FLAG／2019-10-26 GalleryArtsoup）。",
    "form": "作品",
    "title_en": "《Heisei: Forty-Ninth Day After Its Death in June》",
    "title_zh": "《平成享年六月四十九日》",
@@ -10443,37 +10451,6 @@
    "price_label": "応相談",
    "price_label_en": "Price on request",
    "price_label_zh": "价格面议"
-  },
-  {
-   "title": "《エラーで表示されない位牌_glasscolor(404 Not Found)》",
-   "year": 2025,
-   "description": null,
-   "material": "アクリル材、塗料",
-   "size": "210×100×45mm",
-   "price": 44000,
-   "sold_out": false,
-   "images": [
-    "data/work-error-ihai-glasscolor-1.jpg"
-   ],
-   "sources": [
-    "artas"
-   ],
-   "source": "artas",
-   "source_url": "https://artasgallery.base.shop/items/165331771",
-   "base_item_id": null,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": [],
-   "note": "出典：Artas Gallery通販（2026-12-08確認、item 165331771）。価格・素材・サイズは出品ページ表記。在庫あり。2026-12-08にサイトへ追加。",
-   "form": "作品",
-   "title_en": "《Memorial Tablet That Cannot Be Displayed Due to an Error_glasscolor (404 Not Found)》",
-   "title_zh": "《因错误而无法显示的牌位_glasscolor(404 Not Found)》",
-   "material_en": "Acrylic, paint",
-   "material_zh": "亚克力材、涂料",
-   "size_en": "210×100×45mm",
-   "size_zh": "210×100×45mm"
   },
   {
    "title": "ポップアップ_win_11(アップサイクル_02)",
@@ -10567,6 +10544,36 @@
    "material_zh": "砂浆、USB",
    "size_en": "90×70×70mm",
    "size_zh": "90×70×70mm"
+  },
+  {
+   "title": "《BLOCK DATA_prototype02》",
+   "year": 2024,
+   "description": "《BLOCK DATA_prototype01》と並んで制作されたプロトタイプ。01がざらざらで、02がすべすべ。",
+   "material": null,
+   "size": null,
+   "price": null,
+   "sold_out": null,
+   "hide_status": true,
+   "images": [
+    "data/block-data-prototype01-02-instagram-20241121.jpg"
+   ],
+   "sources": [
+    "x"
+   ],
+   "source": "x",
+   "source_url": null,
+   "base_item_id": null,
+   "tagboat_product_id": null,
+   "tagboat_url": null,
+   "campfire_url": null,
+   "series": null,
+   "photo_candidates": [],
+   "note": "出典：本人のInstagram投稿2024-11-21（https://www.instagram.com/p/DCqoTEsS8hg/、ザ・画廊9展示販売中）。写真は01（手前・ざらざら）と02（奥・すべすべ）が並んだもの。素材・サイズ・価格・販売状態は未確認のためnull／ステータス表記なし（2026-12-08追加）。",
+   "form": "作品",
+   "title_en": "《BLOCK DATA_prototype02》",
+   "title_zh": "《BLOCK DATA_prototype02》",
+   "description_en": "A prototype made alongside 《BLOCK DATA_prototype01》. 01 is rough, 02 is smooth.",
+   "description_zh": "与《BLOCK DATA_prototype01》并排制作的原型。01粗糙，02光滑。"
   },
   {
    "title": "anarchy-flag_transparent_02.png",
