@@ -2,8 +2,37 @@
  "version": 2,
  "note": "作品アーカイブ v2（2026-12-03構築）。BASE全商品クロール（289件取得）＋tagboat 49点＋ポートフォリオ2025（9点）＋CAMPFIREリターン作品3点をタイトル正規化で統合。BASE作品タイトルの《題名》(年)表記から年を抽出。不明な項目はnull（捏造なし）。imagesは出典ページで確認できた画像URL。photo_candidatesはXアーカイブの本人の投稿写真のうちツイート文に作品名が明記されたもので、未確定候補として分離してある。 2026-12-03重複監査：404位牌のカラーバリエーション2件を1件に統合、お気持ちソックスの再出品2件を1件に統合（委託商品3件は別途 work-history へ移動済み）。",
  "generated_at": "2026-12-03",
- "count": 276,
+ "count": 277,
  "works": [
+  {
+   "title": "《うにお願いします_01》",
+   "year": 2026,
+   "description": null,
+   "material": null,
+   "size": "210x300x20mm",
+   "price": 33000,
+   "sold_out": false,
+   "images": [
+    "data/uni-onegaishimasu-01-1.jpg"
+   ],
+   "sources": [
+    "base"
+   ],
+   "source": "base",
+   "source_url": "https://kiyunamura.thebase.in/items/161869225",
+   "base_item_id": 161869225,
+   "tagboat_product_id": null,
+   "tagboat_url": null,
+   "campfire_url": null,
+   "series": null,
+   "photo_candidates": [],
+   "note": "出典：BASE「杞憂代理店」出品ページ（2026-12-08確認、item 161869225）。価格¥33,000、在庫あり、サイズ210x300x20mm。素材・説明文は出品ページに記載なしのためnull。2026-12-08にサイトへ追加。",
+   "form": "作品",
+   "title_en": "《Sea Urchin, Please_01》",
+   "title_zh": "《海胆拜托了_01》",
+   "size_en": "210x300x20mm",
+   "size_zh": "210x300x20mm"
+  },
   {
    "title": "《うにお願いします_02》",
    "year": 2026,
@@ -34,7 +63,8 @@
    "description_en": "Size: 210x300x20mm",
    "description_zh": "尺寸：210x300x20mm",
    "size_en": "210x300x20mm",
-   "size_zh": "210x300x20mm"
+   "size_zh": "210x300x20mm",
+   "note": "Artas Galleryにも出品（¥33,000）があるが、価格・購入リンクは優先順位BASE＞Artas＞tagboat（2026-12-08）によりBASE（items/163117146、¥33,000、在庫あり）を表示。"
   },
   {
    "title": "《バグった位牌_dots_01》",
