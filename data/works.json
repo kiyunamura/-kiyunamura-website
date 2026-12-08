@@ -68,7 +68,8 @@
    "material_en": "Acrylic, paint (silver ink inlay on the posthumous Buddhist name), screws",
    "material_zh": "亚克力材、涂料（戒名部分以银色填墨）、螺丝",
    "size_en": "Approx. 50×90×210mm",
-   "size_zh": "约50×90×210mm"
+   "size_zh": "约50×90×210mm",
+   "note": "Artas Galleryにも出品（¥44,000）があるが、価格・購入リンクはBASE優先ルール（2026-12-08）によりBASE（¥55,000）を表示。"
   },
   {
    "title": "《バグった位牌_pixel_01》",
@@ -100,7 +101,8 @@
    "material_en": "Acrylic, paint (silver ink inlay on the posthumous Buddhist name), screws",
    "material_zh": "亚克力材、涂料（戒名部分以银色填墨）、螺丝",
    "size_en": "Approx. 50×90×210mm",
-   "size_zh": "约50×90×210mm"
+   "size_zh": "约50×90×210mm",
+   "note": "Artas Galleryにも出品（¥44,000）があるが、価格・購入リンクはBASE優先ルール（2026-12-08）によりBASE（¥55,000）を表示。"
   },
   {
    "title": "《バグった位牌_pixel_02》",
@@ -134,7 +136,8 @@
    "material_en": "Acrylic, paint (silver ink inlay on the posthumous Buddhist name), screws",
    "material_zh": "亚克力材、涂料（戒名部分以银色填墨）、螺丝",
    "size_en": "Approx. 50×90×210mm",
-   "size_zh": "约50×90×210mm"
+   "size_zh": "约50×90×210mm",
+   "note": "Artas Galleryにも出品（¥44,000）があるが、価格・購入リンクはBASE優先ルール（2026-12-08）によりBASE（¥55,000）を表示。"
   },
   {
    "title": "《ポップアップ_win_13》",
@@ -3351,7 +3354,8 @@
    "title_en": "A Shape of Violence That Is Mine Alone",
    "title_zh": "A Shape of Violence That Is Mine Alone",
    "size_en": "W250×H200×D100mm",
-   "size_zh": "W250×H200×D100mm"
+   "size_zh": "W250×H200×D100mm",
+   "note": "Artas Galleryにも出品（¥220,000）。BASE「杞憂代理店」には出品なし（base-items.json 289件で確認）のため、表示はtagboat（¥221,980）のまま。BASE優先ルール（2026-12-08）はBASE出品がある場合のみ適用。"
   },
   {
    "title": "ADSLの位牌",
@@ -3661,7 +3665,7 @@
    "size_zh": "W430×H300×D80mm",
    "material_en": "Acrylic, paint",
    "material_zh": "亚克力材、涂料",
-   "note": "素材はArtas Gallery通販の同シリーズ出品（anarchy-flag_transparent_02.png、2026-12-08確認）の表記により補完。"
+   "note": "素材はArtas Gallery通販の同シリーズ出品（anarchy-flag_transparent_02.png、2026-12-08確認）の表記により補完。 Artas Galleryにも出品（¥44,000）。BASE「杞憂代理店」には出品なし（base-items.json 289件で確認）のため、表示はtagboat（¥46,376）のまま。BASE優先ルール（2026-12-08）はBASE出品がある場合のみ適用。"
   },
   {
    "title": "anonymous post",
@@ -6688,7 +6692,8 @@
    "title_en": "Pop-up_win_03",
    "title_zh": "弹窗_win_03",
    "size_en": "W760×H460×D150mm",
-   "size_zh": "W760×H460×D150mm"
+   "size_zh": "W760×H460×D150mm",
+   "note": "Artas Galleryにも出品（¥110,000）。BASE「杞憂代理店」には出品なし（base-items.json 289件で確認）のため、表示はtagboat（¥149,160）のまま。BASE優先ルール（2026-12-08）はBASE出品がある場合のみ適用。"
   },
   {
    "title": "ポップアップ_win_04",
