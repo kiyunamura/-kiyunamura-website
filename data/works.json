@@ -1873,7 +1873,7 @@
    "material": "アクリル材、ネジ",
    "size": "W100×H60×D200mm",
    "price": null,
-   "sold_out": null,
+   "sold_out": true,
    "images": [
     "data/work-ie-ihai-tagboat.jpg",
     "data/work-ie-ihai-original.jpg"
@@ -1901,7 +1901,7 @@
    "aliases": [
     "Internet Explorerの位牌1.0"
    ],
-   "note": "tagboat出品名「Internet Explorerの位牌1.0」と同一作品（本人が同一と確認 2026-12-03）。 メイン画像はtagboat商品写真（product_id 71444）に差し替え（本人が2026-12-03に指定）。バズった現物の写真は2枚目に保持。",
+   "note": "tagboat出品名「Internet Explorerの位牌1.0」と同一作品（本人が同一と確認 2026-12-03）。 メイン画像はtagboat商品写真（product_id 71444）に差し替え（本人が2026-12-03に指定）。バズった現物の写真は2枚目に保持。 2026-12-08に本人が売約済みと確認し、sold_out=trueに変更（価格はnullのまま）。",
    "form": "作品",
    "title_en": "Memorial Tablet for Internet Explorer",
    "title_zh": "Internet Explorer的位牌",
