@@ -511,7 +511,7 @@
     }
     var meta=(w.col?'<span class="coltag">'+esc(T("collab"))+(w.colby?' × '+esc(colbyLabel(w.colby)):'')+'</span><br>':'')
       +'<b>'+yearLabel(w)+'</b>'+(w.form?' <span class="formtag">'+esc(formLabel(w.form))+'</span>':'')
-      +(w.p!=null?'<br>'+yen(w.p)+(w.so===1?'（SOLD OUT）':(w.so===0?T("on_sale"):'')):'')
+      +(w.pl?'<br>'+esc(w.pl):(w.p!=null?'<br>'+yen(w.p)+(w.so===1?'（SOLD OUT）':(w.so===0?T("on_sale"):'')):''))
       +(w.m?'<br>'+esc(w.m):'')
       +(w.vars&&w.vars.length?'<br>'+Tf("vars_meta", {n: w.vars.length}):'');
     card.innerHTML=head+'<span class="cap"><h3>'+esc(DT(w))+'</h3><span class="meta">'+meta+'</span></span>';
@@ -1288,12 +1288,12 @@
     }else{
       ph='<div class="dt-ph"><div class="txtph"><span class="mono" style="font-size:12px;color:var(--ink-dim)">'+esc(T("prep_head"))+'</span><span class="nophoto-badge">'+esc(T("prep_badge"))+'</span><br><br><span style="font-family:var(--font-display);font-size:24px;line-height:1.55">'+esc(DT(w))+'</span><br><br><span class="mono" style="font-size:12px;color:var(--ink-dim)">'+esc(T("prep_body"))+'</span></div></div>';
     }
-    var status = w.so===1 ? '<span class="sold-tag">SOLD OUT</span>' : (w.so===0 ? esc(T("status_on_sale")) : "―");
+    var status = w.pl ? esc(w.pl) : (w.so===1 ? '<span class="sold-tag">SOLD OUT</span>' : (w.so===0 ? esc(T("status_on_sale")) : "―"));
     var spec = '<tr><th>YEAR</th><td>'+yearLabel(w)+'</td></tr>'
       +(w.form?'<tr><th>FORM</th><td>'+esc(formLabel(w.form))+'</td></tr>':'')
       +(w.m?'<tr><th>MATERIAL</th><td>'+esc(w.m)+'</td></tr>':'')
       +(w.s?'<tr><th>SIZE</th><td>'+esc(w.s)+'</td></tr>':'')
-      +(w.p!=null?'<tr><th>PRICE</th><td>'+yen(w.p)+'</td></tr>':'')
+      +(w.pl?'<tr><th>PRICE</th><td>'+esc(w.pl)+'</td></tr>':(w.p!=null?'<tr><th>PRICE</th><td>'+yen(w.p)+'</td></tr>':''))
       +'<tr><th>STATUS</th><td>'+status+'</td></tr>'
       +(w.col?'<tr><th>COLLAB</th><td>'+esc(T("collab"))+(w.colby?'（× '+esc(colbyLabel(w.colby))+'）':'')+'</td></tr>':'');
     var actions="";

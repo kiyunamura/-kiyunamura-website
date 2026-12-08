@@ -63,6 +63,7 @@ var out = worksJ.works.map(function (w) {
 var o = { t: w.title, td: LZ(w.title, w.title_en, w.title_zh)};
 if (w.year!= null) o.y = w.year;
 if (w.price!= null) o.p = w.price;
+if (w.price_label) o.pl = LZ(w.price_label, w.price_label_en, w.price_label_zh);
 if (w.sold_out!= null) o.so = w.sold_out? 1: 0;
 var d = LZ(w.description || "", w.description_en, w.description_zh);
 if (w.variants && w.variants.length) {

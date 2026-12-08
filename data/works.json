@@ -9931,7 +9931,7 @@
    "material": "鏡、額、UVプリント",
    "size": "約500×500mm",
    "price": null,
-   "sold_out": null,
+   "sold_out": false,
    "images": [
     "data/work-awase-kagami-1.jpg",
     "data/work-awase-kagami-2.jpg",
@@ -9958,7 +9958,7 @@
    "note_url": "https://note.com/1110101/n/nfecdc9890c5b",
    "series": null,
    "photo_candidates": [],
-   "note": "第2回大阪アンデパンダン（2020-01、サロンモザイク）出品作。2020-02-18〜21の大阪のアートフェスイベント（名称・会場未確認、exhibitions-pending参照）でも《Tinderで会った男に買ってもらった本とその記録》を添えて展示。素材表記は出品時のレビュー（ACINOLI）より。 画像：1枚目は本人の告知投稿（2020-01-10、第2回大阪アンデパンダン）掲載の作品自体（額装されたモーフィングの鏡プリント）。2枚目は2020-03-08の投稿のモーフィング顔写真プリントの接写。3枚目はArt Fest P.A.D.『SS ATELIER』（2020-02-18告知）の展示風景で、《買ってもらった本とその記録》とともに写る。 2026-12-03にBASE（杞憂代理店）で販売開始（¥38,500、商品ページの写真4点を追加）。素材・サイズはBASE商品ページ表記による（額を含む）。統合前の出典：X告知投稿 https://x.com/kiyunamura/status/1215651681611894785 2026-12-08、本人の指示で一旦非売とし、BASEリンク・価格・販売中表示をサイトから削除（BASE「杞憂代理店」item 38100503、¥38,500で出品されていた。price/sold_out/source_url/base_item_idをnull化）。説明文は本人のnoteエッセイ（https://note.com/1110101/n/nfecdc9890c5b）の引用とリンク付きで拡充。",
+   "note": "第2回大阪アンデパンダン（2020-01、サロンモザイク）出品作。2020-02-18〜21の大阪のアートフェスイベント（名称・会場未確認、exhibitions-pending参照）でも《Tinderで会った男に買ってもらった本とその記録》を添えて展示。素材表記は出品時のレビュー（ACINOLI）より。 画像：1枚目は本人の告知投稿（2020-01-10、第2回大阪アンデパンダン）掲載の作品自体（額装されたモーフィングの鏡プリント）。2枚目は2020-03-08の投稿のモーフィング顔写真プリントの接写。3枚目はArt Fest P.A.D.『SS ATELIER』（2020-02-18告知）の展示風景で、《買ってもらった本とその記録》とともに写る。 2026-12-03にBASE（杞憂代理店）で販売開始（¥38,500、商品ページの写真4点を追加）。素材・サイズはBASE商品ページ表記による（額を含む）。統合前の出典：X告知投稿 https://x.com/kiyunamura/status/1215651681611894785 2026-12-08、本人の指示で一旦非売とし、BASEリンク・価格・販売中表示をサイトから削除（BASE「杞憂代理店」item 38100503、¥38,500で出品されていた。price/sold_out/source_url/base_item_idをnull化）。説明文は本人のnoteエッセイ（https://note.com/1110101/n/nfecdc9890c5b）の引用とリンク付きで拡充。 2026-12-08に本人が非売から応相談に変更。BASEリンク・数値価格なし、価格表示は「応相談」。",
    "form": "作品",
    "title_en": "《Facing Mirrors: Morphing Created from Face Photos of Men Met on Tinder》",
    "title_zh": "《合镜：由Tinder上见过的男人的脸部照片制成的变形》",
@@ -9967,7 +9967,10 @@
    "material_en": "Mirror, frame, UV print",
    "material_zh": "镜子、画框、UV打印",
    "size_en": "Approx. 500×500mm",
-   "size_zh": "约500×500mm"
+   "size_zh": "约500×500mm",
+   "price_label": "応相談",
+   "price_label_en": "Price on request",
+   "price_label_zh": "价格面议"
   },
   {
    "title": "《Tinderで会った男に買ってもらった本とその記録》",
@@ -10279,7 +10282,7 @@
    "material": "アクリル材、UVプリント",
    "size": null,
    "price": null,
-   "sold_out": false,
+   "sold_out": true,
    "images": [
     "data/work-2020-not-found-1.jpg",
     "data/work-2020-not-found-2.jpg",
@@ -10296,7 +10299,7 @@
    "campfire_url": null,
    "series": null,
    "photo_candidates": [],
-   "note": "出典：インターネット葬配布冊子（2020年個展「インターネット葬」、投げ銭配布。本人が2026-12-08に提供）。画像：本人のX投稿2021-01-01（解説文付き）／2020-08-05。展示ラベルに¥27,000とあるが現在の販売状態不明のため、価格は表示せず内部記録のみ（price=null、sold_out=false）。2026-12-08にサイトへ追加。",
+   "note": "出典：インターネット葬配布冊子（2020年個展「インターネット葬」、投げ銭配布。本人が2026-12-08に提供）。画像：本人のX投稿2021-01-01（解説文付き）／2020-08-05。展示ラベルに¥27,000とあるが現在の販売状態不明のため、価格は表示せず内部記録のみ（price=null、sold_out=false）。2026-12-08にサイトへ追加。 2026-12-08に本人が売約済みと確認し、sold_out=trueに変更（価格表示はnullのまま、¥27,000は内部記録のみ）。",
    "form": "作品",
    "title_en": "《2020 Not Found》",
    "title_zh": "《2020 Not Found》",
@@ -10361,14 +10364,17 @@
    "campfire_url": null,
    "series": null,
    "photo_candidates": [],
-   "note": "出典：インターネット葬配布冊子（2020年個展「インターネット葬」、投げ銭配布。本人が2026-12-08に提供）。画像：本人のX投稿2020-08-15（ラベル＋壁面、接写）／2020-09-18（接写）。接写はバーコード下の数字が読めるが、2026-12-08に本人が掲載を承認。展示ラベルに¥4,000/枚とあるが現在の販売状態不明のため、価格は表示せず内部記録のみ（price=null、sold_out=false）。2026-12-08にサイトへ追加。",
+   "note": "出典：インターネット葬配布冊子（2020年個展「インターネット葬」、投げ銭配布。本人が2026-12-08に提供）。画像：本人のX投稿2020-08-15（ラベル＋壁面、接写）／2020-09-18（接写）。接写はバーコード下の数字が読めるが、2026-12-08に本人が掲載を承認。展示ラベルに¥4,000/枚とあるが現在の販売状態不明のため、価格は表示せず内部記録のみ（price=null、sold_out=false）。2026-12-08にサイトへ追加。 2026-12-08に本人が応相談と設定し、価格表示を「応相談」に変更（¥4,000/枚は内部記録のみ）。",
    "form": "作品",
    "title_en": "《Collected Specimens》",
    "title_zh": "《采集试料》",
    "description_en": "The names and ages of everyone met through a dating app were turned into mojibake by code conversion, engraved one by one onto glass microscope slides, and packaged into a PVC sheet with a sewing machine. Some are cracked — that's part of the charm. The barcode is the author's Japan Post Bank account symbol and number.",
    "description_zh": "将通过交友软件认识的所有人的名字和年龄用代码转换变成乱码，逐一雕刻在玻璃载玻片上，再用缝纫机封装进PVC片中。有些碎裂了，也是一种可爱。条形码是作者的ゆうちょ银行记号编号。",
    "material_en": "PVC sheet, microscope slides, UV print, thread, eyelets",
-   "material_zh": "PVC片、载玻片、UV打印、线、鸡眼扣"
+   "material_zh": "PVC片、载玻片、UV打印、线、鸡眼扣",
+   "price_label": "応相談",
+   "price_label_en": "Price on request",
+   "price_label_zh": "价格面议"
   },
   {
    "title": "《平成享年六月四十九日》",
