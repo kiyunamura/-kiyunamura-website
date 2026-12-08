@@ -2,7 +2,7 @@
  "version": 2,
  "note": "作品アーカイブ v2（2026-12-03構築）。BASE全商品クロール（289件取得）＋tagboat 49点＋ポートフォリオ2025（9点）＋CAMPFIREリターン作品3点をタイトル正規化で統合。BASE作品タイトルの《題名》(年)表記から年を抽出。不明な項目はnull（捏造なし）。imagesは出典ページで確認できた画像URL。photo_candidatesはXアーカイブの本人の投稿写真のうちツイート文に作品名が明記されたもので、未確定候補として分離してある。 2026-12-03重複監査：404位牌のカラーバリエーション2件を1件に統合、お気持ちソックスの再出品2件を1件に統合（委託商品3件は別途 work-history へ移動済み）。",
  "generated_at": "2026-12-03",
- "count": 277,
+ "count": 276,
  "works": [
   {
    "title": "《うにお願いします_01》",
@@ -5251,40 +5251,6 @@
    "material_zh": "亚克力、涂料（戒名部分以银色填墨）、螺丝",
    "size_en": "Approx. 50×90×210mm",
    "size_zh": "约50×90×210mm"
-  },
-  {
-   "title": "【ノベルティ配布のお知らせ】",
-   "year": 2022,
-   "description": "【ノベルティ配布のお知らせ】\n国連UNHCR協会のリンクQRが載っているシールを作りました\nUNHCRからはウクライナ、シリア、アフガニスタンなどの紛争地帯へ寄付ができます\n寄付金は税控除（税制優遇）の対象になるそうです\n通販にてご購入の皆様全員に、当面こちらのシールをノベルティにおつけします\n\n素材:感熱紙(シール)\n\n［取り扱い上の注意］\n・簡易のシールなので耐水等の性能はございません、ご了承ください。\n・アイロンなどの強い熱に触れると黒くなります。\n・直射日光は避けてください。インクが薄くなる恐れがあります。\n・アルコール成分に触れると黒くなる場合がございます。",
-   "material": "感熱紙(シール)",
-   "size": null,
-   "price": 99999,
-   "sold_out": true,
-   "images": [
-    "https://baseec-img-mng.akamaized.net/images/item/origin/ae8b097938b5ae71acb0fceb8a9bb6be.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/99e6bb394788f5dc37eeaf63bce04654.jpg",
-    "https://baseec-img-mng.akamaized.net/images/item/origin/81ddd7f1f722d3a3f37c657e67488f65.jpg"
-   ],
-   "sources": [
-    "base"
-   ],
-   "source": "base",
-   "source_url": "https://kiyunamura.thebase.in/items/59705610",
-   "base_item_id": 59705610,
-   "tagboat_product_id": null,
-   "tagboat_url": null,
-   "campfire_url": null,
-   "series": null,
-   "photo_candidates": [],
-   "year_basis": "first_appearance",
-   "year_source": "初出：X post 2022-03-03 https://x.com/kiyunamura/status/1499236772806807554",
-   "form": "グッズ",
-   "title_en": "【Notice: Novelty Giveaway】",
-   "title_zh": "【周边赠品发放通知】",
-   "description_en": "\nI made stickers featuring a QR code linking to the Japan for UNHCR association\nThrough UNHCR, you can donate to conflict zones such as Ukraine, Syria, and Afghanistan\nDonations are apparently eligible for tax deductions (tax benefits)\nFor the time being, everyone who purchases through the online shop will receive one of these stickers as a free gift\n\nMaterial: thermal paper (sticker)\n\n[Handling precautions]\n・These are simple stickers with no water resistance or similar performance; please understand this in advance.\n・They turn black when exposed to strong heat such as an iron.\n・Please avoid direct sunlight. The ink may fade.\n・They may turn black when exposed to alcohol-based substances.",
-   "description_zh": "\n我制作了印有联合国UNHCR协会链接二维码的贴纸\n通过UNHCR可以向乌克兰、叙利亚、阿富汗等冲突地区捐款\n据说捐款可享受税收扣除（税收优惠）\n网购的所有顾客，目前都会附赠这款贴纸作为赠品\n\n材质：热敏纸（贴纸）\n\n［使用注意事项］\n・这是简易贴纸，不具备防水等性能，敬请谅解。\n・接触熨斗等强热会变黑。\n・请避免阳光直射。油墨可能会变淡。\n・接触含酒精成分的物质可能会变黑。",
-   "material_en": "Thermal paper (sticker)",
-   "material_zh": "热敏纸（贴纸）"
   },
   {
    "title": "般若心経バングル2.0",
