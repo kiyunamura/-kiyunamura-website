@@ -487,7 +487,7 @@
   /* works v2 helpers */
   function yen(p){ return "¥" + Number(p).toLocaleString("ja-JP"); }
   function srcLabel(s){
-    return {base:"BASE", tagboat:"tagboat", campfire:"CAMPFIRE", portfolio:"PORTFOLIO", youtube:"YouTube", sangatsu:T("src_sangatsu"), x:"X"}[s] || s;
+    return {base:"BASE", tagboat:"tagboat", campfire:"CAMPFIRE", portfolio:"PORTFOLIO", youtube:"YouTube", sangatsu:T("src_sangatsu"), artas:"Artas Gallery", x:"X"}[s] || s;
   }
   function srcList(w){ return (w.src||[]).map(srcLabel).join(" / "); }
   function yearLabel(w){ return w.y ? String(w.y) : T("year_unknown"); }
@@ -1306,6 +1306,7 @@
     if(w.so===0){
       if(w.u && (w.src||[]).indexOf("base")>=0) actions+='<a class="btn primary" href="'+w.u+'" target="_blank" rel="noopener">'+esc(T("btn_base"))+'</a>';
       if(w.u && (w.src||[]).indexOf("sangatsu")>=0) actions+='<a class="btn primary" href="'+w.u+'" target="_blank" rel="noopener">'+esc(T("btn_sangatsu"))+'</a>';
+      if(w.u && (w.src||[]).indexOf("artas")>=0) actions+='<a class="btn primary" href="'+w.u+'" target="_blank" rel="noopener">'+esc(T("btn_artas"))+'</a>';
       if(w.tb) actions+='<a class="btn" href="'+w.tb+'" target="_blank" rel="noopener">'+esc(T("btn_tagboat"))+'</a>';
       else if(w.u && (w.src||[]).indexOf("tagboat")>=0) actions+='<a class="btn primary" href="'+w.u+'" target="_blank" rel="noopener">'+esc(T("btn_tagboat"))+'</a>';
       if(w.cf) actions+='<a class="btn" href="'+w.cf+'" target="_blank" rel="noopener">'+esc(T("btn_campfire"))+'</a>';
