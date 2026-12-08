@@ -1294,7 +1294,7 @@
       +(w.m?'<tr><th>MATERIAL</th><td>'+esc(w.m)+'</td></tr>':'')
       +(w.s?'<tr><th>SIZE</th><td>'+esc(w.s)+'</td></tr>':'')
       +(w.pl?'<tr><th>PRICE</th><td>'+esc(w.pl)+'</td></tr>':(w.p!=null?'<tr><th>PRICE</th><td>'+yen(w.p)+'</td></tr>':''))
-      +'<tr><th>STATUS</th><td>'+status+'</td></tr>'
+      +(w.hs?'':'<tr><th>STATUS</th><td>'+status+'</td></tr>')
       +(w.col?'<tr><th>COLLAB</th><td>'+esc(T("collab"))+(w.colby?'（× '+esc(colbyLabel(w.colby))+'）':'')+'</td></tr>':'');
     var actions="";
     if(w.yt){

@@ -10383,7 +10383,7 @@
    "material": "アクリル材、ねじ、他",
    "size": null,
    "price": null,
-   "sold_out": false,
+   "sold_out": null,
    "images": [
     "data/work-heisei-kyonen-1.jpg",
     "data/work-heisei-kyonen-2.jpg"
@@ -10399,14 +10399,15 @@
    "campfire_url": null,
    "series": null,
    "photo_candidates": [],
-   "note": "出典：インターネット葬配布冊子（2020年個展「インターネット葬」、投げ銭配布。本人が2026-12-08に提供）。画像：本人のX投稿2020-08-12（本人と透明仏壇）／本人提供の展示風景。価格¥76,300（GalleryArtsoup公式投稿2019-11-07）だが現在の販売状態不明のため、価格は表示せず内部記録のみ（price=null、sold_out=false）。2026-12-08にサイトへ追加。",
+   "note": "出典：インターネット葬配布冊子（2020年個展「インターネット葬」、投げ銭配布。本人が2026-12-08に提供）。画像：本人のX投稿2020-08-12（本人と透明仏壇）／本人提供の展示風景。価格¥76,300（GalleryArtsoup公式投稿2019-11-07）だが現在の販売状態不明のため、価格は表示せず内部記録のみ（price=null、sold_out=false）。2026-12-08にサイトへ追加。 2026-12-08に本人がステータス表記なし（STATUS行自体を表示しない）と設定。¥76,300は内部記録のみ。",
    "form": "作品",
    "title_en": "《Heisei: Forty-Ninth Day After Its Death in June》",
    "title_zh": "《平成享年六月四十九日》",
    "description_en": "A transparent Buddhist altar. Made on the forty-ninth day after the end of the Heisei era. The author carefully keeps the hair she left behind in Heisei. The memorial tablet bears the author’s real name in mojibake.",
    "description_zh": "透明的佛坛。在平成结束后的第四十九天制作。作者珍藏着留在平成的头发。牌位上是作者本名的乱码。",
    "material_en": "Acrylic, screws, etc.",
-   "material_zh": "亚克力材、螺丝、其他"
+   "material_zh": "亚克力材、螺丝、其他",
+   "hide_status": true
   },
   {
    "title": "《あんたなんかと踊れない》",
@@ -10431,14 +10432,17 @@
    "campfire_url": null,
    "series": null,
    "photo_candidates": [],
-   "note": "出典：インターネット葬配布冊子（2020年個展「インターネット葬」、投げ銭配布。本人が2026-12-08に提供）。素材の文字化け表記は意図的なもの（彼の名前）。画像：本人のX投稿2020-09-18（赤い人拓、設置中の本人も写る。撮影者が@manimaniumの可能性あり）／本人提供の展示風景。単体正面写真は見つからず。価格不明（price=null、sold_out=false）。2026-12-08にサイトへ追加。",
+   "note": "出典：インターネット葬配布冊子（2020年個展「インターネット葬」、投げ銭配布。本人が2026-12-08に提供）。素材の文字化け表記は意図的なもの（彼の名前）。画像：本人のX投稿2020-09-18（赤い人拓、設置中の本人も写る。撮影者が@manimaniumの可能性あり）／本人提供の展示風景。単体正面写真は見つからず。価格不明（price=null、sold_out=false）。2026-12-08にサイトへ追加。 2026-12-08に本人が応相談と設定し、価格表示を「応相談」に変更。",
    "form": "作品",
    "title_en": "《I Can't Dance With Someone Like You》",
    "title_zh": "《才不要和你跳舞》",
    "description_en": "An analog work made without digital fabrication techniques. A 'human print' (jintaku) made using living human bodies as the painting medium with acrylic paint: a female body in red paint from the front of the transparent acrylic, a male body in white paint from the back. The red paint is myself; the white paint used a man I met on Tinder as the medium. The mojibake notation in the materials is therefore his name. As an aside, he bears a resemblance to my father.",
    "description_zh": "未使用数字制造手法的模拟作品。以活生生的人体为画材、用丙烯颜料制作的「人拓」。透明亚克力正面是红色颜料的女体，背面是白色颜料的男体。红色颜料是我自己，白色颜料以在Tinder上认识的男性为画材。因此材料栏中的乱码表记是他的名字。顺带一提，他与我的父亲有几分相似。",
    "material_en": "Acrylic, acrylic paint, 譛ｨ譚第挙逵",
-   "material_zh": "亚克力材、丙烯颜料、譛ｨ譚第挙逵"
+   "material_zh": "亚克力材、丙烯颜料、譛ｨ譚第挙逵",
+   "price_label": "応相談",
+   "price_label_en": "Price on request",
+   "price_label_zh": "价格面议"
   },
   {
    "title": "《エラーで表示されない位牌_glasscolor(404 Not Found)》",
