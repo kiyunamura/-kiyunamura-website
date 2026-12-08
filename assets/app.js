@@ -478,7 +478,7 @@
     if(!btn) return;
     btn.addEventListener("click",function(){
       var open=btn.getAttribute("aria-expanded")==="true";
-      document.querySelectorAll("#awardsList .award-old").forEach(function(li){ li.hidden=open; });
+      document.querySelectorAll("#awardsList .award-old, #awardsList .award-detail").forEach(function(li){ li.hidden=open; });
       btn.setAttribute("aria-expanded",String(!open));
       btn.textContent = open ? T("awards_open") : T("awards_close");
     });
