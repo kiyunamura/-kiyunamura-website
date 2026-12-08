@@ -1301,7 +1301,7 @@
       actions+='<a class="btn primary" href="'+w.yt+'" target="_blank" rel="noopener">'+esc(T("btn_youtube"))+'</a>';
     }
     if(w.ln){
-      w.ln.forEach(function(l,i){ actions+='<a class="btn'+(i===0?' primary':'')+'" href="'+l[1]+'" target="_blank" rel="noopener">'+esc(l[0])+'</a>'; });
+      w.ln.forEach(function(l,i){ actions+='<a class="btn'+((i===0 && l[2]!==0)?' primary':'')+'" href="'+l[1]+'" target="_blank" rel="noopener">'+esc(l[0])+'</a>'; });
     }
     if(w.so===0){
       if(w.u && (w.src||[]).indexOf("base")>=0) actions+='<a class="btn primary" href="'+w.u+'" target="_blank" rel="noopener">'+esc(T("btn_base"))+'</a>';

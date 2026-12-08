@@ -84,6 +84,8 @@ if (w.source_url) o.u = w.source_url;
 if (w.tagboat_url) o.tb = w.tagboat_url;
 if (w.collaboration) { o.col = 1; if (w.collaborator) o.colby = w.collaborator;}
 if (w.campfire_url) o.cf = w.campfire_url;
+if (w.note_url) { o.ln = o.ln || []; o.ln.push([LT("note_read"), w.note_url, 0]); }
+if (w.related) o.rel = w.related;
 if (w.form) o.form = w.form;
 if (w.variations) {
 o.vars = w.variations.map(function (v) {
@@ -122,9 +124,9 @@ src: a.sources || []
 if (a.size) ao.s = LZ(a.size, a.size_en, a.size_zh);
 if (a.source_url) ao.u = a.source_url;
 if (a.sold_out != null) ao.so = a.sold_out ? 1 : 0;
-if (a.related) ao.rel = a.related;
 if (a.download_url || a.donation_url) { ao.ln = []; if (a.download_url) ao.ln.push([LT("font_download"), a.download_url]); if (a.donation_url) ao.ln.push([LT("font_donate"), a.donation_url]); }
 }
+if (a.related) ao.rel = a.related;
 var aimgs = [];
 if (a.image_local) aimgs.push(norm(a.image_local));
 aimgs = normAll(aimgs.concat(a.images || []));
