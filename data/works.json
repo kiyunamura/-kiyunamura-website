@@ -14,7 +14,13 @@
    "sold_out": null,
    "hide_status": true,
    "images": [
-    "data/mutchingsite-1.jpg"
+    "data/mutchingsite-1.jpg",
+    "data/mutchingsite-2.jpg",
+    "data/mutchingsite-3.jpg",
+    "data/mutchingsite-4.jpg",
+    "data/mutchingsite-5.jpg",
+    "data/mutchingsite-6.jpg",
+    "data/mutchingsite-7.jpg"
    ],
    "sources": [
     "web"
@@ -28,7 +34,7 @@
    "campfire_url": null,
    "series": null,
    "photo_candidates": [],
-   "note": "2026-12-09公開。本人の指示（2026-12-10）によりWorksに追加。画像は本人のThreads告知投稿（2026-12-09、https://www.threads.com/@kiyunamura/post/DguhtwlmJj7）のスクリーンショットを使う予定だったが、Threads画像CDNの直接取得が403で不可だったため、代替として2026-12-09撮影のトップ画面プレビュー（awasemirror-matching/preview/x-discover.png）を仮置き。差し替え可。説明文は当初サイトのog:descriptionと告知投稿文に基づいたが、2026-12-10に本人の指示（簡素すぎるため、Museの説明・仕様・インターネット／現代アートの文脈と面白さ、人間はマッチできずAIが勝手にやることを含める）により拡充した。",
+   "note": "2026-12-09公開。本人の指示（2026-12-10）によりWorksに追加。画像は本人のX告知投稿（2026-12-09、https://x.com/kiyunamura/status/2130631568620441661）のスクショ7枚。説明文は当初サイトのog:descriptionと告知投稿文に基づいたが、2026-12-10に本人の指示（簡素すぎるため、Museの説明・仕様・インターネット／現代アートの文脈と面白さ、人間はマッチできずAIが勝手にやることを含める）により拡充した。",
    "form": "その他",
    "title_en": "mutchingsite",
    "title_zh": "mutchingsite",
