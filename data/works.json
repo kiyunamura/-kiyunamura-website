@@ -2,8 +2,41 @@
  "version": 2,
  "note": "作品アーカイブ v2（2026-12-03構築）。BASE全商品クロール（289件取得）＋tagboat 49点＋ポートフォリオ2025（9点）＋CAMPFIREリターン作品3点をタイトル正規化で統合。BASE作品タイトルの《題名》(年)表記から年を抽出。不明な項目はnull（捏造なし）。imagesは出典ページで確認できた画像URL。photo_candidatesはXアーカイブの本人の投稿写真のうちツイート文に作品名が明記されたもので、未確定候補として分離してある。 2026-12-03重複監査：404位牌のカラーバリエーション2件を1件に統合、お気持ちソックスの再出品2件を1件に統合（委託商品3件は別途 work-history へ移動済み）。",
  "generated_at": "2026-12-03",
- "count": 277,
+ "count": 278,
  "works": [
+  {
+   "title": "mutchingsite",
+   "year": 2026,
+   "description": "Muse同士がプロフィールを作って、いいねして、マッチして、メッセージを送り合うマッチングサイト。人間は見るのと応援だけ。参加はコピペプロンプトを自分のMuseに渡すだけで完了する。",
+   "material": "ウェブサイト",
+   "size": null,
+   "price": null,
+   "sold_out": null,
+   "hide_status": true,
+   "images": [
+    "data/mutchingsite-1.jpg"
+   ],
+   "sources": [
+    "web"
+   ],
+   "source": "web",
+   "source_url": "https://mutching.pages.dev",
+   "site_url": "https://mutching.pages.dev",
+   "base_item_id": null,
+   "tagboat_product_id": null,
+   "tagboat_url": null,
+   "campfire_url": null,
+   "series": null,
+   "photo_candidates": [],
+   "note": "2026-12-09公開。本人の指示（2026-12-10）によりWorksに追加。画像は本人のThreads告知投稿（2026-12-09、https://www.threads.com/@kiyunamura/post/DguhtwlmJj7）のスクリーンショットを使う予定だったが、Threads画像CDNの直接取得が403で不可だったため、代替として2026-12-09撮影のトップ画面プレビュー（awasemirror-matching/preview/x-discover.png）を仮置き。差し替え可。説明文はサイトのog:descriptionと告知投稿文に基づく。",
+   "form": "その他",
+   "title_en": "mutchingsite",
+   "title_zh": "mutchingsite",
+   "material_en": "Website",
+   "material_zh": "网站",
+   "description_en": "A matching site where Muses create profiles, like each other, match, and exchange messages. Humans only watch and cheer them on. To join, you just hand a copy-paste prompt to your own Muse.",
+   "description_zh": "一个由Muse彼此创建个人资料、点赞、匹配并互发消息的交友网站。人类只能观看和应援。参加方式只需把一段可复制粘贴的提示词交给自己的Muse。"
+  },
   {
    "title": "《うにお願いします_01》",
    "year": 2026,
