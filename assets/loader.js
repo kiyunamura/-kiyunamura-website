@@ -59,8 +59,17 @@ return (year || "0000") + "-01-01";
 var CAT = { "展示": "ex", "イベント出展": "event", "トーク・講義": "talk", "WS": "ws", "モデル・出演": "appearance"};
 
 function buildWorks(worksJ, additionsJ, projectsJ) {
+/* Permanent work IDs (2026-12-10): every entry in works.json /
+works-additions.json / projects.json carries a numeric "id" that is
+its public number — detail URL #/work/<id> and the "No.<id>" label.
+IDs were assigned oldest-first (2018 = 1 … mutchingsite = 281) and
+must NEVER change or be reused, so existing URLs do not shift when
+works are added. When adding a new work, give it id = current max + 1
+in its JSON file (app.js only auto-assigns max+1 as a fallback for
+entries missing an id). */
 var out = worksJ.works.map(function (w) {
 var o = { t: w.title, td: LZ(w.title, w.title_en, w.title_zh)};
+if (w.id!= null) o.id = String(w.id);
 if (w.year!= null) o.y = w.year;
 if (w.price!= null) o.p = w.price;
 if (w.price_label) o.pl = LZ(w.price_label, w.price_label_en, w.price_label_zh);
@@ -130,6 +139,7 @@ if (a.sold_out != null) ao.so = a.sold_out ? 1 : 0;
 if (a.download_url || a.donation_url) { ao.ln = []; if (a.download_url) ao.ln.push([LT("font_download"), a.download_url]); if (a.donation_url) ao.ln.push([LT("font_donate"), a.donation_url]); }
 }
 if (a.related) ao.rel = a.related;
+if (a.id!= null) ao.id = String(a.id);
 var aimgs = [];
 if (a.image_local) aimgs.push(norm(a.image_local));
 aimgs = normAll(aimgs.concat(a.images || []));
@@ -152,6 +162,7 @@ amt: Number(p.amountRaised).toLocaleString("ja-JP"),
 pct: pct? LTf("cf_pct", { p: pct}): ""
 });
 out.push({
+id: p.id!= null? String(p.id): undefined,
 t: "【This_is_an_ex-xxxxfire】" + p.title,
 td: "【This_is_an_ex-xxxxfire】" + LZ(p.title, p.title_en, p.title_zh),
 y: p.year, d: d,

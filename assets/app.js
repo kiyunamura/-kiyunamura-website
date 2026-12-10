@@ -58,7 +58,17 @@
        the same photo as 《あわせ鏡》's 3rd), 《透過銃 whereabouts_of_me形式》
        ×1 (data/work-touka-ju-whereabouts.jpg). ===== */
   var WORKS_ALL = window.__D.WORKS_ALL;
-  WORKS_ALL.forEach(function(w,i){ w.id = String(i+1); });
+  /* Work IDs are permanent and come from the data (see loader.js
+     buildWorks): oldest work = No.1, newest = largest number, and
+     adding a work never renumbers existing ones, so #/work/<id>
+     URLs stay put. New works should carry id = current max + 1 in
+     their JSON file; the loop below only backfills max+1 (in array
+     order) for any entry that is missing an id. */
+  (function(){
+    var maxId = 0;
+    WORKS_ALL.forEach(function(w){ var n = parseInt(w.id, 10); if (n > maxId) maxId = n; });
+    WORKS_ALL.forEach(function(w){ if (!w.id) w.id = String(++maxId); });
+  })();
   /* hidden works (hidden:1 — data kept in the array above, e.g. 《少女解体新書》
      シリーズ and the monad candle-night installation, both set hidden
      2026-12-03) are removed from every surface: archive list / detail /

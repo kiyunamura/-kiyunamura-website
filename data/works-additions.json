@@ -1,13 +1,17 @@
 {
   "additions": [
     {
+      "id": 13,
       "description": "出会い系アプリで会った男たちの印象や感想を書いた日本語のセンテンスを、韓国語、中国語、ヒンドゥー語、アラビア語、ギリシャ語、イタリア語、ドイツ語、フランス語、スペイン語、英語と、日本から見て時計回りと反時計回りに翻訳したもの。その2種類の支離滅裂な日本語文を読み上げソフトで音声化し、同時に流している映像作品。初めて作品として制作した動画作品で、2020年5月5日のwhereabouts online interview（アトリエ三月）で公開された。旧名義キムラユウナ時代の作品。",
       "image_local": "data/work-nbon-sonshitsu.jpg",
       "medium": "ビデオ",
       "note": "本人のYouTubeに上げられている映像作品（本人が追加を提案、2026-12-03）。初めて作品として制作した動画作品で、2020-05-05の whereabouts online interview（アトリエ三月YouTubeチャンネル）で公開。本人のX投稿（2020-08-13）にYouTubeリンクあり。旧名義キムラユウナ時代の作品。説明文はインターネット葬配布冊子（2020年個展、投げ銭配布）に基づく（2026-12-08更新）。",
       "source": "本人のX投稿（2020-05-05告知／2020-08-13リンク）",
       "title": "n本分の喪失",
-      "related": ["《あわせ鏡：Tinderで会った男の顔写真から作成したモーフィング》", "《Tinderで会った男に買ってもらった本とその記録》"],
+      "related": [
+        "《あわせ鏡：Tinderで会った男の顔写真から作成したモーフィング》",
+        "《Tinderで会った男に買ってもらった本とその記録》"
+      ],
       "type": "映像作品",
       "year": 2020,
       "youtube_url": "https://youtu.be/SsMFY2LT7cQ",
@@ -23,6 +27,7 @@
       "title_zh": "n本书的丧失"
     },
     {
+      "id": 166,
       "description": "画像生成AIにひらがなの字母になった漢字（安以宇衣於など）を読ませ、AIに新解釈で字崩しをさせて作った新しいひらがな「ネオひらがな」を作りました。このサイトではそのフォントデータを無料で配布しています。商用・非商用問わず使用可能なフリーフォントです。ページ最下段のダウンロードボタンを押してダウンロードしてください。エクセルやワード、イラレなど、（多分）お手持ちのソフトでご使用できます。「ネオひらがな」は、無料・商用利用可能です。特に使用報告やお支払いなどの必要はございませんが、もしメッセージやカンパなどいただける場合は、お問い合わせフォームやカンパボタンをご活用ください。不具合やご要望などもございましたらお問い合わせフォームからメッセージをいただけますと幸いです。また、当フォントの使用によって生じたいかなる結果や損害につきまして、一切の責を負いませんのでご了承ください。同じ「ネオひらがな」から生まれた立体作品とプロトタイプは、別項目として掲載している。",
       "description_en": "New hiragana, “Neo Hiragana,” created by having image-generating AI read the kanji that became the origins of hiragana (such as 安以宇衣於) and reinterpret the characters with a fresh distortion. The font data is distributed here free of charge. It is a free font, available for both commercial and non-commercial use. Press the download button at the bottom of the page to download it. It can be used in software you already have, such as Excel, Word, and Illustrator (probably). “Neo Hiragana” is free for commercial use. There is no need to report your use or make any payment, but if you would like to send a message or make a donation, please use the contact form or the donate button. If you encounter any problems or have any requests, please send a message via the contact form. Please note that I accept no responsibility whatsoever for any results or damage arising from the use of this font. The three-dimensional work and prototypes made from the same “Neo Hiragana” are listed as separate entries.",
       "description_zh": "让图像生成AI读取成为平假名之源的汉字（如安以宇衣於），以新的理解将字形打散重组，由此创作出的全新平假名「ネオひらがな」。本站免费发布该字体数据。这是一款无论商业还是非商业用途均可使用的免费字体。请点击页面最下方的下载按钮进行下载。Excel、Word、Illustrator等（大概）您手头的软件都可以使用。「ネオひらがな」可免费用于商业用途。无需特别报告使用情况或付款，但如果您想留言或捐赠，请使用咨询表单或捐赠按钮。如有故障或需求，也欢迎通过咨询表单留言。另外，因使用本字体而产生的任何结果或损害，本人概不负责，敬请谅解。由同一「ネオひらがな」衍生的立体作品与原型，另有单独条目。",
