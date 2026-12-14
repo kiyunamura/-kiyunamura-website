@@ -837,7 +837,7 @@
       jobFEl.appendChild(b);
     });
   }
-  /* NOW section: exhibited work photo (《毒パソコン》) for the current show.
+  /* NOW section: 年末展2026 logo (user-supplied 2026-12-14) for the current show.
      Sub lines are composed from the exhibition data so they localize. */
   function exSub(x){ return x ? x.dt+"／"+(x.v||"")+(x.ci?"（"+x.ci+"）":"") : ""; }
   var curEx=null, meetEx=null;
@@ -847,7 +847,7 @@
   });
   var nowSub=exSub(curEx) || "2026.12.11 — 12.27／アトリエ三月（大阪）";
   var nowFlyerBtn=document.getElementById("nowFlyerBtn");
-  if(nowFlyerBtn) nowFlyerBtn.addEventListener("click",function(){ openFlyer("アトリエ三月年末展2026", nowSub, ["https://baseec-img-mng.akamaized.net/images/item/origin/7da66de2f6562ea82214dbe7d6ebe57b.jpg"], 0); });
+  if(nowFlyerBtn) nowFlyerBtn.addEventListener("click",function(){ openFlyer("アトリエ三月年末展2026", nowSub, exImgs("アトリエ三月年末展2026"), 0); });
   /* NEXT panel: MEET CULTURE official flyer (user-provided) */
   var nextMeetBtn=document.getElementById("nextMeetBtn");
   if(nextMeetBtn) nextMeetBtn.addEventListener("click",function(){ openFlyer("MEET CULTURE in OSAKA 2026", exSub(meetEx), exImgs("MEET CULTURE in OSAKA 2026"), 0); });
