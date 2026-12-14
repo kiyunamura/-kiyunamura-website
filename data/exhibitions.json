@@ -381,13 +381,14 @@
         "アトリエ三月（フライヤー）",
         "本人確認"
       ],
-      "note": "開催予定。14:00〜20:00（最終日18:00まで）、水・木曜休み。出展は本人が2026-12-03に確認。",
+      "note": "開催中。14:00〜20:00（最終日18:00まで）、水・木曜休み。出展作品《毒パソコン》。出展は本人が2026-12-03に確認。",
       "title_en": "Atelier Sangatsu Year-End Exhibition 2026",
       "title_zh": "アトリエ三月年末展2026",
       "venue_en": "Atelier Sangatsu",
       "venue_zh": "アトリエ三月",
       "city_en": "Osaka",
-      "city_zh": "大阪"
+      "city_zh": "大阪",
+      "current": true
     },
     {
       "title": "kiyunamura_anmn_2026.zip",
@@ -403,8 +404,7 @@
         "Instagram",
         "ユーザー記録"
       ],
-      "note": "既存データと一致（開催中）",
-      "current": true,
+      "note": "既存データと一致",
       "title_en": "kiyunamura_anmn_2026.zip",
       "title_zh": "kiyunamura_anmn_2026.zip",
       "venue_en": "cafe Anamune",

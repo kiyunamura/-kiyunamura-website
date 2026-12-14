@@ -476,7 +476,7 @@
       if(cur) parts.push(T("marquee_now")+"『"+DT(cur)+"』："+cur.dt+" ／ "+cur.v+(cur.ci?"（"+cur.ci+"）":""));
       ups.forEach(function(x){ parts.push(T("marquee_next")+"『"+DT(x)+"』："+x.dt+" ／ "+x.v+(x.ci?"（"+x.ci+"）":"")); });
     }
-    if(!parts.length) parts.push("kiyunamura_anmn_2026.zip");
+    if(!parts.length) parts.push("アトリエ三月年末展2026");
     var seq = parts.map(function(n){return "<span>"+esc(n)+" <b>●</b></span>";}).join("");
     document.getElementById("marqueeTrack").innerHTML = seq + seq;
   })();
@@ -837,7 +837,7 @@
       jobFEl.appendChild(b);
     });
   }
-  /* NOW section: current exhibition flyer (main) + collabo menu (2nd image).
+  /* NOW section: exhibited work photo (《毒パソコン》) for the current show.
      Sub lines are composed from the exhibition data so they localize. */
   function exSub(x){ return x ? x.dt+"／"+(x.v||"")+(x.ci?"（"+x.ci+"）":"") : ""; }
   var curEx=null, meetEx=null;
@@ -845,11 +845,9 @@
     if(x.cur) curEx=x;
     if(x.t==="MEET CULTURE in OSAKA 2026") meetEx=x;
   });
-  var nowSub=exSub(curEx) || "2026.11.26 — 12.13／cafe Anamune（大阪）";
+  var nowSub=exSub(curEx) || "2026.12.11 — 12.27／アトリエ三月（大阪）";
   var nowFlyerBtn=document.getElementById("nowFlyerBtn");
-  var nowMenuBtn=document.getElementById("nowMenuBtn");
-  if(nowFlyerBtn) nowFlyerBtn.addEventListener("click",function(){ openFlyer("kiyunamura_anmn_2026.zip", nowSub, exImgs("kiyunamura_anmn_2026.zip"), 0); });
-  if(nowMenuBtn) nowMenuBtn.addEventListener("click",function(){ openFlyer("kiyunamura_anmn_2026.zip", nowSub+T("menu_suffix"), exImgs("kiyunamura_anmn_2026.zip"), 1); });
+  if(nowFlyerBtn) nowFlyerBtn.addEventListener("click",function(){ openFlyer("アトリエ三月年末展2026", nowSub, ["https://baseec-img-mng.akamaized.net/images/item/origin/7da66de2f6562ea82214dbe7d6ebe57b.jpg"], 0); });
   /* NEXT panel: MEET CULTURE official flyer (user-provided) */
   var nextMeetBtn=document.getElementById("nextMeetBtn");
   if(nextMeetBtn) nextMeetBtn.addEventListener("click",function(){ openFlyer("MEET CULTURE in OSAKA 2026", exSub(meetEx), exImgs("MEET CULTURE in OSAKA 2026"), 0); });
@@ -880,7 +878,7 @@
   /* home excerpt: the TRUE 5 most recent records, derived from the full
      archive (EXHIBITIONS_ALL) sorted by start date (sk), newest first —
      2026-12-19 MEET CULTURE in OSAKA 2026 → 2026-12-11
-     アトリエ三月年末展2026 → 2026-11-26 kiyunamura_anmn_2026.zip (開催中) →
+     アトリエ三月年末展2026 (開催中) → 2026-11-26 kiyunamura_anmn_2026.zip →
      2026-11-07 インターネットやめろ → 2026-10-02 Tokyo Contemporary / tagboat */
   var el=document.getElementById("exList");
   EXHIBITIONS_ALL.slice().sort(function(a,b){ return a.sk<b.sk?1:(a.sk>b.sk?-1:0); }).slice(0,5).forEach(function(x){
