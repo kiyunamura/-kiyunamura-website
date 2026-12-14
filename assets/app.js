@@ -1319,6 +1319,9 @@
       else if(w.u && (w.src||[]).indexOf("tagboat")>=0) actions+='<a class="btn primary" href="'+w.u+'" target="_blank" rel="noopener">'+esc(T("btn_tagboat"))+'</a>';
       if(w.cf) actions+='<a class="btn" href="'+w.cf+'" target="_blank" rel="noopener">'+esc(T("btn_campfire"))+'</a>';
     }
+    if(w.tw){
+      actions+='<a class="btn" href="'+w.tw+'" target="_blank" rel="noopener">'+esc(T("tweet_original"))+'</a>';
+    }
     var refs=[];
     if(w.u && w.so!==0 && !w.ln) refs.push('<a href="'+w.u+'" target="_blank" rel="noopener">'+esc((w.src||[])[0]==="campfire" ? T("ref_campfire") : (w.src||[])[0]==="x" ? T("ref_x") : Tf("ref_product", {src: srcLabel((w.src||[""])[0])}))+' ↗</a>');
     if(w.tb && w.so!==0) refs.push('<a href="'+w.tb+'" target="_blank" rel="noopener">'+esc(T("ref_tagboat"))+'</a>');

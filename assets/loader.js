@@ -97,6 +97,7 @@ if (w.collaboration) { o.col = 1; if (w.collaborator) o.colby = w.collaborator;}
 if (w.campfire_url) o.cf = w.campfire_url;
 if (w.note_url) { o.ln = o.ln || []; o.ln.push([LT("note_read"), w.note_url, 0]); }
 if (w.site_url) { o.ln = o.ln || []; o.ln.push([LT("site_view"), w.site_url, 1]); }
+if (w.tweet_url) o.tw = w.tweet_url;
 if (w.related) o.rel = w.related;
 if (w.form) o.form = w.form;
 if (w.variations) {
@@ -139,6 +140,7 @@ if (a.sold_out != null) ao.so = a.sold_out ? 1 : 0;
 if (a.download_url || a.donation_url) { ao.ln = []; if (a.download_url) ao.ln.push([LT("font_download"), a.download_url]); if (a.donation_url) ao.ln.push([LT("font_donate"), a.donation_url]); }
 }
 if (a.related) ao.rel = a.related;
+if (a.tweet_url) ao.tw = a.tweet_url;
 if (a.id!= null) ao.id = String(a.id);
 var aimgs = [];
 if (a.image_local) aimgs.push(norm(a.image_local));
@@ -169,7 +171,7 @@ y: p.year, d: d,
 m: LT("cf_material"),
 form: p.form || "作品",
 s: "2020.12.05 — 12.30",
-im: imgs, src: ["campfire"], u: p.url,
+im: imgs, src: ["campfire"], u: p.url, tw: p.tweet_url || undefined,
 ln: [[LT("cf_link_note"), p.sourceNote], [LT("cf_link_page"), p.url]]
 });
 });
