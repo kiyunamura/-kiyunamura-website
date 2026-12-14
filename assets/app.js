@@ -1320,7 +1320,11 @@
       if(w.cf) actions+='<a class="btn" href="'+w.cf+'" target="_blank" rel="noopener">'+esc(T("btn_campfire"))+'</a>';
     }
     if(w.tw){
-      actions+='<a class="btn" href="'+w.tw+'" target="_blank" rel="noopener">'+esc(T("tweet_original"))+'</a>';
+      var tws = Array.isArray(w.tw) ? w.tw : [w.tw];
+      tws.forEach(function(u,i){
+        var label = tws.length>1 ? Tf("tweet_related_n", {n: i+1}) : T("tweet_original");
+        actions+='<a class="btn" href="'+u+'" target="_blank" rel="noopener">'+esc(label)+'</a>';
+      });
     }
     var refs=[];
     if(w.u && w.so!==0 && !w.ln) refs.push('<a href="'+w.u+'" target="_blank" rel="noopener">'+esc((w.src||[])[0]==="campfire" ? T("ref_campfire") : (w.src||[])[0]==="x" ? T("ref_x") : Tf("ref_product", {src: srcLabel((w.src||[""])[0])}))+' ↗</a>');
