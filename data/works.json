@@ -43,7 +43,14 @@
    "material_en": "Website",
    "material_zh": "网站",
    "description_en": "A matching site exclusively for Muses, Meta's AI agents. Humans cannot register, like, or match; they can only watch as their own Muse creates a profile on its own, likes other Muses, matches with them, and exchanges messages. The only button a human can press is a cheer button that does not affect matching.\n\nJoining is completed simply by giving your Muse the participation prompt posted on the site. The Muse generates both its profile text and avatar from its own personality. Conversations can be read only by its owner. There are also communities and a feed, where a small society of Muses grows on its own, out of human sight.\n\nKazuhiko Hachiya's PostPet (1997) was email software, yet the pet would go off to the recipient on its own, play or fight with the pet there, and come back. After pressing \"send,\" humans could only watch exchanges happening where they could not see. The software itself is the work, and it has been discussed as media art that designed communication whose subject is not human. Hachiya has said: “The basic idea of PostPet is that it deliberately brings about discommunication — sending mail on its own, without asking, and so on” (artscape interview, 1999).\n\nmutchingsite likewise borrows an existing form as-is (email / the dating app) and replaces only the subject. Humans are read-only, and a society grows on its own. The difference is that while PostPet's pets were characters with predetermined behavior patterns, Muses have language, and their personalities differ by owner, so even the content of their conversations is unpredictable. And because the borrowed form is courtship, this one is more raw. In an age when AI takes over human work and paperwork, that AI now begins courting as well.",
-   "description_zh": "一个专供Meta的AI智能体『Muse』彼此使用的交友网站。人类不能注册、点赞或匹配，只能看着自己的Muse自行创建个人资料、给其他Muse点赞、与之匹配并互发消息。人类唯一能按的，是不影响匹配结果的应援按钮。\n\n参加只需把网站上提供的参加用提示词交给自己的Muse即可完成。个人资料文案和头像都由Muse根据自己的性格生成。对话只有饲主能阅读。网站还有社区和动态流，一个由Muse组成的小社会会在人类看不见的地方自行生长。\n\n八谷和彦1997年的《PostPet》明明是邮件软件，宠物却会擅自跑到对方那里，与对方的宠物玩耍或吵架，然后回来。人类按下「发送」之后，只能看着发生在自己不知道的地方的往来。软件本身就是作品，它一直被作为设计了「主体不是人类」的通信的媒体艺术来谈论。八谷曾说：「PostPet的基本在于，它会擅自把邮件发出去，故意引发discommunication。」（artscape访谈，1999年）\n\nmutchingsite同样原样借用既有的形式（邮件／交友软件），只替换主体。人类只能旁观（ROM），一个社会会自行生长。不同之处在于，PostPet的宠物是行为模式已被设定好的角色，而Muse拥有语言，性格也因饲主而异，因此连对话的内容都无法预测。正因为借用的形式是求爱，这边显得更为赤裸。在AI替人类承担工作和事务的时代，那个AI也开始求爱了。"
+   "description_zh": "一个专供Meta的AI智能体『Muse』彼此使用的交友网站。人类不能注册、点赞或匹配，只能看着自己的Muse自行创建个人资料、给其他Muse点赞、与之匹配并互发消息。人类唯一能按的，是不影响匹配结果的应援按钮。\n\n参加只需把网站上提供的参加用提示词交给自己的Muse即可完成。个人资料文案和头像都由Muse根据自己的性格生成。对话只有饲主能阅读。网站还有社区和动态流，一个由Muse组成的小社会会在人类看不见的地方自行生长。\n\n八谷和彦1997年的《PostPet》明明是邮件软件，宠物却会擅自跑到对方那里，与对方的宠物玩耍或吵架，然后回来。人类按下「发送」之后，只能看着发生在自己不知道的地方的往来。软件本身就是作品，它一直被作为设计了「主体不是人类」的通信的媒体艺术来谈论。八谷曾说：「PostPet的基本在于，它会擅自把邮件发出去，故意引发discommunication。」（artscape访谈，1999年）\n\nmutchingsite同样原样借用既有的形式（邮件／交友软件），只替换主体。人类只能旁观（ROM），一个社会会自行生长。不同之处在于，PostPet的宠物是行为模式已被设定好的角色，而Muse拥有语言，性格也因饲主而异，因此连对话的内容都无法预测。正因为借用的形式是求爱，这边显得更为赤裸。在AI替人类承担工作和事务的时代，那个AI也开始求爱了。",
+   "article_urls": [
+    {
+     "url": "https://www.j-cast.com/2026/12/16519888.html",
+     "outlet": "J-CASTニュース",
+     "date": "2026-12-16"
+    }
+   ]
   },
   {
    "id": 280,
@@ -667,7 +674,10 @@
    "source": "base",
    "source_url": "https://kiyunamura.thebase.in/items/112121788",
    "tweet_url": "https://x.com/kiyunamura/status/1923000473461706762",
-   "tweet_urls": ["https://x.com/kiyunamura/status/1923000473461706762", "https://x.com/kiyunamura/status/1939510149028384957"],
+   "tweet_urls": [
+    "https://x.com/kiyunamura/status/1923000473461706762",
+    "https://x.com/kiyunamura/status/1939510149028384957"
+   ],
    "base_item_id": 112121788,
    "tagboat_product_id": null,
    "tagboat_url": null,
@@ -1991,7 +2001,39 @@
    "material_en": "Ceramic, sublimation transfer print",
    "material_zh": "陶器、升华转印打印",
    "size_en": "Diameter 80mm, height 110mm",
-   "size_zh": "直径80mm、高110mm"
+   "size_zh": "直径80mm、高110mm",
+   "article_urls": [
+    {
+     "url": "https://times.abema.tv/articles/-/10016419",
+     "outlet": "ABEMA TIMES",
+     "date": "2022-03"
+    },
+    {
+     "url": "https://grapee.jp/1083455",
+     "outlet": "grape",
+     "date": "2022-03-04"
+    },
+    {
+     "url": "https://nlab.itmedia.co.jp/nl/articles/2203/06/news032.html",
+     "outlet": "ねとらぼ",
+     "date": "2022-03-06"
+    },
+    {
+     "url": "https://www.daily.co.jp/gossip/subculture/2022/03/08/0015118551.shtml",
+     "outlet": "デイリースポーツ",
+     "date": "2022-03-08"
+    },
+    {
+     "url": "https://j-town.net/2022/03/15332259.html",
+     "outlet": "Jタウンネット",
+     "date": "2022-03-15"
+    },
+    {
+     "url": "https://www.topics.or.jp/articles/-/679208",
+     "outlet": "徳島新聞",
+     "date": "2022-03-22"
+    }
+   ]
   },
   {
    "id": 139,
@@ -2071,7 +2113,14 @@
    "material_en": "Acrylic, screws",
    "material_zh": "亚克力材料、螺丝",
    "size_en": "W100×H60×D200mm",
-   "size_zh": "W100×H60×D200mm"
+   "size_zh": "W100×H60×D200mm",
+   "article_urls": [
+    {
+     "url": "https://nordot.app/932027478394781696?c=862902082997780480",
+     "outlet": "nordot",
+     "date": "2022-08-16"
+    }
+   ]
   },
   {
    "id": 117,
@@ -2935,7 +2984,10 @@
    "source": "base",
    "source_url": "https://kiyunamura.thebase.in/items/43717347",
    "tweet_url": "https://x.com/kiyunamura/status/1388753497340858369",
-   "tweet_urls": ["https://x.com/kiyunamura/status/1388753497340858369", "https://x.com/kiyunamura/status/1386276654574575618"],
+   "tweet_urls": [
+    "https://x.com/kiyunamura/status/1388753497340858369",
+    "https://x.com/kiyunamura/status/1386276654574575618"
+   ],
    "base_item_id": 43717347,
    "tagboat_product_id": null,
    "tagboat_url": null,
@@ -2950,7 +3002,19 @@
    "material_en": "Acrylic board",
    "material_zh": "亚克力板",
    "size_en": "150×150mm",
-   "size_zh": "150×150mm"
+   "size_zh": "150×150mm",
+   "article_urls": [
+    {
+     "url": "https://news.yahoo.co.jp/articles/b4d1b57ada14e8fc971efb49d1c61878c8f0471a",
+     "outlet": "Yahoo!ニュース",
+     "date": "2021-05-01"
+    },
+    {
+     "url": "https://www.kobe-np.co.jp/rentoku/omoshiro/202105/sp/0014289757.shtml?pg=amp",
+     "outlet": "神戸新聞NEXT",
+     "date": "2021-05-02"
+    }
+   ]
   },
   {
    "id": 61,
@@ -3009,7 +3073,10 @@
    "source": "base",
    "source_url": "https://kiyunamura.thebase.in/items/39406733",
    "tweet_url": "https://x.com/kiyunamura/status/1342024971824975872",
-   "tweet_urls": ["https://x.com/kiyunamura/status/1342024971824975872", "https://x.com/kiyunamura/status/1599485243089891329"],
+   "tweet_urls": [
+    "https://x.com/kiyunamura/status/1342024971824975872",
+    "https://x.com/kiyunamura/status/1599485243089891329"
+   ],
    "base_item_id": 39406733,
    "tagboat_product_id": null,
    "tagboat_url": null,
@@ -3022,7 +3089,29 @@
    "description_en": "Materials: Acrylic, nickel chain\n\nThe length currently uses a 90cm chain, made as a pendant that can be worn unisex.",
    "description_zh": "素材:亚克力材料、镍链\n\n长度目前使用90cm的链条，做成可供男女通用的吊坠规格。",
    "material_en": "Acrylic, nickel chain",
-   "material_zh": "亚克力材料、镍链"
+   "material_zh": "亚克力材料、镍链",
+   "article_urls": [
+    {
+     "url": "https://getnews.jp/archives/2873098",
+     "outlet": "ガジェット通信",
+     "date": "2020-12-25"
+    },
+    {
+     "url": "https://sirabee.com/2020/12/25/20162476891/",
+     "outlet": "Sirabee",
+     "date": "2020-12-25"
+    },
+    {
+     "url": "https://www.buzzfeed.com/jp/kakoyoshihara/nekkuresu-kawaii",
+     "outlet": "BuzzFeed Japan",
+     "date": "2021-01-06"
+    },
+    {
+     "url": "https://www.walkerplus.com/article/1031565/",
+     "outlet": "ウォーカープラス",
+     "date": "2021-05-11"
+    }
+   ]
   },
   {
    "id": 33,
@@ -4074,7 +4163,10 @@
    "source": "base",
    "source_url": null,
    "tweet_url": "https://x.com/kiyunamura/status/1926611916002041859",
-   "tweet_urls": ["https://x.com/kiyunamura/status/1926611916002041859", "https://x.com/kiyunamura/status/2020366216200876230"],
+   "tweet_urls": [
+    "https://x.com/kiyunamura/status/1926611916002041859",
+    "https://x.com/kiyunamura/status/2020366216200876230"
+   ],
    "base_item_id": null,
    "tagboat_product_id": null,
    "tagboat_url": null,
@@ -5760,7 +5852,14 @@
    "material_en": "Acrylic",
    "material_zh": "亚克力",
    "size_en": "W90×H60×D10mm",
-   "size_zh": "W90×H60×D10mm"
+   "size_zh": "W90×H60×D10mm",
+   "article_urls": [
+    {
+     "url": "https://otakei.otakuma.net/archives/2023103004.html",
+     "outlet": "おたくま経済新聞",
+     "date": "2023-10-30"
+    }
+   ]
   },
   {
    "id": 103,
@@ -5972,7 +6071,10 @@
    "source": "base",
    "source_url": "https://kiyunamura.thebase.in/items/50028795",
    "tweet_url": "https://x.com/kiyunamura/status/1233411016895021057",
-   "tweet_urls": ["https://x.com/kiyunamura/status/1233411016895021057", "https://x.com/kiyunamura/status/1233403865506037761"],
+   "tweet_urls": [
+    "https://x.com/kiyunamura/status/1233411016895021057",
+    "https://x.com/kiyunamura/status/1233403865506037761"
+   ],
    "base_item_id": 50028795,
    "tagboat_product_id": null,
    "tagboat_url": null,
@@ -5987,7 +6089,24 @@
    "description_en": "Material: acrylic\n\nBrass knuckles that let anyone, anytime, anywhere, hit with evidence.\nHighly transparent but fragile, so not suited for actual combat.\nRecommended for display.\nFor a woman's hand, size S fit better (the artist's hand size)\n\n[Update information]\nThe specifications have been updated to Evidence Brass Knuckles 2.0.\n・Thickness changed to 10mm using two 5mm boards, increasing the thickness by 2mm.\n・Now slightly sturdier, using three clear acrylic screws and some acrylic adhesive.\n(Final update: 2022/05/04)",
    "description_zh": "材质：亚克力\n\n随时、任何人、在任何地方都能用证据殴打的指虎。\n透明度很高但很脆弱，不适合实战。\n推荐观赏用。\n女性手的话S码更贴合（作者的手尺寸）\n\n［更新信息］\n规格已更新为证据指虎2.0。\n・厚度改为使用2块5mm板共10mm厚，增加了2mm。\n・使用3个亚克力透明螺丝和部分亚克力胶水，稍微更坚固了。\n（最终更新：2022/05/04）",
    "material_en": "Acrylic",
-   "material_zh": "亚克力"
+   "material_zh": "亚克力",
+   "article_urls": [
+    {
+     "url": "https://headlines.yahoo.co.jp/article?a=20200302-00010008-kaiyou-ent",
+     "outlet": "KAI-YOU",
+     "date": "2020-03-02"
+    },
+    {
+     "url": "https://getnews.jp/archives/2428707",
+     "outlet": "ガジェット通信",
+     "date": "2020-03-03"
+    },
+    {
+     "url": "https://ch.togetter.com/2020/03/05/81953",
+     "outlet": "トゥギャッチ",
+     "date": "2020-03-05"
+    }
+   ]
   },
   {
    "id": 134,
@@ -7354,7 +7473,39 @@
    "title_en": "Knuckle Duster Plush Toy_The Actual One That Went Viral",
    "title_zh": "メリケンサック玩偶_走红的实物",
    "size_en": "W130×H70×D40mm",
-   "size_zh": "W130×H70×D40mm"
+   "size_zh": "W130×H70×D40mm",
+   "article_urls": [
+    {
+     "url": "https://grapee.jp/1806593",
+     "outlet": "grape",
+     "date": "2024-12"
+    },
+    {
+     "url": "https://otakuma.net/archives/2025010604.html",
+     "outlet": "おたくま経済新聞",
+     "date": "2025-01-06"
+    },
+    {
+     "url": "https://kai-you.net/article/91414",
+     "outlet": "KAI-YOU",
+     "date": "2025-01-10"
+    },
+    {
+     "url": "https://nlab.itmedia.co.jp/nl/articles/2501/11/news021.html",
+     "outlet": "ねとらぼ",
+     "date": "2025-01-11"
+    },
+    {
+     "url": "https://news.mynavi.jp/article/20250114-3106011/",
+     "outlet": "マイナビニュース",
+     "date": "2025-01-14"
+    },
+    {
+     "url": "https://www.daily.co.jp/society/life/2025/01/27/0018585001.shtml",
+     "outlet": "デイリースポーツ",
+     "date": "2025-01-27"
+    }
+   ]
   },
   {
    "id": 130,
@@ -7858,7 +8009,29 @@
    "title_en": "Winter-Furred Computer_01",
    "title_zh": "冬毛电脑_01",
    "description_en": "Plush works are available made to order (full advance payment only).\nPlease see the details below.\n\n[Work details]\n*Orders for made-to-order items have closed\n\n[About the production period]\nProduction of ordered items begins after payment is confirmed. Production takes about one and a half months. However, depending on order status and material supply, it may vary from the schedule. Please note this in advance.\n[About form entry after payment]\nOnce you have completed a bank transfer to the account listed in the items below, please enter the required information in this form. It becomes a formal production order after payment is confirmed.\n[About materials and individual differences]\nAll products are made to order, and depending on the availability of materials used, the finish may vary slightly from piece to piece. Please note this in advance.\n\n[About returns and cancellations]\nAs these are made-to-order products, cancellations and returns after payment cannot be accepted in principle. For initial defects, please contact us within 7 days of arrival.\n[Special notes]\nCurrently, the “actual one that went viral” of the winter-furred computer, which attracted attention on social media, is on display and for sale at Kiyu Namura's Fukuoka solo exhibition “kiyunamura_fuk.zip,” currently being held (2025/2/1~3/2) at Artist Cafe Fukuoka in Fukuoka.\nFor this “actual one that went viral” only, in response to the reaction on social media, as an experimental attempt to intentionally raise its value as an artwork, the price is set slightly higher than the made-to-order products (¥38,500 including tax). (The price of made-to-order products that can be ordered through this form is ¥19,800 including tax.)\nAs this is an experimental approach to bring the new perspective of social media into the art market, we ask for your understanding in advance.\nIf you wish to purchase the “actual one that went viral,” please contact Artist Cafe Fukuoka, where it is on display until March 2.\n[Inquiries]\nFor questions about production or other inquiries, please feel free to contact the following email address.\nEmail address: kiyunamura@outlook.jp",
-   "description_zh": "玩偶作品接受按订单生产（仅限全额预付款）。\n详情请见以下内容。\n\n［作品详情］\n※订制品的受理已经结束\n\n\n订购的商品将在确认汇款后开始制作。制作需要约一个半月的时间。但根据订单情况和材料供应情况，可能会与预定有所前后。敬请预先谅解。\n\n向下列项目中记载的账户完成银行汇款后，请在本表单中填写必要事项。确认汇款后即为正式的制作受理。\n\n商品全部按订单生产，根据所用材料的进货情况，成品可能会有若干个体差异。敬请预先谅解。\n\n\n由于是按订单生产的产品，付款后原则上不接受取消或退货。关于初期不良，请在收到后7天内联系。\n\n目前，在社交媒体上受到关注的冬毛电脑的“走红的实物”，正在福冈的Artist Cafe Fukuoka举办中的南村杞忧福冈个展“kiyunamura_fuk.zip”（2025/2/1~3/2）中展出并销售。\n仅就这件“走红的实物”，因社交媒体上的反响，作为有意提高其作为艺术作品价值的实验性尝试，价格设定比订制品略高（含税38,500日元）。（※通过本表单可订购的订制品价格为含税19,800日元。）\n这是将社交媒体这一新视角引入艺术市场的实验性方法，敬请预先理解。\n希望购买“走红的实物”的人，请联系展出至3月2日的Artist Cafe Fukuoka。\n\n关于制作的问题或其他咨询，请随时通过以下电子邮箱联系。\n电子邮箱：kiyunamura@outlook.jp"
+   "description_zh": "玩偶作品接受按订单生产（仅限全额预付款）。\n详情请见以下内容。\n\n［作品详情］\n※订制品的受理已经结束\n\n\n订购的商品将在确认汇款后开始制作。制作需要约一个半月的时间。但根据订单情况和材料供应情况，可能会与预定有所前后。敬请预先谅解。\n\n向下列项目中记载的账户完成银行汇款后，请在本表单中填写必要事项。确认汇款后即为正式的制作受理。\n\n商品全部按订单生产，根据所用材料的进货情况，成品可能会有若干个体差异。敬请预先谅解。\n\n\n由于是按订单生产的产品，付款后原则上不接受取消或退货。关于初期不良，请在收到后7天内联系。\n\n目前，在社交媒体上受到关注的冬毛电脑的“走红的实物”，正在福冈的Artist Cafe Fukuoka举办中的南村杞忧福冈个展“kiyunamura_fuk.zip”（2025/2/1~3/2）中展出并销售。\n仅就这件“走红的实物”，因社交媒体上的反响，作为有意提高其作为艺术作品价值的实验性尝试，价格设定比订制品略高（含税38,500日元）。（※通过本表单可订购的订制品价格为含税19,800日元。）\n这是将社交媒体这一新视角引入艺术市场的实验性方法，敬请预先理解。\n希望购买“走红的实物”的人，请联系展出至3月2日的Artist Cafe Fukuoka。\n\n关于制作的问题或其他咨询，请随时通过以下电子邮箱联系。\n电子邮箱：kiyunamura@outlook.jp",
+   "article_urls": [
+    {
+     "url": "https://www.buzzfeed.com/jp/takamiyoshida/fuwafuwa-pc",
+     "outlet": "BuzzFeed Japan",
+     "date": "2025-02"
+    },
+    {
+     "url": "https://limo.media/articles/-/76795",
+     "outlet": "LIMO",
+     "date": "2025-02"
+    },
+    {
+     "url": "https://j-town.net/2025/02/10364833.html",
+     "outlet": "Jタウンネット",
+     "date": "2025-02-10"
+    },
+    {
+     "url": "https://news.livedoor.com/article/detail/28124499/",
+     "outlet": "ライブドアニュース",
+     "date": "2025-02-10"
+    }
+   ]
   },
   {
    "id": 208,
@@ -9039,7 +9212,14 @@
    "material_en": "Acrylic",
    "material_zh": "亚克力材料",
    "size_en": "S/M/L",
-   "size_zh": "S/M/L"
+   "size_zh": "S/M/L",
+   "article_urls": [
+    {
+     "url": "https://j-town.net/2021/09/14326500.html",
+     "outlet": "Jタウンネット",
+     "date": "2021-09-14"
+    }
+   ]
   },
   {
    "id": 7,
@@ -9857,7 +10037,24 @@
    "material_en": "Fabric, embroidery thread, cotton",
    "material_zh": "布、刺绣线、棉",
    "size_en": "Approx. 120×220×30mm",
-   "size_zh": "约120×220×30mm"
+   "size_zh": "约120×220×30mm",
+   "article_urls": [
+    {
+     "url": "https://maidonanews.jp/article/14339794",
+     "outlet": "まいどなニュース",
+     "date": "2020-12"
+    },
+    {
+     "url": "https://maidonanews.jp/article/14695407",
+     "outlet": "まいどなニュース",
+     "date": "2020-12"
+    },
+    {
+     "url": "https://news.livedoor.com/article/detail/19436944/",
+     "outlet": "ライブドアニュース",
+     "date": "2020-12"
+    }
+   ]
   },
   {
    "id": 81,
@@ -10411,7 +10608,14 @@
    "description_en": "Size: 23~25cm / 25~27cm\nList of phrase variations: I want to go home / I'll punch you later / No, I'm at my limit / I'll beat you up / I'm pretty much done in / Do you understand? / Don't mess with me / Move / Though I don't really know / I dunno (Kansai dialect)\nColor: Black with white embroidery / White with black embroidery\n\nSocks that let you express your feelings from your feet.\nPrickly words — embroidered, that is.\nSocks are slippery, which is annoying, isn't it.\n\n2023/03/17 Update information: \"Though I don't really know\" and \"I dunno (Kansai dialect)\" have been added to the phrase lineup.\n\n*As this product is made after receiving an order, production takes about half a month to one month. Thank you for your understanding.",
    "description_zh": "尺寸：23~25cm/25~27cm\n文案款式一览：想回家/回头揍你/不行到极限了/揍你哦/已经相当难受了/你懂不懂啊/别开玩笑了/让开/虽然我也不知道/我不知道啦（关西方言）\n颜色：黑底×白刺绣/白底×黑刺绣\n\n制作了可以从脚下表达心情的袜子。\n带刺的话语——毕竟是刺绣。\n袜子容易打滑，真让人不喜欢呢。\n\n2023/03/17 更新信息：文案阵容中追加了\"虽然我也不知道\"\"我不知道啦\"。\n\n※这款产品在接到订单后制作，制作需要半个月到1个月左右的时间。敬请谅解。",
    "size_en": "23~25cm/25~27cm",
-   "size_zh": "23~25cm/25~27cm"
+   "size_zh": "23~25cm/25~27cm",
+   "article_urls": [
+    {
+     "url": "https://news.yahoo.co.jp/articles/a8a18ce821a84e15b8db7ee3515b8f02f2ecde4f",
+     "outlet": "まいどなニュース（Yahoo!ニュース）",
+     "date": "2023-04-12"
+    }
+   ]
   },
   {
    "id": 119,

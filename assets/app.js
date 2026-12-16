@@ -1326,6 +1326,12 @@
         actions+='<a class="btn" href="'+u+'" target="_blank" rel="noopener">'+esc(label)+'</a>';
       });
     }
+    if(w.ar && w.ar.length){
+      w.ar.forEach(function(a,i){
+        var label = w.ar.length>1 ? Tf("article_related_n", {n: i+1}) : T("article_related");
+        actions+='<a class="btn" href="'+a.url+'" target="_blank" rel="noopener">'+esc(label)+'</a>';
+      });
+    }
     var refs=[];
     if(w.u && w.so!==0 && !w.ln) refs.push('<a href="'+w.u+'" target="_blank" rel="noopener">'+esc((w.src||[])[0]==="campfire" ? T("ref_campfire") : (w.src||[])[0]==="x" ? T("ref_x") : Tf("ref_product", {src: srcLabel((w.src||[""])[0])}))+' ↗</a>');
     if(w.tb && w.so!==0) refs.push('<a href="'+w.tb+'" target="_blank" rel="noopener">'+esc(T("ref_tagboat"))+'</a>');
