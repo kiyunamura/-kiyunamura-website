@@ -119,5 +119,56 @@
   "radio_zh": [
     "FM MOOV「シネマルネサンス」（2018年4月～2019年3月）",
     "FM MOOV「世界音乐」每周三18:35～18:45 作为助理主持人出演"
-  ]
+  ],
+  "interviews": [
+    {
+      "date": "2026-11-20",
+      "outlet": "MARZEL",
+      "title": "誰も残そうとしないものを、今のうちに拾っておきたい。インターネットカルチャーを独自の視点で形にする南村杞憂さんの制作論。",
+      "url": "https://marzel.jp/art/post2026112029166/"
+    },
+    {
+      "date": "2026-09",
+      "outlet": "tagboat",
+      "title": "Tokyo Contemporaryインタビュー・南村杞憂",
+      "url": "https://tagboat.tokyo/artistinterview/tokyocontemporary_namurakiyu"
+    },
+    {
+      "date": "2025-02-20",
+      "outlet": "tagboat",
+      "title": "南村杞憂アーティストインタビュー「インターネット時代の新たな民族芸術」",
+      "url": "https://tagboat.tokyo/artistinterview/kiyu_namura"
+    },
+    {
+      "date": "2025-01",
+      "outlet": "FANYマガジン",
+      "title": "ネット上に漂う“けったいなもの”を芸術に! 現代アーティスト・南村杞憂の「後世に残したい」ネットカルチャーとは？",
+      "url": "https://magazine.fany.lol/142707/"
+    },
+    {
+      "date": "2023-11-24",
+      "outlet": "MARZEL",
+      "title": "南村杞憂 インタビュー（メタセコイア・キョウマチボリ・アートフェア2023）",
+      "url": "https://marzel.jp/art/post2023112412818/"
+    },
+    {
+      "date": "2021-04-18",
+      "outlet": "徳島新聞",
+      "title": "「真面目にふざけた作品を作り続けたい」SNSで注目を集めている徳島県出身のアーティスト 南村杞憂さん",
+      "url": "https://www.topics.or.jp/articles/-/516370"
+    },
+    {
+      "date": "2020-05-05",
+      "outlet": "アトリエ三月（YouTube）",
+      "title": "キムラユウナ・アーティスト【whereabouts online interview.】",
+      "url": "https://youtu.be/3u5qrulCc2A"
+    },
+    {
+      "date": "2019-04-10",
+      "outlet": "grape Japan（英語版）",
+      "title": "Transparent Presence and Ambiguous Words: The World of Acrylic Artist Yuna Kimura",
+      "url": "https://grapee.jp/en/113412"
+    }
+  ],
+  "interviews_note": "プロフィールのインタビュー一覧（index.html静的表示と同期）。出典はdata/media.jsonのinterview_pick:true。"
 }
