@@ -2,8 +2,52 @@
  "version": 2,
  "note": "作品アーカイブ v2（2026-12-03構築）。BASE全商品クロール（289件取得）＋tagboat 49点＋ポートフォリオ2025（9点）＋CAMPFIREリターン作品3点をタイトル正規化で統合。BASE作品タイトルの《題名》(年)表記から年を抽出。不明な項目はnull（捏造なし）。imagesは出典ページで確認できた画像URL。photo_candidatesはXアーカイブの本人の投稿写真のうちツイート文に作品名が明記されたもので、未確定候補として分離してある。 2026-12-03重複監査：404位牌のカラーバリエーション2件を1件に統合、お気持ちソックスの再出品2件を1件に統合（委託商品3件は別途 work-history へ移動済み）。",
  "generated_at": "2026-12-03",
- "count": 278,
+ "count": 279,
  "works": [
+  {
+   "id": 282,
+   "title": "ツイッター二毛作（クソリプTシャツ）",
+   "year": 2020,
+   "description": "《4℃のネックレス》の投稿に寄せられた返信「それ、本気で面白いと思ってるん？」のスクリーンショット（相手名はぼかし済み）をそのままプリントしたTシャツ。SUZURIで「クソリプ」としてTシャツ・スウェット・タオルハンカチ等を展開している。",
+   "material": null,
+   "size": null,
+   "price": 3641,
+   "sold_out": false,
+   "images": [
+    "https://pbs.twimg.com/media/EqAQ611VEAE2TcG.jpg?format=jpg&name=large",
+    "https://og.suzuri.jp/products/13535442.webp?t=1608814026"
+   ],
+   "sources": [
+    "suzuri"
+   ],
+   "source": "suzuri",
+   "source_url": "https://suzuri.jp/kiyunamura/5698988/t-shirt/s/white",
+   "tweet_url": "https://x.com/kiyunamura/status/1342091298371588097",
+   "base_item_id": null,
+   "tagboat_product_id": null,
+   "tagboat_url": null,
+   "campfire_url": null,
+   "series": null,
+   "photo_candidates": [],
+   "note": "2026-12-16追加（本人の指示）。初出は2020-12-24投稿「ツイッター二毛作です」（旧名義@jocojocochijoco、投稿内のSUZURIリンクは旧ショップ名jocojocochijoco/5698988で、現ショップkiyunamura/5698988と同一デザイン）。価格は2026-12-16確認時点のSUZURIスタンダードTシャツ税込価格（¥3,641、InStock）。画像1枚目は初出投稿のスクリーンショット、2枚目はSUZURI商品画像。",
+   "form": "グッズ",
+   "title_en": "Twitter Second Crop (Kusoripu T-Shirt)",
+   "title_zh": "推特二茬作（喷子回复T恤）",
+   "description_en": "A T-shirt printed with a screenshot of the reply \"Do you seriously think that's funny?\" posted to the 《4℃ Necklace》 post (the commenter's name is blurred out). Sold on SUZURI as \"Kusoripu\" on T-shirts, sweatshirts, towel handkerchiefs, and more.",
+   "description_zh": "将《4℃的项链》帖子下收到的回复“你真的觉得这很有趣吗？”的截图（对方名字已打码）原样印在T恤上。在SUZURI以“クソリプ”为名销售T恤、卫衣、毛巾手帕等。",
+   "article_urls": [
+    {
+     "url": "https://grapee.jp/en/161149",
+     "outlet": "grape（英語版）",
+     "date": "2020-12-27"
+    },
+    {
+     "url": "https://maidonanews.jp/article/14078664",
+     "outlet": "まいどなニュース",
+     "date": "2021-01"
+    }
+   ]
+  },
   {
    "id": 281,
    "title": "mutchingsite",
@@ -1307,7 +1351,19 @@
    "material_en": "Acrylic, film, screws",
    "material_zh": "亚克力材、薄膜、螺丝",
    "size_en": "Approx. 50×90×210mm",
-   "size_zh": "约50×90×210mm"
+   "size_zh": "约50×90×210mm",
+   "article_urls": [
+    {
+     "url": "https://kai-you.net/article/87080",
+     "outlet": "KAI-YOU",
+     "date": "2023-06-25"
+    },
+    {
+     "url": "https://limo.media/articles/-/42260",
+     "outlet": "LIMO",
+     "date": "2023-06-28"
+    }
+   ]
   },
   {
    "id": 159,
