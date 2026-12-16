@@ -2080,6 +2080,11 @@
      "date": "2022-03-08"
     },
     {
+     "url": "https://yorozoonews.jp/article/14566812",
+     "outlet": "よろず〜ニュース",
+     "date": "2022-03-08"
+    },
+    {
      "url": "https://j-town.net/2022/03/15332259.html",
      "outlet": "Jタウンネット",
      "date": "2022-03-15"
@@ -2171,6 +2176,11 @@
    "size_en": "W100×H60×D200mm",
    "size_zh": "W100×H60×D200mm",
    "article_urls": [
+    {
+     "url": "https://maidonanews.jp/article/14695407",
+     "outlet": "まいどなニュース",
+     "date": "2022-08-16"
+    },
     {
      "url": "https://nordot.app/932027478394781696?c=862902082997780480",
      "outlet": "nordot",
@@ -3071,6 +3081,16 @@
      "date": "2021-05-01"
     },
     {
+     "url": "https://maidonanews.jp/article/14339794",
+     "outlet": "まいどなニュース",
+     "date": "2021-05-01"
+    },
+    {
+     "url": "https://www.daily.co.jp/society/life/2021/05/01/0014289757.shtml",
+     "outlet": "デイリースポーツ",
+     "date": "2021-05-01"
+    },
+    {
      "url": "https://www.kobe-np.co.jp/rentoku/omoshiro/202105/sp/0014289757.shtml?pg=amp",
      "outlet": "神戸新聞NEXT",
      "date": "2021-05-02"
@@ -3155,6 +3175,11 @@
     {
      "url": "https://getnews.jp/archives/2873098",
      "outlet": "ガジェット通信",
+     "date": "2020-12-25"
+    },
+    {
+     "url": "https://news.livedoor.com/article/detail/19436944/",
+     "outlet": "ライブドアニュース",
      "date": "2020-12-25"
     },
     {
@@ -3727,7 +3752,14 @@
    "description_en": "Materials: Acrylic, paint, chain\n\n\"4℃ Necklace,\" made in the past, remade with a recent production method\nThis time, in addition to laminated acrylic, the letters are expressed with ink filling",
    "description_zh": "素材:亚克力材料、涂料、链条\n\n用最近的制作方法重新制作了过去制作的\"4℃のネックレス\"\n这次除了亚克力的叠层之外，还用填墨来表现文字",
    "material_en": "Acrylic, paint, chain",
-   "material_zh": "亚克力材料、涂料、链条"
+   "material_zh": "亚克力材料、涂料、链条",
+   "article_urls": [
+    {
+     "url": "https://nlab.itmedia.co.jp/cont/articles/3662023/amp/",
+     "outlet": "ねとらぼ",
+     "date": "2025-12-20"
+    }
+   ]
   },
   {
    "id": 267,
@@ -5929,6 +5961,16 @@
      "url": "https://otakei.otakuma.net/archives/2023103004.html",
      "outlet": "おたくま経済新聞",
      "date": "2023-10-30"
+    },
+    {
+     "url": "https://www.buzzfeed.com/jp/minekan/stamp-tuyosou",
+     "outlet": "BuzzFeed Japan",
+     "date": "2023-11-10"
+    },
+    {
+     "url": "https://nlab.itmedia.co.jp/nl/spv/2311/08/news144.html",
+     "outlet": "ねとらぼ",
+     "date": "2023-11-11"
     }
    ]
   },
@@ -7552,6 +7594,11 @@
      "date": "2024-12"
     },
     {
+     "url": "https://limo.media/articles/-/74123",
+     "outlet": "LIMO",
+     "date": "2025-01"
+    },
+    {
      "url": "https://otakuma.net/archives/2025010604.html",
      "outlet": "おたくま経済新聞",
      "date": "2025-01-06"
@@ -7574,6 +7621,11 @@
     {
      "url": "https://www.daily.co.jp/society/life/2025/01/27/0018585001.shtml",
      "outlet": "デイリースポーツ",
+     "date": "2025-01-27"
+    },
+    {
+     "url": "https://maidonanews.jp/article/15600219",
+     "outlet": "まいどなニュース",
      "date": "2025-01-27"
     }
    ]
@@ -10108,24 +10160,7 @@
    "material_en": "Fabric, embroidery thread, cotton",
    "material_zh": "布、刺绣线、棉",
    "size_en": "Approx. 120×220×30mm",
-   "size_zh": "约120×220×30mm",
-   "article_urls": [
-    {
-     "url": "https://maidonanews.jp/article/14339794",
-     "outlet": "まいどなニュース",
-     "date": "2020-12"
-    },
-    {
-     "url": "https://maidonanews.jp/article/14695407",
-     "outlet": "まいどなニュース",
-     "date": "2020-12"
-    },
-    {
-     "url": "https://news.livedoor.com/article/detail/19436944/",
-     "outlet": "ライブドアニュース",
-     "date": "2020-12"
-    }
-   ]
+   "size_zh": "约120×220×30mm"
   },
   {
    "id": 81,
@@ -10684,6 +10719,11 @@
     {
      "url": "https://news.yahoo.co.jp/articles/a8a18ce821a84e15b8db7ee3515b8f02f2ecde4f",
      "outlet": "まいどなニュース（Yahoo!ニュース）",
+     "date": "2023-04-12"
+    },
+    {
+     "url": "https://maidonanews.jp/article/14877850",
+     "outlet": "まいどなニュース",
      "date": "2023-04-12"
     }
    ]

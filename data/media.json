@@ -196,54 +196,6 @@
     "topic_zh": "艺术家访谈（线上）"
   },
   {
-    "date": "2020-12",
-    "outlet": "まいどなニュース",
-    "title": "領収書のぬいぐるみが話題に",
-    "url": "https://maidonanews.jp/article/14339794",
-    "type": "Web",
-    "topic": "領収書のぬいぐるみ",
-    "source": "foriioメディア一覧",
-    "verified": true,
-    "note": "日付は未確認（2020年12月頃）",
-    "thumbnail_url": "https://p.potaufeu.asahi.com/76d0-p/picture/26103217/49c63468498ac5d7bdef6443280ec20a.jpg",
-    "title_en": "The Plush Receipt Becomes a Talking Point",
-    "title_zh": "收据玩偶成为话题",
-    "topic_en": "Plush Receipt",
-    "topic_zh": "收据玩偶"
-  },
-  {
-    "date": "2020-12",
-    "outlet": "まいどなニュース",
-    "title": "領収書のぬいぐるみが話題に（別記事）",
-    "url": "https://maidonanews.jp/article/14695407",
-    "type": "Web",
-    "topic": "領収書のぬいぐるみ",
-    "source": "foriioメディア一覧",
-    "verified": true,
-    "note": "日付は未確認（2020年12月頃）",
-    "thumbnail_url": "https://p.potaufeu.asahi.com/1bc4-p/picture/27028020/8613c4878e9943e83687ab0c44ba27e1.jpg",
-    "title_en": "The Plush Receipt Becomes a Talking Point (Another Article)",
-    "title_zh": "收据玩偶成为话题（另一篇文章）",
-    "topic_en": "Plush Receipt",
-    "topic_zh": "收据玩偶"
-  },
-  {
-    "date": "2020-12",
-    "outlet": "ライブドアニュース",
-    "title": "領収書のぬいぐるみが話題に",
-    "url": "https://news.livedoor.com/article/detail/19436944/",
-    "type": "Web",
-    "topic": "領収書のぬいぐるみ",
-    "source": "foriioメディア一覧",
-    "verified": true,
-    "note": "まいどなニュース配信記事。日付は未確認",
-    "thumbnail_url": null,
-    "title_en": "The Plush Receipt Becomes a Talking Point",
-    "title_zh": "收据玩偶成为话题",
-    "topic_en": "Plush Receipt",
-    "topic_zh": "收据玩偶"
-  },
-  {
     "date": "2020-12-25",
     "outlet": "ガジェット通信",
     "title": "「思わず笑った」「4度見した」デジタル気温計で「4℃」を示したネックレス",
@@ -253,6 +205,20 @@
     "source": "Xアーカイブ（本人の投稿）",
     "verified": true,
     "thumbnail_url": "https://getnews.jp/img/archives/2020/12/4donekress_01.jpg",
+    "topic_en": "4℃ Necklace",
+    "topic_zh": "4℃项链"
+  },
+  {
+    "date": "2020-12-25",
+    "outlet": "ライブドアニュース",
+    "title": "「思わず笑った」「4度見した」　デジタル気温計で「4℃」を示したネックレスがアイロニカル",
+    "url": "https://news.livedoor.com/article/detail/19436944/",
+    "type": "Web",
+    "topic": "4℃のネックレス",
+    "source": "メディア掲載監査（2026-12-16）でURL先を実確認",
+    "verified": true,
+    "note": "ガジェット通信記事のライブドアニュース配信版。foriio由来で「領収書のぬいぐるみ」記事として誤登録されていたものを2026-12-16に修正",
+    "thumbnail_url": "https://image.news.livedoor.com/newsimage/stf/8/1/81673_242_0b77dd9c2a379c50a61c52adfd09ac29.jpg",
     "topic_en": "4℃ Necklace",
     "topic_zh": "4℃项链"
   },
@@ -369,6 +335,34 @@
     "verified": true,
     "note": "執筆：中将タカノリ。Instagramハイライト「media」では、まいどなニュース配信記事として紹介",
     "thumbnail_url": null,
+    "topic_en": "《Simple Poetic Sentiment Generator》 (46)",
+    "topic_zh": "《简易诗情发生装置》（46）"
+  },
+  {
+    "date": "2021-05-01",
+    "outlet": "まいどなニュース",
+    "title": "小泉進次郎「おぼろげ」発言にすばやく反応！「46」のシルエットを投影できるアクリル板を作った新進クリエーターが話題に",
+    "url": "https://maidonanews.jp/article/14339794",
+    "type": "Web",
+    "topic": "《簡易詩情発生装置》（46）",
+    "source": "メディア掲載監査（2026-12-16）でURL先を実確認",
+    "verified": true,
+    "note": "執筆：中将タカノリ。foriio由来で「領収書のぬいぐるみ」記事として誤登録されていたものを2026-12-16に修正。Yahoo!ニュース・デイリースポーツ・神戸新聞NEXTにも同文配信",
+    "thumbnail_url": "https://p.potaufeu.asahi.com/76d0-p/picture/26103217/49c63468498ac5d7bdef6443280ec20a.jpg",
+    "topic_en": "《Simple Poetic Sentiment Generator》 (46)",
+    "topic_zh": "《简易诗情发生装置》（46）"
+  },
+  {
+    "date": "2021-05-01",
+    "outlet": "デイリースポーツ",
+    "title": "小泉進次郎「おぼろげ」発言にすばやく反応！「46」のシルエットを投影できるアクリル板を作った新進クリエーターが話題に",
+    "url": "https://www.daily.co.jp/society/life/2021/05/01/0014289757.shtml",
+    "type": "Web",
+    "topic": "《簡易詩情発生装置》（46）",
+    "source": "メディア掲載監査（2026-12-16）で発見・URL先を実確認",
+    "verified": true,
+    "note": "まいどなニュース特約・中将タカノリの記事のデイリースポーツ掲載版。まいどな／Yahoo!ニュース／神戸新聞NEXT版も別途登録済み",
+    "thumbnail_url": "https://i.daily.jp/society/life/2021/05/01/Images/f_14289758.jpg",
     "topic_en": "《Simple Poetic Sentiment Generator》 (46)",
     "topic_zh": "《简易诗情发生装置》（46）"
   },
@@ -556,6 +550,19 @@
     "topic_zh": "肉月旁茶杯"
   },
   {
+    "date": "2022-03-08",
+    "outlet": "よろず〜ニュース",
+    "title": "何か違う？「魚へん」の代わりに「にくづき」の漢字を集めた湯呑み　ちょっと気持ち悪い65文字",
+    "url": "https://yorozoonews.jp/article/14566812",
+    "type": "Web",
+    "topic": "にくづき湯呑み",
+    "source": "メディア掲載監査（2026-12-16）で発見・URL先を実確認",
+    "verified": true,
+    "thumbnail_url": "https://p.potaufeu.asahi.com/d340-p/picture/26701326/a6a5369b97b9ce68b1ff3f85ca5a2d73.jpg",
+    "topic_en": "Nikuzuki Yunomi Teacup",
+    "topic_zh": "肉月旁茶杯"
+  },
+  {
     "date": "2022-03-15",
     "outlet": "Jタウンネット",
     "title": "食欲がウソのように引いていく...「寿司屋の湯のみ」を「肉」でパロってみた結果",
@@ -626,6 +633,20 @@
     "topic_zh": "Internet Explorer牌位"
   },
   {
+    "date": "2022-08-16",
+    "outlet": "まいどなニュース",
+    "title": "早いものでもう四十九日　Internet Explorerの位牌にしんみりする人たち　制作者に聞いた",
+    "url": "https://maidonanews.jp/article/14695407",
+    "type": "Web",
+    "topic": "Internet Explorerの位牌",
+    "source": "メディア掲載監査（2026-12-16）でURL先を実確認",
+    "verified": true,
+    "note": "執筆：中将タカノリ。foriio由来で「領収書のぬいぐるみ」記事として誤登録されていたものを2026-12-16に修正。nordotはこの記事の配信先",
+    "thumbnail_url": "https://p.potaufeu.asahi.com/1bc4-p/picture/27028020/8613c4878e9943e83687ab0c44ba27e1.jpg",
+    "topic_en": "Internet Explorer Memorial Tablet",
+    "topic_zh": "Internet Explorer牌位"
+  },
+  {
     "date": "2023-01-26",
     "outlet": "ふじりんご放送局（YouTube）",
     "title": "【ゲスト：南村杞憂】「日々けったいなものを作って暮らしています」アーティストの南村杞憂さん！ #ふじりんご放送局",
@@ -680,6 +701,20 @@
     "verified": true,
     "note": "foriioではYahoo!ニュース『インターネット葬』記事として登録されているURLだが、実際はお気持ちソックスの記事",
     "thumbnail_url": null,
+    "topic_en": "Okimochi Socks",
+    "topic_zh": "心意袜"
+  },
+  {
+    "date": "2023-04-12",
+    "outlet": "まいどなニュース",
+    "title": "関西人が愛用する言葉「知らんけど」「知らんがな」が靴下に！？　ユーモアたっぷりで好評…知らんけど",
+    "url": "https://maidonanews.jp/article/14877850",
+    "type": "Web",
+    "topic": "お気持ちソックス",
+    "source": "メディア掲載監査（2026-12-16）で発見・URL先を実確認",
+    "verified": true,
+    "note": "Yahoo!ニュース配信版は別途登録済み。こちらは配信元",
+    "thumbnail_url": "https://p.potaufeu.asahi.com/3037-p/picture/27523797/d5799b5ff9da0b2edda0d0624fafa437.jpg",
     "topic_en": "Okimochi Socks",
     "topic_zh": "心意袜"
   },
@@ -766,6 +801,32 @@
     "thumbnail_url": "https://prcdn.freetls.fastly.net/release_image/29501/2647/29501-2647-278cc55f57376bb7b187fb522629c760-3900x3900.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
     "topic_en": "Solo Exhibition 「Chikuwa Daimyojin」",
     "topic_zh": "个展「竹轮大明神」"
+  },
+  {
+    "date": "2023-11-10",
+    "outlet": "BuzzFeed Japan",
+    "title": "謝罪とバイオレンスを同時に実現するスタンプ「ごめんなさいメリケンサック」が誕生！「陳謝の正拳突き」「拳で語るタイプ」と絶賛",
+    "url": "https://www.buzzfeed.com/jp/minekan/stamp-tuyosou",
+    "type": "Web",
+    "topic": "ごめんなさいメリケンサック",
+    "source": "メディア掲載監査（2026-12-16）で発見・URL先を実確認",
+    "verified": true,
+    "thumbnail_url": "https://img.buzzfeed.com/buzzfeed-static/static/2023-11/9/5/enhanced/08105ac58d82/original-3378-1699509547-2.jpg?crop=1536:1024;0,528&resize=1250:830",
+    "topic_en": "Gomen Nasai Knuckle Duster",
+    "topic_zh": "对不起指虎"
+  },
+  {
+    "date": "2023-11-11",
+    "outlet": "ねとらぼ",
+    "title": "「職場で使いたい」「顔に押したい」　バーンと殴ると謝罪文が押せるメリケンサック風のスタンプが人気",
+    "url": "https://nlab.itmedia.co.jp/nl/spv/2311/08/news144.html",
+    "type": "Web",
+    "topic": "ごめんなさいメリケンサック",
+    "source": "メディア掲載監査（2026-12-16）で発見・URL先を実確認",
+    "verified": true,
+    "thumbnail_url": "https://preresearch.image.itmedia.co.jp/nl/articles/2311/08/cover_news144.jpg",
+    "topic_en": "Gomen Nasai Knuckle Duster",
+    "topic_zh": "对不起指虎"
   },
   {
     "date": "2023-11-24",
@@ -884,6 +945,20 @@
     "topic_zh": "电脑EXHIBITION -Pixel.Art.-（作为参展艺术家刊载）"
   },
   {
+    "date": "2024-05-16",
+    "outlet": "grape",
+    "title": "たこ焼きをカラフルにしようとした女性　見た目が完全に『アレ』だと話題に",
+    "url": "https://grapee.jp/1613803",
+    "type": "Web",
+    "topic": "青いたこやき",
+    "source": "メディア掲載監査（2026-12-16）で発見・URL先を実確認",
+    "verified": true,
+    "note": "@iroiroiromeshi名義の投稿が題材。2026-12-16確認時点でURL先は404だが、記事の存在・内容は確認済み",
+    "thumbnail_url": null,
+    "topic_en": "Blue Takoyaki",
+    "topic_zh": "蓝色章鱼烧"
+  },
+  {
     "date": "2024-08-05",
     "outlet": "徳島新聞",
     "title": "個展「kiyunamura_tksm.zip」情報掲載",
@@ -946,6 +1021,19 @@
     "topic_zh": "《#RIP Twitter》(2023)"
   },
   {
+    "date": "2024-11-21",
+    "outlet": "ねとらぼ",
+    "title": "「この色に染めて」→美容師が思わず困惑　“懐かしすぎる髪色”にネット騒然で430万表示　「美容師すごすぎる」",
+    "url": "https://nlab.itmedia.co.jp/nl/spv/2411/21/news040.html",
+    "type": "Web",
+    "topic": "Internet Explorer色の髪色",
+    "source": "メディア掲載監査（2026-12-16）で発見・URL先を実確認",
+    "verified": true,
+    "thumbnail_url": "https://preresearch.image.itmedia.co.jp/nl/articles/2411/21/cover_news040.jpg",
+    "topic_en": "Internet Explorer-Colored Hair",
+    "topic_zh": "Internet Explorer配色发色"
+  },
+  {
     "date": "2024-12",
     "outlet": "grape",
     "title": "「こいつで殴られたら…」『7万いいね』集めた、メリケンサックがこちら！",
@@ -958,6 +1046,20 @@
     "thumbnail_url": null,
     "topic_en": "Knuckle-Duster Plush Toy",
     "topic_zh": "指虎玩偶"
+  },
+  {
+    "date": "2025-01",
+    "outlet": "LIMO",
+    "title": "美術作家が制作した「メリケンサック」が話題　かわいさを兼ね備えたデザインに12万いいね",
+    "url": "https://limo.media/articles/-/74123",
+    "type": "Web",
+    "topic": "メリケンサックのぬいぐるみ／インタビュー",
+    "source": "メディア掲載監査（2026-12-16）で発見・URL先を実確認",
+    "verified": true,
+    "note": "正確な公開日は未確認（2025年1月4日時点で12万いいね）。2026-12-16確認時点でURL先は410 Goneだが、記事の存在・内容は確認済み",
+    "thumbnail_url": null,
+    "topic_en": "Knuckle-Duster Plush Toy / Interview",
+    "topic_zh": "指虎玩偶／访谈"
   },
   {
     "date": "2025-01",
@@ -1036,6 +1138,20 @@
     "verified": true,
     "note": "同一記事がまいどなニュース／Yahoo!ニュースにも掲載（本人の投稿で確認）",
     "thumbnail_url": "https://i.daily.jp/society/life/2025/01/27/Images/f_18585002.jpg",
+    "topic_en": "Knuckle-Duster Plush Toy / Interview",
+    "topic_zh": "指虎玩偶／访谈"
+  },
+  {
+    "date": "2025-01-27",
+    "outlet": "まいどなニュース",
+    "title": "グーパンしたらフワフワ♡かわいすぎるメリケンサック意外な素材で作ってみた　現代美術作家の作品",
+    "url": "https://maidonanews.jp/article/15600219",
+    "type": "Web",
+    "topic": "メリケンサックのぬいぐるみ／インタビュー",
+    "source": "メディア掲載監査（2026-12-16）で発見・URL先を実確認",
+    "verified": true,
+    "note": "デイリースポーツ掲載記事と同文の配信元",
+    "thumbnail_url": "https://p.potaufeu.asahi.com/c317-p/picture/29171523/85b67d5240eaf1de730fc6d880ad5293.jpg",
     "topic_en": "Knuckle-Duster Plush Toy / Interview",
     "topic_zh": "指虎玩偶／访谈"
   },
@@ -1165,6 +1281,19 @@
     "title_zh": "第9届「KOGEI Art Fair Kanazawa 2025」参展者信息（Atelier Sangatsu展位）",
     "topic_en": "KOGEI Art Fair Kanazawa 2025",
     "topic_zh": "KOGEI Art Fair Kanazawa 2025"
+  },
+  {
+    "date": "2025-12-20",
+    "outlet": "ねとらぼ",
+    "title": "人気ブランドかと思いきや……「ちがう、そうじゃないw」　文字通りすぎるネックレスが350万表示　「思ってたのと違う笑」",
+    "url": "https://nlab.itmedia.co.jp/cont/articles/3662023/amp/",
+    "type": "Web",
+    "topic": "4℃のネックレス_2.0",
+    "source": "メディア掲載監査（2026-12-16）で発見・URL先を実確認",
+    "verified": true,
+    "thumbnail_url": "https://research.image.itmedia.co.jp/wp-content/uploads/2025/12/1765528235_G7aJqI-asAA0PHC.jpg",
+    "topic_en": "4℃ Necklace _2.0",
+    "topic_zh": "4℃项链_2.0"
   },
   {
     "date": "2026-02-02",
