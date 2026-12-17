@@ -423,14 +423,40 @@
            アクセスキーに value を差し替えると、入力内容が登録メールアドレスへ届きます。 -->
       <form class="cform" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
         <input type="hidden" name="access_key" value="57a30769-8596-495d-8ee8-3a37366adb16">
-        <input type="hidden" name="subject" value="公式サイトからの問い合わせ">
+        <input type="hidden" name="subject" id="contactSubject" value="【お問い合わせ】公式サイトから">
+        <input type="hidden" name="form_type" id="contactFormType" value="通常のお問い合わせ">
         <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+        <div class="cform-toggle" role="group" aria-label="フォームの種類">
+          <button type="button" id="toggleNormal" class="active" aria-pressed="true">通常のお問い合わせ</button>
+          <button type="button" id="toggleWork" aria-pressed="false">お仕事のご依頼</button>
+        </div>
         <label>お名前<span class="mono">NAME *</span>
           <input type="text" name="name" required autocomplete="name">
         </label>
         <label>メールアドレス<span class="mono">EMAIL *</span>
           <input type="email" name="email" required autocomplete="email">
         </label>
+        <div class="work-fields" id="workFields" hidden>
+          <label>会社名・団体名<span class="mono">COMPANY / ORGANIZATION</span>
+            <input type="text" name="company" autocomplete="organization" disabled>
+          </label>
+          <fieldset class="budget-field">
+            <legend>ご予算<span class="mono">BUDGET</span></legend>
+            <div class="radio-row">
+              <label class="radio"><input type="radio" name="budget" value="有り" disabled>有り</label>
+              <label class="radio"><input type="radio" name="budget" value="無し" disabled>無し</label>
+              <label class="radio"><input type="radio" name="budget" value="未定" disabled>未定</label>
+            </div>
+            <input type="text" name="budget_amount" placeholder="金額・上限など（任意）" disabled>
+          </fieldset>
+          <label>ご希望の納期<span class="mono">DEADLINE</span>
+            <input type="text" name="deadline" placeholder="例：2027年3月末ごろ" disabled>
+          </label>
+          <label>参考資料URL（任意）<span class="mono">REFERENCE URL</span>
+            <input type="url" name="reference_url" placeholder="企画書等のリンクがあれば貼ってください" disabled>
+          </label>
+          <p class="work-note">内容によっては無償でのお引き受けも可能ですのでご相談ください。</p>
+        </div>
         <label>お問い合わせ内容<span class="mono">MESSAGE *</span>
           <textarea name="message" rows="6" required></textarea>
         </label>

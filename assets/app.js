@@ -1533,6 +1533,22 @@
   var status=document.getElementById("contactStatus");
   var done=document.getElementById("contactDone");
   var btn=document.getElementById("contactSubmit");
+  var tNormal=document.getElementById("toggleNormal");
+  var tWork=document.getElementById("toggleWork");
+  var workFields=document.getElementById("workFields");
+  var subject=document.getElementById("contactSubject");
+  var formType=document.getElementById("contactFormType");
+  function setMode(work){
+    if(!workFields) return;
+    workFields.hidden=!work;
+    workFields.querySelectorAll("input").forEach(function(el){ el.disabled=!work; });
+    if(tNormal){ tNormal.classList.toggle("active",!work); tNormal.setAttribute("aria-pressed",String(!work)); }
+    if(tWork){ tWork.classList.toggle("active",work); tWork.setAttribute("aria-pressed",String(work)); }
+    if(subject) subject.value=work?"【お仕事のご依頼】公式サイトから":"【お問い合わせ】公式サイトから";
+    if(formType) formType.value=work?"お仕事のご依頼":"通常のお問い合わせ";
+  }
+  if(tNormal) tNormal.addEventListener("click",function(){ setMode(false); });
+  if(tWork) tWork.addEventListener("click",function(){ setMode(true); });
   form.addEventListener("submit",function(e){
     e.preventDefault();
     status.textContent=window.__t ? window.__t("form_sending") : "送信中…";
