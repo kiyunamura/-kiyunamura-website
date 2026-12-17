@@ -965,7 +965,20 @@
      entry (undated) is typed その他 and lists as a normal entry in the
      「日付なし」 group (the old profile:true end-group was removed
      2026-12-04). */
-  var mdType="all", mdQuery="";
+  var mdType="all", mdGenre="all", mdQuery="";
+  var mdGFEl=document.getElementById("mdGenreFilters");
+  ["all","本人インタビュー","作品取材","展示取材","その他"].forEach(function(g,i){
+    var n=g==="all"?MEDIA.length:MEDIA.filter(function(x){return x.cat===g;}).length;
+    var b=document.createElement("button");
+    b.type="button"; b.textContent=(g==="all"?T("all_label"):T("genre_"+g))+" ("+n+")"; b.dataset.genre=g;
+    b.setAttribute("aria-pressed", i===0?"true":"false");
+    b.addEventListener("click",function(){
+      mdGFEl.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed","false");});
+      b.setAttribute("aria-pressed","true");
+      mdGenre=g; renderMedia();
+    });
+    mdGFEl.appendChild(b);
+  });
   var mdYearsEl=document.getElementById("mdYears");
   var mdCountEl=document.getElementById("mdCount");
   var mdEmptyEl=document.getElementById("mdEmpty");
@@ -1025,8 +1038,9 @@
   function renderMedia(){
     var list=mdSorted.filter(function(x){
       var okT = mdType==="all"||x.ty===mdType;
+      var okG = mdGenre==="all"||x.cat===mdGenre;
       var okQ = !mdQuery || ((x.o||"")+" "+(x.t||"")+" "+(x.tp||"")+" "+x.ty).toLowerCase().indexOf(mdQuery)>=0;
-      return okT&&okQ;
+      return okT&&okG&&okQ;
     });
     mdYearsEl.innerHTML="";
     var dated=list.filter(function(x){ return !mdIsProfile(x); });

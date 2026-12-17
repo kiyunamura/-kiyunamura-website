@@ -294,7 +294,7 @@ return V;
 
 function buildMedia(mediaJ) {
 return mediaJ.filter(function (m) { return!m.omit;}).map(function (m) {
-var o = { o: m.outlet, t: LZ(m.title, m.title_en, m.title_zh), ty: m.type};
+var o = { o: m.outlet, t: LZ(m.title, m.title_en, m.title_zh), ty: m.type, cat: m.category || "その他"};
 if (m.profile) o.pf = true;
 if (m.date) o.d = m.date;
 if (m.url) o.u = m.url;
