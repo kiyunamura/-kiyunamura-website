@@ -95,7 +95,8 @@ def collect_works():
 
 def page_html(w):
     wid = w["id"]
-    share_url = f"{BASE}/share/work/{wid}.html"
+    # Cloudflare Pages canonicalizes .html to the extensionless URL (308)
+    share_url = f"{BASE}/share/work/{wid}"
     target = f"{BASE}/#/work/{wid}"
     title = f"{w['title']} | 南村杞憂 公式サイト"
     desc = w["desc"] or GENERIC_DESC

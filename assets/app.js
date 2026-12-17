@@ -1380,7 +1380,7 @@
     if(shareBtn){
       shareBtn.addEventListener("click",function(){
         /* share page carries this work's own OGP image; the hash URL does not */
-        var url=location.origin+"/share/work/"+w.id+".html";
+        var url=location.origin+"/share/work/"+w.id;
         function done(){ shareBtn.textContent=T("share_copied"); setTimeout(function(){ shareBtn.textContent=T("share_copy"); },2000); }
         if(navigator.clipboard && navigator.clipboard.writeText){
           navigator.clipboard.writeText(url).then(done,function(){ window.prompt(T("share_copy"),url); });
