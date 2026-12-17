@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
-"""Generate per-work OGP share pages: share/work/<id>.html
+"""Generate per-work OGP pages: work/<id>.html and share/work/<id>.html
 
 The site itself is a hash-routed SPA (#/work/<id>), so every shared
 link used to show the same og:image. Each generated page carries the
 work's own og:title / og:description / og:image for crawlers, then
-redirects human visitors to the real detail page (/#/work/<id>).
+redirects human visitors to the real detail page (/#/work/<id>),
+where app.js rewrites the address bar back to /work/<id> so a copied
+URL keeps the per-work thumbnail. share/work/<id> is kept working
+for links already pasted; its canonical points at /work/<id>.
 
 Run after adding/changing works, then push the changed files:
     python3 scripts/generate-share-pages.py
@@ -22,7 +25,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://kiyunamura.pages.dev"
-OUT_DIR = os.path.join(ROOT, "share", "work")
+OUT_DIRS = [os.path.join(ROOT, "work"), os.path.join(ROOT, "share", "work")]
 GENERIC_DESC = "現代美術家・南村杞憂（なむらきゆう）の作品。公式サイトの作品アーカイブに掲載しています。"
 
 
@@ -96,7 +99,7 @@ def collect_works():
 def page_html(w):
     wid = w["id"]
     # Cloudflare Pages canonicalizes .html to the extensionless URL (308)
-    share_url = f"{BASE}/share/work/{wid}"
+    share_url = f"{BASE}/work/{wid}"
     target = f"{BASE}/#/work/{wid}"
     title = f"{w['title']} | 南村杞憂 公式サイト"
     desc = w["desc"] or GENERIC_DESC
@@ -138,19 +141,18 @@ def main():
     ids = [w["id"] for w in works]
     if len(ids) != len(set(ids)):
         sys.exit("duplicate work ids; aborting")
-    os.makedirs(OUT_DIR, exist_ok=True)
-    keep = set()
-    for w in works:
-        name = f"{w['id']}.html"
-        keep.add(name)
-        with open(os.path.join(OUT_DIR, name), "w", encoding="utf-8") as f:
-            f.write(page_html(w))
+    keep = {f"{w['id']}.html" for w in works}
     removed = 0
-    for name in os.listdir(OUT_DIR):
-        if name.endswith(".html") and name not in keep:
-            os.remove(os.path.join(OUT_DIR, name))
-            removed += 1
-    print(f"share pages: {len(works)} written, {removed} stale removed")
+    for out_dir in OUT_DIRS:
+        os.makedirs(out_dir, exist_ok=True)
+        for w in works:
+            with open(os.path.join(out_dir, f"{w['id']}.html"), "w", encoding="utf-8") as f:
+                f.write(page_html(w))
+        for name in os.listdir(out_dir):
+            if name.endswith(".html") and name not in keep:
+                os.remove(os.path.join(out_dir, name))
+                removed += 1
+    print(f"work/share pages: {len(works)} works x {len(OUT_DIRS)} dirs written, {removed} stale removed")
 
 
 if __name__ == "__main__":

@@ -1379,8 +1379,9 @@
     var shareBtn=document.getElementById("shareCopyBtn");
     if(shareBtn){
       shareBtn.addEventListener("click",function(){
-        /* share page carries this work's own OGP image; the hash URL does not */
-        var url=location.origin+"/share/work/"+w.id;
+        /* /work/<id> is a static page carrying this work's own OGP
+           image; the hash URL (#/work/<id>) does not */
+        var url=location.origin+"/work/"+w.id;
         function done(){ shareBtn.textContent=T("share_copied"); setTimeout(function(){ shareBtn.textContent=T("share_copy"); },2000); }
         if(navigator.clipboard && navigator.clipboard.writeText){
           navigator.clipboard.writeText(url).then(done,function(){ window.prompt(T("share_copy"),url); });
@@ -1483,8 +1484,52 @@
     }
     window.scrollTo(0,0);
   }
-  window.addEventListener("hashchange",function(){ route(location.hash||""); });
-  route();
+  /* Work detail URLs: the address bar shows /work/<id> — a static
+     page carrying that work's own OGP thumbnail, so copying the URL
+     from the address bar shares the right image — while in-app
+     routing still uses the hash form #/work/<id>, which keeps
+     working for old links. go() pushes /work/<id> for detail pages;
+     arriving via a hash link (or via the static page's redirect to
+     the hash form) rewrites that history entry in place
+     (replaceState), so Back does not bounce through the hash form
+     and closing the detail returns to the previous path. */
+  function workIdOf(hash){
+    var m=/^#\/work\/([0-9]+)$/.exec(hash||"");
+    return m?m[1]:null;
+  }
+  function urlForHash(hash){
+    var wid=workIdOf(hash);
+    if(wid) return "/work/"+wid;
+    var base=/^\/work\/[0-9]+$/.test(location.pathname)?"/":location.pathname;
+    return base+hash;
+  }
+  function syncUrl(hash,replace){
+    var url=urlForHash(hash);
+    if(location.pathname+location.hash===url) return;
+    try{ history[replace?"replaceState":"pushState"](null,"",url); }
+    catch(e){ if(!replace){ try{ history.replaceState(null,"",url); }catch(e2){} } }
+  }
+  function routeFromLocation(replace){
+    var m=/^\/work\/([0-9]+)$/.exec(location.pathname);
+    var hash=(m && !location.hash) ? "#/work/"+m[1] : (location.hash||"");
+    route(hash);
+    if(replace) syncUrl(hash,true);
+  }
+  /* Traversing history can fire both popstate and hashchange for the
+     same move; route once, from popstate, and swallow the paired
+     hashchange (cleared on the next tick so a later manual hash
+     edit to the same value still routes). */
+  var suppressHash=null;
+  window.addEventListener("popstate",function(){
+    suppressHash=location.hash||"";
+    setTimeout(function(){ suppressHash=null; },0);
+    routeFromLocation(false);
+  });
+  window.addEventListener("hashchange",function(){
+    if(suppressHash!==null && (location.hash||"")===suppressHash) return;
+    routeFromLocation(true);
+  });
+  routeFromLocation(true);
 
   /* Tab/page navigation must be fully self-contained: the view switch
      happens in memory, from the hash the user actually clicked, and
@@ -1503,10 +1548,7 @@
      before it reaches the router. */
   function go(hash){
     route(hash);
-    if((location.hash||"")!==hash){
-      try{ history.pushState(null,"",hash); }
-      catch(e){ try{ history.replaceState(null,"",hash); }catch(e2){} }
-    }
+    syncUrl(hash,false);
   }
   document.addEventListener("click",function(e){
     var a=(e.target&&e.target.closest)?e.target.closest('a[href^="#"]'):null;
