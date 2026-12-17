@@ -967,7 +967,7 @@
      2026-12-04). */
   var mdType="all", mdGenre="all", mdQuery="";
   var mdGFEl=document.getElementById("mdGenreFilters");
-  ["all","作家紹介・出演・コラム","作品紹介","展示紹介","その他"].forEach(function(g,i){
+  ["all","作家紹介・出演","作品紹介","展示紹介","その他"].forEach(function(g,i){
     var n=g==="all"?MEDIA.length:MEDIA.filter(function(x){return x.cat===g;}).length;
     var b=document.createElement("button");
     b.type="button"; b.textContent=(g==="all"?T("all_label"):T("genre_"+g))+" ("+n+")"; b.dataset.genre=g;
