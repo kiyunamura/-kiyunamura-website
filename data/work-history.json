@@ -436,7 +436,7 @@
         "data/work-karan-neon-unlit.jpg"
       ],
       "role": "ネオン風ライト製作",
-      "source": "からんころんとの合同展「404 Not Found」（2025-07-26〜27、rental gallery space albino、神戸）のために制作。写真はからんころん本人のX投稿（2025-08-04）の原寸写真で、作品アーカイブの《poolside sanatorium ロゴのネオンサイン》と同一の3点を使用。作品としても登録されているが、本人の判断により仕事履歴にも掲載。クライアントは個人のため、JSONのclientは空欄とし、HTMLでもクライアント行を表示しない。",
+      "source": "からんころんとの合同展「404 Not Found」（2025-07-26〜27、rental gallery space albino、神戸）のために制作。写真はからんころん本人のX投稿（2025-08-04、https://x.com/Smile25_doll/status/1952287626914058250）の原寸写真で、作品アーカイブの《poolside sanatorium ロゴのネオンサイン》と同一の3点を使用。作品としても登録されているが、本人の判断により仕事履歴にも掲載。クライアントは個人のため、JSONのclientは空欄とし、HTMLでもクライアント行を表示しない。",
       "title": "「poolside sanatorium」ロゴのネオン風ライト製作",
       "year": 2025,
       "title_en": "Neon-Style Light Production of the poolside sanatorium Logo",
@@ -447,7 +447,11 @@
       "role_zh": "霓虹风灯制作",
       "category": "一点物のオーダーメイド製作",
       "category_en": "Custom Fabrication",
-      "category_zh": "定制制作"
+      "category_zh": "定制制作",
+      "photo_source_url": "https://x.com/Smile25_doll/status/1952287626914058250",
+      "photo_source_label": "写真出典：からんころん様 X投稿（2025-08-04）",
+      "photo_source_label_en": "Photos: Karan Koron's X post (2025-08-04)",
+      "photo_source_label_zh": "照片出处：からんころん的X投稿（2025-08-04）"
     },
     {
       "title": "OUOU廊 書籍商プレート製作",
