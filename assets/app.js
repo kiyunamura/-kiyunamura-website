@@ -942,7 +942,7 @@
     exQuery=e.target.value.trim().toLowerCase(); renderExFull();
   });
   var jumpEl=document.getElementById("exYrJump");
-  [2026,2025,2024,2023,2022,2021,2020,2019,2018,2017,2016,2015].forEach(function(y){
+  [2027,2026,2025,2024,2023,2022,2021,2020,2019,2018,2017,2016,2015].forEach(function(y){
     var b=document.createElement("button");
     b.type="button"; b.textContent=y;
     b.setAttribute("aria-label", Tf("jump_ex", {y: y}));
