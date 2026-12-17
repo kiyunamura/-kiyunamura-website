@@ -1564,6 +1564,10 @@
   }
   if(tNormal) tNormal.addEventListener("click",function(){ setMode(false); });
   if(tWork) tWork.addEventListener("click",function(){ setMode(true); });
+  /* CTA buttons on CLIENT WORK / GRAPHIC pages open the work form */
+  document.querySelectorAll("[data-work-cta]").forEach(function(a){
+    a.addEventListener("click",function(){ setMode(true); });
+  });
   form.addEventListener("submit",function(e){
     e.preventDefault();
     status.textContent=window.__t ? window.__t("form_sending") : "送信中…";
