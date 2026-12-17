@@ -1438,6 +1438,7 @@
   .dt-body h2{margin:4px 0 6px;font-family:var(--font-display);font-size:clamp(22px,3vw,30px);font-weight:400;line-height:1.45;word-break:break-all;letter-spacing:.02em}
   .dt-body p{font-size:15px;line-height:1.9}
   .dt-actions{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px}
+  .dt-actions button.btn{cursor:pointer}
   .pager{display:flex;gap:12px;justify-content:space-between;border-top:2px solid var(--line);margin-top:26px;padding:20px 0 38px}
   .pager a{
     flex:1 1 0;border:2px solid var(--line);background:var(--panel2);text-decoration:none;padding:12px 16px;min-height:48px;

@@ -1375,7 +1375,18 @@
       '<div class="dt-grid">'+ph
       +'<div class="dt-body"><div class="yr">No.'+w.id+' / '+yearLabel(w)+'</div><h2>'+esc(DT(w))+'</h2>'
       +'<table class="spec">'+spec+'</table>'+descHtml
-      +'<div class="dt-actions">'+actions+'<a class="btn" href="#/works">'+esc(T("back_to_works"))+'</a></div>'+refHtml+relHtml+'</div></div>'+varsHtml;
+      +'<div class="dt-actions">'+actions+'<button type="button" class="btn" id="shareCopyBtn">'+esc(T("share_copy"))+'</button><a class="btn" href="#/works">'+esc(T("back_to_works"))+'</a></div>'+refHtml+relHtml+'</div></div>'+varsHtml;
+    var shareBtn=document.getElementById("shareCopyBtn");
+    if(shareBtn){
+      shareBtn.addEventListener("click",function(){
+        /* share page carries this work's own OGP image; the hash URL does not */
+        var url=location.origin+"/share/work/"+w.id+".html";
+        function done(){ shareBtn.textContent=T("share_copied"); setTimeout(function(){ shareBtn.textContent=T("share_copy"); },2000); }
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(url).then(done,function(){ window.prompt(T("share_copy"),url); });
+        }else{ window.prompt(T("share_copy"),url); }
+      });
+    }
     var mainImg=document.getElementById("dtMainImg");
     if(mainImg){
       document.querySelectorAll(".dt-thumb").forEach(function(b){
