@@ -983,7 +983,7 @@
   var mdCountEl=document.getElementById("mdCount");
   var mdEmptyEl=document.getElementById("mdEmpty");
   var mdFEl=document.getElementById("mdFilters");
-  ["all","Web","YouTube","テレビ","ラジオ","ポッドキャスト","新聞","雑誌","書籍","その他"].forEach(function(ty,i){
+  ["all","Web","YouTube","テレビ","ラジオ／ポッドキャスト","新聞","雑誌","書籍","その他"].forEach(function(ty,i){
     var b=document.createElement("button");
     b.type="button"; b.textContent=ty==="all"?T("all_label"):mdTypeLabel(ty); b.dataset.ty=ty;
     b.setAttribute("aria-pressed", i===0?"true":"false");
