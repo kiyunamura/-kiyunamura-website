@@ -1388,7 +1388,7 @@
   .work-about{display:grid;gap:8px;font-size:13.5px;line-height:1.75;color:var(--ink)}
   .work-about p{margin:0}
   .work-about .work-about-tt{font-weight:700;font-size:14.5px}
-  .work-about ul{margin:0;padding-left:1.2em;display:grid;gap:2px}
+  .work-about ul,.work-about ol{margin:0;padding-left:1.2em;display:grid;gap:2px}
   .work-about a{color:var(--blue);font-weight:700}
   .cform-status{margin:0;font-size:14px;color:var(--ink-dim);min-height:1.6em;line-height:1.7}
   .cform-done{border:2px solid var(--line);background:var(--panel);padding:22px 24px;max-width:640px;margin-bottom:34px}
