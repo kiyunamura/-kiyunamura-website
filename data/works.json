@@ -6114,7 +6114,7 @@
     {
       "id": 77,
       "title": "アプデスウェット",
-      "year": 2026,
+      "year": 2025,
       "description": "南村杞憂によるオリジナル作品をモチーフに、シルクスクリーン印刷で一点ずつ手作業で仕上げています。\n\nカラー：ブラック（生地）／ホワイト、ターコイズ、シルバー混色（インク）",
       "material": null,
       "size": null,
@@ -6140,8 +6140,8 @@
       "title_zh": "更新卫衣",
       "description_en": "Based on an original work by Kiyu Namura, each piece is hand-finished with silkscreen printing.\n\nColor: Black (fabric) / white, turquoise, and silver mixed ink",
       "description_zh": "以南村杞忧的原创作品为主题，采用丝网印刷逐件手工完成。\n\n颜色：黑色（面料）／白色、绿松石色、银色混合（油墨）",
-      "sort_date": "2026-05-23",
-      "sort_date_basis": "base_id_estimate"
+      "sort_date": "2025-08-01",
+      "sort_date_basis": "user_specified"
     },
     {
       "id": 104,
