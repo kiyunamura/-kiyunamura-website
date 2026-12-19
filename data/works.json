@@ -5877,7 +5877,7 @@
       "photo_candidates": [],
       "year_basis": "first_appearance",
       "year_source": "初出：X post 2026-09-20 https://x.com/kiyunamura/status/2101542267622408247",
-      "note": "旧題：「【オーダー品】バグった位牌_dots_order」（BASE掲載時の表記）",
+      "note": "旧題：「【オーダー品】バグった位牌_dots_order」（BASE掲載時の表記） 注文形態のため表示から外す（2026-12-20本人指示）。データは残す。",
       "form": "グッズ",
       "title_en": "Glitched Memorial Tablet_dots_order",
       "title_zh": "故障风牌位_dots_order",
@@ -5888,7 +5888,8 @@
       "size_en": "Approx. 50×90×210mm",
       "size_zh": "约50×90×210mm",
       "sort_date": "2026-09-20",
-      "sort_date_basis": "x_first_curated"
+      "sort_date_basis": "x_first_curated",
+      "hidden": true
     },
     {
       "id": 262,
@@ -5922,7 +5923,7 @@
       "photo_candidates": [],
       "year_basis": "first_appearance",
       "year_source": "初出：X post 2026-09-20 https://x.com/kiyunamura/status/2101542267622408247",
-      "note": "旧題：「【オーダー品】バグった位牌_pixel_order」（BASE掲載時の表記）",
+      "note": "旧題：「【オーダー品】バグった位牌_pixel_order」（BASE掲載時の表記） 注文形態のため表示から外す（2026-12-20本人指示）。データは残す。",
       "form": "グッズ",
       "title_en": "Glitched Memorial Tablet_pixel_order",
       "title_zh": "故障风牌位_pixel_order",
@@ -5933,7 +5934,8 @@
       "size_en": "Approx. 50×90×210mm",
       "size_zh": "约50×90×210mm",
       "sort_date": "2026-09-20",
-      "sort_date_basis": "x_first_curated"
+      "sort_date_basis": "x_first_curated",
+      "hidden": true
     },
     {
       "id": 105,
@@ -9469,7 +9471,9 @@
       "size_en": "Approx. 15mm × 120–180mm (varies depending on the length of the tanka)",
       "size_zh": "约15mm × 120〜180mm左右（根据短歌的长度变动）",
       "sort_date": "2026-09-20",
-      "sort_date_basis": "x_first_curated"
+      "sort_date_basis": "x_first_curated",
+      "hidden": true,
+      "note": "注文形態のため表示から外す（2026-12-20本人指示）。データは残す。"
     },
     {
       "id": 247,
@@ -9513,7 +9517,9 @@
       "size_en": "Approx. 15mm × 120–180mm (varies depending on the length of the tanka)",
       "size_zh": "约15mm × 120〜180mm左右（根据短歌的长度变动）",
       "sort_date": "2026-09-20",
-      "sort_date_basis": "x_first_curated"
+      "sort_date_basis": "x_first_curated",
+      "hidden": true,
+      "note": "注文形態のため表示から外す（2026-12-20本人指示）。データは残す。"
     },
     {
       "id": 206,
