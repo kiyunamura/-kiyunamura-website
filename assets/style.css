@@ -1158,10 +1158,17 @@
   .next-body h4{margin:0;font-family:var(--font-display-en);font-size:clamp(17px,2.2vw,21px);font-weight:700;letter-spacing:.02em;line-height:1.4;word-break:break-all}
   .next-meta{margin:4px 0 0;font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600;letter-spacing:.03em}
   .next-note{margin:4px 0 0;font-size:14px;color:var(--ink-dim)}
-  .next-flyer{flex:0 0 92px;border:2px solid var(--line);background:var(--panel2);padding:0;cursor:pointer;text-align:left;font:inherit;color:inherit}
-  .next-flyer img{width:100%;height:118px;object-fit:contain;background:var(--bg2);border-bottom:2px solid var(--line)}
-  .next-flyer span{display:block;padding:6px 8px;font-family:"IBM Plex Mono",monospace;font-size:10.5px;font-weight:600;letter-spacing:.05em;color:var(--blue)}
+  .next-flyers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;flex:0 1 264px;min-width:min(264px,100%)}
+  .next-flyer{width:100%;min-width:0;border:2px solid var(--line);background:var(--panel2);padding:0;cursor:pointer;text-align:left;font:inherit;color:inherit}
+  .next-flyer img{display:block;width:100%;height:150px;object-fit:contain;background:var(--bg2);border-bottom:2px solid var(--line)}
+  .next-flyer span{display:block;padding:6px 8px;font-family:"IBM Plex Mono",monospace;font-size:10.5px;font-weight:600;letter-spacing:.05em;color:var(--blue);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .next-flyer:hover{box-shadow:5px 5px 0 #8FA6B3,5px 5px 0 2px var(--line)}
+  @media (max-width:640px){
+    .next-panel{gap:12px;padding:16px}
+    .next-flyers{flex:1 1 100%;min-width:0}
+    .next-flyer img{height:190px}
+    .next-body{flex:1 1 100%;min-width:0}
+  }
   .now-visuals{display:flex;gap:14px;flex-wrap:wrap;padding:20px 24px 8px}
   .now-vis{flex:0 1 204px;border:2px solid var(--line);background:var(--panel2);padding:0;cursor:pointer;text-align:left;font:inherit;color:inherit}
   .now-vis img{width:100%;height:236px;object-fit:contain;background:var(--bg2);border-bottom:2px solid var(--line)}
