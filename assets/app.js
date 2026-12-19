@@ -560,10 +560,56 @@
       return okY&&okF&&okK&&okQ;
     });
     /* default order (2026-12-20): production year descending (newest
-       first), year-unknown last; ties by fixed work ID descending */
+       first), year-unknown last. Within a year, works are ordered by
+       BASE item ID descending (listing-creation order proxy; the shop's
+       own listing order is manually arranged, so it is not used).
+       Works without a BASE listing get a score interpolated from the
+       BASE IDs of neighbouring fixed work IDs. Numbered series
+       (_01/_02, prototype01/02, 2.0 ...) stay together as one block
+       (scored by their newest member) with the larger number first. */
+    function seriesOf(t){
+      var s=String(t||"").replace(/[《》]/g,"").replace(/\.(cur|png|jpg)$/i,"");
+      var m=s.match(/^(.*?)(?:_?prototype_?|_x|_|\s)?(\d+(?:\.\d+)?)$/);
+      if(!m||!m[1]) return {base:s,num:null};
+      return {base:m[1].replace(/[_\s]+$/,""),num:parseFloat(m[2])};
+    }
+    function baseItemId(w){
+      var m=String(w.u||"").match(/thebase\.in\/items\/(\d+)/);
+      return m?parseInt(m[1],10):null;
+    }
+    var anchors=WORKS_ALL.filter(function(w){return baseItemId(w)!=null;})
+      .map(function(w){return [parseInt(w.id,10)||0,baseItemId(w)];})
+      .sort(function(a,b){return a[0]-b[0];});
+    function recencyScore(w){
+      var b=baseItemId(w); if(b!=null) return b;
+      var id=parseInt(w.id,10)||0;
+      if(!anchors.length) return id;
+      if(id<=anchors[0][0]) return anchors[0][1];
+      if(id>=anchors[anchors.length-1][0]) return anchors[anchors.length-1][1];
+      for(var i=1;i<anchors.length;i++){
+        if(id<=anchors[i][0]){
+          var x0=anchors[i-1][0],y0=anchors[i-1][1],x1=anchors[i][0],y1=anchors[i][1];
+          return x1===x0?y1:y0+(y1-y0)*(id-x0)/(x1-x0);
+        }
+      }
+      return id;
+    }
+    var groupScore={};
+    WORKS_ALL.forEach(function(w){
+      var k=(w.y||"unknown")+"|"+seriesOf(w.t).base;
+      var sc=recencyScore(w);
+      if(groupScore[k]==null||sc>groupScore[k]) groupScore[k]=sc;
+    });
     list.sort(function(a,b){
       var ya=a.y?Number(a.y):-Infinity, yb=b.y?Number(b.y):-Infinity;
-      return (yb-ya)||((parseInt(b.id,10)||0)-(parseInt(a.id,10)||0));
+      if(yb!==ya) return yb-ya;
+      var sa=seriesOf(a.t), sb=seriesOf(b.t);
+      var ga=groupScore[(a.y||"unknown")+"|"+sa.base]||0;
+      var gb=groupScore[(b.y||"unknown")+"|"+sb.base]||0;
+      if(gb!==ga) return gb-ga;
+      var na=sa.num==null?-1:sa.num, nb=sb.num==null?-1:sb.num;
+      if(nb!==na) return nb-na;
+      return (parseInt(b.id,10)||0)-(parseInt(a.id,10)||0);
     });
     var frag=document.createDocumentFragment();
     list.forEach(function(w){ frag.appendChild(workCard(w)); });
