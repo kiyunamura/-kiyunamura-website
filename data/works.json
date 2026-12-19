@@ -11518,7 +11518,8 @@
       "description_en": "A neon sign made in collaboration, of the logo of Karan Koron's brand \"poolside sanatorium.\" Made for the joint exhibition \"404 Not Found.\"",
       "description_zh": "以合作形式制作的、からんころん的品牌\"poolside sanatorium\"标志的霓虹灯牌。为联展\"404 Not Found\"而制作。",
       "sort_date": "2025-05-23",
-      "sort_date_basis": "id_estimate"
+      "sort_date_basis": "id_estimate",
+      "hidden": true
     },
     {
       "id": 6,
@@ -12403,7 +12404,7 @@
       "material": "アクリル材、ねじ",
       "size": null,
       "price": 17500,
-      "sold_out": false,
+      "sold_out": true,
       "images": [
         "data/work-ie-ihai-copy.jpg"
       ],
