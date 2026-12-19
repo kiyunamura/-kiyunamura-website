@@ -384,13 +384,18 @@
       "sources": [
         "Instagram（ストーリーズ）"
       ],
-      "note": "開催予定。本人のInstagramストーリーズで告知（2026-11-30に「NEXT」としてフライヤーを投稿、2026-12-01に主催@artlabommの投稿をシェア）。メインビジュアルに本人の作品が採用されており、本人もストーリーズで「メインビジュアルで草（ありがとうございます）」と投稿。アート・印刷・トイカルチャーシーンのセレクターが選抜した130アーティストの作品が集まる2日間のアートフェス。11:00〜17:00、入場無料。主催：CASOアート特区プロジェクト／有限会社サンクラール",
+      "note": "開催中。メインビジュアルに作品が起用されています。11:00〜17:00、入場無料。",
       "title_en": "MEET CULTURE in OSAKA 2026",
       "title_zh": "MEET CULTURE in OSAKA 2026",
       "venue_en": "SEASIDE STUDIO CASO",
       "venue_zh": "SEASIDE STUDIO CASO",
       "city_en": "Osaka",
-      "city_zh": "大阪"
+      "city_zh": "大阪",
+      "internal_note": "開催予定。本人のInstagramストーリーズで告知（2026-11-30に「NEXT」としてフライヤーを投稿、2026-12-01に主催@artlabommの投稿をシェア）。メインビジュアルに本人の作品が採用されており、本人もストーリーズで「メインビジュアルで草（ありがとうございます）」と投稿。アート・印刷・トイカルチャーシーンのセレクターが選抜した130アーティストの作品が集まる2日間のアートフェス。11:00〜17:00、入場無料。主催：CASOアート特区プロジェクト／有限会社サンクラール",
+      "display_note": true,
+      "note_en": "Now on. A work by the artist is featured as the main visual. 11:00–17:00, admission free.",
+      "note_zh": "举办中。作品被采用为主视觉图。11:00〜17:00，免费入场。",
+      "current": true
     },
     {
       "title": "アトリエ三月年末展2026",

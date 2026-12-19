@@ -468,12 +468,12 @@
   (function(){
     var parts=[];
     if(typeof EXHIBITIONS_ALL!=="undefined"&&EXHIBITIONS_ALL.length){
-      var cur=null;
-      EXHIBITIONS_ALL.forEach(function(x){ if(x.cur) cur=x; });
-      var threshold=cur?cur.sk:"0000-00-00";
+      var curs=EXHIBITIONS_ALL.filter(function(x){ return x.cur; })
+        .sort(function(a,b){ return a.sk<b.sk?-1:(a.sk>b.sk?1:0); });
+      var threshold=curs.length?curs[curs.length-1].sk:"0000-00-00";
       var ups=EXHIBITIONS_ALL.filter(function(x){ return !x.cur&&x.sk>threshold; })
         .sort(function(a,b){ return a.sk<b.sk?-1:(a.sk>b.sk?1:0); }).slice(0,2);
-      if(cur) parts.push(T("marquee_now")+"『"+DT(cur)+"』："+cur.dt+" ／ "+cur.v+(cur.ci?"（"+cur.ci+"）":""));
+      curs.forEach(function(cur){ parts.push(T("marquee_now")+"『"+DT(cur)+"』："+cur.dt+" ／ "+cur.v+(cur.ci?"（"+cur.ci+"）":"")); });
       ups.forEach(function(x){ parts.push(T("marquee_next")+"『"+DT(x)+"』："+x.dt+" ／ "+x.v+(x.ci?"（"+x.ci+"）":"")); });
     }
     if(!parts.length) parts.push("アトリエ三月年末展2026");
@@ -843,13 +843,13 @@
   function exSub(x){ return x ? x.dt+"／"+(x.v||"")+(x.ci?"（"+x.ci+"）":"") : ""; }
   var curEx=null, meetEx=null;
   EXHIBITIONS_ALL.forEach(function(x){
-    if(x.cur) curEx=x;
+    if(x.t==="アトリエ三月年末展2026") curEx=x;
     if(x.t==="MEET CULTURE in OSAKA 2026") meetEx=x;
   });
   var nowSub=exSub(curEx) || "2026.12.11 — 12.27／アトリエ三月（大阪）";
   var nowFlyerBtn=document.getElementById("nowFlyerBtn");
   if(nowFlyerBtn) nowFlyerBtn.addEventListener("click",function(){ openFlyer("アトリエ三月年末展2026", nowSub, exImgs("アトリエ三月年末展2026"), 0); });
-  /* NEXT panel: MEET CULTURE official flyer (user-provided) */
+  /* NOW panel: MEET CULTURE official flyer (user-provided), now on 2026-12-19–20 */
   var nextMeetBtn=document.getElementById("nextMeetBtn");
   if(nextMeetBtn) nextMeetBtn.addEventListener("click",function(){ openFlyer("MEET CULTURE in OSAKA 2026", exSub(meetEx), exImgs("MEET CULTURE in OSAKA 2026"), 0); });
   function exThumb(title, sub){
