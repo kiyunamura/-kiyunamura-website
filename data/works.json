@@ -7867,8 +7867,8 @@
       "material_zh": "PVC、UV印刷",
       "size_en": "Approx. 90x170mm",
       "size_zh": "约90x170mm",
-      "sort_date": "2024-11-18",
-      "sort_date_basis": "base_id_estimate"
+      "sort_date": "2024-08-10",
+      "sort_date_basis": "user_specified"
     },
     {
       "id": 213,
@@ -8733,7 +8733,8 @@
         "data/work-shuryo-cushion-base-2.jpg",
         "data/work-shuryo-cushion-base-3.jpg",
         "data/work-shuryo-cushion-base-4.jpg",
-        "https://www.tagboat.com/upload/save_image/04021649_69ce1f8ed43c4.jpg"
+        "https://www.tagboat.com/upload/save_image/04021649_69ce1f8ed43c4.jpg",
+        "data/work-force-quit-set.jpg"
       ],
       "sources": [
         "base",
@@ -8748,7 +8749,7 @@
       "campfire_url": null,
       "series": null,
       "photo_candidates": [],
-      "note": "BASE（杞憂代理店）では「強制終了コマンドクッションセット」の名称で販売（¥55,000）。tagboatの「強制終了コマンドコマンドクッションセット」と同一作品として統合（本人承認 2026-12-03）。tagboat価格は¥69,036。 サイズはArtas Gallery表記（44×44×15cm×3個）に統一（2026-12-08本人指示）。",
+      "note": "BASE（杞憂代理店）では「強制終了コマンドクッションセット」の名称で販売（¥55,000）。tagboatの「強制終了コマンドコマンドクッションセット」と同一作品として統合（本人承認 2026-12-03）。tagboat価格は¥69,036。 サイズはArtas Gallery表記（44×44×15cm×3個）に統一（2026-12-08本人指示）。個展「kiyunamura_kyt.zip」リストの《強制終了セット》（旧No.290、素材クッション・布・刺繍糸、同リスト価格¥22,000）と同一作品として2026-12-20統合、画像も合体。旧No.290は非表示化。",
       "form": "作品",
       "title_en": "Force Quit Command Command Cushion Set",
       "title_zh": "强制退出命令命令抱枕套装",
@@ -12209,7 +12210,7 @@
       "material": "アクリル材、塗料",
       "size": null,
       "price": 38500,
-      "sold_out": false,
+      "sold_out": true,
       "images": [
         "data/work-popup-ios03.jpg"
       ],
@@ -12357,9 +12358,10 @@
       "description_zh": "材料：靠垫、布、刺绣线",
       "material_en": "Cushion, cloth, embroidery thread",
       "material_zh": "靠垫、布、刺绣线",
-      "note": "2026-12-18追加（本人の指示）。個展「kiyunamura_kyt.zip」作品リストよりサルベージ。価格は同リストの税込価格、画像は同リストPDFから抽出。",
+      "note": "2026-12-18追加（本人の指示）。個展「kiyunamura_kyt.zip」作品リストよりサルベージ。価格は同リストの税込価格、画像は同リストPDFから抽出。2026-12-20、No.173「強制終了コマンドコマンドクッションセット」と同一作品のため統合し非表示化（URL保持）。",
       "sort_date": "2024-01-01",
-      "sort_date_basis": "id_estimate"
+      "sort_date_basis": "id_estimate",
+      "hidden": true
     },
     {
       "id": 291,
