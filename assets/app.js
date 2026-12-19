@@ -559,6 +559,12 @@
       var okQ = !curQuery || (w.t+" "+DT(w)+" "+(w.m||"")+" "+(w.s||"")+" "+(w.colby||"")+" "+yearLabel(w)+" "+(w.form||"")+" "+(w.vars?w.vars.map(function(v){return v.n+" "+(v.nj||"");}).join(" "):"")).toLowerCase().indexOf(curQuery)>=0;
       return okY&&okF&&okK&&okQ;
     });
+    /* default order (2026-12-20): production year descending (newest
+       first), year-unknown last; ties by fixed work ID descending */
+    list.sort(function(a,b){
+      var ya=a.y?Number(a.y):-Infinity, yb=b.y?Number(b.y):-Infinity;
+      return (yb-ya)||((parseInt(b.id,10)||0)-(parseInt(a.id,10)||0));
+    });
     var frag=document.createDocumentFragment();
     list.forEach(function(w){ frag.appendChild(workCard(w)); });
     arcGrid.innerHTML="";
