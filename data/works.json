@@ -481,15 +481,14 @@
    "images": [
     "https://www.tagboat.com/upload/save_image/09101459_6aa24727e89d7.jpg"
    ],
-   "sources": [
-    "tagboat"
-   ],
-   "source": "tagboat",
-   "source_url": "https://www.tagboat.com/products/detail.php?product_id=80732",
+   "sources": [],
+   "source": null,
+   "source_url": null,
    "tweet_url": "https://x.com/kiyunamura/status/2057703252561707129",
    "base_item_id": null,
    "tagboat_product_id": 80732,
-   "tagboat_url": "https://www.tagboat.com/products/detail.php?product_id=80732",
+   "tagboat_url": null,
+   "note": "tagboat購入ボタンは非表示（2026-12-20本人指示。サイト表示価格¥16,500とtagboat価格¥23,980が食い違うため）。tagboat: https://www.tagboat.com/products/detail.php?product_id=80732",
    "campfire_url": null,
    "series": null,
    "photo_candidates": [],
