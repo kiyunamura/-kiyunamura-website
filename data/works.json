@@ -11820,7 +11820,9 @@
       "description_zh": "透明的佛坛。在平成结束后的第四十九天制作。作者珍藏着留在平成的头发。牌位上是作者本名的乱码。",
       "material_en": "Acrylic, screws, etc.",
       "material_zh": "亚克力材、螺丝、其他",
-      "hide_status": true,
+      "price_label": "非売品",
+      "price_label_en": "Not for sale",
+      "price_label_zh": "非卖品",
       "sort_date": "2019-06-11",
       "sort_date_basis": "tweet_url"
     },
