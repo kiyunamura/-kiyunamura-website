@@ -205,7 +205,8 @@
       "size_zh": "213×100×63mm",
       "note": "Artas Galleryにも出品（¥44,000）があるが、価格・購入リンクはBASE優先ルール（2026-12-08）によりBASE（¥55,000）を表示。 サイズはArtas Gallery表記（21.3×10×6.3cm）に統一（2026-12-08本人指示）。",
       "sort_date": "2026-10-11",
-      "sort_date_basis": "base_id_estimate"
+      "sort_date_basis": "base_id_estimate",
+      "order_url": "https://kiyunamura.thebase.in/items/158341611"
     },
     {
       "id": 277,
@@ -241,7 +242,8 @@
       "size_zh": "215×100×55mm",
       "note": "Artas Galleryにも出品（¥44,000）があるが、価格・購入リンクはBASE優先ルール（2026-12-08）によりBASE（¥55,000）を表示。 サイズはArtas Gallery表記（21.5×10×5.5cm）に統一（2026-12-08本人指示）。",
       "sort_date": "2026-09-12",
-      "sort_date_basis": "base_id_estimate"
+      "sort_date_basis": "base_id_estimate",
+      "order_url": "https://kiyunamura.thebase.in/items/158341461"
     },
     {
       "id": 276,
@@ -279,7 +281,8 @@
       "size_zh": "210×100×59mm",
       "note": "Artas Galleryにも出品（¥44,000）があるが、価格・購入リンクはBASE優先ルール（2026-12-08）によりBASE（¥55,000）を表示。 サイズはArtas Gallery表記（21×10×5.9cm）に統一（2026-12-08本人指示）。",
       "sort_date": "2026-10-11",
-      "sort_date_basis": "base_id_estimate"
+      "sort_date_basis": "base_id_estimate",
+      "order_url": "https://kiyunamura.thebase.in/items/158341461"
     },
     {
       "id": 275,
@@ -9472,7 +9475,6 @@
       "size_zh": "约15mm × 120〜180mm左右（根据短歌的长度变动）",
       "sort_date": "2026-09-20",
       "sort_date_basis": "x_first_curated",
-      "hidden": true,
       "note": "注文形態のため表示から外す（2026-12-20本人指示）。データは残す。"
     },
     {
@@ -9518,7 +9520,6 @@
       "size_zh": "约15mm × 120〜180mm左右（根据短歌的长度变动）",
       "sort_date": "2026-09-20",
       "sort_date_basis": "x_first_curated",
-      "hidden": true,
       "note": "注文形態のため表示から外す（2026-12-20本人指示）。データは残す。"
     },
     {

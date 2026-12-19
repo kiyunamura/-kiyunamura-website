@@ -98,6 +98,7 @@ if (w.collaboration) { o.col = 1; if (w.collaborator) o.colby = w.collaborator;}
 if (w.campfire_url) o.cf = w.campfire_url;
 if (w.note_url) { o.ln = o.ln || []; o.ln.push([LT("note_read"), w.note_url, 0]); }
 if (w.site_url) { o.ln = o.ln || []; o.ln.push([LT("site_view"), w.site_url, 1]); }
+if (w.order_url) { o.ln = o.ln || []; o.ln.push([LT("btn_order"), w.order_url, 1]); }
 if (w.tweet_urls && w.tweet_urls.length) o.tw = w.tweet_urls; else if (w.tweet_url) o.tw = w.tweet_url;
 if (w.article_urls && w.article_urls.length) o.ar = w.article_urls;
 if (w.related) o.rel = w.related;
