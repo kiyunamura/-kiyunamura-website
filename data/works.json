@@ -12142,7 +12142,7 @@
       "material": "アクリル材、ホログラムフィルム",
       "size": "約150x100x30mm",
       "price": 27500,
-      "sold_out": false,
+      "sold_out": true,
       "images": [
         "data/work-cursor-mini-hologram-xx.jpg"
       ],
