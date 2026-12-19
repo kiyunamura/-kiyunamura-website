@@ -24,7 +24,9 @@
       "medium_en": "Video",
       "medium_zh": "视频",
       "title_en": "Loss of n Books",
-      "title_zh": "n本书的丧失"
+      "title_zh": "n本书的丧失",
+      "sort_date": "2020-10-16",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 166,
@@ -61,7 +63,9 @@
         "ネオひらがな_prototype_04",
         "ネオひらがな_prototype_05"
       ],
-      "donation_url": "https://kiyunamura.thebase.in/items/38097243"
+      "donation_url": "https://kiyunamura.thebase.in/items/38097243",
+      "sort_date": "2024-04-11",
+      "sort_date_basis": "tweet_url"
     }
   ]
 }

@@ -46,7 +46,9 @@
           "outlet": "まいどなニュース",
           "date": "2021-01"
         }
-      ]
+      ],
+      "sort_date": "2020-12-24",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 281,
@@ -94,7 +96,9 @@
           "outlet": "J-CASTニュース",
           "date": "2026-12-16"
         }
-      ]
+      ],
+      "sort_date": "2026-12-09",
+      "sort_date_basis": "known_release"
     },
     {
       "id": 280,
@@ -125,7 +129,9 @@
       "title_en": "《Sea Urchin, Please_01》",
       "title_zh": "《海胆拜托了_01》",
       "size_en": "210x300x20mm",
-      "size_zh": "210x300x20mm"
+      "size_zh": "210x300x20mm",
+      "sort_date": "2026-09-03",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 279,
@@ -159,7 +165,9 @@
       "description_zh": "尺寸：228x317x33mm",
       "size_en": "228x317x33mm",
       "size_zh": "228x317x33mm",
-      "note": "Artas Galleryにも出品（¥33,000）があるが、価格・購入リンクは優先順位BASE＞Artas＞tagboat（2026-12-08）によりBASE（items/163117146、¥33,000、在庫あり）を表示。 サイズはArtas Gallery表記（22.8×31.7×3.3cm）に統一（2026-12-08本人指示）。"
+      "note": "Artas Galleryにも出品（¥33,000）があるが、価格・購入リンクは優先順位BASE＞Artas＞tagboat（2026-12-08）によりBASE（items/163117146、¥33,000、在庫あり）を表示。 サイズはArtas Gallery表記（22.8×31.7×3.3cm）に統一（2026-12-08本人指示）。",
+      "sort_date": "2026-10-10",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 278,
@@ -195,7 +203,9 @@
       "material_zh": "亚克力材、涂料（戒名部分以银色填墨）、螺丝",
       "size_en": "213×100×63mm",
       "size_zh": "213×100×63mm",
-      "note": "Artas Galleryにも出品（¥44,000）があるが、価格・購入リンクはBASE優先ルール（2026-12-08）によりBASE（¥55,000）を表示。 サイズはArtas Gallery表記（21.3×10×6.3cm）に統一（2026-12-08本人指示）。"
+      "note": "Artas Galleryにも出品（¥44,000）があるが、価格・購入リンクはBASE優先ルール（2026-12-08）によりBASE（¥55,000）を表示。 サイズはArtas Gallery表記（21.3×10×6.3cm）に統一（2026-12-08本人指示）。",
+      "sort_date": "2026-10-11",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 277,
@@ -229,7 +239,9 @@
       "material_zh": "亚克力材、涂料（戒名部分以银色填墨）、螺丝",
       "size_en": "215×100×55mm",
       "size_zh": "215×100×55mm",
-      "note": "Artas Galleryにも出品（¥44,000）があるが、価格・購入リンクはBASE優先ルール（2026-12-08）によりBASE（¥55,000）を表示。 サイズはArtas Gallery表記（21.5×10×5.5cm）に統一（2026-12-08本人指示）。"
+      "note": "Artas Galleryにも出品（¥44,000）があるが、価格・購入リンクはBASE優先ルール（2026-12-08）によりBASE（¥55,000）を表示。 サイズはArtas Gallery表記（21.5×10×5.5cm）に統一（2026-12-08本人指示）。",
+      "sort_date": "2026-09-12",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 276,
@@ -265,7 +277,9 @@
       "material_zh": "亚克力材、涂料（戒名部分以银色填墨）、螺丝",
       "size_en": "210×100×59mm",
       "size_zh": "210×100×59mm",
-      "note": "Artas Galleryにも出品（¥44,000）があるが、価格・購入リンクはBASE優先ルール（2026-12-08）によりBASE（¥55,000）を表示。 サイズはArtas Gallery表記（21×10×5.9cm）に統一（2026-12-08本人指示）。"
+      "note": "Artas Galleryにも出品（¥44,000）があるが、価格・購入リンクはBASE優先ルール（2026-12-08）によりBASE（¥55,000）を表示。 サイズはArtas Gallery表記（21×10×5.9cm）に統一（2026-12-08本人指示）。",
+      "sort_date": "2026-10-11",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 275,
@@ -301,7 +315,9 @@
       "material_zh": "亚克力材、涂料",
       "size_en": "140x280x40mm",
       "size_zh": "140x280x40mm",
-      "note": "サイズはArtas Gallery表記（14×28×4cm）に統一（2026-12-08本人指示）。"
+      "note": "サイズはArtas Gallery表記（14×28×4cm）に統一（2026-12-08本人指示）。",
+      "sort_date": "2026-09-16",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 274,
@@ -332,7 +348,9 @@
       "description_en": "Size: 120x80x20mm\nEdge: Muted blue\n\nAn object in which stars move with a shaking sound inside\nSigned",
       "description_zh": "尺寸：120x80x20mm\n边缘：ミュートブルー（柔和蓝）\n\n内部的星星会沙沙作响地移动的物件\n附签名",
       "size_en": "120x80x20mm",
-      "size_zh": "120x80x20mm"
+      "size_zh": "120x80x20mm",
+      "sort_date": "2026-09-17",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 273,
@@ -365,7 +383,9 @@
       "description_en": "Size: 120x80x20mm\n\nAn object in which stars move with a shaking sound inside\nSigned",
       "description_zh": "尺寸：120x80x20mm\n\n内部的星星会沙沙作响地移动的物件\n附签名",
       "size_en": "120x80x20mm",
-      "size_zh": "120x80x20mm"
+      "size_zh": "120x80x20mm",
+      "sort_date": "2026-10-25",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 272,
@@ -398,7 +418,9 @@
       "description_en": "Size: 120x80x20mm\nColor: Glass color\n\nAn object in which stars move with a shaking sound inside\nSigned",
       "description_zh": "尺寸：120x80x20mm\n颜色：玻璃色\n\n内部的星星会沙沙作响地移动的物件\n附签名",
       "size_en": "120x80x20mm",
-      "size_zh": "120x80x20mm"
+      "size_zh": "120x80x20mm",
+      "sort_date": "2026-10-25",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 271,
@@ -431,7 +453,9 @@
       "description_en": "Size: 120x80x20mm\nColor: Clear hologram\n\nAn object in which stars move with a shaking sound inside\nSigned",
       "description_zh": "尺寸：120x80x20mm\n颜色：透明全息\n\n内部的星星会沙沙作响地移动的物件\n附签名",
       "size_en": "120x80x20mm",
-      "size_zh": "120x80x20mm"
+      "size_zh": "120x80x20mm",
+      "sort_date": "2026-10-25",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 270,
@@ -467,7 +491,9 @@
       "material_zh": "布、棉、线",
       "size_en": "W365×H220×D405mm",
       "size_zh": "W365×H220×D405mm",
-      "note": "サイズはArtas Gallery表記（22×36.5×40.5cm）に統一（2026-12-08本人指示）。会期中（〜2026-12-27）はアトリエ三月通販のみ、BASE/tagboatリンク非表示（2026-12-14本人指示）、会期後に戻す。BASE: https://kiyunamura.thebase.in/items/161871618 / tagboat: https://www.tagboat.com/products/detail.php?product_id=80733"
+      "note": "サイズはArtas Gallery表記（22×36.5×40.5cm）に統一（2026-12-08本人指示）。会期中（〜2026-12-27）はアトリエ三月通販のみ、BASE/tagboatリンク非表示（2026-12-14本人指示）、会期後に戻す。BASE: https://kiyunamura.thebase.in/items/161871618 / tagboat: https://www.tagboat.com/products/detail.php?product_id=80733",
+      "sort_date": "2026-10-02",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 269,
@@ -496,7 +522,9 @@
       "title_en": "Flexible Folder",
       "title_zh": "柔韧文件夹",
       "size_en": "W100×H80×D20mm",
-      "size_zh": "W100×H80×D20mm"
+      "size_zh": "W100×H80×D20mm",
+      "sort_date": "2026-05-22",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 239,
@@ -527,7 +555,9 @@
       "title_en": "《BSoD_03》",
       "title_zh": "《BSoD_03》",
       "description_en": "Acrylic\t\nApprox. 380x500x15mm\t\n2025",
-      "description_zh": "亚克力材\t\n约380x500x15mm\t\n2025"
+      "description_zh": "亚克力材\t\n约380x500x15mm\t\n2025",
+      "sort_date": "2025-05-18",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 238,
@@ -563,7 +593,9 @@
       "material_zh": "亚克力材、涂料",
       "size_en": "W330×H470×D50mm",
       "size_zh": "W330×H470×D50mm",
-      "note": "サイズはArtas Gallery表記（47×33×5cm）に統一（2026-12-08本人指示）。"
+      "note": "サイズはArtas Gallery表記（47×33×5cm）に統一（2026-12-08本人指示）。",
+      "sort_date": "2025-09-28",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 237,
@@ -599,7 +631,9 @@
       "material_zh": "亚克力材、涂料",
       "size_en": "W370×H575×D55mm",
       "size_zh": "W370×H575×D55mm",
-      "note": "サイズはArtas Gallery表記（57.5×37×5.5cm）に統一（2026-12-08本人指示）。"
+      "note": "サイズはArtas Gallery表記（57.5×37×5.5cm）に統一（2026-12-08本人指示）。",
+      "sort_date": "2025-10-27",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 236,
@@ -633,7 +667,9 @@
       "material_en": "Acrylic",
       "material_zh": "亚克力材",
       "size_en": "Approx. 150x150x30mm",
-      "size_zh": "约150x150x30mm"
+      "size_zh": "约150x150x30mm",
+      "sort_date": "2025-04-24",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 235,
@@ -664,7 +700,9 @@
       "description_en": "Materials: Silkscreen, fabric, cotton, thread\nSigned\n\nA piece like a cushion, like a plush toy\nIt is soft and fluffy\nThe way the silkscreen layers overlap makes each piece one of a kind\nAvailable in a limited number of pieces",
       "description_zh": "材料：丝网印刷、布、棉、线\n附签名\n\n像靠垫又像毛绒玩偶的孩子\n软绵绵的\n丝网印刷的重叠方式使每一件都是独一无二的作品\n限量数件销售",
       "material_en": "Silkscreen, fabric, cotton, thread",
-      "material_zh": "丝网印刷、布、棉、线"
+      "material_zh": "丝网印刷、布、棉、线",
+      "sort_date": "2025-06-17",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 234,
@@ -697,7 +735,9 @@
       "description_en": "Materials: Fabric, cotton, thread\n\nFound it rolling around mid-prototype, so I finished it\nAn embroidered plush toy\nOne of a kind\nSigned",
       "description_zh": "材料：布、棉、线\n\n在试作途中发现它滚落在一旁，于是把它完成了\n刺绣毛绒玩偶\n独一无二的一件\n附签名",
       "material_en": "Fabric, cotton, thread",
-      "material_zh": "布、棉、线"
+      "material_zh": "布、棉、线",
+      "sort_date": "2025-10-01",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 233,
@@ -735,7 +775,9 @@
       "material_en": "Acrylic, screws",
       "material_zh": "亚克力材、螺丝",
       "size_en": "Approx. 60x100x220mm",
-      "size_zh": "约60x100x220mm"
+      "size_zh": "约60x100x220mm",
+      "sort_date": "2025-05-15",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 232,
@@ -771,7 +813,9 @@
       "material_zh": "亚克力材、螺丝",
       "size_en": "W102×H217×D65mm",
       "size_zh": "W102×H217×D65mm",
-      "note": "サイズはArtas Gallery表記（21.7×10.2×6.5cm）に統一（2026-12-08本人指示）。"
+      "note": "サイズはArtas Gallery表記（21.7×10.2×6.5cm）に統一（2026-12-08本人指示）。",
+      "sort_date": "2025-05-15",
+      "sort_date_basis": "x_title_first"
     },
     {
       "id": 231,
@@ -802,7 +846,9 @@
       "description_en": "Materials: Acrylic, paint\nWith hole for wall hanging",
       "description_zh": "材料：亚克力材、涂料\n带壁挂孔",
       "material_en": "Acrylic, paint",
-      "material_zh": "亚克力材、涂料"
+      "material_zh": "亚克力材、涂料",
+      "sort_date": "2025-04-11",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 194,
@@ -840,7 +886,9 @@
       "description_en": "Materials: Acrylic",
       "description_zh": "材料：亚克力材",
       "material_en": "Acrylic",
-      "material_zh": "亚克力材"
+      "material_zh": "亚克力材",
+      "sort_date": "2024-09-17",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 193,
@@ -876,7 +924,9 @@
       "description_en": "Materials: Acrylic",
       "description_zh": "材料：亚克力材",
       "material_en": "Acrylic",
-      "material_zh": "亚克力材"
+      "material_zh": "亚克力材",
+      "sort_date": "2024-09-17",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 192,
@@ -911,7 +961,9 @@
       "description_en": "Materials: Acrylic, paint",
       "description_zh": "材料：亚克力材、涂料",
       "material_en": "Acrylic, paint",
-      "material_zh": "亚克力材、涂料"
+      "material_zh": "亚克力材、涂料",
+      "sort_date": "2024-07-20",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 191,
@@ -941,7 +993,9 @@
       "title_en": "《icon_PC_01》",
       "title_zh": "《icon_PC_01》",
       "description_en": "Acrylic\t\nApprox. 150x150x30mm\t\n2024",
-      "description_zh": "亚克力材\t\n约150x150x30mm\t\n2024"
+      "description_zh": "亚克力材\t\n约150x150x30mm\t\n2024",
+      "sort_date": "2025-05-19",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 190,
@@ -973,7 +1027,9 @@
       "description_en": "Materials: Acrylic, mortar, screws\n\nExhibited at AFAF2024 (sold)",
       "description_zh": "材料：亚克力材、砂浆、螺丝\n\nAFAF2024参展作品（已售出）",
       "material_en": "Acrylic, mortar, screws",
-      "material_zh": "亚克力材、砂浆、螺丝"
+      "material_zh": "亚克力材、砂浆、螺丝",
+      "sort_date": "2024-09-17",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 189,
@@ -1006,7 +1062,9 @@
       "description_en": "Materials: Acrylic, paint\n\nExhibited at AFAF2024 (sold)",
       "description_zh": "材料：亚克力材、涂料\n\nAFAF2024参展作品（已售出）",
       "material_en": "Acrylic, paint",
-      "material_zh": "亚克力材、涂料"
+      "material_zh": "亚克力材、涂料",
+      "sort_date": "2024-05-19",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 188,
@@ -1038,7 +1096,9 @@
       "description_en": "Materials: Canvas, acrylic paint, acrylic, UV print, magnet",
       "description_zh": "材料：画布、丙烯颜料、亚克力材、UV打印、磁铁",
       "material_en": "Canvas, acrylic paint, acrylic, UV print, magnet",
-      "material_zh": "画布、丙烯颜料、亚克力材、UV打印、磁铁"
+      "material_zh": "画布、丙烯颜料、亚克力材、UV打印、磁铁",
+      "sort_date": "2024-04-11",
+      "sort_date_basis": "x_title_first"
     },
     {
       "id": 187,
@@ -1072,7 +1132,9 @@
       "size_zh": "W300×H250×D30mm",
       "description_en": "A three-dimensional work based on “Neo Hiragana”, new hiragana born from having image-generating AI read the kanji that became the origins of hiragana (such as 安以宇衣於) and reinterpret the characters with a fresh distortion. The font data for the same “Neo Hiragana” is listed as a separate entry.",
       "description_zh": "将全新平假名「ネオひらがな」立体化的作品——让图像生成AI读取成为平假名之源的汉字（如安以宇衣於），以新的理解将字形打散重组，由此诞生的新平假名。同一「ネオひらがな」的字体数据另有单独条目。",
-      "note": "価格¥198,000（税込、18万円+税）は2026-12-20本人記憶・要確認。"
+      "note": "価格¥198,000（税込、18万円+税）は2026-12-20本人記憶・要確認。",
+      "sort_date": "2024-04-11",
+      "sort_date_basis": "x_title_first"
     },
     {
       "id": 186,
@@ -1103,7 +1165,9 @@
       "size_en": "W260×H175×D10mm",
       "size_zh": "W260×H175×D10mm",
       "description_en": "A prototype of the three-dimensional work born from “Neo Hiragana” — a trial piece made from the new hiragana created by having image-generating AI read the kanji that became the origins of hiragana (such as 安以宇衣於) and reinterpret the characters with a fresh distortion. The font data for the same “Neo Hiragana” is listed as a separate entry.",
-      "description_zh": "由「ネオひらがな」衍生的立体作品的原型。试作源自全新平假名「ネオひらがな」——让图像生成AI读取成为平假名之源的汉字（如安以宇衣於），以新的理解将字形打散重组而诞生的新平假名。同一「ネオひらがな」的字体数据另有单独条目。"
+      "description_zh": "由「ネオひらがな」衍生的立体作品的原型。试作源自全新平假名「ネオひらがな」——让图像生成AI读取成为平假名之源的汉字（如安以宇衣於），以新的理解将字形打散重组而诞生的新平假名。同一「ネオひらがな」的字体数据另有单独条目。",
+      "sort_date": "2024-04-26",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 185,
@@ -1134,7 +1198,9 @@
       "size_en": "W260×H175×D10mm",
       "size_zh": "W260×H175×D10mm",
       "description_en": "A prototype of the three-dimensional work born from “Neo Hiragana” — a trial piece made from the new hiragana created by having image-generating AI read the kanji that became the origins of hiragana (such as 安以宇衣於) and reinterpret the characters with a fresh distortion. The font data for the same “Neo Hiragana” is listed as a separate entry.",
-      "description_zh": "由「ネオひらがな」衍生的立体作品的原型。试作源自全新平假名「ネオひらがな」——让图像生成AI读取成为平假名之源的汉字（如安以宇衣於），以新的理解将字形打散重组而诞生的新平假名。同一「ネオひらがな」的字体数据另有单独条目。"
+      "description_zh": "由「ネオひらがな」衍生的立体作品的原型。试作源自全新平假名「ネオひらがな」——让图像生成AI读取成为平假名之源的汉字（如安以宇衣於），以新的理解将字形打散重组而诞生的新平假名。同一「ネオひらがな」的字体数据另有单独条目。",
+      "sort_date": "2024-05-12",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 184,
@@ -1165,7 +1231,9 @@
       "size_en": "W260×H175×D10mm",
       "size_zh": "W260×H175×D10mm",
       "description_en": "A prototype of the three-dimensional work born from “Neo Hiragana” — a trial piece made from the new hiragana created by having image-generating AI read the kanji that became the origins of hiragana (such as 安以宇衣於) and reinterpret the characters with a fresh distortion. The font data for the same “Neo Hiragana” is listed as a separate entry.",
-      "description_zh": "由「ネオひらがな」衍生的立体作品的原型。试作源自全新平假名「ネオひらがな」——让图像生成AI读取成为平假名之源的汉字（如安以宇衣於），以新的理解将字形打散重组而诞生的新平假名。同一「ネオひらがな」的字体数据另有单独条目。"
+      "description_zh": "由「ネオひらがな」衍生的立体作品的原型。试作源自全新平假名「ネオひらがな」——让图像生成AI读取成为平假名之源的汉字（如安以宇衣於），以新的理解将字形打散重组而诞生的新平假名。同一「ネオひらがな」的字体数据另有单独条目。",
+      "sort_date": "2024-05-27",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 183,
@@ -1196,7 +1264,9 @@
       "size_en": "W260×H175×D10mm",
       "size_zh": "W260×H175×D10mm",
       "description_en": "A prototype of the three-dimensional work born from “Neo Hiragana” — a trial piece made from the new hiragana created by having image-generating AI read the kanji that became the origins of hiragana (such as 安以宇衣於) and reinterpret the characters with a fresh distortion. The font data for the same “Neo Hiragana” is listed as a separate entry.",
-      "description_zh": "由「ネオひらがな」衍生的立体作品的原型。试作源自全新平假名「ネオひらがな」——让图像生成AI读取成为平假名之源的汉字（如安以宇衣於），以新的理解将字形打散重组而诞生的新平假名。同一「ネオひらがな」的字体数据另有单独条目。"
+      "description_zh": "由「ネオひらがな」衍生的立体作品的原型。试作源自全新平假名「ネオひらがな」——让图像生成AI读取成为平假名之源的汉字（如安以宇衣於），以新的理解将字形打散重组而诞生的新平假名。同一「ネオひらがな」的字体数据另有单独条目。",
+      "sort_date": "2024-06-11",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 182,
@@ -1227,7 +1297,9 @@
       "size_en": "W260×H175×D10mm",
       "size_zh": "W260×H175×D10mm",
       "description_en": "A prototype of the three-dimensional work born from “Neo Hiragana” — a trial piece made from the new hiragana created by having image-generating AI read the kanji that became the origins of hiragana (such as 安以宇衣於) and reinterpret the characters with a fresh distortion. The font data for the same “Neo Hiragana” is listed as a separate entry.",
-      "description_zh": "由「ネオひらがな」衍生的立体作品的原型。试作源自全新平假名「ネオひらがな」——让图像生成AI读取成为平假名之源的汉字（如安以宇衣於），以新的理解将字形打散重组而诞生的新平假名。同一「ネオひらがな」的字体数据另有单独条目。"
+      "description_zh": "由「ネオひらがな」衍生的立体作品的原型。试作源自全新平假名「ネオひらがな」——让图像生成AI读取成为平假名之源的汉字（如安以宇衣於），以新的理解将字形打散重组而诞生的新平假名。同一「ネオひらがな」的字体数据另有单独条目。",
+      "sort_date": "2024-06-26",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 163,
@@ -1257,7 +1329,9 @@
       "title_en": "《#NowPlaying : Cassette Stand_00》",
       "title_zh": "《#NowPlaying : Cassette Stand_00》",
       "description_en": "A prototype made when I was previously commissioned to produce a cassette tape stand\nA one-of-a-kind piece with no plans for resale\n*The cassette tape shown installed is a sample and is not included with the product.",
-      "description_zh": "此前受委托制作磁带架时试作的作品\n独一无二的一件，无再贩计划\n※安装着的磁带为样品，不包含在商品内。"
+      "description_zh": "此前受委托制作磁带架时试作的作品\n独一无二的一件，无再贩计划\n※安装着的磁带为样品，不包含在商品内。",
+      "sort_date": "2023-05-10",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 162,
@@ -1288,7 +1362,9 @@
       "title_en": "《#RIPTwitter》",
       "title_zh": "《#RIPTwitter》",
       "description_en": "Sold",
-      "description_zh": "已售出"
+      "description_zh": "已售出",
+      "sort_date": "2023-07-02",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 161,
@@ -1317,7 +1393,9 @@
       "title_en": "《Internet Explorer 7.0》",
       "title_zh": "《Internet Explorer 7.0》",
       "description_en": "Sold",
-      "description_zh": "已售出"
+      "description_zh": "已售出",
+      "sort_date": "2023-12-31",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 160,
@@ -1363,7 +1441,9 @@
           "outlet": "LIMO",
           "date": "2023-06-28"
         }
-      ]
+      ],
+      "sort_date": "2023-06-15",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 159,
@@ -1396,7 +1476,9 @@
       "description_en": "Materials: Acrylic, EL tube, screws",
       "description_zh": "材料：亚克力材、EL管、螺丝",
       "material_en": "Acrylic, EL tube, screws",
-      "material_zh": "亚克力材、EL管、螺丝"
+      "material_zh": "亚克力材、EL管、螺丝",
+      "sort_date": "2023-01-24",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 158,
@@ -1432,7 +1514,9 @@
       "material_en": "Acrylic, EL tube (light blue), screws",
       "material_zh": "亚克力材、EL管（浅蓝色）、螺丝",
       "size_en": "Approx. 160x500x30mm",
-      "size_zh": "约160x500x30mm"
+      "size_zh": "约160x500x30mm",
+      "sort_date": "2023-01-13",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 157,
@@ -1468,7 +1552,9 @@
       "material_en": "Acrylic, paper",
       "material_zh": "亚克力材、纸",
       "size_en": "Longest side approx. 150mm",
-      "size_zh": "长边约150mm"
+      "size_zh": "长边约150mm",
+      "sort_date": "2023-11-11",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 156,
@@ -1504,7 +1590,9 @@
       "material_en": "Acrylic, EL tube",
       "material_zh": "亚克力材、EL管",
       "size_en": "Long side approx. 30cm",
-      "size_zh": "长边约30cm"
+      "size_zh": "长边约30cm",
+      "sort_date": "2023-06-17",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 155,
@@ -1543,7 +1631,9 @@
       "material_en": "Acrylic, EL tube, film",
       "material_zh": "亚克力材、EL管、薄膜",
       "size_en": "Approx. 130×300×40mm",
-      "size_zh": "约130×300×40mm"
+      "size_zh": "约130×300×40mm",
+      "sort_date": "2023-07-29",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 154,
@@ -1576,7 +1666,9 @@
       "material_en": "Acrylic, EL tube, film",
       "material_zh": "亚克力材、EL管、薄膜",
       "size_en": "Longest side approx. 300mm",
-      "size_zh": "长边约300mm"
+      "size_zh": "长边约300mm",
+      "sort_date": "2023-09-05",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 153,
@@ -1612,7 +1704,9 @@
       "material_en": "Acrylic, EL tube, film",
       "material_zh": "亚克力材、EL管、薄膜",
       "size_en": "Longest side approx. 300mm",
-      "size_zh": "长边约300mm"
+      "size_zh": "长边约300mm",
+      "sort_date": "2023-09-05",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 152,
@@ -1648,7 +1742,9 @@
       "description_en": "Approx. 150x480x45mm\nAcrylic, EL tube, hologram film, screws",
       "description_zh": "约150x480x45mm\n亚克力材、EL管、全息薄膜、螺丝",
       "size_en": "W480×H150×D50mm",
-      "size_zh": "W480×H150×D50mm"
+      "size_zh": "W480×H150×D50mm",
+      "sort_date": "2023-12-31",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 151,
@@ -1678,7 +1774,9 @@
       "title_en": "《Quit the Internet_07》",
       "title_zh": "《别上网了_07》",
       "description_en": "Approx. 145x310x30mm\nAcrylic, EL tube, hologram film, screws",
-      "description_zh": "约145x310x30mm\n亚克力材、EL管、全息薄膜、螺丝"
+      "description_zh": "约145x310x30mm\n亚克力材、EL管、全息薄膜、螺丝",
+      "sort_date": "2023-12-31",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 150,
@@ -1714,7 +1812,9 @@
       "material_en": "Acrylic, paint",
       "material_zh": "亚克力材、涂料",
       "size_en": "Approx. 500x540x150mm",
-      "size_zh": "约500x540x150mm"
+      "size_zh": "约500x540x150mm",
+      "sort_date": "2023-12-18",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 149,
@@ -1748,7 +1848,9 @@
       "description_en": "Materials: Acrylic, paint",
       "description_zh": "材料：亚克力材、涂料",
       "material_en": "Acrylic, paint",
-      "material_zh": "亚克力材、涂料"
+      "material_zh": "亚克力材、涂料",
+      "sort_date": "2023-12-18",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 148,
@@ -1784,7 +1886,9 @@
       "description_en": "Materials: Acrylic\n\nA mini three-dimensional cursor work that can be displayed standing up.\n\nAvailable in two colors, white and black\nLimited edition of 10 with edition numbers (no additional production)\nSigned in hologram foil stamping on the back",
       "description_zh": "材料：亚克力材\n\n可以立起来摆放的迷你光标立体作品。\n\n有白色和黑色两种\n附版数，限量10件（不再增产）\n背面附全息烫金签名",
       "material_en": "Acrylic",
-      "material_zh": "亚克力材"
+      "material_zh": "亚克力材",
+      "sort_date": "2023-04-24",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 147,
@@ -1814,7 +1918,9 @@
       "title_en": "《Untitled Folder》",
       "title_zh": "《未命名文件夹》",
       "description_en": "Sold",
-      "description_zh": "已售出"
+      "description_zh": "已售出",
+      "sort_date": "2025-01-24",
+      "sort_date_basis": "x_title_first"
     },
     {
       "id": 146,
@@ -1843,7 +1949,9 @@
       "title_en": "《Hand Cursor_mini_01.cur》",
       "title_zh": "《手指光标_mini_01.cur》",
       "description_en": "Approx. 180x145x25mm\nAcrylic, hologram film",
-      "description_zh": "约180x145x25mm\n亚克力材、全息薄膜"
+      "description_zh": "约180x145x25mm\n亚克力材、全息薄膜",
+      "sort_date": "2023-12-31",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 145,
@@ -1880,7 +1988,9 @@
       "material_en": "Acrylic, EL tube",
       "material_zh": "亚克力材、EL管",
       "size_en": "Approx. 300×200×40mm",
-      "size_zh": "约300×200×40mm"
+      "size_zh": "约300×200×40mm",
+      "sort_date": "2023-05-12",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 144,
@@ -1915,7 +2025,9 @@
       "description_en": "Materials: Acrylic, cable ties\n\nA 500ml-equivalent milk carton has become transparent.",
       "description_zh": "材料：亚克力材、扎带\n\n相当于500ml的牛奶盒变成了透明的。",
       "material_en": "Acrylic, cable ties",
-      "material_zh": "亚克力材、扎带"
+      "material_zh": "亚克力材、扎带",
+      "sort_date": "2023-05-19",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 143,
@@ -1947,7 +2059,9 @@
       "description_en": "Materials: Acrylic, film, cable ties\n\nA beautiful milk carton that is of no particular use at all.\nThe clear aurora color of the body catches the light and shines.\n500ml carton size",
       "description_zh": "素材:亚克力材料、薄膜、扎带\n\n一个特别没有什么用处、只是很漂亮的牛奶盒\n本体的透明极光色会反射光线而闪耀\n500ml盒装尺寸",
       "material_en": "Acrylic, film, cable ties",
-      "material_zh": "亚克力材料、薄膜、扎带"
+      "material_zh": "亚克力材料、薄膜、扎带",
+      "sort_date": "2023-08-22",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 142,
@@ -1983,7 +2097,9 @@
       "material_en": "Acrylic",
       "material_zh": "亚克力材料",
       "size_en": "Approx. 180×146×30mm",
-      "size_zh": "约180×146×30mm"
+      "size_zh": "约180×146×30mm",
+      "sort_date": "2023-04-24",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 141,
@@ -2020,7 +2136,9 @@
       "material_en": "Acrylic, EL tubing, screws",
       "material_zh": "亚克力材料、EL管、螺丝",
       "size_en": "W450×H110×D30mm",
-      "size_zh": "W450×H110×D30mm"
+      "size_zh": "W450×H110×D30mm",
+      "sort_date": "2023-01-23",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 140,
@@ -2094,7 +2212,9 @@
           "outlet": "徳島新聞",
           "date": "2022-03-22"
         }
-      ]
+      ],
+      "sort_date": "2022-03-01",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 139,
@@ -2128,7 +2248,9 @@
       "material_en": "Acrylic, paint",
       "material_zh": "亚克力材料、涂料",
       "size_en": "W800×H500×D150mm",
-      "size_zh": "W800×H500×D150mm"
+      "size_zh": "W800×H500×D150mm",
+      "sort_date": "2023-04-10",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 118,
@@ -2191,7 +2313,9 @@
           "outlet": "KAI-YOU",
           "date": "2023-06-25"
         }
-      ]
+      ],
+      "sort_date": "2022-08-03",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 117,
@@ -2221,7 +2345,9 @@
       "title_en": "《TOKYO_ASMR_02.wav》",
       "title_zh": "《TOKYO_ASMR_02.wav》",
       "description_en": "Ambient sounds of Tokyo recorded onto an MD, morning / night, and framed.\nThe colors are negative (night) and positive (morning), respectively.\nThe night track is the bustle and the sound of the wind, from shopping in Shibuya to riding a bicycle back to Shimokitazawa.\nThe morning track includes everything up to swaying on a packed Odakyu line, transferring to JR at Shinjuku, taking a taxi at Mejiro, and falling over on the road. It also includes saying \"Sorry, I'm fine\" to a person walking a dog.\n\nNegative version (night sounds)",
-      "description_zh": "将东京的环境音按早晨/夜晚录制到MD上并装裱\n颜色分别是负片(夜晚)、正片(早晨)\n夜晚是从在涩谷购物到骑自行车回到下北泽途中的喧嚣与风声\n早晨则收录了一直到挤在满员的小田急线上摇晃、在新宿换乘JR、在目白乘出租车并在路上摔倒的声音。还说了\"不好意思，我没事\"之类的话给遛狗的人听\n\n负片版(夜晚的声音)"
+      "description_zh": "将东京的环境音按早晨/夜晚录制到MD上并装裱\n颜色分别是负片(夜晚)、正片(早晨)\n夜晚是从在涩谷购物到骑自行车回到下北泽途中的喧嚣与风声\n早晨则收录了一直到挤在满员的小田急线上摇晃、在新宿换乘JR、在目白乘出租车并在路上摔倒的声音。还说了\"不好意思，我没事\"之类的话给遛狗的人听\n\n负片版(夜晚的声音)",
+      "sort_date": "2022-10-03",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 116,
@@ -2260,7 +2386,9 @@
       "material_en": "Acrylic, EL tubing",
       "material_zh": "亚克力材料、EL管",
       "size_en": "Approx. 150×500×25mm",
-      "size_zh": "约150×500×25mm"
+      "size_zh": "约150×500×25mm",
+      "sort_date": "2022-12-01",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 115,
@@ -2293,7 +2421,9 @@
       "material_en": "Acrylic",
       "material_zh": "亚克力材料",
       "size_en": "Approx. 500x150x50mm",
-      "size_zh": "约500x150x50mm"
+      "size_zh": "约500x150x50mm",
+      "sort_date": "2022-09-25",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 114,
@@ -2328,7 +2458,9 @@
       "material_en": "Acrylic, EL tubing",
       "material_zh": "亚克力材料、EL管",
       "size_en": "Approx. 150×480×40mm",
-      "size_zh": "约150×480×40mm"
+      "size_zh": "约150×480×40mm",
+      "sort_date": "2022-03-24",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 113,
@@ -2363,7 +2495,9 @@
       "material_en": "Acrylic",
       "material_zh": "亚克力材料",
       "size_en": "About the size of a palm (to be measured later)",
-      "size_zh": "手掌大小左右(之后再测量)"
+      "size_zh": "手掌大小左右(之后再测量)",
+      "sort_date": "2022-09-26",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 112,
@@ -2396,7 +2530,9 @@
       "material_en": "Acrylic",
       "material_zh": "亚克力材料",
       "size_en": "Palm size",
-      "size_zh": "手掌大小"
+      "size_zh": "手掌大小",
+      "sort_date": "2022-09-26",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 111,
@@ -2429,7 +2565,9 @@
       "description_en": "Materials: Acrylic, PVC sheet, screws",
       "description_zh": "素材:亚克力材料、PVC片、螺丝",
       "material_en": "Acrylic, PVC sheet, screws",
-      "material_zh": "亚克力材料、PVC片、螺丝"
+      "material_zh": "亚克力材料、PVC片、螺丝",
+      "sort_date": "2022-07-09",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 110,
@@ -2464,7 +2602,9 @@
       "description_en": "Materials: Acrylic, EL tubing, film",
       "description_zh": "素材:亚克力材料、EL管、薄膜",
       "material_en": "Acrylic, EL tubing, film",
-      "material_zh": "亚克力材料、EL管、薄膜"
+      "material_zh": "亚克力材料、EL管、薄膜",
+      "sort_date": "2022-10-06",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 109,
@@ -2501,7 +2641,9 @@
       "material_en": "Fabric, cotton, embroidery thread, ball chain",
       "material_zh": "布、棉、刺绣线、珠链",
       "size_en": "Approx. 90x150x30mm",
-      "size_zh": "约90x150x30mm"
+      "size_zh": "约90x150x30mm",
+      "sort_date": "2022-07-09",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 108,
@@ -2532,7 +2674,9 @@
       "description_en": "Size: 120x150x150mm\nMaterials: Acrylic, screws",
       "description_zh": "尺寸:120x150x150mm\n素材:亚克力材料、螺丝",
       "size_en": "120x150x150mm",
-      "size_zh": "120x150x150mm"
+      "size_zh": "120x150x150mm",
+      "sort_date": "2022-08-15",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 107,
@@ -2567,7 +2711,9 @@
       "material_en": "Acrylic",
       "material_zh": "亚克力材料",
       "size_en": "Approx. 300x400x20mm",
-      "size_zh": "约300x400x20mm"
+      "size_zh": "约300x400x20mm",
+      "sort_date": "2022-08-15",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 75,
@@ -2599,7 +2745,9 @@
       "title_en": "《Dive into Sugar and Spice_2.rtf》",
       "title_zh": "《Dive into Sugar and Spice_2.rtf》",
       "description_en": "Work size: Equivalent to A4\nMaterials used: Acrylic, PVC sheet, other\nYear of production: 2021\n\nA remake, in the current style, of 《Dive into Sugar and Spice》(2016), a work made for the open-call group exhibition \"Girlhood in the Mirror\" held in 2016 at the atelier \"Kuuhaku,\" with the Mother Goose poem that is its motif burned into data",
-      "description_zh": "作品尺寸:A4相当\n使用材料:亚克力材料、PVC片、其他\n制作年份:2021年\n\n这是将2016年为在アトリエ\"空白\"举办的企划公开征集展\"镜中少女\"而制作的作品《潜入白糖与香料之中》(2016)，把作为主题的鹅妈妈童谣烧录成数据，以现在的风格重新制作的作品"
+      "description_zh": "作品尺寸:A4相当\n使用材料:亚克力材料、PVC片、其他\n制作年份:2021年\n\n这是将2016年为在アトリエ\"空白\"举办的企划公开征集展\"镜中少女\"而制作的作品《潜入白糖与香料之中》(2016)，把作为主题的鹅妈妈童谣烧录成数据，以现在的风格重新制作的作品",
+      "sort_date": "2021-11-17",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 74,
@@ -2636,7 +2784,9 @@
       "material_en": "Acrylic",
       "material_zh": "亚克力材料",
       "size_en": "Equivalent to F3",
-      "size_zh": "F3相当"
+      "size_zh": "F3相当",
+      "sort_date": "2021-09-01",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 73,
@@ -2668,7 +2818,9 @@
       "title_en": "《Instant OOPARTS_2.wav》",
       "title_zh": "《Instant OOPARTS_2.wav》",
       "description_en": "Materials used: Acrylic, PVC sheet, other\nYear of production: 2021\n\n\nA beloved gallery in Nakatsu, Osaka was going to close within the year, so as a final exhibited work, a past work, 《Instant OOPARTS》(2019), was remade.\nThis cassette tape actually has ambient sounds recorded on it, from walking around the town of Nakatsu",
-      "description_zh": "使用材料:亚克力材料、PVC片、其他\n制作年份:2021年\n\n\n大阪中津一家充满回忆的画廊将在年内关闭，所以作为最后的参展作品，重新制作了过去的作品《インスタントオーパーツ》(2019)\n这盘盒式磁带里实际录制了在中津街道上行走时的环境音"
+      "description_zh": "使用材料:亚克力材料、PVC片、其他\n制作年份:2021年\n\n\n大阪中津一家充满回忆的画廊将在年内关闭，所以作为最后的参展作品，重新制作了过去的作品《インスタントオーパーツ》(2019)\n这盘盒式磁带里实际录制了在中津街道上行走时的环境音",
+      "sort_date": "2021-11-16",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 72,
@@ -2708,7 +2860,9 @@
       "material_en": "Acrylic, screws, cassette tape, CD-R, PVC, UV print, other",
       "material_zh": "亚克力材料、螺丝、盒式磁带、CD-R、PVC、UV打印、其他",
       "size_en": "300×500×50mm",
-      "size_zh": "300×500×50mm"
+      "size_zh": "300×500×50mm",
+      "sort_date": "2021-11-03",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 71,
@@ -2744,7 +2898,9 @@
       "description_en": "Materials: Silkscreen, card stock, PVC sheet, string, n=5 (in a special box)\nAn amulet featuring the formula expressing a regular n-gon.\nIn this case, substituting 5 for n makes it function as a charm for passing exams",
       "description_zh": "素材:丝网印刷、厚纸、PVC片、绳子、n=5 (特制盒装)\n装饰有表示正n边形公式的护身符。\n在这个情况下，将5代入n，即可发挥合格护身符的作用",
       "material_en": "Silkscreen, card stock, PVC sheet, string, n=5 (in a special box)",
-      "material_zh": "丝网印刷、厚纸、PVC片、绳子、n=5 (特制盒装)"
+      "material_zh": "丝网印刷、厚纸、PVC片、绳子、n=5 (特制盒装)",
+      "sort_date": "2021-01-18",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 70,
@@ -2781,7 +2937,9 @@
       "material_en": "Acrylic, other",
       "material_zh": "亚克力材料、其他",
       "size_en": "Approx. 200×800×30mm",
-      "size_zh": "约200×800×30mm"
+      "size_zh": "约200×800×30mm",
+      "sort_date": "2021-10-30",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 69,
@@ -2818,7 +2976,9 @@
       "material_en": "Acrylic, EL tubing, bolts, nuts",
       "material_zh": "亚克力材料、EL管、螺栓、螺母",
       "size_en": "F3",
-      "size_zh": "F3号"
+      "size_zh": "F3号",
+      "sort_date": "2021-07-02",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 68,
@@ -2853,7 +3013,9 @@
       "material_en": "Acrylic, EL tubing, screws",
       "material_zh": "亚克力材料、EL管、螺丝",
       "size_en": "Equivalent to F3",
-      "size_zh": "F3相当"
+      "size_zh": "F3相当",
+      "sort_date": "2021-09-08",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 67,
@@ -2887,7 +3049,9 @@
       "description_en": "Materials: Acrylic, aurora reflector, packing material, screws, UV print\n\n\nA cute receipt that glows and threatens you when you use a flash.\nIt is the one from paying a utility bill at Seven-Eleven.",
       "description_zh": "素材:亚克力材料、极光反射片、包装材料、螺丝、UV打印\n\n\n开闪光灯拍摄时会发光威吓你的可爱收据。\n是在7-Eleven缴纳公共费用时的那张。",
       "material_en": "Acrylic, aurora reflector, packing material, screws, UV print",
-      "material_zh": "亚克力材料、极光反射片、包装材料、螺丝、UV打印"
+      "material_zh": "亚克力材料、极光反射片、包装材料、螺丝、UV打印",
+      "sort_date": "2021-04-27",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 66,
@@ -2923,7 +3087,9 @@
       "material_en": "Acrylic, EL tubing",
       "material_zh": "亚克力材料、EL管",
       "size_en": "Approx. 150×300×40mm",
-      "size_zh": "约150×300×40mm"
+      "size_zh": "约150×300×40mm",
+      "sort_date": "2021-06-13",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 65,
@@ -2962,7 +3128,9 @@
       "material_en": "Acrylic, screws",
       "material_zh": "亚克力材料、螺丝",
       "size_en": "Approx. 310×270×13mm",
-      "size_zh": "约310×270×13mm"
+      "size_zh": "约310×270×13mm",
+      "sort_date": "2021-06-05",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 64,
@@ -2997,7 +3165,9 @@
       "material_en": "Acrylic, thermal paper, bolts, nuts",
       "material_zh": "亚克力材料、热敏纸、螺栓、螺母",
       "size_en": "F3",
-      "size_zh": "F3号"
+      "size_zh": "F3号",
+      "sort_date": "2021-07-24",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 63,
@@ -3031,7 +3201,9 @@
       "material_en": "Acrylic",
       "material_zh": "亚克力材料",
       "size_en": "Approx. 80×80×80mm",
-      "size_zh": "约80×80×80mm"
+      "size_zh": "约80×80×80mm",
+      "sort_date": "2021-06-18",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 62,
@@ -3095,7 +3267,9 @@
           "outlet": "神戸新聞NEXT",
           "date": "2021-05-02"
         }
-      ]
+      ],
+      "sort_date": "2021-04-25",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 61,
@@ -3131,7 +3305,9 @@
       "material_en": "Acrylic, EL tubing",
       "material_zh": "亚克力材料、EL管",
       "size_en": "Approx. 150×480×40mm",
-      "size_zh": "约150×480×40mm"
+      "size_zh": "约150×480×40mm",
+      "sort_date": "2021-06-13",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 34,
@@ -3207,7 +3383,9 @@
           "outlet": "ウォーカープラス",
           "date": "2021-05-11"
         }
-      ]
+      ],
+      "sort_date": "2020-12-24",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 33,
@@ -3252,7 +3430,9 @@
       "description_en": "A PVC poster work combining into a single sheet the receipts for food and daily necessities from a period of moving from place to place. whereabouts = location, \"my whereabouts.\" A CAMPFIRE \"Kiyu Namura Production and Living Support\" return (with edition).",
       "description_zh": "将辗转期间的食品、日用品收据合成一张的PVC海报作品。whereabouts＝所在，\"我的所在\"。CAMPFIRE\"南村杞忧制作生活支援\"回报(附版数)。",
       "material_en": "PVC",
-      "material_zh": "PVC"
+      "material_zh": "PVC",
+      "sort_date": "2020-10-15",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 11,
@@ -3287,7 +3467,9 @@
       "material_en": "Mirror, frame, UV print",
       "material_zh": "镜子、画框、UV打印",
       "size_en": "Approx. 300×300mm",
-      "size_zh": "约300×300mm"
+      "size_zh": "约300×300mm",
+      "sort_date": "2019-09-07",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 10,
@@ -3322,7 +3504,9 @@
       "material_en": "Acrylic, UV print",
       "material_zh": "亚克力材料、UV打印",
       "size_en": "About A4",
-      "size_zh": "A4左右"
+      "size_zh": "A4左右",
+      "sort_date": "2019-09-07",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 32,
@@ -3358,7 +3542,9 @@
       "description_en": "Contains ten minutes of real ambient sound from around May 2020, while the state of emergency declaration was in effect. The A and B versions form a complementary-color pair. This is the positive of the negative/positive pair.",
       "description_zh": "收录了2020年5月左右「紧急事态宣言发布中」时10分钟的真实环境音。A与B两个版本互为补色。这是负片/正片中的正片。",
       "material_en": "Acrylic, cassette tape, PVC sheet, UV print",
-      "material_zh": "亚克力材料、盒式磁带、PVC片、UV打印"
+      "material_zh": "亚克力材料、盒式磁带、PVC片、UV打印",
+      "sort_date": "2021-09-10",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 31,
@@ -3393,7 +3579,9 @@
       "description_en": "Contains ten minutes of real ambient sound from around May 2020, while the state of emergency declaration was in effect. The A and B versions form a complementary-color pair. This is the negative of the negative/positive pair.",
       "description_zh": "收录了2020年5月左右「紧急事态宣言发布中」时10分钟的真实环境音。A与B两个版本互为补色。这是负片/正片中的负片。",
       "material_en": "Acrylic, cassette tape, PVC sheet, UV print",
-      "material_zh": "亚克力材料、盒式磁带、PVC片、UV打印"
+      "material_zh": "亚克力材料、盒式磁带、PVC片、UV打印",
+      "sort_date": "2021-09-10",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 30,
@@ -3432,7 +3620,9 @@
       "description_en": "Materials: Acrylic, screws\n\nA clear, large rubber-band gun, simply deformed, with a design like the minimal unit of a machine gun.",
       "description_zh": "素材:亚克力材料、螺丝\n\n一把透明的大型橡皮筋枪，造型简单变形，设计得像机关枪的最小单位。",
       "material_en": "Acrylic, screws",
-      "material_zh": "亚克力材料、螺丝"
+      "material_zh": "亚克力材料、螺丝",
+      "sort_date": "2020-11-05",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 29,
@@ -3465,7 +3655,9 @@
       "title_en": "Transparent Gun, whereabouts_of_me Format",
       "title_zh": "透明枪 whereabouts_of_me形式",
       "description_en": "A CAMPFIRE \"Kiyu Namura Production and Living Support\" return (with edition).",
-      "description_zh": "CAMPFIRE\"南村杞忧制作生活支援\"回报(附版数)。"
+      "description_zh": "CAMPFIRE\"南村杞忧制作生活支援\"回报(附版数)。",
+      "sort_date": "2020-12-12",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 9,
@@ -3504,7 +3696,9 @@
       "description_en": "Materials: Acrylic, screws\n\nYou can live with a big \"a\"",
       "description_zh": "素材:亚克力材料、螺丝\n\n可以和一个大大的\"あ\"一起生活",
       "material_en": "Acrylic, screws",
-      "material_zh": "亚克力材料、螺丝"
+      "material_zh": "亚克力材料、螺丝",
+      "sort_date": "2019-06-11",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 8,
@@ -3538,7 +3732,9 @@
       "material_en": "PVC sheet, grommets, UV print",
       "material_zh": "PVC片、气眼、UV打印",
       "size_en": "Pretty big, about 100cm tall",
-      "size_zh": "相当大，纵向约100cm左右"
+      "size_zh": "相当大，纵向约100cm左右",
+      "sort_date": "2019-09-06",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 2,
@@ -3574,7 +3770,9 @@
       "material_en": "Acrylic",
       "material_zh": "亚克力材料",
       "size_en": "Approx. 150×300mm, thickness 5mm",
-      "size_zh": "约150×300mm、厚度5mm"
+      "size_zh": "约150×300mm、厚度5mm",
+      "sort_date": "2018-12-31",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 1,
@@ -3611,7 +3809,9 @@
       "material_en": "Acrylic, wire, aluminum board",
       "material_zh": "亚克力材料、金属丝、铝板",
       "size_en": "About 300mm wide",
-      "size_zh": "横向300mm左右"
+      "size_zh": "横向300mm左右",
+      "sort_date": "2019-03-31",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 268,
@@ -3647,7 +3847,9 @@
       "description_en": "Long side: Approx. 93mm\nMaterials: PLA\n\nYou can choose from brooch and hair pin clip variations\nGood to attach to a bag, or to use as a hair clip\nMade to order after your order is placed",
       "description_zh": "长边:约93mm\n素材:PLA\n\n可以从胸针和发夹夹子两种款式中选择\n可以别在包上，也可以当发夹使用\n下单后制作的订制生产",
       "material_en": "PLA",
-      "material_zh": "PLA"
+      "material_zh": "PLA",
+      "sort_date": "2026-05-06",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 60,
@@ -3681,7 +3883,9 @@
       "description_en": "Materials: Acrylic, nickel chain\n\nFor summer.\n\n*The length currently uses a chain of about 90cm, made as a pendant that can be worn unisex.",
       "description_zh": "素材:亚克力材料、镍链\n\n夏季用。\n\n※长度目前使用约90cm的链条，做成可供男女通用的吊坠规格。",
       "material_en": "Acrylic, nickel chain",
-      "material_zh": "亚克力材料、镍链"
+      "material_zh": "亚克力材料、镍链",
+      "sort_date": "2021-08-26",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 230,
@@ -3719,7 +3923,9 @@
       "description_en": "Materials: Acrylic, fittings, paint, other",
       "description_zh": "素材:亚克力材料、金属配件、涂料、其他",
       "material_en": "Acrylic, fittings, paint, other",
-      "material_zh": "亚克力材料、金属配件、涂料、其他"
+      "material_zh": "亚克力材料、金属配件、涂料、其他",
+      "sort_date": "2025-10-07",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 229,
@@ -3761,7 +3967,9 @@
           "outlet": "ねとらぼ",
           "date": "2025-12-20"
         }
-      ]
+      ],
+      "sort_date": "2025-12-05",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 267,
@@ -3792,7 +4000,9 @@
       "title_zh": "A Shape of Violence That Is Mine Alone",
       "size_en": "W290×H202×D50mm",
       "size_zh": "W290×H202×D50mm",
-      "note": "価格・購入リンク表示は優先順位BASE「杞憂代理店」＞Artas Gallery＞tagboat（2026-12-08ユーザー指示）による。BASE出品なし（base-items.json 289件で確認）のためArtas（¥220,000、https://artasgallery.base.shop/items/165329849）を表示。tagboatでも出品あり（¥221,980、https://www.tagboat.com/products/detail.php?product_id=80744）。 サイズはArtas Gallery表記（20.2×29×5cm）に統一（2026-12-08本人指示）。"
+      "note": "価格・購入リンク表示は優先順位BASE「杞憂代理店」＞Artas Gallery＞tagboat（2026-12-08ユーザー指示）による。BASE出品なし（base-items.json 289件で確認）のためArtas（¥220,000、https://artasgallery.base.shop/items/165329849）を表示。tagboatでも出品あり（¥221,980、https://www.tagboat.com/products/detail.php?product_id=80744）。 サイズはArtas Gallery表記（20.2×29×5cm）に統一（2026-12-08本人指示）。",
+      "sort_date": "2026-03-18",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 138,
@@ -3829,7 +4039,9 @@
       "material_en": "Acrylic, screws, film",
       "material_zh": "亚克力材料、螺丝、薄膜",
       "size_en": "213x95x50mm",
-      "size_zh": "213x95x50mm"
+      "size_zh": "213x95x50mm",
+      "sort_date": "2024-05-19",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 228,
@@ -3858,7 +4070,9 @@
       "title_en": "BSoD_02",
       "title_zh": "BSoD_02",
       "size_en": "W370×H250×D100mm",
-      "size_zh": "W370×H250×D100mm"
+      "size_zh": "W370×H250×D100mm",
+      "sort_date": "2025-11-14",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 227,
@@ -3895,7 +4109,9 @@
       "material_en": "Acrylic, paint",
       "material_zh": "亚克力材料、涂料",
       "size_en": "W215×H190×D55mm",
-      "size_zh": "W215×H190×D55mm"
+      "size_zh": "W215×H190×D55mm",
+      "sort_date": "2025-05-13",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 226,
@@ -3931,7 +4147,9 @@
       "material_en": "Acrylic, paint",
       "material_zh": "亚克力、涂料",
       "size_en": "W400×H275×D55mm",
-      "size_zh": "W400×H275×D55mm"
+      "size_zh": "W400×H275×D55mm",
+      "sort_date": "2025-05-13",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 266,
@@ -3974,7 +4192,9 @@
       "material_en": "PLA",
       "material_zh": "PLA",
       "size_en": "S/M/L",
-      "size_zh": "S/M/L"
+      "size_zh": "S/M/L",
+      "sort_date": "2026-01-28",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 225,
@@ -4017,7 +4237,9 @@
       "material_en": "Acrylic, metal fittings",
       "material_zh": "亚克力、金属配件",
       "size_en": "Longest side approx. 5cm",
-      "size_zh": "长边约5cm左右"
+      "size_zh": "长边约5cm左右",
+      "sort_date": "2025-09-13",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 265,
@@ -4053,7 +4275,9 @@
       "material_en": "Acrylic",
       "material_zh": "亚克力",
       "size_en": "70×100×8mm",
-      "size_zh": "70×100×8mm"
+      "size_zh": "70×100×8mm",
+      "sort_date": "2026-10-22",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 224,
@@ -4083,7 +4307,9 @@
       "title_en": "Skype Memorial Tablet",
       "title_zh": "Skype牌位",
       "size_en": "W90×H50×D210mm",
-      "size_zh": "W90×H50×D210mm"
+      "size_zh": "W90×H50×D210mm",
+      "sort_date": "2025-05-05",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 264,
@@ -4117,7 +4343,9 @@
       "size_zh": "W430×H300×D83mm",
       "material_en": "Acrylic, paint",
       "material_zh": "亚克力材、涂料",
-      "note": "価格・購入リンク表示は優先順位BASE「杞憂代理店」＞Artas Gallery＞tagboat（2026-12-08ユーザー指示）による。BASE出品なし（base-items.json 289件で確認）のためArtas（¥44,000、https://artasgallery.base.shop/items/165331667）を表示。tagboatでも出品あり（¥46,376、https://www.tagboat.com/products/detail.php?product_id=80730）。 サイズはArtas Gallery表記（30×43×8.3cm）に統一（2026-12-08本人指示）。"
+      "note": "価格・購入リンク表示は優先順位BASE「杞憂代理店」＞Artas Gallery＞tagboat（2026-12-08ユーザー指示）による。BASE出品なし（base-items.json 289件で確認）のためArtas（¥44,000、https://artasgallery.base.shop/items/165331667）を表示。tagboatでも出品あり（¥46,376、https://www.tagboat.com/products/detail.php?product_id=80730）。 サイズはArtas Gallery表記（30×43×8.3cm）に統一（2026-12-08本人指示）。",
+      "sort_date": "2026-05-19",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 181,
@@ -4146,7 +4374,9 @@
       "title_en": "anonymous post",
       "title_zh": "anonymous post",
       "size_en": "W220×H273×D15mm",
-      "size_zh": "W220×H273×D15mm"
+      "size_zh": "W220×H273×D15mm",
+      "sort_date": "2024-07-12",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 223,
@@ -4179,7 +4409,9 @@
       "title_en": "kiyunamura_portforio_fragments.zip",
       "title_zh": "kiyunamura_portforio_fragments.zip",
       "description_en": "A ZINE that brings together fragments born during the production process into one volume.\nIn addition to a record of the works as a portfolio (about 8 pages, including statements), it also includes elements that would not normally circulate, such as offcuts and B-grade items produced during production.\nIt is composed around the image of compressing and archiving \"fragments.\"\nA playful ZINE with one-of-a-kind elements, letting you hold both artworks and traces of the production process at the same time.\nThe offcuts included are random.",
-      "description_zh": "这是一本将制作过程中产生的碎片汇集为一册的ZINE。\n除了作为作品集的作品记录（包括声明等约8页）之外，还收录了制作途中产生的边角料和B品等通常不会流通的元素。\n以将「碎片＝fragments」压缩并存档的意象构成。\n是一本带有独一无二元素、能同时拿在手中欣赏艺术作品与制作痕迹的趣味ZINE。\n边角料的内容物为随机。"
+      "description_zh": "这是一本将制作过程中产生的碎片汇集为一册的ZINE。\n除了作为作品集的作品记录（包括声明等约8页）之外，还收录了制作途中产生的边角料和B品等通常不会流通的元素。\n以将「碎片＝fragments」压缩并存档的意象构成。\n是一本带有独一无二元素、能同时拿在手中欣赏艺术作品与制作痕迹的趣味ZINE。\n边角料的内容物为随机。",
+      "sort_date": "2025-09-04",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 222,
@@ -5501,7 +5733,9 @@
       "material_en": "Acrylic",
       "material_zh": "亚克力",
       "size_en": "115×75×17mm",
-      "size_zh": "115×75×17mm"
+      "size_zh": "115×75×17mm",
+      "sort_date": "2025-05-25",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 221,
@@ -5537,7 +5771,9 @@
       "description_en": "Materials: acrylic, paint, penlight\nEach piece is one of a kind\nSigned\n\nI made \"Today's Penlight,\" a work that lets you pointlessly brandish \"what you felt living through today.\"\nInstead of writing each day's feelings in a diary, I put them on a penlight. Why.\nAll are one-of-a-kind pieces, each with a date and signature\nA series I add to on a whim\n\nThe penlight's light color can be switched between roughly 8 colors",
       "description_zh": "材质：亚克力、涂料、荧光棒\n每件均为独一无二\n附签名\n\n我制作了「今天的荧光棒」，一件可以毫无意义地挥舞「度过今天后的所思所想」的作品\n没有把每天的心情写进日记，而是做成了荧光棒。为什么呢\n全部都是带有日期和签名的独一无二作品\n是一个随兴增加的系列\n\n荧光棒的灯光颜色大约可切换8种左右",
       "material_en": "Acrylic, paint, penlight",
-      "material_zh": "亚克力、涂料、荧光棒"
+      "material_zh": "亚克力、涂料、荧光棒",
+      "sort_date": "2025-09-27",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 106,
@@ -5570,7 +5806,9 @@
       "title_en": "《Embroidery 57577_01.doc》(202X)",
       "title_zh": "《刺绣57577_01.doc》(202X)",
       "description_en": "A half-annoyed embroidered tanka came out of a drawer, so I framed it.\nIt's talking tough.\nCan be placed standing or hung.",
-      "description_zh": "从抽屉里翻出了一首半恼怒状态下绣的刺绣短歌，于是把它装裱了起来。\n气势汹汹地放着狠话。\n可以摆放，也可以悬挂。"
+      "description_zh": "从抽屉里翻出了一首半恼怒状态下绣的刺绣短歌，于是把它装裱了起来。\n气势汹汹地放着狠话。\n可以摆放，也可以悬挂。",
+      "sort_date": "2022-05-12",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 59,
@@ -5605,7 +5843,9 @@
       "description_en": "Size: see image\n\nWhy are they holding a gong, I wonder",
       "description_zh": "尺寸：见图片\n\n为什么会拿着铜锣呢",
       "size_en": "See image",
-      "size_zh": "见图片"
+      "size_zh": "见图片",
+      "sort_date": "2021-07-12",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 263,
@@ -5646,7 +5886,9 @@
       "material_en": "Acrylic, paint (posthumous name section inked in silver), screws",
       "material_zh": "亚克力、涂料（戒名部分以银色填墨）、螺丝",
       "size_en": "Approx. 50×90×210mm",
-      "size_zh": "约50×90×210mm"
+      "size_zh": "约50×90×210mm",
+      "sort_date": "2026-09-20",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 262,
@@ -5689,7 +5931,9 @@
       "material_en": "Acrylic, paint (posthumous name section inked in silver), screws",
       "material_zh": "亚克力、涂料（戒名部分以银色填墨）、螺丝",
       "size_en": "Approx. 50×90×210mm",
-      "size_zh": "约50×90×210mm"
+      "size_zh": "约50×90×210mm",
+      "sort_date": "2026-09-20",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 105,
@@ -5726,7 +5970,9 @@
       "description_zh": "印有联合国UNHCR协会链接二维码的热敏纸贴纸。作为赠品随网店订单发放。通过UNHCR可以向乌克兰、叙利亚、阿富汗等冲突地区捐款。",
       "material_en": "Thermal paper (sticker)",
       "material_zh": "热敏纸（贴纸）",
-      "note": "旧題【ノベルティ配布のお知らせ】。2026-12-08、本人の決定によりノベルティ作品《#PrayForSomeone》として掲載を継続し、説明文を作品説明として書き直した。"
+      "note": "旧題【ノベルティ配布のお知らせ】。2026-12-08、本人の決定によりノベルティ作品《#PrayForSomeone》として掲載を継続し、説明文を作品説明として書き直した。",
+      "sort_date": "2022-03-03",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 137,
@@ -5776,7 +6022,9 @@
       "material_en": "Acrylic",
       "material_zh": "亚克力",
       "size_en": "S/M/L",
-      "size_zh": "S/M/L"
+      "size_zh": "S/M/L",
+      "sort_date": "2023-04-24",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 58,
@@ -5815,7 +6063,9 @@
       "material_en": "Acrylic",
       "material_zh": "亚克力",
       "size_en": "Approx. 120×120mm",
-      "size_zh": "约120×120mm"
+      "size_zh": "约120×120mm",
+      "sort_date": "2021-06-29",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 78,
@@ -5852,7 +6102,9 @@
       "description_en": "An error message that was supposed to be disposable, preserved as a wearable work.\nA warning that only appears on screens, engraved into fabric.\nBased on an original work by Kiyu Namura, each piece is hand-finished with silkscreen printing.\nEvery sweatshirt carries the artist's handwritten signature, giving it a unique presence that mass production cannot offer.\n\nLayer the system's errors onto your everyday life.\n\nSizes:\nM (length: 67, width: 55, shoulder width: 48, sleeve length: 59)\nL (length: 71, width: 58, shoulder width: 52, sleeve length: 60)\nXL (length: 76, width: 63, shoulder width: 55, sleeve length: 61)\nMaterial: 100% cotton, pile lining\nColor: Acid blue / white & silver ink\nCountry of origin: China & Vietnam & Myanmar",
       "description_zh": "将本应被丢弃的错误信息，作为可以穿戴的作品留存了下来。\n把只出现在屏幕中的警告，刻在了布料上的一件作品。\n以南村杞忧的原创作品为主题，采用丝网印刷逐件手工完成。\n每件卫衣都附有作者亲笔签名，具有量产所无法获得的独特存在感。\n\n请将系统的错误叠加到日常的层次上。\n\n尺寸：\nM（衣长：67 身宽：55 肩宽：48 袖长：59）\nL（衣长：71 身宽：58 肩宽：52 袖长：60）\nXL（衣长：76 身宽：63 肩宽：55 袖长：61）\n材质：棉 100％ 内里抓绒\n颜色：酸性蓝／白色＆银色油墨\n原产国：中国＆越南＆缅甸",
       "material_en": "100% cotton, pile lining",
-      "material_zh": "棉 100％ 内里抓绒"
+      "material_zh": "棉 100％ 内里抓绒",
+      "sort_date": "2024-11-21",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 77,
@@ -5882,7 +6134,9 @@
       "title_en": "Update Sweatshirt",
       "title_zh": "更新卫衣",
       "description_en": "Based on an original work by Kiyu Namura, each piece is hand-finished with silkscreen printing.\n\nColor: Black (fabric) / white, turquoise, and silver mixed ink",
-      "description_zh": "以南村杞忧的原创作品为主题，采用丝网印刷逐件手工完成。\n\n颜色：黑色（面料）／白色、绿松石色、银色混合（油墨）"
+      "description_zh": "以南村杞忧的原创作品为主题，采用丝网印刷逐件手工完成。\n\n颜色：黑色（面料）／白色、绿松石色、银色混合（油墨）",
+      "sort_date": "2026-05-23",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 104,
@@ -5918,7 +6172,9 @@
       "description_en": "Material: acrylic\n\n\n*As sizes are semi-custom orders, production may take about half a month to one month.\nDepending on the number of orders, shipping timing may vary; thank you for your understanding.",
       "description_zh": "材质：亚克力\n\n\n※由于尺寸为半定制，制作可能需要半个月到一个月左右的时间。\n根据订单数量，发货时间可能会有所前后，敬请谅解。",
       "material_en": "Acrylic",
-      "material_zh": "亚克力"
+      "material_zh": "亚克力",
+      "sort_date": "2022-10-14",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 136,
@@ -5974,7 +6230,9 @@
           "outlet": "ねとらぼ",
           "date": "2023-11-11"
         }
-      ]
+      ],
+      "sort_date": "2023-10-26",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 103,
@@ -6012,7 +6270,9 @@
       "material_en": "Acrylic (planned 3mm thick)",
       "material_zh": "亚克力（预计3mm厚）",
       "size_en": "JP sizes 6–20",
-      "size_zh": "6〜20号"
+      "size_zh": "6〜20号",
+      "sort_date": "2022-11-24",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 57,
@@ -6046,7 +6306,9 @@
       "description_en": "A mini acrylic charm.\nTry processing it in various ways.\n\nMaterial: acrylic",
       "description_zh": "亚克力制的迷你挂件。\n请试着进行各种加工。\n\n材质：亚克力",
       "material_en": "Acrylic",
-      "material_zh": "亚克力"
+      "material_zh": "亚克力",
+      "sort_date": "2021-03-09",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 102,
@@ -6084,7 +6346,9 @@
       "material_en": "Acrylic, screws",
       "material_zh": "亚克力、螺丝",
       "size_en": "Approx. 3×5×11cm",
-      "size_zh": "约3×5×11cm"
+      "size_zh": "约3×5×11cm",
+      "sort_date": "2022-03-28",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 135,
@@ -6121,7 +6385,9 @@
       "material_en": "Acrylic, UV printing",
       "material_zh": "亚克力、UV打印",
       "size_en": "Total width 150mm, 5mm thick",
-      "size_zh": "整体宽150mm、5mm厚"
+      "size_zh": "整体宽150mm、5mm厚",
+      "sort_date": "2023-09-08",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 261,
@@ -6158,7 +6424,9 @@
       "material_en": "Acrylic, paint",
       "material_zh": "亚克力、涂料",
       "size_en": "Approx. 60×40×135mm",
-      "size_zh": "约60×40×135mm"
+      "size_zh": "约60×40×135mm",
+      "sort_date": "2026-10-22",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 28,
@@ -6221,7 +6489,9 @@
           "outlet": "トゥギャッチ",
           "date": "2020-03-05"
         }
-      ]
+      ],
+      "sort_date": "2020-02-29",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 134,
@@ -6253,7 +6523,9 @@
       "material_en": "Acrylic, paint",
       "material_zh": "亚克力、涂料",
       "size_en": "W700×H500×D150mm",
-      "size_zh": "W700×H500×D150mm"
+      "size_zh": "W700×H500×D150mm",
+      "sort_date": "2023-07-31",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 180,
@@ -6292,7 +6564,9 @@
       "material_en": "Acrylic, paint",
       "material_zh": "亚克力、涂料",
       "size_en": "S/M/L",
-      "size_zh": "S/M/L"
+      "size_zh": "S/M/L",
+      "sort_date": "2024-07-27",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 56,
@@ -6327,7 +6601,9 @@
       "description_en": "Material: acrylic, acrylic screws, UV printing\n\n*The print position of the error etc. is random; each piece is one of a kind.",
       "description_zh": "材质：亚克力、亚克力螺丝、UV打印\n\n※错误的打印位置等为随机，是独一无二的作品。",
       "material_en": "Acrylic, acrylic screws, UV printing",
-      "material_zh": "亚克力、亚克力螺丝、UV打印"
+      "material_zh": "亚克力、亚克力螺丝、UV打印",
+      "sort_date": "2021-11-03",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 179,
@@ -6366,7 +6642,9 @@
       "material_en": "Acrylic",
       "material_zh": "亚克力",
       "size_en": "JP sizes 6–20",
-      "size_zh": "6〜20号"
+      "size_zh": "6〜20号",
+      "sort_date": "2024-07-27",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 55,
@@ -6404,7 +6682,9 @@
       "description_en": "An \"error display\" that can also handle analog errors is here\nIt seems that when converting from digital to analog, the text got garbled due to compatibility issues\nThe print is quite sturdy and should be fine as long as the printed surface is not physically worn away\n*The number of pop-ups in the design is random.\n\nSize: approx. 15×50×10mm",
       "description_zh": "也能应对模拟错误的「错误显示」做好了\n似乎在从数字转换为模拟时，由于兼容性问题出现了乱码\n印刷相当牢固，只要印刷面没有被物理磨损应该就没问题\n※设计中弹窗的数量为随机。\n\n尺寸：约15×50×10mm",
       "size_en": "Approx. 15×50×10mm",
-      "size_zh": "约15×50×10mm"
+      "size_zh": "约15×50×10mm",
+      "sort_date": "2021-07-12",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 54,
@@ -6446,7 +6726,9 @@
       "material_en": "Fabric, thread, stuffing",
       "material_zh": "布、线、棉花",
       "size_en": "Approx. 100×200×40mm",
-      "size_zh": "约100×200×40mm"
+      "size_zh": "约100×200×40mm",
+      "sort_date": "2021-01-01",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 101,
@@ -6482,7 +6764,9 @@
       "description_en": "Material: acrylic, hair elastic\n\nA hair tie with a cutting line\nPass the bundle of hair through the triangular loop to set it\n\n\n*Production may take about half a month to one month.\nDepending on the number of orders, shipping timing may vary; thank you for your understanding.",
       "description_zh": "材质：亚克力、发圈\n\n裁切线的发圈\n将发束穿过三角形的环中固定\n\n\n※制作可能需要半个月到一个月左右的时间。\n根据订单数量，发货时间可能会有所前后，敬请谅解。",
       "material_en": "Acrylic, hair elastic",
-      "material_zh": "亚克力、发圈"
+      "material_zh": "亚克力、发圈",
+      "sort_date": "2022-09-27",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 53,
@@ -6518,7 +6802,9 @@
       "description_en": "An accessory that can also be used by people with metal allergies.\n\nMaterial: acrylic\nHole size: approx. 17×17mm",
       "description_zh": "对金属过敏的人也可以使用的饰品。\n\n材质：亚克力\n孔尺寸：约17×17mm",
       "material_en": "Acrylic",
-      "material_zh": "亚克力"
+      "material_zh": "亚克力",
+      "sort_date": "2021-01-25",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 100,
@@ -6556,7 +6842,9 @@
       "material_en": "Acrylic, film",
       "material_zh": "亚克力、薄膜",
       "size_en": "30×21×5mm (hole size: 15×15mm) / (hole size 18×18mm)",
-      "size_zh": "30×21×5mm（孔尺寸：15×15mm）/（孔尺寸18×18mm）"
+      "size_zh": "30×21×5mm（孔尺寸：15×15mm）/（孔尺寸18×18mm）",
+      "sort_date": "2022-09-07",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 220,
@@ -6596,7 +6884,9 @@
       "material_en": "Acrylic, metal fittings, paint, thermal print stickers, cable ties, flyers, etc.",
       "material_zh": "亚克力、金属配件、涂料、热敏打印贴纸、扎带、传单等",
       "size_en": "Approx. 70×100×10mm",
-      "size_zh": "约70×100×10mm"
+      "size_zh": "约70×100×10mm",
+      "sort_date": "2025-06-15",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 219,
@@ -6633,7 +6923,9 @@
       "description_en": "I made an accessory that turns your head into a desktop\n\nMaterial: acrylic, metal clip\n\n*The clip part may bend if strong force is applied. Please handle with care.",
       "description_zh": "我做了一件能把头变成桌面的饰品\n\n材质：亚克力、金属夹子\n\n※夹子部分如果施加强力可能会弯曲。使用时请注意。",
       "material_en": "Acrylic, metal clip",
-      "material_zh": "亚克力、金属夹子"
+      "material_zh": "亚克力、金属夹子",
+      "sort_date": "2025-09-05",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 52,
@@ -6670,7 +6962,9 @@
       "description_en": "A clear acrylic ring as close as possible to an SD card\nApparently, giving one to someone makes a memorable present\n\nMaterial: acrylic\nRing hole size: 16GB = 16×16mm / 32GB = 18×18mm",
       "description_zh": "无限接近SD卡的亚克力透明戒指\n据说送给别人会成为令人难忘的礼物\n\n材质：亚克力\n戒指孔尺寸：16GB=16×16mm／32GB=18×18mm",
       "material_en": "Acrylic",
-      "material_zh": "亚克力"
+      "material_zh": "亚克力",
+      "sort_date": "2021-01-26",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 99,
@@ -6706,7 +7000,9 @@
       "description_en": "Material: acrylic, UV printing, ball chain\n\nAn amulet to ward off evil and protect data from all kinds of disasters, such as loss, damage, and viruses, is here\n\nFile extensions can be chosen from doc, psd, ai, and mp3.",
       "description_zh": "材质：亚克力、UV打印、圆珠链\n\n能从丢失、损坏、病毒等各种灾难中保护数据的辟邪御守做好了\n\n文件扩展名可从doc、psd、ai、mp3中选择。",
       "material_en": "Acrylic, UV printing, ball chain",
-      "material_zh": "亚克力、UV打印、圆珠链"
+      "material_zh": "亚克力、UV打印、圆珠链",
+      "sort_date": "2022-02-18",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 178,
@@ -6745,7 +7041,9 @@
       "description_en": "Material: acrylic, UV printing, ball chain\n\nThe \"Data Omamori,\" an amulet to ward off evil and protect data from all kinds of disasters such as loss, damage, and viruses, has been updated\n\nFile extensions can be chosen from 8 types: in addition to the conventional doc, psd, ai, and mp3, also pdf, html, csv, and zip.",
       "description_zh": "材质：亚克力、UV打印、圆珠链\n\n能从丢失、损坏、病毒等各种灾难中保护数据的辟邪御守「数据守」更新了\n\n文件扩展名除了以往的doc、psd、ai、mp3之外，还可从pdf、html、csv、zip共8种中选择。",
       "material_en": "Acrylic, UV printing, ball chain",
-      "material_zh": "亚克力、UV打印、圆珠链"
+      "material_zh": "亚克力、UV打印、圆珠链",
+      "sort_date": "2024-01-02",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 133,
@@ -6785,7 +7083,9 @@
       "description_en": "Sizes: approx. 23〜25cm / approx. 25〜27cm\nList of text variations: インターネットやめろ / くぁwせdrftgyふじこlp / ゆっくりしていってね！！！ / Cat meme (Chipi Chipi Chapa Chapa)\nSock body colors: black / white\n\n\nEmbroidered socks with an internet meme as an accent.\nThe sock body comes in white and black.\n(The embroidery color is matched to each text. For \"ゆっくりしていってね！！！,\" the left is yellow embroidery and the right is red embroidery.)\n\n\n*As this product is made after receiving an order, production takes about half a month to one month. Thank you for your understanding.",
       "description_zh": "尺寸：约23〜25cm/约25〜27cm\n文字款式一览：インターネットやめろ/くぁwせdrftgyふじこlp/ゆっくりしていってね！！！/猫ミーム（チピチピチャパチャパ）\n袜子本体颜色：black/white\n\n\n以网络梗为点缀的刺绣袜子。\n袜子本体颜色有白色和黑色。\n（刺绣部分的颜色与各文字分别搭配。「ゆっくりしていってね！！！」左边为黄色刺绣，右边为红色刺绣。）\n\n\n※本产品为接单后制作，制作需要半个月到一个月左右的时间。敬请谅解。",
       "size_en": "Approx. 23〜25cm / approx. 25〜27cm",
-      "size_zh": "约23〜25cm/约25〜27cm"
+      "size_zh": "约23〜25cm/约25〜27cm",
+      "sort_date": "2023-06-23",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 98,
@@ -6818,7 +7118,9 @@
       "title_en": "Glitched Nikuzuki Teacup",
       "title_zh": "故障风肉部首茶杯",
       "description_en": "The glitched version of the Nikuzuki teacup.\nIt has a glitch applied.\nThe pattern varies greatly between pieces, so I made it a little cheaper.\n\n\n*Production may take about half a month to one month.\nDepending on the number of orders, shipping timing may vary; thank you for your understanding.",
-      "description_zh": "肉部首茶杯的故障版本。\n加上了故障效果。\n图案的个体差异很大，所以价格稍微便宜了一些。\n\n\n※制作可能需要半个月到一个月左右的时间。\n根据订单数量，发货时间可能会有所前后，敬请谅解。"
+      "description_zh": "肉部首茶杯的故障版本。\n加上了故障效果。\n图案的个体差异很大，所以价格稍微便宜了一些。\n\n\n※制作可能需要半个月到一个月左右的时间。\n根据订单数量，发货时间可能会有所前后，敬请谅解。",
+      "sort_date": "2022-03-10",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 97,
@@ -6858,7 +7160,9 @@
       "material_en": "Acrylic (planned 3mm thick)",
       "material_zh": "亚克力（预计3mm厚）",
       "size_en": "JP sizes 6–20",
-      "size_zh": "6〜20号"
+      "size_zh": "6〜20号",
+      "sort_date": "2022-11-25",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 260,
@@ -6899,7 +7203,9 @@
       "material_en": "Acrylic, PLA",
       "material_zh": "亚克力、PLA",
       "size_en": "S/M/L",
-      "size_zh": "S/M/L"
+      "size_zh": "S/M/L",
+      "sort_date": "2026-09-25",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 96,
@@ -6936,7 +7242,9 @@
       "description_en": "Size: diameter 80mm, height 110mm\n\nThe second in the kanji teacup series, the \"Power Teacup,\" is here\nIt features kanji with the \"力\" (power) radical plus units of force (newtons, kilograms-force, tonnes-force, poundals, etc...)\nDrinking energy drinks from it would be good, I think\nProtein is also recommended\n\n\n*Production may take about half a month to one month.\nDepending on the number of orders, shipping timing may vary; thank you for your understanding.",
       "description_zh": "尺寸：直径80mm、高110mm\n\n汉字茶杯系列第二弹「力量茶杯」做好了\n点缀着带「力」部首的汉字＋力的单位（牛顿、千克力、吨力、磅达尔、etc...）\n我觉得用它喝能量饮料之类的不错\n也推荐蛋白质饮品\n\n\n※制作可能需要半个月到一个月左右的时间。\n根据订单数量，发货时间可能会有所前后，敬请谅解。",
       "size_en": "Diameter 80mm, height 110mm",
-      "size_zh": "直径80mm、高110mm"
+      "size_zh": "直径80mm、高110mm",
+      "sort_date": "2022-08-23",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 95,
@@ -6976,7 +7284,9 @@
       "description_en": "Material: PVC sheet, metal fittings\n\nI made a talisman for cyber jiangshi",
       "description_zh": "材质：PVC片、金属配件\n\n为赛博僵尸制作了符纸",
       "material_en": "PVC sheet, metal fittings",
-      "material_zh": "PVC片、金属配件"
+      "material_zh": "PVC片、金属配件",
+      "sort_date": "2022-10-28",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 218,
@@ -7014,7 +7324,9 @@
       "material_en": "Acrylic",
       "material_zh": "亚克力",
       "size_en": "Hole approx. φ17mm",
-      "size_zh": "孔约φ17mm"
+      "size_zh": "孔约φ17mm",
+      "sort_date": "2025-02-11",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 217,
@@ -7043,7 +7355,9 @@
       "title_en": "Browser_01",
       "title_zh": "浏览器_01",
       "size_en": "W850×H600×D150mm",
-      "size_zh": "W850×H600×D150mm"
+      "size_zh": "W850×H600×D150mm",
+      "sort_date": "2025-04-03",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 259,
@@ -7078,7 +7392,9 @@
       "description_en": "Material: PLA\n\nA penlight accessory that can be attached to a 28mm-diameter tube\nSized to fit Daiso's tube-type penlight\nCute even just displayed as-is",
       "description_zh": "材质：PLA\n\n可以安装在直径28mm圆筒上的荧光棒饰品\n尺寸可安装在大创的圆筒型荧光棒上\n就这样摆着也很可爱",
       "material_en": "PLA",
-      "material_zh": "PLA"
+      "material_zh": "PLA",
+      "sort_date": "2026-04-09",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 258,
@@ -7115,7 +7431,9 @@
       "description_en": "Material: PLA\n\nA penlight accessory that can be attached to a 28mm-diameter tube\nA flower blooms from the tip of the penlight\nSized to fit Daiso's tube-type penlight",
       "description_zh": "材质：PLA\n\n可以安装在直径28mm圆筒上的荧光棒饰品\n荧光棒的前端会开花\n尺寸可安装在大创的圆筒型荧光棒上",
       "material_en": "PLA",
-      "material_zh": "PLA"
+      "material_zh": "PLA",
+      "sort_date": "2026-04-09",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 257,
@@ -7150,7 +7468,9 @@
       "description_en": "Material: PLA\n\nA penlight accessory that can be attached to a 28mm-diameter tube\nYou can attach a decorative star to the tip of the penlight\nSized to fit Daiso's tube-type penlight (FAN!FUN!BLADE Straight, 8-color light / 15-color light)\n\n*The actual item delivered is planned to have a slightly thicker design for the purple part than the sample in the image.",
       "description_zh": "材质：PLA\n\n可以安装在直径28mm圆筒上的荧光棒饰品\n可以在荧光棒的前端装上装饰性的星星\n尺寸可安装在大创的圆筒型荧光棒（FAN!FUN!BLADE 直型 8色灯光/15色灯光）上\n\n※实际交付的实物，紫色部分预计会采用比图片样品稍厚一些的设计。",
       "material_en": "PLA",
-      "material_zh": "PLA"
+      "material_zh": "PLA",
+      "sort_date": "2026-04-09",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 256,
@@ -7186,7 +7506,9 @@
       "description_en": "Material: acrylic, paint\nFree size\n\nA sample sale item, only one produced\nThere are no plans for future production, so it is a one-of-a-kind piece\nA chunky double ring with a tiny cursor charm attached\nI think it would hurt to be hit with this",
       "description_zh": "材质：亚克力、涂料\n均码\n\n只生产了1件的样品特卖品\n今后没有生产计划，因此是独一无二的作品\n是粗犷的双连戒指，带有一个小小的光标挂件\n被这个打到应该会很痛",
       "material_en": "Acrylic, paint",
-      "material_zh": "亚克力、涂料"
+      "material_zh": "亚克力、涂料",
+      "sort_date": "2026-09-21",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 216,
@@ -7221,7 +7543,9 @@
       "description_en": "Materials: Acrylic, paint\n\nA rattling shaker keychain with a moving cursor",
       "description_zh": "材料：亚克力、涂料\n\n光标会动的摇摇钥匙扣",
       "material_en": "Acrylic, paint",
-      "material_zh": "亚克力、涂料"
+      "material_zh": "亚克力、涂料",
+      "sort_date": "2025-05-25",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 132,
@@ -7250,7 +7574,9 @@
       "title_en": "Pop-up_iOS_02",
       "title_zh": "弹窗_iOS_02",
       "size_en": "W470×H320×D80mm",
-      "size_zh": "W470×H320×D80mm"
+      "size_zh": "W470×H320×D80mm",
+      "sort_date": "2023-07-10",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 177,
@@ -7281,7 +7607,9 @@
       "title_zh": "弹窗_win_03",
       "size_en": "W768×H450×D65mm",
       "size_zh": "W768×H450×D65mm",
-      "note": "価格・購入リンク表示は優先順位BASE「杞憂代理店」＞Artas Gallery＞tagboat（2026-12-08ユーザー指示）による。BASE出品なし（base-items.json 289件で確認）のためArtas（¥110,000、https://artasgallery.base.shop/items/165331618）を表示。tagboatでも出品あり（¥149,160、https://www.tagboat.com/products/detail.php?product_id=72508）。 サイズはArtas Gallery表記（45×76.8×6.5cm）に統一（2026-12-08本人指示）。"
+      "note": "価格・購入リンク表示は優先順位BASE「杞憂代理店」＞Artas Gallery＞tagboat（2026-12-08ユーザー指示）による。BASE出品なし（base-items.json 289件で確認）のためArtas（¥110,000、https://artasgallery.base.shop/items/165331618）を表示。tagboatでも出品あり（¥149,160、https://www.tagboat.com/products/detail.php?product_id=72508）。 サイズはArtas Gallery表記（45×76.8×6.5cm）に統一（2026-12-08本人指示）。",
+      "sort_date": "2024-04-30",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 176,
@@ -7310,7 +7638,9 @@
       "title_en": "Pop-up_win_04",
       "title_zh": "弹窗_win_04",
       "size_en": "W600×H330×D150mm",
-      "size_zh": "W600×H330×D150mm"
+      "size_zh": "W600×H330×D150mm",
+      "sort_date": "2024-08-28",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 215,
@@ -7346,7 +7676,9 @@
       "material_en": "Acrylic (upcycled acrylic partition material), paint",
       "material_zh": "亚克力（亚克力隔断升级再造材料）、涂料",
       "size_en": "W300×H150×D100mm",
-      "size_zh": "W300×H150×D100mm"
+      "size_zh": "W300×H150×D100mm",
+      "sort_date": "2025-10-23",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 94,
@@ -7382,7 +7714,9 @@
       "material_en": "Acrylic",
       "material_zh": "亚克力",
       "size_en": "W100×H150×D30mm",
-      "size_zh": "W100×H150×D30mm"
+      "size_zh": "W100×H150×D30mm",
+      "sort_date": "2022-09-26",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 93,
@@ -7418,7 +7752,9 @@
       "material_en": "Acrylic",
       "material_zh": "亚克力",
       "size_en": "W100×H150×D30mm",
-      "size_zh": "W100×H150×D30mm"
+      "size_zh": "W100×H150×D30mm",
+      "sort_date": "2022-09-26",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 131,
@@ -7455,7 +7791,9 @@
       "material_en": "Acrylic",
       "material_zh": "亚克力",
       "size_en": "Approx. 25×15×7mm",
-      "size_zh": "约25×15×7mm"
+      "size_zh": "约25×15×7mm",
+      "sort_date": "2023-07-28",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 255,
@@ -7492,7 +7830,9 @@
       "material_en": "Acrylic, PLA, other",
       "material_zh": "亚克力、PLA、其他",
       "size_en": "50x120x440mm",
-      "size_zh": "50x120x440mm"
+      "size_zh": "50x120x440mm",
+      "sort_date": "2026-04-08",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 214,
@@ -7525,7 +7865,9 @@
       "material_en": "PVC, UV printing",
       "material_zh": "PVC、UV印刷",
       "size_en": "Approx. 90x170mm",
-      "size_zh": "约90x170mm"
+      "size_zh": "约90x170mm",
+      "sort_date": "2024-11-18",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 213,
@@ -7558,7 +7900,9 @@
       "material_en": "PVC, UV printing",
       "material_zh": "PVC、UV印刷",
       "size_en": "Approx. 70X120mm",
-      "size_zh": "约70X120mm"
+      "size_zh": "约70X120mm",
+      "sort_date": "2024-12-06",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 175,
@@ -7630,7 +7974,9 @@
           "outlet": "まいどなニュース",
           "date": "2025-01-27"
         }
-      ]
+      ],
+      "sort_date": "2024-12-25",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 130,
@@ -7669,7 +8015,9 @@
       "material_en": "Vinyl sheet",
       "material_zh": "氯乙烯片",
       "size_en": "Long side approx. 250mm",
-      "size_zh": "长边约250mm"
+      "size_zh": "长边约250mm",
+      "sort_date": "2023-03-29",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 92,
@@ -7707,7 +8055,9 @@
       "description_en": "Materials: UV printing, eyelet fittings, ball chain\nClear aurora… PVC (0.1mm thick)\nMetallic aurora… Special synthetic leather\n\nA glitched gaming receipt.\nIt is a keychain type with an eyelet and ball chain.\nBy replacing the ball chain, it can also be used as an accessory or bookmark.",
       "description_zh": "材料：UV印刷、气眼金属配件、珠链\n透明极光…PVC（0.1mm厚）\n金属极光…特殊合成皮革\n\n出现故障的游戏收据。\n是带气眼和珠链的钥匙扣类型。\n更换珠链后，也可以作为饰品或书签使用。",
       "material_en": "UV printing, eyelet fittings, ball chain",
-      "material_zh": "UV印刷、气眼金属配件、珠链"
+      "material_zh": "UV印刷、气眼金属配件、珠链",
+      "sort_date": "2022-01-20",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 129,
@@ -7751,7 +8101,9 @@
       "material_en": "Acrylic, paint, etc.",
       "material_zh": "亚克力、涂料等",
       "size_en": "S/M/L",
-      "size_zh": "S/M/L"
+      "size_zh": "S/M/L",
+      "sort_date": "2023-04-03",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 174,
@@ -7789,7 +8141,9 @@
       "material_en": "Acrylic",
       "material_zh": "亚克力",
       "size_en": "Sizes 6–20",
-      "size_zh": "6〜20号"
+      "size_zh": "6〜20号",
+      "sort_date": "2024-07-20",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 195,
@@ -7820,7 +8174,9 @@
       "description_en": "Materials: PVC, UV printing",
       "description_zh": "材料：PVC、UV印刷",
       "material_en": "PVC, UV printing",
-      "material_zh": "PVC、UV印刷"
+      "material_zh": "PVC、UV印刷",
+      "sort_date": "2022-03-18",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 212,
@@ -7855,7 +8211,9 @@
       "description_en": "Materials: Acrylic, paint",
       "description_zh": "材料：亚克力、涂料",
       "material_en": "Acrylic, paint",
-      "material_zh": "亚克力、涂料"
+      "material_zh": "亚克力、涂料",
+      "sort_date": "2025-05-25",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 128,
@@ -7888,7 +8246,9 @@
       "title_en": "Art Book “#これでフォロワー減りました”",
       "title_zh": "作品集《#これでフォロワー減りました》",
       "description_en": "At last, a photo book of strangely colored food has come out.\nIt is filled with nothing but strangely colored food.",
-      "description_zh": "终于出了一本奇怪颜色食物的写真集。\n里面满是奇怪颜色的食物。"
+      "description_zh": "终于出了一本奇怪颜色食物的写真集。\n里面满是奇怪颜色的食物。",
+      "sort_date": "2023-03-22",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 51,
@@ -7922,7 +8282,9 @@
       "title_en": "Art Book “What Shall I Make Tomorrow?”",
       "title_zh": "作品集《明天做什么？》",
       "description_en": "Collects works from around summer 2020 to around summer 2021.\nPaperback size, 96 pages, full color.\n\nThe previous art book is here\nhttps://kiyunamura.thebase.in/items/38077039",
-      "description_zh": "收录了2020年夏天左右至2021年夏天左右的作品。\n文库本尺寸，96页，全彩。\n\n上一本作品集在这里\nhttps://kiyunamura.thebase.in/items/38077039"
+      "description_zh": "收录了2020年夏天左右至2021年夏天左右的作品。\n文库本尺寸，96页，全彩。\n\n上一本作品集在这里\nhttps://kiyunamura.thebase.in/items/38077039",
+      "sort_date": "2021-09-06",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 27,
@@ -7957,7 +8319,9 @@
       "title_en": "Art Book “404 Not Found”",
       "title_zh": "作品集《404 Not Found》",
       "description_en": "Full-color art photo book\nPaperback size\nI forgot the page count\n\nWill reprint if requested",
-      "description_zh": "全彩作品写真集\n文库本尺寸\n忘记页数了\n\n如有需求会再版"
+      "description_zh": "全彩作品写真集\n文库本尺寸\n忘记页数了\n\n如有需求会再版",
+      "sort_date": "2020-08-08",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 211,
@@ -7986,7 +8350,9 @@
       "title_en": "Artist Penlights_Set of 3",
       "title_zh": "作家用荧光棒_3支套装",
       "size_en": "W30×H300×D30mm",
-      "size_zh": "W30×H300×D30mm"
+      "size_zh": "W30×H300×D30mm",
+      "sort_date": "2025-07-21",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 50,
@@ -8022,7 +8388,9 @@
       "material_en": "Acrylic",
       "material_zh": "亚克力",
       "size_en": "40×65mm",
-      "size_zh": "40×65mm"
+      "size_zh": "40×65mm",
+      "sort_date": "2021-06-26",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 210,
@@ -8060,7 +8428,9 @@
       "description_en": "Materials: Acrylic, paint, fittings\nColors: Clear smoke / Clear\n\nFor when you want to connect to Video 2\nAvailable as a brooch, a hairpin clip, and a double ring (ring hole diameter approx. 17mmφ)",
       "description_zh": "材料：亚克力、涂料、金属配件\n颜色：透明烟灰/透明\n\n想连接到视频2时请用\n有胸针、发夹和双环戒指（戒指孔径约17mmφ）",
       "material_en": "Acrylic, paint, fittings",
-      "material_zh": "亚克力、涂料、金属配件"
+      "material_zh": "亚克力、涂料、金属配件",
+      "sort_date": "2025-09-15",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 91,
@@ -8100,7 +8470,9 @@
       "description_en": "Materials: Acrylic\n\n\nI made that thing you are made to wear when hospitalized, in acrylic.\nRecommended for people who have entered graduate school.\n\n\n*As sizes are semi-custom ordered, production may take from half a month to about 1 month.\nShipping timing may vary depending on the number of orders. Please note this in advance.",
       "description_zh": "材料：亚克力\n\n\n把住院时被要求戴上的那个东西用亚克力材料做了出来。\n推荐给考入研究生院的人。\n\n\n※由于尺寸为半定制，制作可能需要半个月至1个月左右的时间。\n根据订单数量，发货时间可能会有所前后，敬请谅解。",
       "material_en": "Acrylic",
-      "material_zh": "亚克力"
+      "material_zh": "亚克力",
+      "sort_date": "2022-08-15",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 209,
@@ -8156,7 +8528,9 @@
           "outlet": "ライブドアニュース",
           "date": "2025-02-10"
         }
-      ]
+      ],
+      "sort_date": "2025-02-03",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 208,
@@ -8192,7 +8566,9 @@
       "material_en": "Ceramic",
       "material_zh": "陶瓷",
       "size_en": "Diameter 80mm, height 110mm",
-      "size_zh": "直径80mm，高110mm"
+      "size_zh": "直径80mm，高110mm",
+      "sort_date": "2025-04-11",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 49,
@@ -8232,7 +8608,9 @@
       "description_en": "Materials: Acrylic, ball chain\n\n[Update information (2023/06/18)]\n・Now supports clear aurora color (+¥770).\n・The posthumous Buddhist name section can now be custom ordered for a fee.\n\n\n*If you wish to change the “n-th memorial service” section (such as third memorial or seventh memorial), please write it in the remarks field.",
       "description_zh": "材料：亚克力、珠链\n\n［更新信息（2023/06/18）］\n・已支持透明极光色（+¥770）。\n・戒名部分现在可以付费定制。\n\n\n※如希望更改“n回忌追善”部分（例如三回忌、七回忌等），请在备注栏中填写。",
       "material_en": "Acrylic, ball chain",
-      "material_zh": "亚克力、珠链"
+      "material_zh": "亚克力、珠链",
+      "sort_date": "2021-03-23",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 165,
@@ -8265,7 +8643,9 @@
       "description_en": "Materials: Acrylic, ball chain\n\n[1.0.2_Update information (2023/06/18)]\n・Now supports clear aurora color.\n・The posthumous Buddhist name section can now be custom ordered for a fee.\n\n[2.0_Update information (2026/09/11)]\n・In addition to the conventional clear / clear aurora, now also supports neon green / glass color / clear blue / mute blue / clear smoke.\n・Thickness revised uniformly to 3mm.\n\n*If you wish to change the “n-th memorial service” section (such as third memorial or seventh memorial), please write it in the remarks field.",
       "description_zh": "材料：亚克力、珠链\n\n［1.0.2_更新信息（2023/06/18）］\n・已支持透明极光色。\n・戒名部分现在可以付费定制。\n\n［2.0_更新信息（2026/09/11）］\n・除以往的透明/透明极光外，还支持霓虹绿/玻璃色/透明蓝/柔和蓝/透明烟灰。\n・厚度统一改为3mm。\n\n※如希望更改“n回忌追善”部分（例如三回忌、七回忌等），请在备注栏中填写。",
       "material_en": "Acrylic, ball chain",
-      "material_zh": "亚克力、珠链"
+      "material_zh": "亚克力、珠链",
+      "sort_date": "2026-09-20",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 254,
@@ -8294,7 +8674,9 @@
       "title_en": "Left-Wing Wand_01",
       "title_zh": "左翼魔杖_01",
       "size_en": "W150×H300×D100mm",
-      "size_zh": "W150×H300×D100mm"
+      "size_zh": "W150×H300×D100mm",
+      "sort_date": "2026-06-30",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 127,
@@ -8332,7 +8714,9 @@
       "material_en": "Ceramic",
       "material_zh": "陶瓷",
       "size_en": "Diameter 80mm, height 110mm",
-      "size_zh": "直径80mm，高110mm"
+      "size_zh": "直径80mm，高110mm",
+      "sort_date": "2023-10-31",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 173,
@@ -8372,7 +8756,9 @@
       "material_en": "100% cotton canvas",
       "material_zh": "棉 100％ 帆布",
       "size_en": "W440×H440×D150mm×3個",
-      "size_zh": "W440×H440×D150mm×3個"
+      "size_zh": "W440×H440×D150mm×3個",
+      "sort_date": "2024-11-16",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 90,
@@ -8407,7 +8793,9 @@
       "description_en": "Materials: TPU (clear material), foil (hologram silver)\n\nA smartphone case with a design in hologram foil on a clear material.\n\nAccepted as a semi-custom order by size.\nPlease allow about 1 month for production from purchase.\nPlease write your smartphone model so that the model is clearly identifiable.\n\n*TPU smartphone cases are a soft material with a bumper. This material may turn yellow over time due to ultraviolet rays during use. Please note this in advance.",
       "description_zh": "材料：TPU（透明材料）、箔（全息银）\n\n在透明材料上以全息箔装饰设计的手机壳。\n\n接受按尺寸半定制。\n购买后请允许约1个月的制作时间。\n请填写智能手机型号，以便清楚确认型号。\n\n※TPU材料的手机壳是带边框的柔软材料。这种材料在使用过程中可能会受紫外线影响变黄，敬请谅解。",
       "material_en": "TPU (clear material), foil (hologram silver)",
-      "material_zh": "TPU（透明材料）、箔（全息银）"
+      "material_zh": "TPU（透明材料）、箔（全息银）",
+      "sort_date": "2022-12-11",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 89,
@@ -8444,7 +8832,9 @@
       "description_en": "Materials: Acrylic, transfer foil\n\nA bangle with ingredient labels foil-stamped at random\nUses aurora hologram foil and shines in seven colors\nIt seems to be resistant to getting wet, etc.\n\n\n*As sizes are semi-custom ordered, production may take from half a month to about 1 month.\nShipping timing may vary depending on the number of orders. Please note this in advance.",
       "description_zh": "材料：亚克力、转印箔\n\n随机烫印成分表的手镯\n使用极光全息箔，闪耀七色光芒\n似乎也耐水淋等\n\n\n※由于尺寸为半定制，制作可能需要半个月至1个月左右的时间。\n根据订单数量，发货时间可能会有所前后，敬请谅解。",
       "material_en": "Acrylic, transfer foil",
-      "material_zh": "亚克力、转印箔"
+      "material_zh": "亚克力、转印箔",
+      "sort_date": "2022-09-30",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 88,
@@ -8481,7 +8871,9 @@
       "description_en": "Materials: Acrylic, UV printing, vinyl case, eyelet, necklace chain / ball chain\nPouch size: Approx. 7×5cm (5mm thick)\n\nAn 8-bit heart made into a pouch.\nIt displays the nutritional ingredients (approximate) of a human heart.\n\nYou can choose from:\n・Necklace (planned approx. 70cm) or keychain ball chain\n・Plain heart or patterned heart (see images)",
       "description_zh": "材料：亚克力、UV印刷、氯乙烯盒、气眼、项链链/珠链\n小袋尺寸：约7×5cm（厚5mm）\n\n把8bit的心做成了小袋。\n标注了人类心脏的营养成分（概算）。\n\n可从以下选项中选择：\n・项链（预计约70cm）或钥匙扣珠链\n・素面心形或图案心形（请参照图片）",
       "material_en": "Acrylic, UV printing, vinyl case, eyelet, necklace chain / ball chain",
-      "material_zh": "亚克力、UV印刷、氯乙烯盒、气眼、项链链/珠链"
+      "material_zh": "亚克力、UV印刷、氯乙烯盒、气眼、项链链/珠链",
+      "sort_date": "2022-02-05",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 172,
@@ -8515,7 +8907,9 @@
       "material_en": "Acrylic",
       "material_zh": "亚克力",
       "size_en": "Approx. 8×8×22cm",
-      "size_zh": "约8×8×22cm"
+      "size_zh": "约8×8×22cm",
+      "sort_date": "2021-01-03",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 253,
@@ -8553,7 +8947,9 @@
       "description_en": "Materials: Acrylic, brooch fitting\n\nIt is popular, so I also made a brooch\n\nThe clip type is here\nhttps://kiyunamura.thebase.in/items/116136291",
       "description_zh": "材料：亚克力、胸针配件\n\n因为受欢迎，所以也做了胸针\n\n夹子款在这里\nhttps://kiyunamura.thebase.in/items/116136291",
       "material_en": "Acrylic, brooch fitting",
-      "material_zh": "亚克力、胸针配件"
+      "material_zh": "亚克力、胸针配件",
+      "sort_date": "2026-09-21",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 207,
@@ -8594,7 +8990,9 @@
       "description_en": "Materials: Acrylic, metal clip\n\nIt can be used normally as a clip, so it seems it is not necessarily an adhesive bandage for the head",
       "description_zh": "材料：亚克力、金属夹\n\n可以普通地作为夹子使用，所以似乎不一定是头用的创可贴",
       "material_en": "Acrylic, metal clip",
-      "material_zh": "亚克力、金属夹"
+      "material_zh": "亚克力、金属夹",
+      "sort_date": "2025-08-16",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 252,
@@ -8631,7 +9029,9 @@
       "description_en": "Materials: PLA, fittings\n\nA new version of the adhesive bandage hairpin has already arrived\nColors are\n・Ice blue (light blue)\n・Clear purple\n・Clear green\n・Bondi blue (dark turquoise blue)\nAvailable in 4 colors\nYou can choose from a hairpin clip or a brooch",
       "description_zh": "材料：PLA、金属配件\n\n创可贴发夹的新版本很快登场\n颜色有\n・冰蓝（浅蓝）\n・透明紫\n・透明绿\n・邦迪蓝（深绿松石蓝）\n共4色\n可选择发夹或胸针",
       "material_en": "PLA, fittings",
-      "material_zh": "PLA、金属配件"
+      "material_zh": "PLA、金属配件",
+      "sort_date": "2026-04-07",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 126,
@@ -8672,7 +9072,9 @@
       "material_en": "Acrylic",
       "material_zh": "亚克力",
       "size_en": "Sizes 6–20",
-      "size_zh": "6〜20号"
+      "size_zh": "6〜20号",
+      "sort_date": "2023-09-15",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 251,
@@ -8710,7 +9112,9 @@
       "material_en": "PLA",
       "material_zh": "PLA",
       "size_en": "S/M/L",
-      "size_zh": "S/M/L"
+      "size_zh": "S/M/L",
+      "sort_date": "2026-09-21",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 48,
@@ -8749,7 +9153,9 @@
       "description_en": "A ring that lets you keep hiragana close at hand.\n\nMaterials: Acrylic\nHole size: Approx. 17mm in diameter",
       "description_zh": "可以让平假名亲近手指的戒指。\n\n材料：亚克力\n孔尺寸：直径约17mm",
       "material_en": "Acrylic",
-      "material_zh": "亚克力"
+      "material_zh": "亚克力",
+      "sort_date": "2021-03-22",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 76,
@@ -8782,7 +9188,9 @@
       "description_en": "Materials: Acrylic\nHole size: Approx. 17×17mm\n\nAn acrylic ring with a hospital motif\nThe cross-shaped cutout is cute",
       "description_zh": "材料：亚克力\n孔尺寸：约17×17mm\n\n医院主题的亚克力戒指\n十字形的镂空很可爱",
       "material_en": "Acrylic",
-      "material_zh": "亚克力"
+      "material_zh": "亚克力",
+      "sort_date": "2021-09-06",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 87,
@@ -8818,7 +9226,9 @@
       "description_en": "Size: Men's (unisex) / Women's\nColors: Black with white embroidery / White with black embroidery\n\nI explored one-point socks that carry no meaning.\n\n*As this product is made after receiving an order, production may take from half a month to about 1 month. Please note this in advance.",
       "description_zh": "尺寸：男款（中性）/女款\n颜色：黑底×白刺绣/白底×黑刺绣\n\n探究了没有意义的小图案袜子。\n\n※本产品为接单后制作，制作可能需要半个月至1个月左右的时间。敬请谅解。",
       "size_en": "Men's (unisex) / Women's",
-      "size_zh": "男款（中性）/女款"
+      "size_zh": "男款（中性）/女款",
+      "sort_date": "2022-04-29",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 250,
@@ -8854,7 +9264,9 @@
       "description_en": "[*This product is made to order (approx. 2 weeks delivery guide). Please note this in advance.]\n\nI feel that politics is our very lives themselves.\nWith that feeling, I named it the “Penlight for Daily Life.”\nConsidering the recent situation, I made this hoping to contribute even a little through my work.\nI hope it will be of use until the day it is no longer needed.\n\nMaterials: Acrylic, commercially available penlight parts (*batteries not included)\nTotal length: Approx. 208mm\nAll lights are types that glow in 8 colors (uses 2 AAA batteries)\n\n*If you have a set date for a demonstration, etc. that you want to use it for, please let us know in the remarks field. We will do our best to meet the delivery date.",
       "description_zh": "\n\n我觉得政治就是我们的生活本身。\n怀着这样的心情，将其命名为“生活荧光棒”。\n考虑到近来的形势，想通过作品做出一点贡献，于是做了这个。\n希望在不再需要它的那一天到来之前，它能派上用场。\n\n材料：亚克力、市售荧光棒部件（※不附带电池）\n全长：约208mm\n灯光全部为可发8色光的类型（使用2节7号电池）\n\n※如已确定要使用的游行等日期，请在备注栏中告知。我们会尽量努力按期交付。",
       "material_en": "Acrylic, commercially available penlight parts (*batteries not included)",
-      "material_zh": "亚克力、市售荧光棒部件（※不附带电池）"
+      "material_zh": "亚克力、市售荧光棒部件（※不附带电池）",
+      "sort_date": "2026-03-02",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 249,
@@ -8892,7 +9304,9 @@
       "title_en": "Assorted Miscellaneous Pouch",
       "title_zh": "有象无象小袋",
       "description_en": "A limited-time, lucky-bag-like pouch whose contents are unknown.\n\nInside, goods totaling about ¥15,000 + α at regular prices are packed at random.\n\nKeychains, accessories, small items, and whatever miscellaneous things are on hand at the time are included.\nWhat arrives is a surprise to look forward to.\nThere may even be a very rare item inside.\n\nAs earrings / pierced earrings, rings, bangles, etc. may be selected for the contents, please answer your preferences, sizes, etc. in the selection fields below for reference.\n\n*This does not guarantee that the items you selected will necessarily be included.\nWe are asking for reference when choosing the contents. Please note this in advance.\n\nAlso, if you already own Kiyu Namura's goods and there is something you would like not to duplicate, please write it in the remarks field.\nWe will choose so that the contents do not overlap as far as possible.\n\nWhat goes in is largely left up to us.\nBecause it is assorted miscellaneous things.\n\nAlso, as this is a product sold during the “I Want to Replace My Washing Machine Sale” period, purchasing just one of these makes the total ¥11,000 or more including tax, making it eligible for the limited novelty gift.\n\nLimited quantity, limited time only.",
-      "description_zh": "不知道里面装着什么的限时福袋式小袋。\n\n里面随机装有按通常价格合计约¥15,000＋α的商品。\n\n钥匙扣、饰品、小物等，当时有的各种有象无象都会放进去。\n会收到什么，是收到后的乐趣。\n也可能装有非常稀有的物品。\n\n在内容中可能会选择耳环／耳钉、戒指、手镯等，请在下面的选项栏中填写您的希望、尺寸等作为参考。\n\n※并不保证所选物品一定会装入。\n这是作为选择内容时的参考来询问的。敬请谅解。\n\n另外，如果您已经拥有南村杞忧的商品，有“已经有这个，希望不要重复”的物品，请在备注栏中填写。\n我们会尽可能选择不重复的内容。\n\n装什么在很大程度上由我们决定。\n因为是有象无象。\n\n另外，由于这是“想换洗衣机大促销”期间销售的商品，仅购买1件即含税11,000日元以上，可成为限定赠品的对象。\n\n数量有限，限时销售。"
+      "description_zh": "不知道里面装着什么的限时福袋式小袋。\n\n里面随机装有按通常价格合计约¥15,000＋α的商品。\n\n钥匙扣、饰品、小物等，当时有的各种有象无象都会放进去。\n会收到什么，是收到后的乐趣。\n也可能装有非常稀有的物品。\n\n在内容中可能会选择耳环／耳钉、戒指、手镯等，请在下面的选项栏中填写您的希望、尺寸等作为参考。\n\n※并不保证所选物品一定会装入。\n这是作为选择内容时的参考来询问的。敬请谅解。\n\n另外，如果您已经拥有南村杞忧的商品，有“已经有这个，希望不要重复”的物品，请在备注栏中填写。\n我们会尽可能选择不重复的内容。\n\n装什么在很大程度上由我们决定。\n因为是有象无象。\n\n另外，由于这是“想换洗衣机大促销”期间销售的商品，仅购买1件即含税11,000日元以上，可成为限定赠品的对象。\n\n数量有限，限时销售。",
+      "sort_date": "2026-10-25",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 26,
@@ -8929,7 +9343,9 @@
       "title_en": "Ambient Sound_01.wav",
       "title_zh": "环境音_01.wav",
       "description_en": "Selling 10 minutes of ambient sound by the cut on cassette tape.\nAs it is made to order, production takes from half a month to about 1 month.\n\n*It now comes with a case hole &amp; ball chain.",
-      "description_zh": "以盒式磁带分段出售10分钟的环境音。\n由于按订单生产，制作需要半个月至1个月左右的时间。\n\n※已改为带盒孔&amp;珠链的规格。"
+      "description_zh": "以盒式磁带分段出售10分钟的环境音。\n由于按订单生产，制作需要半个月至1个月左右的时间。\n\n※已改为带盒孔&amp;珠链的规格。",
+      "sort_date": "2020-11-21",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 86,
@@ -8964,7 +9380,9 @@
       "title_en": "Ambient Sound_02.wav",
       "title_zh": "环境音_02.wav",
       "description_en": "An MD disc has newly arrived in the ambient sound series, which collects n minutes of ambient sound.\nFor those who want to keep a sampling of daily life at hand.\n\n*The pattern placement is somewhat random. UV printing is applied to the clear body, but due to the nature of handling the material, details may differ individually. Please note this in advance.\n\nThe cassette tape type of ambient sound is here\nhttps://kiyunamura.thebase.in/items/39004185",
-      "description_zh": "采集n分钟环境音的环境音系列新推出了MD盘。\n适合想把生活的采样放在身边的人。\n\n※图案位置大致随机。透明本体上施有UV印刷，但由于材料处理的特性，细节可能会有个别差异。敬请谅解。\n\n盒式磁带型的环境音在这里\nhttps://kiyunamura.thebase.in/items/39004185"
+      "description_zh": "采集n分钟环境音的环境音系列新推出了MD盘。\n适合想把生活的采样放在身边的人。\n\n※图案位置大致随机。透明本体上施有UV印刷，但由于材料处理的特性，细节可能会有个别差异。敬请谅解。\n\n盒式磁带型的环境音在这里\nhttps://kiyunamura.thebase.in/items/39004185",
+      "sort_date": "2022-09-28",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 171,
@@ -9004,7 +9422,9 @@
       "material_en": "Acrylic, aurora film, paper, fittings, other",
       "material_zh": "亚克力、极光膜、纸、金属配件、其他",
       "size_en": "Equivalent to A5",
-      "size_zh": "相当于A5"
+      "size_zh": "相当于A5",
+      "sort_date": "2024-06-22",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 248,
@@ -9045,7 +9465,9 @@
       "material_en": "Acrylic (5mm thick), wire chain",
       "material_zh": "亚克力（5mm厚）、金属丝链",
       "size_en": "Approx. 15mm × 120–180mm (varies depending on the length of the tanka)",
-      "size_zh": "约15mm × 120〜180mm左右（根据短歌的长度变动）"
+      "size_zh": "约15mm × 120〜180mm左右（根据短歌的长度变动）",
+      "sort_date": "2026-09-20",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 247,
@@ -9087,7 +9509,9 @@
       "material_en": "Acrylic (5mm thick), wire chain",
       "material_zh": "亚克力（5mm厚）、金属丝链",
       "size_en": "Approx. 15mm × 120–180mm (varies depending on the length of the tanka)",
-      "size_zh": "约15mm × 120〜180mm左右（根据短歌的长度变动）"
+      "size_zh": "约15mm × 120〜180mm左右（根据短歌的长度变动）",
+      "sort_date": "2026-09-20",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 206,
@@ -9121,7 +9545,9 @@
       "description_en": "Materials: Acrylic, paint (silver), wire chain\n\nAn acrylic keychain of a tanka composed by Namura\nThick, simple and clear, with silver ink filling",
       "description_zh": "材料：亚克力、涂料（银色）、金属丝链\n\n南村所作短歌的亚克力钥匙扣\n较厚、简洁透明，银色填墨",
       "material_en": "Acrylic, paint (silver), wire chain",
-      "material_zh": "亚克力、涂料（银色）、金属丝链"
+      "material_zh": "亚克力、涂料（银色）、金属丝链",
+      "sort_date": "2025-11-02",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 170,
@@ -9155,7 +9581,9 @@
       "title_en": "Tax Return Cheering Penlight",
       "title_zh": "确定申告应援荧光棒",
       "description_en": "Color: Blue / White\nIncludes 3 button batteries (LR44)\n\nA penlight made to cheer you on through your tax return.\nAvailable in blue and white.",
-      "description_zh": "颜色：蓝/白\n附带3个纽扣电池（LR44）\n\n制作了一款为确定申告加油的荧光棒。\n有蓝色和白色两种。"
+      "description_zh": "颜色：蓝/白\n附带3个纽扣电池（LR44）\n\n制作了一款为确定申告加油的荧光棒。\n有蓝色和白色两种。",
+      "sort_date": "2024-03-08",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 47,
@@ -9192,7 +9620,9 @@
       "material_en": "PVC",
       "material_zh": "聚氯乙烯",
       "size_en": "19×12cm",
-      "size_zh": "19×12cm"
+      "size_zh": "19×12cm",
+      "sort_date": "2021-02-28",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 246,
@@ -9225,7 +9655,9 @@
       "title_en": "Vulnerability Protection Amulet",
       "title_zh": "脆弱性厄除护身符",
       "description_en": "An amulet for protection against vulnerabilities, made in response to a critical PHP vulnerability.\n\nThe front of the clear acrylic amulet is engraved with \"Vulnerability Protection,\" and the back is engraved with text relating to this vulnerability:\n\nCVE-2026-109618 \nCVE-2026-109619 \nCVSS v4.0 9.2 / Critical \n\nInside, a mouse cursor and a bandage-shaped \"patch\" are enclosed, making it a shaker-style amulet.\n\n\"Patch\" is a word for an update or fix that corrects software defects or vulnerabilities. It was made in the shape of a bandage, as something that closes a \"wound\" found in a system.\n\nLarge-scale outages, critical vulnerabilities, unexpected errors.\nMay it protect us from the calamities of the internet that humans can do nothing about.\n\n[COLOR]\n\nconfig_A\nCursor: Clear smoke \nPatch: Clear blue\n\nconfig_B\nCursor: Glass color \nPatch: Neon green",
-      "description_zh": "因PHP的重大漏洞而制作的\"脆弱性厄除\"护身符。\n\n透明亚克力护身符的正面刻有\"脆弱性厄除\"，背面刻有与此次漏洞相关的文字：\n\nCVE-2026-109618 \nCVE-2026-109619 \nCVSS v4.0 9.2 / Critical \n\n内部封入了鼠标光标和创可贴形状的\"补丁\"，是摇摇乐仕样。\n\n\"patch\"是指用于修复软件缺陷或漏洞的更新、修正的词语。作为堵住系统中发现的\"伤口\"的东西，做成了创可贴的形状。\n\n大规模故障、重大漏洞、意料之外的错误。\n愿它能守护我们免受人类无能为力的互联网之厄。\n\n\n\nconfig_A\n光标：透明烟灰 \n补丁：透明蓝\n\nconfig_B\n光标：玻璃色 \n补丁：霓虹绿"
+      "description_zh": "因PHP的重大漏洞而制作的\"脆弱性厄除\"护身符。\n\n透明亚克力护身符的正面刻有\"脆弱性厄除\"，背面刻有与此次漏洞相关的文字：\n\nCVE-2026-109618 \nCVE-2026-109619 \nCVSS v4.0 9.2 / Critical \n\n内部封入了鼠标光标和创可贴形状的\"补丁\"，是摇摇乐仕样。\n\n\"patch\"是指用于修复软件缺陷或漏洞的更新、修正的词语。作为堵住系统中发现的\"伤口\"的东西，做成了创可贴的形状。\n\n大规模故障、重大漏洞、意料之外的错误。\n愿它能守护我们免受人类无能为力的互联网之厄。\n\n\n\nconfig_A\n光标：透明烟灰 \n补丁：透明蓝\n\nconfig_B\n光标：玻璃色 \n补丁：霓虹绿",
+      "sort_date": "2026-10-22",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 46,
@@ -9260,7 +9692,9 @@
       "description_en": "A ring engraved with the Heart Sutra.\nWhich part of the sutra is random.\n\nMaterial: Acrylic\n\nLarger sizes have also been added.",
       "description_zh": "刻有般若心经的戒指。\n是哪一部分为随机。\n\n材质：亚克力材料\n\n也增加了较大的尺寸。",
       "material_en": "Acrylic",
-      "material_zh": "亚克力材料"
+      "material_zh": "亚克力材料",
+      "sort_date": "2021-09-11",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 85,
@@ -9296,7 +9730,9 @@
       "description_en": "Hole size: Approx. 15×15mm / Approx. 18×18mm\nMaterial: Acrylic\n\nThe popular Heart Sutra Square Ring is now available in clear aurora.\nIn response to requests, it now comes in two sizes.",
       "description_zh": "孔尺寸：约15×15mm/约18×18mm\n材质：亚克力材料\n\n人气的般若心经方形戒指推出了透明极光色。\n应大家的要求，尺寸也变为2种。",
       "material_en": "Acrylic",
-      "material_zh": "亚克力材料"
+      "material_zh": "亚克力材料",
+      "sort_date": "2022-11-01",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 45,
@@ -9344,7 +9780,9 @@
           "outlet": "Jタウンネット",
           "date": "2021-09-14"
         }
-      ]
+      ],
+      "sort_date": "2021-09-10",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 7,
@@ -9383,7 +9821,9 @@
       "material_en": "Acrylic",
       "material_zh": "亚克力材料",
       "size_en": "6–20",
-      "size_zh": "6〜20号"
+      "size_zh": "6〜20号",
+      "sort_date": "2019-05-27",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 125,
@@ -9422,7 +9862,9 @@
       "material_en": "Acrylic",
       "material_zh": "亚克力材料",
       "size_en": "6–20",
-      "size_zh": "6〜20号"
+      "size_zh": "6〜20号",
+      "sort_date": "2023-08-04",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 124,
@@ -9460,7 +9902,9 @@
       "material_en": "Acrylic, film",
       "material_zh": "亚克力材料、薄膜",
       "size_en": "6–20",
-      "size_zh": "6〜20号"
+      "size_zh": "6〜20号",
+      "sort_date": "2023-04-10",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 123,
@@ -9499,7 +9943,9 @@
       "material_en": "Acrylic",
       "material_zh": "亚克力材料",
       "size_en": "6–20",
-      "size_zh": "6〜20号"
+      "size_zh": "6〜20号",
+      "sort_date": "2023-04-24",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 44,
@@ -9535,7 +9981,9 @@
       "description_en": "Material: Acrylic, metal parts (silver color)\n*This is for one ear only, not a pair.\n*Pattern and shape are random. Thank you for your understanding.\n\nEarrings made from words sold off in pieces.\nFragments of words sway at your ear, as if whispering.",
       "description_zh": "材质：亚克力材料、金属配件（颜色为银色）\n※不是一对，为单耳1个。\n※图案和形状随机，敬请谅解。\n\n用零卖的词语做成了耳饰。\n词语的碎片在耳边摇晃，仿佛在低语。",
       "material_en": "Acrylic, metal parts (silver color)",
-      "material_zh": "亚克力材料、金属配件（颜色为银色）"
+      "material_zh": "亚克力材料、金属配件（颜色为银色）",
+      "sort_date": "2021-05-08",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 43,
@@ -9570,7 +10018,9 @@
       "description_en": "Material: Acrylic, metal parts\n*Shape and pattern are completely random; each piece is one of a kind.\n\nWords sold off in pieces, made into a keychain.",
       "description_zh": "材质：亚克力材料、金属配件\n※形状、图案完全随机，为独一无二的单品。\n\n把零卖的词语做成了钥匙扣。",
       "material_en": "Acrylic, metal parts",
-      "material_zh": "亚克力材料、金属配件"
+      "material_zh": "亚克力材料、金属配件",
+      "sort_date": "2021-05-11",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 25,
@@ -9608,7 +10058,9 @@
       "description_en": "Chain length: Approx. 70cm\nMaterial: Acrylic, metal chain\n*Shape and pattern are completely random; each piece is one of a kind.\n\nFragments of words sold off in pieces, made into a necklace.",
       "description_zh": "链长：约70cm\n材质：亚克力材料、金属链\n※形状、图案完全随机，为独一无二的单品。\n\n把零卖词语的碎片做成了项链。",
       "material_en": "Acrylic, metal chain",
-      "material_zh": "亚克力材料、金属链"
+      "material_zh": "亚克力材料、金属链",
+      "sort_date": "2020-11-21",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 84,
@@ -9646,7 +10098,9 @@
       "description_en": "Material: Acrylic, spring elastic\n\nThe elastic part comes in two types: clear and aurora color.\nThe pattern and shape of the acrylic motif are random.\nCan be used as a hair tie or as a bracelet.",
       "description_zh": "材质：亚克力材料、弹簧发圈\n\n发圈部分有透明和极光色2种。\n亚克力图案的图案和形状随机。\n既可以当发圈用，也可以当手链用。",
       "material_en": "Acrylic, spring elastic",
-      "material_zh": "亚克力材料、弹簧发圈"
+      "material_zh": "亚克力材料、弹簧发圈",
+      "sort_date": "2022-12-09",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 42,
@@ -9685,7 +10139,9 @@
       "description_en": "A chunky acrylic pass case.\nPlease retighten the bolts and nuts from time to time while using it.\n\nMaterial: Acrylic, screws\nColor: Clear color / Glass color (blue-green clear color) / Mixed color (clear × glass color on front and back)",
       "description_zh": "亚克力制的厚实卡包。\n使用时请时不时重新拧紧螺栓和螺母。\n\n材质：亚克力材料、螺丝\n颜色：透明色・玻璃色（蓝绿色系透明色）・混合色（正反面为透明×玻璃色）",
       "material_en": "Acrylic, screws",
-      "material_zh": "亚克力材料、螺丝"
+      "material_zh": "亚克力材料、螺丝",
+      "sort_date": "2021-01-31",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 83,
@@ -9729,7 +10185,9 @@
       "material_en": "Acrylic, film, etc.",
       "material_zh": "亚克力材料、薄膜等",
       "size_en": "Approx. 75×115×11mm (excluding bolt thickness)",
-      "size_zh": "约75×115×11mm（不含螺栓厚度）"
+      "size_zh": "约75×115×11mm（不含螺栓厚度）",
+      "sort_date": "2022-09-17",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 41,
@@ -9767,7 +10225,9 @@
       "material_en": "Acrylic",
       "material_zh": "亚克力材料",
       "size_en": "Approx. 3mm thick",
-      "size_zh": "厚约3mm"
+      "size_zh": "厚约3mm",
+      "sort_date": "2021-09-12",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 36,
@@ -9802,7 +10262,9 @@
       "material_en": "Acrylic",
       "material_zh": "亚克力材料",
       "size_en": "Approx. 5×9×21cm",
-      "size_zh": "约5×9×21cm"
+      "size_zh": "约5×9×21cm",
+      "sort_date": "2026-09-20",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 35,
@@ -9838,7 +10300,9 @@
       "material_en": "Acrylic",
       "material_zh": "亚克力材料",
       "size_en": "Approx. 400mm",
-      "size_zh": "约400mm左右"
+      "size_zh": "约400mm左右",
+      "sort_date": "2021-06-10",
+      "sort_date_basis": "base_id_estimate"
     },
     {
       "id": 24,
@@ -9877,7 +10341,9 @@
       "description_en": "Material: Acrylic, screws\n\nTypes\n- My gun is set on you. (Images 1 and 2)\nA record of a man met on Tinder, re-translated into 11 languages in two directions, clockwise and counterclockwise around the Earth, and finally back into Japanese; the resulting incoherent text was processed into the pattern. You probably won't understand what it says, but that is the kind of pattern it is.\n\n- verbal communication (Image 3)\nThe familiar design also used on pass cases and square rings.\nA pattern of verbal exchanges centered on everyday spoken interaction.\n\n- Plain (Image 4)\nOnly a single barcode accent.",
       "description_zh": "材质：亚克力材料、螺丝\n\n种类\n・My gun is set on you.（第1、2张图片）\n将与在Tinder上见过的男人的记录，沿地球顺时针和逆时针两个方向再翻译成11国语言，最终回到日语后得到的支离破碎的文章加工成图案。大家可能看不懂在说什么，但就是这样的图案。\n\n・verbal communication（第3张图片）\n卡包和方形戒指等也使用的熟悉设计。\n以日常口语交流为中心的语言交流图案。\n\n・纯色（第4张图片）\n只有一个条形码点缀。",
       "material_en": "Acrylic, screws",
-      "material_zh": "亚克力材料、螺丝"
+      "material_zh": "亚克力材料、螺丝",
+      "sort_date": "2020-11-21",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 245,
@@ -9911,7 +10377,9 @@
       "title_en": "Past Novelty 《laundry_debris: prototype》",
       "title_zh": "过去赠品《laundry_debris: prototype》",
       "description_en": "[This has ended] \"I Want to Replace My Washing Machine Sale\"\n---\n\nThe other day I wrote on Twitter, \"Sorry, my washing machine broke and laundry that used to take 40 minutes now takes a whole day and I feel like I'm going insane, so may I hold an 'I want to replace my washing machine sale' in the online store?\" — and I'm actually doing it.\n\n\"I Want to Replace My Washing Machine Sale\"\nIt will be held in the online store from Saturday, October 17 to Sunday, October 25, 2026.\n\nSince my washing machine broke, laundry that used to be finished in about 40 minutes has come to take a whole day.\nWash, stop, check on it, run it again, stop again — repeating this, the day is being eaten up by laundry.\nI feel like I'm going insane.\nSo, to turn this malfunction in my life into an online store project as it is, I decided to hold a limited-time sale.\n\n[Free limited novelty 《laundry_debris: prototype》 with orders of ¥11,000 or more including tax]\nAnd, so as not to waste this situation, I also made a novelty for this occasion on the theme of \"laundry / clothing.\"\nDuring the period, one set of 《laundry_debris: prototype》 will be included with each order of ¥11,000 or more including tax.\n\nThe novelty is a keychain combining three items:\n- A human \"care label\"\n- A crumpled \"receipt\"\n- A transparent \"ruler\"\n\nOn the care label, instead of the composition of clothing, I wrote the composition of a human.\nWater 61.6%, protein 17.0%, fat 13.8%, inorganic matter 6.1%, carbohydrates 1.5%.\nI made it because humans should have care labels like clothes do.\n\nThe receipt is that crumpled thing that comes out when you check your pockets before doing laundry.\nPaper trash that has been carried around with the clothes for days without remembering when it was put in, and is finally discovered just before going into the washing machine.\nI made an acrylic motif with that image.\n\nClothes are sold with quite detailed measurements — length, width, sleeve length — and the body that wears them also has a size.\nBut in reality, clothes stretch when worn and shrink when washed, and the body doesn't fit neatly into standards either.\nI made those \"dimensions\" that go back and forth between clothing and the body into a transparent ruler.\n\nIt has a care label,\nthere is trash in the pocket,\nand it has dimensions.\nIt is a keychain collecting three such things that are not so much the clothes themselves as \"the things around clothes and laundry.\"\nAlso, each of this novelty is a one-of-a-kind piece with a slightly different shape.\nThe receipts in particular are each made based on a shape that was actually crumpled one by one, so the degree of crumpling is different for each.\nPlease enjoy that as well.\n\n*It is not \"one set per ¥11,000\"; it is one set per order of ¥11,000 or more including tax.\nFor example, an order of ¥22,000 receives one set, and if you place two orders of ¥11,000 or more, one set will be included with each.\n\n\n[Some works will be released at insane prices]\nDuring the period, some works and apparel will be sold at 10–40% OFF.\nUp to 40% OFF.\nDriven by the single desire to replace my washing machine, some items are priced at levels I probably wouldn't normally set.\nIf there are works you have been interested in, please take this opportunity to look.\n\n\n[There is also a limited-time \"Assorted Odds and Ends Pouch\"]\nA limited-time lucky-bag-like \"Assorted Odds and Ends Pouch,\" with unknown contents, will also be sold.\nThe price is ¥11,111 (including tax).\nGoods worth a total of about ¥15,000 + α at regular prices are randomly packed from whatever odds and ends are on hand at the time.\nKeychains, accessories, small items — what goes in is largely left up to me.\nBecause they are odds and ends.\nThis is also limited in quantity.\nAs a single item is ¥11,000 or more including tax, 《laundry_debris: prototype》 is also included.\n\n\n[Purchases during the period can be combined]\nIt's fine if a single order doesn't reach ¥11,000 including tax.\nIf you place multiple orders during the period, the order amounts will be combined, and if the total reaches ¥11,000 or more including tax, one novelty set will be included.\nPlease feel free to do so if you \"bought this, but later wanted one more thing.\"\nNote that regardless of the amount of a single order, the novelty does not increase \"per ¥11,000.\"\nOn the other hand, if you place multiple orders of ¥11,000 or more including tax, each order is eligible.\n\n\n[About combined shipping for multiple orders]\nIf you place orders in multiple installments, for orders paid by credit card or deferred payment that have not yet been shipped, it is possible to ship them together with the shipping fee adjusted on this side.\nIf you wish to combine shipping, please contact me before shipping.\n\n\n[Period]\nSaturday, October 17 to Sunday, October 25, 2026, 23:59\n\n[Campaign details]\n- One set of the limited novelty 《laundry_debris: prototype》 free with each order of ¥11,000 or more including tax\n- Some works and apparel sold at 10–40% OFF \"insane prices\"\n- Limited-time \"Assorted Odds and Ends Pouch\" sold for ¥11,111\n- If there are multiple orders of ¥11,000 or more including tax, one set is given with each order\n- Orders under ¥11,000 can also be combined with purchases during the period\n- For credit card or deferred payment orders that have not yet been shipped, combined shipping is possible with the shipping fee adjusted\n\n*The novelty is not \"one set per ¥11,000.\"\n*As the novelty is limited in quantity, it will end as soon as the planned number is reached.\n*If you wish to combine shipping, please contact me before shipping.\n\nEveryone's shopping will become a washing machine.\nIt's kind of like crowdfunding.\nThank you very much for your support.",
-      "description_zh": "\"想换洗衣机促销\"\n---\n\n前几天在推特上写道：\"不好意思，洗衣机坏了，原本40分钟就能洗完的衣服现在要花一整天，感觉快疯了，可以在网店办一个'想换洗衣机促销'吗？\"——真的要办了。\n\n\"想换洗衣机促销\"\n2026年10月17日（周六）〜10月25日（周日），将在网店举办。\n\n自从洗衣机坏了以来，原本40分钟左右就能结束的洗衣，现在要花一整天。\n洗、停、看看情况、再启动、再停，反复如此，一天都被洗衣侵蚀了。\n感觉快疯了。\n所以，干脆把这种生活上的故障原样做成网店企划，决定举办限期促销。\n\n\n而且，为了不浪费这个状况，还制作了以\"洗衣物・衣物\"为主题的本次赠品。\n活动期间，每笔含税11,000日元以上的订单，附赠《laundry_debris: prototype》1套。\n\n赠品是把以下3样东西组合在一起的钥匙扣：\n・人类的\"品质标签\"\n・皱巴巴的\"收据\"\n・透明的\"尺子\"\n\n品质标签上写的不是衣服的材质，而是人类的组成。\n水分61.6％、蛋白质17.0％、脂肪13.8％、无机质6.1％、碳水化合物1.5％。\n因为觉得人类也应该像衣服一样带有品质标签，所以做了出来。\n\n收据是想洗衣服时掏口袋掏出来的那个皱巴巴的东西。\n是不记得什么时候放进去、和衣服一起被带着走了好几天，最终在进洗衣机前一刻被发现的纸垃圾。\n以那个印象做成了亚克力图案。\n\n衣服有衣长、身宽、袖长等相当细致的数值出售，穿衣服的身体也有尺寸。\n但实际上，穿了会伸长，洗了会缩水，身体也不会那么整齐地收进规格里。\n把那种在衣物和身体之间来回的\"尺寸\"，做成了透明的尺子。\n\n带有品质标签，\n口袋里有垃圾，\n有尺寸。\n这是一个收集了3样与其说是衣服本身、不如说是\"衣服和洗衣物周围的东西\"的钥匙扣。\n另外，这次的赠品每件形状都略有不同，是独一无二的单品。\n尤其是收据，每一个都是以实际揉皱的形状为基础制作的，所以揉皱的程度各不相同。\n请也享受这一点。\n\n※不是\"每11,000日元1套\"，而是单笔订单含税满11,000日元赠1套。\n例如22,000日元的订单赠1套，下了2次11,000日元以上的订单时，每次各赠1套。\n\n\n\n活动期间，部分作品和服装以10〜40％OFF出售。\n最高40％OFF。\n一心想换洗衣机，有些价格是平时大概不会定的。\n如果有以前就感兴趣的作品，请借此机会看看。\n\n\n\n还会出售不知道里面有什么的、福袋式的期间限定\"有象无象小包\"。\n价格为¥11,111（含税）。\n将通常价格合计约¥15,000＋α的商品，从当时有的有象无象中随机装入。\n钥匙扣、饰品、小物等，装什么很大程度上由这边决定。\n因为是有象无象。\n这款也是数量限定。\n另外，单件即为含税11,000日元以上，所以也会附赠《laundry_debris: prototype》。\n\n\n\n单笔订单达不到含税11,000日元也没关系。\n活动期间多次下单时，订单金额可以合并计算，合计含税满11,000日元即赠1套赠品。\n\"买了这个，后来又想要另一个\"的情况也请随意。\n另外，无论单笔订单金额多少，赠品都不是按\"每11,000日元\"增加的机制。\n另一方面，多次下含税11,000日元以上的订单时，每笔订单都为对象。\n\n\n\n分多次下单时，如果是信用卡支付或后付款支付且尚未发货的订单，可以由这边调整运费后合并发货。\n如希望合并发货，请在发货前联系。\n\n\n\n2026年10月17日（周六）〜10月25日（周日）23:59\n\n\n・每笔含税11,000日元以上的订单赠送限定赠品《laundry_debris: prototype》1套\n・部分作品、服装以10〜40％OFF的\"失心疯价格\"出售\n・出售期间限定\"有象无象小包\"¥11,111\n・有多次含税11,000日元以上的订单时，每笔各赠1套\n・未满11,000日元的订单，活动期间的购物也可以合并计算\n・信用卡支付或后付款支付且未发货时，可调整运费合并发货\n\n※赠品不是\"每11,000日元1套\"。\n※赠品数量限定，达到预定数量即结束。\n※如希望合并发货，请在发货前联系。\n\n大家的购物将变成洗衣机。\n有点像众筹。\n请多多关照。"
+      "description_zh": "\"想换洗衣机促销\"\n---\n\n前几天在推特上写道：\"不好意思，洗衣机坏了，原本40分钟就能洗完的衣服现在要花一整天，感觉快疯了，可以在网店办一个'想换洗衣机促销'吗？\"——真的要办了。\n\n\"想换洗衣机促销\"\n2026年10月17日（周六）〜10月25日（周日），将在网店举办。\n\n自从洗衣机坏了以来，原本40分钟左右就能结束的洗衣，现在要花一整天。\n洗、停、看看情况、再启动、再停，反复如此，一天都被洗衣侵蚀了。\n感觉快疯了。\n所以，干脆把这种生活上的故障原样做成网店企划，决定举办限期促销。\n\n\n而且，为了不浪费这个状况，还制作了以\"洗衣物・衣物\"为主题的本次赠品。\n活动期间，每笔含税11,000日元以上的订单，附赠《laundry_debris: prototype》1套。\n\n赠品是把以下3样东西组合在一起的钥匙扣：\n・人类的\"品质标签\"\n・皱巴巴的\"收据\"\n・透明的\"尺子\"\n\n品质标签上写的不是衣服的材质，而是人类的组成。\n水分61.6％、蛋白质17.0％、脂肪13.8％、无机质6.1％、碳水化合物1.5％。\n因为觉得人类也应该像衣服一样带有品质标签，所以做了出来。\n\n收据是想洗衣服时掏口袋掏出来的那个皱巴巴的东西。\n是不记得什么时候放进去、和衣服一起被带着走了好几天，最终在进洗衣机前一刻被发现的纸垃圾。\n以那个印象做成了亚克力图案。\n\n衣服有衣长、身宽、袖长等相当细致的数值出售，穿衣服的身体也有尺寸。\n但实际上，穿了会伸长，洗了会缩水，身体也不会那么整齐地收进规格里。\n把那种在衣物和身体之间来回的\"尺寸\"，做成了透明的尺子。\n\n带有品质标签，\n口袋里有垃圾，\n有尺寸。\n这是一个收集了3样与其说是衣服本身、不如说是\"衣服和洗衣物周围的东西\"的钥匙扣。\n另外，这次的赠品每件形状都略有不同，是独一无二的单品。\n尤其是收据，每一个都是以实际揉皱的形状为基础制作的，所以揉皱的程度各不相同。\n请也享受这一点。\n\n※不是\"每11,000日元1套\"，而是单笔订单含税满11,000日元赠1套。\n例如22,000日元的订单赠1套，下了2次11,000日元以上的订单时，每次各赠1套。\n\n\n\n活动期间，部分作品和服装以10〜40％OFF出售。\n最高40％OFF。\n一心想换洗衣机，有些价格是平时大概不会定的。\n如果有以前就感兴趣的作品，请借此机会看看。\n\n\n\n还会出售不知道里面有什么的、福袋式的期间限定\"有象无象小包\"。\n价格为¥11,111（含税）。\n将通常价格合计约¥15,000＋α的商品，从当时有的有象无象中随机装入。\n钥匙扣、饰品、小物等，装什么很大程度上由这边决定。\n因为是有象无象。\n这款也是数量限定。\n另外，单件即为含税11,000日元以上，所以也会附赠《laundry_debris: prototype》。\n\n\n\n单笔订单达不到含税11,000日元也没关系。\n活动期间多次下单时，订单金额可以合并计算，合计含税满11,000日元即赠1套赠品。\n\"买了这个，后来又想要另一个\"的情况也请随意。\n另外，无论单笔订单金额多少，赠品都不是按\"每11,000日元\"增加的机制。\n另一方面，多次下含税11,000日元以上的订单时，每笔订单都为对象。\n\n\n\n分多次下单时，如果是信用卡支付或后付款支付且尚未发货的订单，可以由这边调整运费后合并发货。\n如希望合并发货，请在发货前联系。\n\n\n\n2026年10月17日（周六）〜10月25日（周日）23:59\n\n\n・每笔含税11,000日元以上的订单赠送限定赠品《laundry_debris: prototype》1套\n・部分作品、服装以10〜40％OFF的\"失心疯价格\"出售\n・出售期间限定\"有象无象小包\"¥11,111\n・有多次含税11,000日元以上的订单时，每笔各赠1套\n・未满11,000日元的订单，活动期间的购物也可以合并计算\n・信用卡支付或后付款支付且未发货时，可调整运费合并发货\n\n※赠品不是\"每11,000日元1套\"。\n※赠品数量限定，达到预定数量即结束。\n※如希望合并发货，请在发货前联系。\n\n大家的购物将变成洗衣机。\n有点像众筹。\n请多多关照。",
+      "sort_date": "2026-10-23",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 244,
@@ -9945,7 +10413,9 @@
       "title_en": "Past Novelty 《recycled-debris_cursor》",
       "title_zh": "过去赠品《recycled-debris_cursor》",
       "description_en": "[Distribution of this novelty has ended]\n---\n\nUntil September 27, one 《recycled-debris_cursor》 (keychain) will be given to those whose product total, excluding shipping, is ¥11,000 or more including tax.\n\n《recycled-debris_cursor》 is a keychain like a miniature version of the one-of-a-kind pass case 《Internet Debris_[Unit_404]》.\n\nPLA waste generated during 3D printer output was re-formed into a sheet, and mouse cursors were cut out from it. As the color and mixing of the material differ for each piece, all are one of a kind.\n\nColor and pattern will be delivered at random. If you have a preference, please write it in the remarks column. It will be taken into account as far as possible, but please understand that the contents cannot be guaranteed.\n\n*Applies to orders with a product total of ¥11,000 or more including tax, excluding shipping\n*Ends as soon as stock runs out",
-      "description_zh": "\n---\n\n截至9月27日，商品合计（不含运费）含税满11,000日元的顾客，赠送《recycled-debris_cursor》（钥匙扣）1个。\n\n《recycled-debris_cursor》是像把独一无二的卡包《Internet Debris_[Unit_404]》微型化一样的钥匙扣。\n\n将3D打印机输出时产生的PLA废料重新成型为板状，再从中切出鼠标光标使用。由于材质的颜色和混合方式每个都不同，全部都是独一无二的单品。\n\n颜色和图案随机发货。如有希望，请在备注栏填写。会在可能的范围内参考，但无法保证内容，敬请谅解。\n\n※对象为商品合计（不含运费）含税满11,000日元的订单\n※送完即止"
+      "description_zh": "\n---\n\n截至9月27日，商品合计（不含运费）含税满11,000日元的顾客，赠送《recycled-debris_cursor》（钥匙扣）1个。\n\n《recycled-debris_cursor》是像把独一无二的卡包《Internet Debris_[Unit_404]》微型化一样的钥匙扣。\n\n将3D打印机输出时产生的PLA废料重新成型为板状，再从中切出鼠标光标使用。由于材质的颜色和混合方式每个都不同，全部都是独一无二的单品。\n\n颜色和图案随机发货。如有希望，请在备注栏填写。会在可能的范围内参考，但无法保证内容，敬请谅解。\n\n※对象为商品合计（不含运费）含税满11,000日元的订单\n※送完即止",
+      "sort_date": "2026-09-20",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 122,
@@ -9984,7 +10454,9 @@
       "material_en": "Acrylic (clear)",
       "material_zh": "亚克力材料（透明）",
       "size_en": "Approx. 30×50×110mm",
-      "size_zh": "约30×50×110mm"
+      "size_zh": "约30×50×110mm",
+      "sort_date": "2023-07-24",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 40,
@@ -10019,7 +10491,9 @@
       "description_en": "A clear motel-key-style keychain inspired by the absent room \"Room 3.14.\"\n\nMaterial: Acrylic, keychain parts",
       "description_zh": "以不存在的房间\"3.14号室\"为印象的汽车旅馆钥匙风格透明钥匙扣。\n\n材质：亚克力材料、钥匙扣配件",
       "material_en": "Acrylic, keychain parts",
-      "material_zh": "亚克力材料、钥匙扣配件"
+      "material_zh": "亚克力材料、钥匙扣配件",
+      "sort_date": "2021-02-16",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 39,
@@ -10053,7 +10527,9 @@
       "description_en": "Material: Acrylic\n\nAn aurora color version of the popular motel key is now available.\nA polarized-type motel key that sparkles and shines.\nOnly a few left in stock.",
       "description_zh": "材质：亚克力材料\n\n人气的汽车旅馆钥匙推出了极光色。\n偏光类型、闪闪发光的汽车旅馆钥匙。\n库存稀少。",
       "material_en": "Acrylic",
-      "material_zh": "亚克力材料"
+      "material_zh": "亚克力材料",
+      "sort_date": "2021-07-12",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 82,
@@ -10089,7 +10565,9 @@
       "description_en": "Material: Acrylic, film, metal fittings\n\nThe popular motel key is now in clear aurora color.\n\nNonexistent Motel Key\nhttps://kiyunamura.thebase.in/items/40226654",
       "description_zh": "材质：亚克力材料、薄膜、金属配件\n\n人气的汽车旅馆钥匙变成了透明极光色。\n\n非实在モーテルキー\nhttps://kiyunamura.thebase.in/items/40226654",
       "material_en": "Acrylic, film, metal fittings",
-      "material_zh": "亚克力材料、薄膜、金属配件"
+      "material_zh": "亚克力材料、薄膜、金属配件",
+      "sort_date": "2022-10-27",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 121,
@@ -10125,7 +10603,9 @@
       "description_en": "Material: Acrylic, film, metal fittings\n\nA hologram color version of the popular motel key has been made.\nTo make use of the properties of holograms, it is slightly thicker than the other motel keys.\n\nNonexistent Motel Key\nhttps://kiyunamura.thebase.in/items/40226654\n\nNonexistent Motel Key 2.0 (Clear Aurora)\nhttps://kiyunamura.thebase.in/items/68398796",
       "description_zh": "材质：亚克力材料、薄膜、金属配件\n\n做出了人气汽车旅馆钥匙的全息色。\n为了发挥全息的特性，规格比其他汽车旅馆钥匙稍厚。\n\n非实在モーテルキー\nhttps://kiyunamura.thebase.in/items/40226654\n\n非实在モーテルキー2.0（透明极光）\nhttps://kiyunamura.thebase.in/items/68398796",
       "material_en": "Acrylic, film, metal fittings",
-      "material_zh": "亚克力材料、薄膜、金属配件"
+      "material_zh": "亚克力材料、薄膜、金属配件",
+      "sort_date": "2023-02-10",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 38,
@@ -10163,7 +10643,9 @@
       "material_en": "Fabric, embroidery thread, cotton",
       "material_zh": "布、刺绣线、棉",
       "size_en": "Approx. 120×220×30mm",
-      "size_zh": "约120×220×30mm"
+      "size_zh": "约120×220×30mm",
+      "sort_date": "2021-07-30",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 81,
@@ -10207,7 +10689,9 @@
       "material_en": "Fabric, cotton, embroidery thread",
       "material_zh": "布、棉、刺绣线",
       "size_en": "Approx. 500×1000×200mm",
-      "size_zh": "约500×1000×200mm"
+      "size_zh": "约500×1000×200mm",
+      "sort_date": "2022-05-06",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 23,
@@ -10247,7 +10731,9 @@
       "material_en": "Fabric, embroidery thread, cotton",
       "material_zh": "布、刺绣线、棉",
       "size_en": "See image",
-      "size_zh": "请参照图片"
+      "size_zh": "请参照图片",
+      "sort_date": "2020-06-27",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 37,
@@ -10284,7 +10770,9 @@
       "description_en": "Material: Acrylic",
       "description_zh": "材质：亚克力材料",
       "material_en": "Acrylic",
-      "material_zh": "亚克力材料"
+      "material_zh": "亚克力材料",
+      "sort_date": "2021-10-15",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 80,
@@ -10320,7 +10808,9 @@
       "description_en": "Material: Acrylic, film\n\nA wearable torii gate.\nWear n of them and you can also make n torii gates.\n\nThe clear type is here:\nhttps://kiyunamura.thebase.in/items/53770913",
       "description_zh": "材质：亚克力材料、薄膜\n\n可以戴在身上的鸟居。\n戴n个也可以做成n座鸟居。\n\n透明款在这里：\nhttps://kiyunamura.thebase.in/items/53770913",
       "material_en": "Acrylic, film",
-      "material_zh": "亚克力材料、薄膜"
+      "material_zh": "亚克力材料、薄膜",
+      "sort_date": "2022-10-16",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 120,
@@ -10360,7 +10850,9 @@
       "material_en": "Acrylic",
       "material_zh": "亚克力材料",
       "size_en": "Diameter 17mm",
-      "size_zh": "直径17mm"
+      "size_zh": "直径17mm",
+      "sort_date": "2023-05-13",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 205,
@@ -10398,7 +10890,9 @@
       "description_en": "Material: Acrylic, paint, penlight\n\nA silly penlight that an artist can practically use for all kinds of self-promotion.\nEach is one of a kind.\nSigned.\nThe penlight's light color can be switched between roughly 8 colors.",
       "description_zh": "材质：亚克力材料、涂料、荧光棒\n\n艺术家可以在各种宣传中实用的愚蠢荧光棒。\n每件都是独一无二的单品。\n附签名。\n荧光棒的灯光颜色大约可切换8种左右。",
       "material_en": "Acrylic, paint, penlight",
-      "material_zh": "亚克力材料、涂料、荧光棒"
+      "material_zh": "亚克力材料、涂料、荧光棒",
+      "sort_date": "2025-09-29",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 204,
@@ -10427,7 +10921,9 @@
       "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/127187065）掲載の商品写真",
       "form": "作品",
       "title_en": "Today's Penlight_20250927",
-      "title_zh": "今天的荧光棒_20250927"
+      "title_zh": "今天的荧光棒_20250927",
+      "sort_date": "2025-09-27",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 203,
@@ -10455,7 +10951,9 @@
       "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/127186772）掲載の商品写真",
       "form": "作品",
       "title_en": "Today's Penlight_20251004",
-      "title_zh": "今天的荧光棒_20251004"
+      "title_zh": "今天的荧光棒_20251004",
+      "sort_date": "2025-06-10",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 169,
@@ -10488,7 +10986,9 @@
       "material_en": "Ceramic",
       "material_zh": "陶瓷",
       "size_en": "Diameter 80mm, height 110mm",
-      "size_zh": "直径80mm、高110mm"
+      "size_zh": "直径80mm、高110mm",
+      "sort_date": "2024-07-15",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 202,
@@ -10522,7 +11022,9 @@
       "note": "2026-12-08に本人が応相談と設定。アトリエ三月通販（https://www.sangatsu.net/items/126707802、¥66,000）のURL・価格は内部記録のみで表示しない。",
       "price_label": "応相談",
       "price_label_en": "Price on request",
-      "price_label_zh": "价格面议"
+      "price_label_zh": "价格面议",
+      "sort_date": "2025-02-20",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 201,
@@ -10553,7 +11055,9 @@
       "year_source": "初出：X post 2025-10-14 https://x.com/kiyunamura/status/1978069030016581798",
       "form": "作品",
       "title_en": "Windows 10 Memorial Tablet",
-      "title_zh": "Windows10的位牌"
+      "title_zh": "Windows10的位牌",
+      "sort_date": "2025-10-14",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 164,
@@ -10581,7 +11085,9 @@
       "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/107941152）掲載の商品写真",
       "form": "作品",
       "title_en": "Mouse Cursor_mini_prototype01.cur",
-      "title_zh": "鼠标光标_mini_prototype01.cur"
+      "title_zh": "鼠标光标_mini_prototype01.cur",
+      "sort_date": "2023-08-30",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 79,
@@ -10611,7 +11117,9 @@
       "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/70735153）掲載の商品写真",
       "form": "作品",
       "title_en": "《Medically Unexplained Symptoms》",
-      "title_zh": "《不定愁诉》"
+      "title_zh": "《不定愁诉》",
+      "sort_date": "2022-12-31",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 200,
@@ -10672,7 +11180,9 @@
         "透明烟灰（售罄）",
         "透明蓝（售罄）"
       ],
-      "note": "ガラスカラーはArtas Galleryにも出品（items/165331771、¥44,000）。2026-12-08に本人が「ガラスカラーのみ販売中、他色は完売」と確認。重複していたArtas単独項目《エラーで表示されない位牌_glasscolor(404 Not Found)》は削除し、その写真を本項目に追加。価格・購入リンクはBASE優先（¥44,000、BASE items/117797553）。 Artas Galleryのglasscolor単体出品サイズは21×10×4.5cm（2026-12-08確認）。 サイズはArtas Galleryのglasscolor表記21×10×4.5cmに統一（2026-12-08本人指示）。旧表示サイズは約60x100x220mm。"
+      "note": "ガラスカラーはArtas Galleryにも出品（items/165331771、¥44,000）。2026-12-08に本人が「ガラスカラーのみ販売中、他色は完売」と確認。重複していたArtas単独項目《エラーで表示されない位牌_glasscolor(404 Not Found)》は削除し、その写真を本項目に追加。価格・購入リンクはBASE優先（¥44,000、BASE items/117797553）。 Artas Galleryのglasscolor単体出品サイズは21×10×4.5cm（2026-12-08確認）。 サイズはArtas Galleryのglasscolor表記21×10×4.5cmに統一（2026-12-08本人指示）。旧表示サイズは約60x100x220mm。",
+      "sort_date": "2025-05-15",
+      "sort_date_basis": "x_title_first"
     },
     {
       "id": 22,
@@ -10729,7 +11239,9 @@
           "outlet": "まいどなニュース",
           "date": "2023-04-12"
         }
-      ]
+      ],
+      "sort_date": "2020-10-12",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 119,
@@ -10765,7 +11277,9 @@
       "description_en": "Size: Approx. 23–25cm / Approx. 25–27cm\nColor: Black with white embroidery / White with black embroidery\n\nThe Feelings Socks in question.\n\n*As this product is made after receiving an order, production takes about half a month to one month. Thank you for your understanding.",
       "description_zh": "尺寸：约23〜25cm/约25〜27cm\n颜色：黑底×白刺绣/白底×黑刺绣\n\n就是那款心情袜子。\n\n※这款产品在接到订单后制作，制作需要半个月到1个月左右的时间。敬请谅解。",
       "size_en": "Approx. 23–25cm / Approx. 25–27cm",
-      "size_zh": "约23〜25cm/约25〜27cm"
+      "size_zh": "约23〜25cm/约25〜27cm",
+      "sort_date": "2023-04-27",
+      "sort_date_basis": "x_first_curated"
     },
     {
       "id": 21,
@@ -10815,7 +11329,9 @@
       "size_zh": "约500×500mm",
       "price_label": "応相談",
       "price_label_en": "Price on request",
-      "price_label_zh": "价格面议"
+      "price_label_zh": "价格面议",
+      "sort_date": "2020-01-11",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 20,
@@ -10850,7 +11366,9 @@
       "title_en": "《Books Bought for Me by Men I Met on Tinder and the Record of Them》",
       "title_zh": "《在Tinder上见过的男人给我买的书及其记录》",
       "description_en": "A work lining up the books (approx. 30) bought for the artist by men met on Tinder, together with the record of them.",
-      "description_zh": "将由在Tinder上见过的男人买给自己的书（约30册）及其记录排列在一起的作品。"
+      "description_zh": "将由在Tinder上见过的男人买给自己的书（约30册）及其记录排列在一起的作品。",
+      "sort_date": "2020-02-18",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 199,
@@ -10887,7 +11405,9 @@
       "title_en": "《404_amulet_debris poolside-signal》",
       "title_zh": "《404_amulet_debris poolside-signal》",
       "description_en": "A collaboration work with Karan Koron (@Smile25_doll). Made as collaboration goods for the joint exhibition \"404 Not Found,\" and sold at the venue and through GILD's commemorative online sale for the exhibition.",
-      "description_zh": "与からんころん（@Smile25_doll）的合作作品。作为联展\"404 Not Found\"的合作周边制作，在会场及GILD的展览纪念网售中出售。"
+      "description_zh": "与からんころん（@Smile25_doll）的合作作品。作为联展\"404 Not Found\"的合作周边制作，在会场及GILD的展览纪念网售中出售。",
+      "sort_date": "2025-07-23",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 198,
@@ -10925,7 +11445,9 @@
       "title_en": "《404_lost_signal》",
       "title_zh": "《404_lost_signal》",
       "description_en": "A collaboration work with Karan Koron (@Smile25_doll). Made as collaboration goods for the joint exhibition \"404 Not Found,\" and sold at the venue and through GILD's commemorative online sale for the exhibition.",
-      "description_zh": "与からんころん（@Smile25_doll）的合作作品。作为联展\"404 Not Found\"的合作周边制作，在会场及GILD的展览纪念网售中出售。"
+      "description_zh": "与からんころん（@Smile25_doll）的合作作品。作为联展\"404 Not Found\"的合作周边制作，在会场及GILD的展览纪念网售中出售。",
+      "sort_date": "2025-07-23",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 197,
@@ -10960,7 +11482,9 @@
       "title_en": "《Neon Sign of the poolside sanatorium Logo》",
       "title_zh": "《poolside sanatorium 标志的霓虹灯牌》",
       "description_en": "A neon sign made in collaboration, of the logo of Karan Koron's brand \"poolside sanatorium.\" Made for the joint exhibition \"404 Not Found.\"",
-      "description_zh": "以合作形式制作的、からんころん的品牌\"poolside sanatorium\"标志的霓虹灯牌。为联展\"404 Not Found\"而制作。"
+      "description_zh": "以合作形式制作的、からんころん的品牌\"poolside sanatorium\"标志的霓虹灯牌。为联展\"404 Not Found\"而制作。",
+      "sort_date": "2025-05-23",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 6,
@@ -10994,7 +11518,9 @@
       "title_en": "《Shōjo Kaitai Shinsho》 Series",
       "title_zh": "《少女解体新书》系列",
       "description_en": "A collaboration work series with More and More ARTY. Works in which the artist's own selfies are \"dissected.\"",
-      "description_zh": "与More and More ARTY的合作作品系列。本人的自拍被\"解剖\"的作品。"
+      "description_zh": "与More and More ARTY的合作作品系列。本人的自拍被\"解剖\"的作品。",
+      "sort_date": "2019-11-01",
+      "sort_date_basis": "x_title_first"
     },
     {
       "id": 5,
@@ -11029,7 +11555,9 @@
       "title_en": "Installation at One Million Candle Night (Collaboration with monad)",
       "title_zh": "100万人的烛光之夜的装置（与monad的合作）",
       "description_en": "An installation exhibition in collaboration with spatial designer monad. Exhibited at \"One Million Candle Night\" (Nishi-Umeda, in front of Herbis PLAZA).",
-      "description_zh": "与空间演出家monad合作的装置展示。在\"100万人的キャンドルナイト\"（西梅田、ハービスPLAZA前）展出。"
+      "description_zh": "与空间演出家monad合作的装置展示。在\"100万人的キャンドルナイト\"（西梅田、ハービスPLAZA前）展出。",
+      "sort_date": "2019-08-22",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 19,
@@ -11067,7 +11595,9 @@
       "material_zh": "切割垫、UV打印",
       "size_en": "359×272×7mm",
       "size_zh": "359×272×7mm",
-      "note": "サイズはArtas Gallery表記（35.9×27.2×0.7cm）に統一（2026-12-08本人指示）。"
+      "note": "サイズはArtas Gallery表記（35.9×27.2×0.7cm）に統一（2026-12-08本人指示）。",
+      "sort_date": "2021-04-26",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 18,
@@ -11100,7 +11630,9 @@
       "description_en": "Made bit by bit while sitting on a stepladder at the Atelier Sangatsu bar counter on the second day of the solo exhibition 'Internet Funeral'. My favorite phrase is 'ranchiki sawagi' (rowdy revelry).",
       "description_zh": "在个展「互联网葬礼」第二天，坐在アトリエ三月吧台的梯凳上一点点制作的。喜欢的词是「乱痴気騒ぎ」（喧闹狂欢）。",
       "material_en": "Acrylic, EL tube, UV print",
-      "material_zh": "亚克力材、EL管、UV打印"
+      "material_zh": "亚克力材、EL管、UV打印",
+      "sort_date": "2020-12-31",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 17,
@@ -11132,7 +11664,9 @@
       "description_en": "Alcohol, violence, and sex all dramatize life flamboyantly, but while they stand out, the many things latently present in everyday life go unseen.",
       "description_zh": "酒、暴力和SEX都会华丽地将人生戏剧化，但当它们引人注目时，暧昧地潜藏在日常中的种种便不会被看见。",
       "material_en": "Acrylic, EL tube",
-      "material_zh": "亚克力材、EL管"
+      "material_zh": "亚克力材、EL管",
+      "sort_date": "2020-12-31",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 16,
@@ -11167,7 +11701,9 @@
       "description_en": "The absent year 2020. The pop-up displays the mojibake of 'Tokyo Olympics', and the button the mojibake of '2021'. The ancient Olympics, it is said, were abolished when the rising Christianity deemed the worship of Olympia heretical. Somewhat Vaporwave. Astonishingly dystopian.",
       "description_zh": "不在场的2020年。弹窗上显示的是「东京奥运会」的乱码，按钮上是「2021」的乱码。据说古代奥运会因新兴的基督教将奥林匹亚信仰视为异端而被中止。隐约有点Vaporwave。惊人地反乌托邦。",
       "material_en": "Acrylic, UV print",
-      "material_zh": "亚克力材、UV打印"
+      "material_zh": "亚克力材、UV打印",
+      "sort_date": "2021-01-01",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 15,
@@ -11201,7 +11737,9 @@
       "description_en": "The title work of the solo exhibition 'Internet Funeral'. I also like the song 'Internet Funeral' by Urban Garde.",
       "description_zh": "个展「互联网葬礼」的标题作品。也喜欢アーバンギャルド的歌曲「互联网葬礼」。",
       "material_en": "Acrylic, EL tube",
-      "material_zh": "亚克力材、EL管"
+      "material_zh": "亚克力材、EL管",
+      "sort_date": "2020-01-29",
+      "sort_date_basis": "x_title_first"
     },
     {
       "id": 14,
@@ -11239,7 +11777,9 @@
       "material_zh": "PVC片、载玻片、UV打印、线、鸡眼扣",
       "price_label": "応相談",
       "price_label_en": "Price on request",
-      "price_label_zh": "价格面议"
+      "price_label_zh": "价格面议",
+      "sort_date": "2020-08-15",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 4,
@@ -11276,7 +11816,9 @@
       "description_zh": "透明的佛坛。在平成结束后的第四十九天制作。作者珍藏着留在平成的头发。牌位上是作者本名的乱码。",
       "material_en": "Acrylic, screws, etc.",
       "material_zh": "亚克力材、螺丝、其他",
-      "hide_status": true
+      "hide_status": true,
+      "sort_date": "2019-06-11",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 3,
@@ -11313,7 +11855,9 @@
       "material_zh": "亚克力材、丙烯颜料、譛ｨ譚第挙逵",
       "price_label": "応相談",
       "price_label_en": "Price on request",
-      "price_label_zh": "价格面议"
+      "price_label_zh": "价格面议",
+      "sort_date": "2020-02-09",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 196,
@@ -11346,7 +11890,9 @@
       "material_en": "Acrylic (upcycled material), paint",
       "material_zh": "亚克力材（升级再造材料）、涂料",
       "size_en": "135×157×70mm",
-      "size_zh": "135×157×70mm"
+      "size_zh": "135×157×70mm",
+      "sort_date": "2025-03-22",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 243,
@@ -11377,7 +11923,9 @@
       "title_en": "BSoD_06",
       "title_zh": "BSoD_06",
       "material_en": "Acrylic, paint",
-      "material_zh": "亚克力材、涂料"
+      "material_zh": "亚克力材、涂料",
+      "sort_date": "2026-07-18",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 168,
@@ -11410,7 +11958,9 @@
       "material_en": "Mortar, USB",
       "material_zh": "砂浆、USB",
       "size_en": "90×70×70mm",
-      "size_zh": "90×70×70mm"
+      "size_zh": "90×70×70mm",
+      "sort_date": "2024-11-20",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 167,
@@ -11442,7 +11992,9 @@
       "title_en": "《BLOCK DATA_prototype02》",
       "title_zh": "《BLOCK DATA_prototype02》",
       "description_en": "A prototype made alongside 《BLOCK DATA_prototype01》. 01 is rough, 02 is smooth.",
-      "description_zh": "与《BLOCK DATA_prototype01》并排制作的原型。01粗糙，02光滑。"
+      "description_zh": "与《BLOCK DATA_prototype01》并排制作的原型。01粗糙，02光滑。",
+      "sort_date": "2024-11-20",
+      "sort_date_basis": "tweet_url"
     },
     {
       "id": 242,
@@ -11474,7 +12026,9 @@
       "material_en": "Acrylic, paint",
       "material_zh": "亚克力材、涂料",
       "size_en": "W430×H300×D83mm",
-      "size_zh": "W430×H300×D83mm"
+      "size_zh": "W430×H300×D83mm",
+      "sort_date": "2026-05-15",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 241,
@@ -11506,7 +12060,9 @@
       "material_en": "Acrylic, paint",
       "material_zh": "亚克力材、涂料",
       "size_en": "217×118×58mm",
-      "size_zh": "217×118×58mm"
+      "size_zh": "217×118×58mm",
+      "sort_date": "2026-03-11",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 240,
@@ -11538,7 +12094,9 @@
       "material_en": "Acrylic, paint",
       "material_zh": "亚克力材、涂料",
       "size_en": "210×100×62mm",
-      "size_zh": "210×100×62mm"
+      "size_zh": "210×100×62mm",
+      "sort_date": "2026-01-06",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 283,
@@ -11568,7 +12126,9 @@
       "description_zh": "材料：亚克力材、涂料",
       "material_en": "Acrylic, paint",
       "material_zh": "亚克力材、涂料",
-      "note": "2026-12-18追加（本人の指示）。個展「kiyunamura_yrgkt.zip」作品リスト（本人のスプレッドシート）より。価格は同リストの税込価格。"
+      "note": "2026-12-18追加（本人の指示）。個展「kiyunamura_yrgkt.zip」作品リスト（本人のスプレッドシート）より。価格は同リストの税込価格。",
+      "sort_date": "2024-01-01",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 284,
@@ -11600,7 +12160,9 @@
       "material_zh": "亚克力材、全息膜",
       "note": "2026-12-18追加（本人の指示）。個展「kiyunamura_yrgkt.zip」作品リスト（本人のスプレッドシート）より。価格は同リストの税込価格。",
       "size_en": "約150x100x30mm",
-      "size_zh": "約150x100x30mm"
+      "size_zh": "約150x100x30mm",
+      "sort_date": "2023-01-01",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 285,
@@ -11632,7 +12194,9 @@
       "material_zh": "亚克力材、螺丝、PVC片、软盘、UV印刷",
       "note": "2026-12-18追加（本人の指示）。個展「kiyunamura_yrgkt.zip」作品リスト（本人のスプレッドシート）より。価格は同リストの税込価格。",
       "size_en": "約160x150x10mm",
-      "size_zh": "約160x150x10mm"
+      "size_zh": "約160x150x10mm",
+      "sort_date": "2023-01-01",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 286,
@@ -11662,7 +12226,9 @@
       "description_zh": "材料：亚克力材、涂料",
       "material_en": "Acrylic, paint",
       "material_zh": "亚克力材、涂料",
-      "note": "2026-12-18追加（本人の指示）。個展「kiyunamura_kyt.zip」作品リストよりサルベージ。価格は同リストの税込価格、画像は同リストPDFから抽出。"
+      "note": "2026-12-18追加（本人の指示）。個展「kiyunamura_kyt.zip」作品リストよりサルベージ。価格は同リストの税込価格、画像は同リストPDFから抽出。",
+      "sort_date": "2023-01-01",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 287,
@@ -11692,7 +12258,9 @@
       "description_zh": "材料：亚克力材、涂料",
       "material_en": "Acrylic, paint",
       "material_zh": "亚克力材、涂料",
-      "note": "2026-12-18追加（本人の指示）。個展「kiyunamura_kyt.zip」作品リストよりサルベージ。価格は同リストの税込価格、画像は同リストPDFから抽出。"
+      "note": "2026-12-18追加（本人の指示）。個展「kiyunamura_kyt.zip」作品リストよりサルベージ。価格は同リストの税込価格、画像は同リストPDFから抽出。",
+      "sort_date": "2024-01-01",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 288,
@@ -11722,7 +12290,9 @@
       "description_zh": "材料：亚克力材",
       "material_en": "Acrylic",
       "material_zh": "亚克力材",
-      "note": "2026-12-18追加（本人の指示）。個展「kiyunamura_kyt.zip」作品リストよりサルベージ。価格は同リストの税込価格、画像は同リストPDFから抽出。"
+      "note": "2026-12-18追加（本人の指示）。個展「kiyunamura_kyt.zip」作品リストよりサルベージ。価格は同リストの税込価格、画像は同リストPDFから抽出。",
+      "sort_date": "2022-09-25",
+      "sort_date_basis": "x_title_first"
     },
     {
       "id": 289,
@@ -11752,7 +12322,9 @@
       "description_zh": "材料：亚克力材",
       "material_en": "Acrylic",
       "material_zh": "亚克力材",
-      "note": "2026-12-18追加（本人の指示）。個展「kiyunamura_kyt.zip」作品リストよりサルベージ。価格は同リストの税込価格、画像は同リストPDFから抽出。"
+      "note": "2026-12-18追加（本人の指示）。個展「kiyunamura_kyt.zip」作品リストよりサルベージ。価格は同リストの税込価格、画像は同リストPDFから抽出。",
+      "sort_date": "2022-09-25",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 290,
@@ -11782,7 +12354,9 @@
       "description_zh": "材料：靠垫、布、刺绣线",
       "material_en": "Cushion, cloth, embroidery thread",
       "material_zh": "靠垫、布、刺绣线",
-      "note": "2026-12-18追加（本人の指示）。個展「kiyunamura_kyt.zip」作品リストよりサルベージ。価格は同リストの税込価格、画像は同リストPDFから抽出。"
+      "note": "2026-12-18追加（本人の指示）。個展「kiyunamura_kyt.zip」作品リストよりサルベージ。価格は同リストの税込価格、画像は同リストPDFから抽出。",
+      "sort_date": "2024-01-01",
+      "sort_date_basis": "id_estimate"
     },
     {
       "id": 291,
@@ -11812,7 +12386,9 @@
       "description_zh": "材料：亚克力材、螺丝",
       "material_en": "Acrylic, screws",
       "material_zh": "亚克力材、螺丝",
-      "note": "2026-12-18追加（本人の指示）。個展「kiyunamura_kyt.zip」作品リストよりサルベージ。価格は同リストの税込価格、画像は同リストPDFから抽出。"
+      "note": "2026-12-18追加（本人の指示）。個展「kiyunamura_kyt.zip」作品リストよりサルベージ。価格は同リストの税込価格、画像は同リストPDFから抽出。",
+      "sort_date": "2022-09-25",
+      "sort_date_basis": "id_estimate"
     }
   ]
 }

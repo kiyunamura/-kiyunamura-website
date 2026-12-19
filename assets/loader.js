@@ -71,6 +71,7 @@ var out = worksJ.works.map(function (w) {
 var o = { t: w.title, td: LZ(w.title, w.title_en, w.title_zh)};
 if (w.id!= null) o.id = String(w.id);
 if (w.year!= null) o.y = w.year;
+if (w.sort_date) o.sd = w.sort_date;
 if (w.price!= null) o.p = w.price;
 if (w.price_label) o.pl = LZ(w.price_label, w.price_label_en, w.price_label_zh);
 if (w.hide_status) o.hs = 1;
@@ -120,7 +121,7 @@ return o;
 var ao;
 if (a.youtube_url) {
 ao = {
-t: a.title, td: LZ(a.title, a.title_en, a.title_zh), y: a.year,
+t: a.title, td: LZ(a.title, a.title_en, a.title_zh), y: a.year, sd: a.sort_date,
 d: LZ(a.description || LT("add_desc"), a.description_en, a.description_zh),
 m: LZ(a.medium || "ビデオ", a.medium_en, a.medium_zh),
 form: a.form || "作品",
@@ -129,7 +130,7 @@ yt: a.youtube_url, ytt: a.youtube_title || "", ych: a.youtube_channel || ""
 };
 } else {
 ao = {
-t: a.title, td: LZ(a.title, a.title_en, a.title_zh), y: a.year,
+t: a.title, td: LZ(a.title, a.title_en, a.title_zh), y: a.year, sd: a.sort_date,
 d: LZ(a.description || "", a.description_en, a.description_zh),
 m: LZ(a.material || "", a.material_en, a.material_zh),
 form: a.form || "作品",
@@ -169,7 +170,7 @@ out.push({
 id: p.id!= null? String(p.id): undefined,
 t: "【This_is_an_ex-xxxxfire】" + p.title,
 td: "【This_is_an_ex-xxxxfire】" + LZ(p.title, p.title_en, p.title_zh),
-y: p.year, d: d,
+y: p.year, sd: p.sort_date, d: d,
 m: LT("cf_material"),
 form: p.form || "作品",
 s: "2020.12.05 — 12.30",
