@@ -4001,8 +4001,8 @@
       "size_en": "W290×H202×D50mm",
       "size_zh": "W290×H202×D50mm",
       "note": "価格・購入リンク表示は優先順位BASE「杞憂代理店」＞Artas Gallery＞tagboat（2026-12-08ユーザー指示）による。BASE出品なし（base-items.json 289件で確認）のためArtas（¥220,000、https://artasgallery.base.shop/items/165329849）を表示。tagboatでも出品あり（¥221,980、https://www.tagboat.com/products/detail.php?product_id=80744）。 サイズはArtas Gallery表記（20.2×29×5cm）に統一（2026-12-08本人指示）。",
-      "sort_date": "2026-03-18",
-      "sort_date_basis": "id_estimate"
+      "sort_date": "2026-09-28",
+      "sort_date_basis": "user_specified"
     },
     {
       "id": 138,
@@ -12064,8 +12064,8 @@
       "material_zh": "亚克力材、涂料",
       "size_en": "217×118×58mm",
       "size_zh": "217×118×58mm",
-      "sort_date": "2026-03-11",
-      "sort_date_basis": "id_estimate"
+      "sort_date": "2026-11-05",
+      "sort_date_basis": "user_specified"
     },
     {
       "id": 240,
