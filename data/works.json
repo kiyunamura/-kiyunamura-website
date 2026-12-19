@@ -3637,7 +3637,6 @@
       "price": null,
       "sold_out": true,
       "images": [
-        "data/work-touka-ju-whereabouts.jpg",
         "data/touka-juu-whereabouts-1.jpg",
         "data/touka-juu-whereabouts-2.jpg"
       ],
@@ -10350,7 +10349,8 @@
         "https://baseec-img-mng.akamaized.net/images/item/origin/37d38388307a7487cefccb989adb1503.jpg",
         "https://baseec-img-mng.akamaized.net/images/item/origin/d23a815d0688d66e36e215d41de962fe.jpg",
         "https://baseec-img-mng.akamaized.net/images/item/origin/85d3c8e6289db5cf362d62b35dc4f1d6.jpg",
-        "https://baseec-img-mng.akamaized.net/images/item/origin/9297007bd5c5a78f045039bbc4720d77.jpg"
+        "https://baseec-img-mng.akamaized.net/images/item/origin/9297007bd5c5a78f045039bbc4720d77.jpg",
+        "data/work-touka-ju-whereabouts.jpg"
       ],
       "sources": [
         "base"
