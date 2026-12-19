@@ -571,6 +571,12 @@
        first. */
     function seriesOf(t){
       var s=String(t||"").replace(/[《》]/g,"").replace(/\.(cur|png|jpg)$/i,"");
+      /* ネオひらがな series: main work + prototype_01..05 + free font
+         stay together as one block positioned by the main work's date,
+         ordered main -> prototype_05..01 -> font */
+      var neo=s.match(/^ネオひらがな(?:_prototype_(\d+))?$/);
+      if(neo) return {base:"ネオひらがな",num:neo[1]?parseFloat(neo[1]):100};
+      if(s.indexOf("ネオひらがな")>=0) return {base:"ネオひらがな",num:0};
       var m=s.match(/^(.*?)(?:_?prototype_?|_x|_|\s)?(\d+(?:\.\d+)?)$/);
       if(!m||!m[1]) return {base:s,num:null};
       return {base:m[1].replace(/[_\s]+$/,""),num:parseFloat(m[2])};
@@ -583,6 +589,10 @@
       var k=(w.y||"unknown")+"|"+seriesOf(w.t).base;
       var d=sortDate(w);
       if(groupDate[k]==null||d>groupDate[k]) groupDate[k]=d;
+    });
+    /* ネオひらがな block sits at the main work's date, not the newest prototype */
+    WORKS_ALL.forEach(function(w){
+      if(w.t==="ネオひらがな") groupDate[(w.y||"unknown")+"|ネオひらがな"]=sortDate(w);
     });
     list.sort(function(a,b){
       var sa=seriesOf(a.t), sb=seriesOf(b.t);
