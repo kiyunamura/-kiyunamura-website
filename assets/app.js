@@ -1288,7 +1288,7 @@
       b.innerHTML='<span class="stage"><img src="'+exMain(o.t)+'" alt="'+esc(LANG === "ja" ? "「"+o.t+"」の"+kindLbl : (o.td || o.t)+" — "+kindLbl)+'" loading="lazy"></span>'
         +'<span class="cap"><b>'+o.y+'</b><span class="tt">'+esc(o.td || o.t)+'</span>'
         +(o.kind? '<span class="kind">'+esc(o.kind)+'</span>': "")+'</span>';
-      b.addEventListener("click",function(){ openFlyer(o.t, o.kind? Tf("flyer_sub", {y: o.y, kind: o.kind}) : Tf("flyer_sub_nk", {y: o.y}), gdImgs(o.t), 0, null, GD_VISUAL_NOTES[o.t]); });
+      b.addEventListener("click",function(){ openFlyer(o.t, o.cr? Tf("flyer_sub_credit", {y: o.y, credit: o.cr}) : (o.kind? Tf("flyer_sub", {y: o.y, kind: o.kind}) : Tf("flyer_sub_nk", {y: o.y})), gdImgs(o.t), 0, null, GD_VISUAL_NOTES[o.t]); });
       (o.sec==="group"? ownGroupEl: ownSoloEl).appendChild(b);
     });
   }
