@@ -852,6 +852,8 @@
   /* NOW panel: MEET CULTURE official flyer (user-provided), now on 2026-12-19–20 */
   var nextMeetBtn=document.getElementById("nextMeetBtn");
   if(nextMeetBtn) nextMeetBtn.addEventListener("click",function(){ openFlyer("MEET CULTURE in OSAKA 2026", exSub(meetEx), exImgs("MEET CULTURE in OSAKA 2026"), 0); });
+  var nextMeetPhotoBtn=document.getElementById("nextMeetPhotoBtn");
+  if(nextMeetPhotoBtn) nextMeetPhotoBtn.addEventListener("click",function(){ openFlyer("MEET CULTURE in OSAKA 2026", exSub(meetEx), exImgs("MEET CULTURE in OSAKA 2026"), 1); });
   function exThumb(title, sub){
     var b=document.createElement("button");
     b.type="button"; b.className="ex-thumb";

@@ -501,11 +501,11 @@
  {
   "title": "MEET CULTURE in OSAKA 2026",
   "images": [
-   "data/meet-culture-2026-flyer.jpg",
-   "data/meet-culture-visual.jpg"
+   "data/meet-culture-visual.jpg",
+   "data/meet-culture-2026-flyer.jpg"
   ],
-  "visual_url": "data/meet-culture-2026-flyer.jpg",
-  "source": "本人X投稿（2026-12-19、使用許可あり）／公式フライヤー"
+  "visual_url": "data/meet-culture-visual.jpg",
+  "source": "公式フライヤー／本人X投稿（2026-12-19、使用許可あり）"
  },
  {
   "title": "インターネット葬 東京巡回展",
