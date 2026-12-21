@@ -347,48 +347,32 @@
   },
   {
     "date": "2021-05-01",
-    "outlet": "Yahoo!ニュース",
-    "title": "小泉進次郎「おぼろげ」発言にすばやく反応！「46」のシルエットを投影できるアクリル板を作った",
-    "url": "https://news.yahoo.co.jp/articles/b4d1b57ada14e8fc971efb49d1c61878c8f0471a",
-    "type": "Web",
-    "category": "作品紹介",
-    "topic": "《簡易詩情発生装置》（46）",
-    "source": "Xアーカイブ（本人の投稿）",
-    "verified": true,
-    "note": "執筆：中将タカノリ。Instagramハイライト「media」では、まいどなニュース配信記事として紹介",
-    "thumbnail_url": null,
-    "topic_en": "《Simple Poetic Sentiment Generator》 (46)",
-    "topic_zh": "《简易诗情发生装置》（46）"
-  },
-  {
-    "date": "2021-05-01",
-    "outlet": "まいどなニュース",
+    "outlet": "Yahoo!ニュース／まいどなニュース／デイリースポーツ",
     "title": "小泉進次郎「おぼろげ」発言にすばやく反応！「46」のシルエットを投影できるアクリル板を作った新進クリエーターが話題に",
-    "url": "https://maidonanews.jp/article/14339794",
+    "url": "https://news.yahoo.co.jp/articles/b4d1b57ada14e8fc971efb49d1c61878c8f0471a",
     "type": "Web",
     "category": "作品紹介",
     "topic": "《簡易詩情発生装置》（46）",
     "source": "メディア掲載監査（2026-12-16）でURL先を実確認",
     "verified": true,
-    "note": "執筆：中将タカノリ。foriio由来で「領収書のぬいぐるみ」記事として誤登録されていたものを2026-12-16に修正。Yahoo!ニュース・デイリースポーツ・神戸新聞NEXTにも同文配信",
+    "note": "執筆：中将タカノリ（まいどなニュース特約）。まいどなニュース記事のYahoo!ニュース・デイリースポーツ配信版を1項目に統合（2026-12-21確認：まいどな／デイリーは同見出し・同本文・2021-05-01 13:00公開、デイリー末尾にまいどな特約クレジット。Yahoo版は期限切れで404のため既存記録の同日・同見出し・配信注記で照合）。神戸新聞NEXT版は別項目。",
     "thumbnail_url": "https://p.potaufeu.asahi.com/76d0-p/picture/26103217/49c63468498ac5d7bdef6443280ec20a.jpg",
     "topic_en": "《Simple Poetic Sentiment Generator》 (46)",
-    "topic_zh": "《简易诗情发生装置》（46）"
-  },
-  {
-    "date": "2021-05-01",
-    "outlet": "デイリースポーツ",
-    "title": "小泉進次郎「おぼろげ」発言にすばやく反応！「46」のシルエットを投影できるアクリル板を作った新進クリエーターが話題に",
-    "url": "https://www.daily.co.jp/society/life/2021/05/01/0014289757.shtml",
-    "type": "Web",
-    "category": "作品紹介",
-    "topic": "《簡易詩情発生装置》（46）",
-    "source": "メディア掲載監査（2026-12-16）で発見・URL先を実確認",
-    "verified": true,
-    "note": "まいどなニュース特約・中将タカノリの記事のデイリースポーツ掲載版。まいどな／Yahoo!ニュース／神戸新聞NEXT版も別途登録済み",
-    "thumbnail_url": "https://i.daily.jp/society/life/2021/05/01/Images/f_14289758.jpg",
-    "topic_en": "《Simple Poetic Sentiment Generator》 (46)",
-    "topic_zh": "《简易诗情发生装置》（46）"
+    "topic_zh": "《简易诗情发生装置》（46）",
+    "urls": [
+      {
+        "label": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/articles/b4d1b57ada14e8fc971efb49d1c61878c8f0471a"
+      },
+      {
+        "label": "まいどなニュース",
+        "url": "https://maidonanews.jp/article/14339794"
+      },
+      {
+        "label": "デイリースポーツ",
+        "url": "https://www.daily.co.jp/society/life/2021/05/01/0014289757.shtml"
+      }
+    ]
   },
   {
     "date": "2021-05-02",
@@ -740,22 +724,7 @@
   },
   {
     "date": "2023-04-12",
-    "outlet": "まいどなニュース（Yahoo!ニュース）",
-    "title": "関西人が愛用する言葉「知らんけど」「知らんがな」が靴下に！？",
-    "url": "https://news.yahoo.co.jp/articles/a8a18ce821a84e15b8db7ee3515b8f02f2ecde4f",
-    "type": "Web",
-    "category": "作品紹介",
-    "topic": "お気持ちソックス",
-    "source": "foriioメディア一覧／Xアーカイブ（本人の投稿）",
-    "verified": true,
-    "note": "foriioではYahoo!ニュース『インターネット葬』記事として登録されているURLだが、実際はお気持ちソックスの記事",
-    "thumbnail_url": null,
-    "topic_en": "Okimochi Socks",
-    "topic_zh": "心意袜"
-  },
-  {
-    "date": "2023-04-12",
-    "outlet": "まいどなニュース",
+    "outlet": "まいどなニュース／Yahoo!ニュース",
     "title": "関西人が愛用する言葉「知らんけど」「知らんがな」が靴下に！？　ユーモアたっぷりで好評…知らんけど",
     "url": "https://maidonanews.jp/article/14877850",
     "type": "Web",
@@ -763,10 +732,20 @@
     "topic": "お気持ちソックス",
     "source": "メディア掲載監査（2026-12-16）で発見・URL先を実確認",
     "verified": true,
-    "note": "Yahoo!ニュース配信版は別途登録済み。こちらは配信元",
+    "note": "まいどなニュース記事のYahoo!ニュース配信版を1項目に統合（2026-12-21確認：同日2023-04-12、Yahoo版見出しはまいどな版見出しの前半と一致し、既存記録でもまいどな（Yahoo!ニュース）配信と確認済み。Yahoo版は期限切れで404）。",
     "thumbnail_url": "https://p.potaufeu.asahi.com/3037-p/picture/27523797/d5799b5ff9da0b2edda0d0624fafa437.jpg",
     "topic_en": "Okimochi Socks",
-    "topic_zh": "心意袜"
+    "topic_zh": "心意袜",
+    "urls": [
+      {
+        "label": "まいどなニュース",
+        "url": "https://maidonanews.jp/article/14877850"
+      },
+      {
+        "label": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/articles/a8a18ce821a84e15b8db7ee3515b8f02f2ecde4f"
+      }
+    ]
   },
   {
     "date": "2023-06-15",
@@ -1210,22 +1189,7 @@
   },
   {
     "date": "2025-01-27",
-    "outlet": "デイリースポーツ",
-    "title": "グーパンしたらフワフワ♡かわいすぎるメリケンサック意外な素材で作ってみた 現代美術作家の作品",
-    "url": "https://www.daily.co.jp/society/life/2025/01/27/0018585001.shtml",
-    "type": "Web",
-    "category": "作品紹介",
-    "topic": "メリケンサックのぬいぐるみ／インタビュー",
-    "source": "Web検索",
-    "verified": true,
-    "note": "同一記事がまいどなニュース／Yahoo!ニュースにも掲載（本人の投稿で確認）",
-    "thumbnail_url": "https://i.daily.jp/society/life/2025/01/27/Images/f_18585002.jpg",
-    "topic_en": "Knuckle-Duster Plush Toy / Interview",
-    "topic_zh": "指虎玩偶／访谈"
-  },
-  {
-    "date": "2025-01-27",
-    "outlet": "まいどなニュース",
+    "outlet": "まいどなニュース／デイリースポーツ",
     "title": "グーパンしたらフワフワ♡かわいすぎるメリケンサック意外な素材で作ってみた　現代美術作家の作品",
     "url": "https://maidonanews.jp/article/15600219",
     "type": "Web",
@@ -1233,10 +1197,20 @@
     "topic": "メリケンサックのぬいぐるみ／インタビュー",
     "source": "メディア掲載監査（2026-12-16）で発見・URL先を実確認",
     "verified": true,
-    "note": "デイリースポーツ掲載記事と同文の配信元",
+    "note": "執筆：青島ほなみ（まいどなニュース特約）。まいどなニュース記事のデイリースポーツ配信版を1項目に統合（2026-12-21確認：同見出し・同本文・2025-01-27公開、デイリー末尾にまいどな特約クレジット）。Yahoo!ニュースにも掲載との記録あり（URL未登録）。",
     "thumbnail_url": "https://p.potaufeu.asahi.com/c317-p/picture/29171523/85b67d5240eaf1de730fc6d880ad5293.jpg",
     "topic_en": "Knuckle-Duster Plush Toy / Interview",
-    "topic_zh": "指虎玩偶／访谈"
+    "topic_zh": "指虎玩偶／访谈",
+    "urls": [
+      {
+        "label": "まいどなニュース",
+        "url": "https://maidonanews.jp/article/15600219"
+      },
+      {
+        "label": "デイリースポーツ",
+        "url": "https://www.daily.co.jp/society/life/2025/01/27/0018585001.shtml"
+      }
+    ]
   },
   {
     "date": "2025-02",
@@ -1284,8 +1258,8 @@
   },
   {
     "date": "2025-02-10",
-    "outlet": "Jタウンネット",
-    "title": "かじかむ指を包み込む〝冬毛のパソコン〟に8.3万人ほっこり",
+    "outlet": "Jタウンネット／ライブドアニュース",
+    "title": "かじかむ指を包み込む〝冬毛のパソコン〟に8.3万人ほっこり　「あったかそう」「これで仕事したい」",
     "url": "https://j-town.net/2025/02/10364833.html",
     "type": "Web",
     "category": "作品紹介",
@@ -1294,22 +1268,18 @@
     "verified": true,
     "thumbnail_url": "https://cdn.j-town.net/thumbnail/2025/02/town20250210182351_large.jpg",
     "topic_en": "Winter-Fur PC / Interview",
-    "topic_zh": "冬毛电脑／访谈"
-  },
-  {
-    "date": "2025-02-10",
-    "outlet": "ライブドアニュース",
-    "title": "かじかむ指を包み込む〝冬毛のパソコン〟に8.3万人ほっこり",
-    "url": "https://news.livedoor.com/article/detail/28124499/",
-    "type": "Web",
-    "category": "作品紹介",
-    "topic": "冬毛のパソコン",
-    "source": "Web検索",
-    "verified": true,
-    "note": "Jタウンネット記事の配信",
-    "thumbnail_url": null,
-    "topic_en": "Winter-Fur PC",
-    "topic_zh": "冬毛电脑"
+    "topic_zh": "冬毛电脑／访谈",
+    "urls": [
+      {
+        "label": "Jタウンネット",
+        "url": "https://j-town.net/2025/02/10364833.html"
+      },
+      {
+        "label": "ライブドアニュース",
+        "url": "https://news.livedoor.com/article/detail/28124499/"
+      }
+    ],
+    "note": "Jタウンネット記事のライブドアニュース配信版を1項目に統合（2026-12-21確認：同見出し・同本文、公開時刻2025-02-10 19:25:45まで一致、ライブドア側にJタウンネット配信元表示）。"
   },
   {
     "date": "2025-02-20",
