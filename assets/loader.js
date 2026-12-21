@@ -301,6 +301,7 @@ var o = { o: m.outlet, t: LZ(m.title, m.title_en, m.title_zh), ty: m.type, cat: 
 if (m.profile) o.pf = true;
 if (m.date) o.d = m.date;
 if (m.url) o.u = m.url;
+if (m.urls) o.ls = m.urls;
 if (m.topic) o.tp = LZ(m.topic, m.topic_en, m.topic_zh);
 if (m.thumbnail_url) o.th = norm(m.thumbnail_url);
 if (m.images) o.imgs = normAll(m.images);

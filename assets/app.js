@@ -1000,7 +1000,7 @@
   });
   renderExFull();
 
-  /* media page: full coverage list (95 records — media.json (97 records)
+  /* media page: full coverage list (94 records — media.json (96 records)
      minus the 2 omit:true records: ガジェット通信 2021-07-14, which was not
      her own coverage, and the となりのカインズさん author page, dropped
      2026-12-04 at her word), grouped by year, newest first. Types are MECE
@@ -1052,7 +1052,9 @@
     var title = x.t || x.tp || T("media_untitled");
     var dateDisp = x.d? x.d.replace(/-/g,".") : "";
     var main = '<span class="outlet">'+esc(x.o)+'</span>';
-    if(x.u){
+    if(x.ls && x.ls.length){
+      main += '<span class="tt">'+esc(title)+'</span> '+x.ls.map(function(l){return '<a class="tt" href="'+l.url+'" target="_blank" rel="noopener">'+esc(l.label)+' ↗</a>';}).join('／');
+    }else if(x.u){
       main += '<a class="tt" href="'+x.u+'" target="_blank" rel="noopener">'+esc(title)+' ↗</a>';
     }else{
       main += '<span class="tt">'+esc(title)+'</span>';

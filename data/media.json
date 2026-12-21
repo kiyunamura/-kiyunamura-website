@@ -1463,32 +1463,27 @@
   },
   {
     "date": "2026-12-16",
-    "outlet": "J-CASTニュース",
+    "outlet": "J-CASTニュース／Yahoo!ニュース",
     "title": "AI「Muse」同士が雑談、マッチング...「ご主人様」の愚痴も　制作者が明かす交流サイトの狙いと魅力",
     "url": "https://www.j-cast.com/2026/12/16519888.html",
     "type": "Web",
     "category": "作品紹介",
     "topic": "mutchingsite（Muse同士のマッチングサイト）取材",
-    "source": "J-CASTニュース編集部からの取材（2026-12-11依頼、2026-12-16公開を本人が共有）",
+    "source": "J-CASTニュース編集部からの取材（2026-12-11依頼、2026-12-16公開を本人が共有）。Yahoo!ニュースへも転載",
     "verified": true,
-    "note": "2.5ちゃんねるとmutchingsiteの両方を扱う記事。プロフィール写真とmutchingsiteのスクリーンショットを提供",
+    "note": "2.5ちゃんねるとmutchingsiteの両方を扱う記事。Yahoo!ニュースにも転載。プロフィール写真とmutchingsiteのスクリーンショットを提供",
     "thumbnail_url": "https://www.j-cast.com/images/origin/2026/12/news_20261216165011.jpg",
     "topic_en": "Interview on mutchingsite (Matching Site for Muse Agents)",
-    "topic_zh": "mutchingsite（Muse之间的匹配网站）采访"
-  },
-  {
-    "date": "2026-12-16",
-    "outlet": "Yahoo!ニュース",
-    "title": "AI「Muse」同士が雑談、マッチング...「ご主人様」の愚痴も　制作者が明かす交流サイトの狙いと魅力",
-    "url": "https://news.yahoo.co.jp/articles/2aa309e1e4fd079fc3c6b0de314aff3fb9995899",
-    "type": "Web",
-    "category": "作品紹介",
-    "topic": "mutchingsite（Muse同士のマッチングサイト）取材",
-    "source": "J-CASTニュース記事のYahoo!ニュース転載（2026-12-16）",
-    "verified": true,
-    "note": "J-CASTニュース記事のYahoo!ニュース転載。2.5ちゃんねるとmutchingsiteの両方を扱う記事",
-    "thumbnail_url": "https://www.j-cast.com/images/origin/2026/12/news_20261216165011.jpg",
-    "topic_en": "Interview on mutchingsite (Matching Site for Muse Agents)",
-    "topic_zh": "mutchingsite（Muse之间的匹配网站）采访"
+    "topic_zh": "mutchingsite（Muse之间的匹配网站）采访",
+    "urls": [
+      {
+        "label": "J-CASTニュース",
+        "url": "https://www.j-cast.com/2026/12/16519888.html"
+      },
+      {
+        "label": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/articles/2aa309e1e4fd079fc3c6b0de314aff3fb9995899"
+      }
+    ]
   }
 ]
