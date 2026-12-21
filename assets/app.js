@@ -471,6 +471,8 @@
       var curs=EXHIBITIONS_ALL.filter(function(x){ return x.cur; })
         .sort(function(a,b){ return a.sk<b.sk?-1:(a.sk>b.sk?1:0); });
       var threshold=curs.length?curs[curs.length-1].sk:"0000-00-00";
+      var today=new Date(), todaySk=today.getFullYear()+"-"+("0"+(today.getMonth()+1)).slice(-2)+"-"+("0"+today.getDate()).slice(-2);
+      if(todaySk>threshold) threshold=todaySk;
       var ups=EXHIBITIONS_ALL.filter(function(x){ return !x.cur&&x.sk>threshold; })
         .sort(function(a,b){ return a.sk<b.sk?-1:(a.sk>b.sk?1:0); }).slice(0,2);
       curs.forEach(function(cur){ parts.push(T("marquee_now")+"『"+DT(cur)+"』："+cur.dt+" ／ "+cur.v+(cur.ci?"（"+cur.ci+"）":"")); });
@@ -889,19 +891,13 @@
   /* NOW section: 年末展2026 logo (user-supplied 2026-12-14) for the current show.
      Sub lines are composed from the exhibition data so they localize. */
   function exSub(x){ return x ? x.dt+"／"+(x.v||"")+(x.ci?"（"+x.ci+"）":"") : ""; }
-  var curEx=null, meetEx=null;
+  var curEx=null;
   EXHIBITIONS_ALL.forEach(function(x){
     if(x.t==="アトリエ三月年末展2026") curEx=x;
-    if(x.t==="MEET CULTURE in OSAKA 2026") meetEx=x;
   });
   var nowSub=exSub(curEx) || "2026.12.11 — 12.27／アトリエ三月（大阪）";
   var nowFlyerBtn=document.getElementById("nowFlyerBtn");
   if(nowFlyerBtn) nowFlyerBtn.addEventListener("click",function(){ openFlyer("アトリエ三月年末展2026", nowSub, exImgs("アトリエ三月年末展2026"), 0); });
-  /* NOW panel: MEET CULTURE official flyer (user-provided), now on 2026-12-19–20 */
-  var nextMeetBtn=document.getElementById("nextMeetBtn");
-  if(nextMeetBtn) nextMeetBtn.addEventListener("click",function(){ openFlyer("MEET CULTURE in OSAKA 2026", exSub(meetEx), exImgs("MEET CULTURE in OSAKA 2026"), 0); });
-  var nextMeetPhotoBtn=document.getElementById("nextMeetPhotoBtn");
-  if(nextMeetPhotoBtn) nextMeetPhotoBtn.addEventListener("click",function(){ openFlyer("MEET CULTURE in OSAKA 2026", exSub(meetEx), exImgs("MEET CULTURE in OSAKA 2026"), 1); });
   function exThumb(title, sub){
     var b=document.createElement("button");
     b.type="button"; b.className="ex-thumb";
