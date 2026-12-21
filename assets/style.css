@@ -1669,6 +1669,7 @@
   .md-list a.tt{color:inherit;text-decoration:none}
   .md-list a.tt:hover{color:var(--blue);text-decoration:underline}
   .md-list .topic{color:var(--ink-dim);font-size:13px}
+  .md-list .pr-label{font-family:"IBM Plex Mono",monospace;font-size:10.5px;font-weight:400;color:var(--ink-dim);border:1px solid var(--line);padding:1px 6px;margin-left:4px;letter-spacing:.04em;white-space:nowrap;vertical-align:1px}
   .md-list .tp{font-family:"IBM Plex Mono",monospace;font-size:11.5px;border:1.5px solid var(--line);padding:3px 9px;white-space:nowrap}
   .md-list li.is-profile{grid-template-columns:1fr auto}
   .md-list li.has-thumb.is-profile{grid-template-columns:176px 1fr auto}

@@ -1051,7 +1051,7 @@
     var isProfile = mdIsProfile(x);
     var title = x.t || x.tp || T("media_untitled");
     var dateDisp = x.d? x.d.replace(/-/g,".") : "";
-    var main = '<span class="outlet">'+esc(x.o)+'</span>';
+    var main = '<span class="outlet">'+esc(x.o)+(x.pr?' <span class="pr-label">'+esc(T("press_release_label"))+'</span>':'')+'</span>';
     if(x.ls && x.ls.length){
       main += '<span class="tt">'+esc(title)+'</span> '+x.ls.map(function(l){return '<a class="tt" href="'+l.url+'" target="_blank" rel="noopener">'+esc(l.label)+' ↗</a>';}).join('／');
     }else if(x.u){
