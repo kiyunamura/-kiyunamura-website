@@ -1354,8 +1354,8 @@
   .links-id .field .val{flex:1;min-width:0;padding:10px 14px;font-family:var(--font-display);font-weight:400;font-size:18px;letter-spacing:.03em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .links-id .field button{flex:none;border:none;border-left:1px solid var(--line);background:var(--panel);padding:0 20px;font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.14em;color:var(--ink);cursor:pointer}
   .links-id .field button:hover{background:var(--bg2)}
-  .links-id .dest{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:12px}
-  .links-id .dest a{border:1px solid var(--line);background:var(--silver-grad-soft);padding:12px 6px;text-align:center;font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:.12em;text-decoration:none;color:var(--ink)}
+  .links-id .dest{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:12px}
+  .links-id .dest a{border:1px solid var(--line);background:var(--silver-grad-soft);padding:12px 4px;text-align:center;font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.08em;text-decoration:none;color:var(--ink);white-space:nowrap}
   .links-id .dest a:hover{background:var(--bg2)}
   .links-id .hint{font-size:13px;line-height:1.75;color:var(--ink-dim);margin-top:12px}
   @media (max-width:560px){.links-id .dest{grid-template-columns:1fr 1fr}}
