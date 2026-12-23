@@ -1691,3 +1691,12 @@
   });
 })();
 
+
+/* LINKS: copy search ID */
+document.querySelectorAll('.links-id .copy-btn').forEach(function(b){
+  b.addEventListener('click',function(){
+    function done(){b.textContent='COPIED';setTimeout(function(){b.textContent='COPY'},1600)}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(b.dataset.copy).then(done,done)}
+    else{var ta=document.createElement('textarea');ta.value=b.dataset.copy;document.body.appendChild(ta);ta.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(ta);done()}
+  });
+});

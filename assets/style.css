@@ -1348,15 +1348,17 @@
   @media (max-width:460px){.ap-grid{columns:1}}
 
   /* CONTACT */
-  .links{margin-bottom:34px;border-top:2px solid var(--line)}
-  .links a{
-    display:flex;align-items:center;gap:16px;padding:16px 4px;min-height:64px;
-    border-bottom:1px solid var(--line-soft);text-decoration:none;
-  }
-  .links a:hover{background:#DDEEF8}
-  .links .svc{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.18em;color:var(--ink-dim);width:110px;flex:none}
-  .links .id{font-family:var(--font-display);font-size:clamp(18px,2.6vw,24px);font-weight:400;letter-spacing:.03em}
-  .links .arw{margin-left:auto;font-family:"IBM Plex Mono",monospace;color:var(--blue);font-weight:600}
+  .links-id{margin-bottom:34px;padding-top:20px}
+  .links-id .cap{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;color:var(--ink-dim);margin-bottom:8px}
+  .links-id .field{display:flex;border:1px solid var(--line);background:var(--panel2)}
+  .links-id .field .val{flex:1;min-width:0;padding:10px 14px;font-family:var(--font-display);font-weight:400;font-size:18px;letter-spacing:.03em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .links-id .field button{flex:none;border:none;border-left:1px solid var(--line);background:var(--panel);padding:0 20px;font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.14em;color:var(--ink);cursor:pointer}
+  .links-id .field button:hover{background:var(--bg2)}
+  .links-id .dest{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
+  .links-id .dest a{border:1px solid var(--line);background:var(--silver-grad-soft);padding:12px 6px;text-align:center;font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:.12em;text-decoration:none;color:var(--ink)}
+  .links-id .dest a:hover{background:var(--bg2)}
+  .links-id .hint{font-size:13px;line-height:1.75;color:var(--ink-dim);margin-top:12px}
+  @media (max-width:560px){.links-id .dest{grid-template-columns:1fr 1fr}}
   .contact-note{font-size:14.5px;color:var(--ink-dim);margin:0 0 34px;line-height:1.85}
   .stockists{margin:12px 0 24px;font-size:13.5px;line-height:1.75}
   .stockists .st-label{font-family:var(--font-display-en);font-weight:700;font-size:12.5px;letter-spacing:.06em;margin-right:12px;white-space:nowrap}
@@ -1716,7 +1718,7 @@
     .now-side{background:#334653}
     .now-top .st{background:#EAF3F8;color:#2E3D47}
     .marquee b{color:#A9CBD4}
-    .links a:hover{background:#3A4F5E}
+    .links-id .dest a:hover{background:#3A4F5E}
     .index-table tr:hover td{background:rgba(168,190,203,.20)}
     .ex-list li.now-row{background:#3A4F5E}
     .ex-list li.now-row .tp{color:#2E3D47}
