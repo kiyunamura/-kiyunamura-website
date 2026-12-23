@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Generate per-work OGP pages: work/<id>.html and share/work/<id>.html
+"""Generate per-work OGP pages and sitemap.xml.
+
+OGP pages: work/<id>.html and share/work/<id>.html.
+sitemap.xml: top page + canonical /work/<id> for every visible work
+(hidden works excluded), lastmod = generation date.
 
 The site itself is a hash-routed SPA (#/work/<id>), so every shared
 link used to show the same og:image. Each generated page carries the
@@ -17,6 +21,7 @@ Data sources (same merge as assets/loader.js buildWorks):
   data/projects.json. Work IDs are permanent; never renumber.
 Stale share pages for works that no longer exist are removed.
 """
+import datetime
 import html
 import json
 import os
@@ -136,6 +141,33 @@ def page_html(w):
 """
 
 
+def write_sitemap(works):
+    today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).date().isoformat()
+    lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+        "  <url>",
+        f"    <loc>{BASE}/</loc>",
+        f"    <lastmod>{today}</lastmod>",
+        "    <changefreq>weekly</changefreq>",
+        "    <priority>1.0</priority>",
+        "  </url>",
+    ]
+    for w in sorted(works, key=lambda x: x["id"]):
+        lines += [
+            "  <url>",
+            f"    <loc>{BASE}/work/{w['id']}</loc>",
+            f"    <lastmod>{today}</lastmod>",
+            "    <changefreq>monthly</changefreq>",
+            "    <priority>0.6</priority>",
+            "  </url>",
+        ]
+    lines.append("</urlset>")
+    with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
+        f.write("\n".join(lines) + "\n")
+    return len(works) + 1
+
+
 def main():
     works = collect_works()
     ids = [w["id"] for w in works]
@@ -153,6 +185,7 @@ def main():
                 os.remove(os.path.join(out_dir, name))
                 removed += 1
     print(f"work/share pages: {len(works)} works x {len(OUT_DIRS)} dirs written, {removed} stale removed")
+    print(f"sitemap.xml: {write_sitemap(works)} urls written")
 
 
 if __name__ == "__main__":
