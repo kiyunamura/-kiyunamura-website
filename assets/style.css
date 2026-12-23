@@ -1348,7 +1348,7 @@
   @media (max-width:460px){.ap-grid{columns:1}}
 
   /* CONTACT */
-  .links-id{margin-bottom:34px;padding-top:20px}
+  .links-id{margin-bottom:34px;padding-top:20px;max-width:640px}
   .links-id .cap{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;color:var(--ink-dim);margin-bottom:8px}
   .links-id .field{display:flex;border:1px solid var(--line);background:var(--panel2)}
   .links-id .field .val{flex:1;min-width:0;padding:10px 14px;font-family:var(--font-display);font-weight:400;font-size:18px;letter-spacing:.03em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
