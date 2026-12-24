@@ -1,5 +1,12 @@
 name = "kiyunamura"
 compatibility_date = "2026-12-01"
+pages_build_output_dir = "."
 
-[assets]
-directory = "."
+
+[[d1_databases]]
+binding = "DB"
+database_name = "kiyunamura-shop"
+database_id = "e0938bf0-5008-43e8-a93e-90c82d56f13e"
+
+[vars]
+SITE_ORIGIN = "https://kiyunamura.pages.dev"

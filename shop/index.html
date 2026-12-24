@@ -1,9 +1,22 @@
 <!DOCTYPE html>
+<!-- SHOP一覧。商品個別ページのURLは /shop/<作品ID>/ 形式が原則（2026-12-24本人決定。例: 民主主義の位牌=作品292→/shop/292/）。 -->
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="南村杞憂 公式サイト SHOP。作品の販売。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SHOP | 南村杞憂 公式サイト">
+<meta property="og:description" content="南村杞憂の作品を販売しています。">
+<meta property="og:url" content="https://kiyunamura.pages.dev/shop/">
+<meta property="og:image" content="https://kiyunamura.pages.dev/data/minshushugi-ihai-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SHOP | 南村杞憂 公式サイト">
+<meta name="twitter:description" content="南村杞憂の作品を販売しています。">
+<meta name="twitter:image" content="https://kiyunamura.pages.dev/data/minshushugi-ihai-og.jpg">
 <link rel="canonical" href="https://kiyunamura.pages.dev/shop/">
 <title>SHOP | 南村杞憂 公式サイト</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -146,6 +159,17 @@ button.mitem{display:block;width:100%;background:none;border:0;padding:0;font:in
   font-family:inherit;font-size:15px;padding:14px;cursor:pointer;margin-top:22px}
 .mdt .buy:hover:not(:disabled){background:var(--panel)}
 .mdt .buy[disabled]{border-color:var(--line-soft);color:var(--ink-dim);cursor:not-allowed}
+/* 購入確認（うっかり押さえ防止の2段階） */
+.buy-confirm{border:1.5px solid var(--line);padding:16px;margin-top:22px}
+.buy-confirm p{font-size:13.5px;line-height:1.9;margin:0 0 14px;color:var(--ink)}
+.buy-confirm .row{display:flex;gap:10px}
+.buy-confirm .go{flex:1;border:1.5px solid var(--ink);background:transparent;color:var(--ink);
+  font-family:inherit;font-size:14.5px;padding:13px;cursor:pointer}
+.buy-confirm .go:hover:not(:disabled){background:var(--panel)}
+.buy-confirm .go[disabled]{border-color:var(--line-soft);color:var(--ink-dim);cursor:not-allowed}
+.buy-confirm .stop{flex:0 0 auto;border:1.5px solid var(--line-soft);background:transparent;color:var(--ink-dim);
+  font-family:inherit;font-size:14.5px;padding:13px 18px;cursor:pointer}
+
 
 /* ---------- 特商法表示（折りたたみ・地味） ---------- */
 details.testpanel{margin:0 0 30px;border-top:1px solid var(--line-soft);padding-top:8px}
@@ -210,6 +234,27 @@ nav.main a:last-child{border-bottom:none}
   nav.main{right:12px;left:12px;width:auto;min-width:0}
 }
 
+
+/* ---------- 一覧: PC幅は4列・横幅拡大（2026-12-24） ---------- */
+@media (min-width:900px){
+  #view-shop .wrap{max-width:1120px}
+  #view-shop .shop-body{max-width:1080px}
+  .grid2{grid-template-columns:repeat(4,1fr);gap:40px 26px}
+}
+
+/* ---------- プルダウン（号室・お届け先）: ミニマルに揃える（2026-12-24） ---------- */
+.mdt label{display:block;font-size:12.5px;color:var(--ink-dim);letter-spacing:.06em}
+.mdt select{
+  -webkit-appearance:none;appearance:none;display:block;width:100%;
+  margin-top:6px;padding:12px 42px 12px 14px;min-height:48px;
+  border:1.5px solid var(--line);border-radius:0;background-color:transparent;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%235C6F7B' stroke-width='1.5'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 15px center;background-size:12px 8px;
+  font-family:inherit;font-size:14.5px;line-height:1.5;color:var(--ink);cursor:pointer;
+}
+.mdt select:hover{border-color:var(--ink-dim)}
+.mdt select:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.mdt select:disabled{color:var(--ink-dim);cursor:not-allowed}
 </style>
 </head>
 <body>
@@ -246,10 +291,10 @@ nav.main a:last-child{border-bottom:none}
   <div class="view active" id="view-shop">
     <div class="wrap">
       <div class="shop-body">
-        <div class="shophead"><span class="silk">SHOP</span><span class="cnt">1点</span></div>
-        <p class="shopdesc">南村杞憂の作品を販売しています。<br>一点物が中心です。売り切れたら終わりです。</p>
+        <div class="shophead"><span class="silk">SHOP</span><span class="cnt">6点</span></div>
+        <p class="shopdesc">南村杞憂の作品を販売しています。<br>試験的に実装中です。不具合がございましたら、CONTACTまでお問い合わせください。</p>
         <div class="grid2" id="itemGrid"></div>
-        <p class="shop-note">※ 送料は地域別（80サイズ・ヤマト宅急便）。</p>
+        <p class="shop-note">※ 送料は商品ごとに表示（小物¥300／80サイズの作品は地域別）。</p>
         
       </div>
     </div>
@@ -270,13 +315,12 @@ nav.main a:last-child{border-bottom:none}
             <button type="button" data-src="/data/minshushugi-ihai-3.jpg" aria-label="写真3"><img src="/data/minshushugi-ihai-3.jpg" alt=""></button>
           </div>
           <h4>《民主主義の位牌》(2026)</h4>
-          <p class="desc">議員定数削減に反対して作った、透明アクリルの位牌。</p>
+          <p class="desc">議員定数削減に反対して作った、透明アクリルの位牌。一見透明だが、見る角度によって様々な色を内包していると分かる。</p>
           <div class="priceline">
             <span class="price big">¥31,000</span>
             <span class="note" id="shipNote">税込／送料 ¥1,230（関西）／合計 ¥32,230</span>
-            <span class="note" id="detailStatus">販売中</span>
+            <span class="note" id="detailStatus">1点のみ</span>
           </div>
-          <p class="note">在庫1点</p>
           <p class="note"><label>お届け先
             <select id="shipRegion" aria-label="お届け先地域">
               <option value="kansai_chugoku_shikoku_hokuriku_chubu" data-amount="1230" selected>関西・中国・四国・北陸・中部 ¥1,230</option>
@@ -287,7 +331,14 @@ nav.main a:last-child{border-bottom:none}
               <option value="hokkaido" data-amount="2200">北海道 ¥2,200</option>
             </select></label></p>
           <button type="button" class="buy" id="buyBtn">購入する</button>
-          <p class="note" style="margin-top:8px" id="buyNote">押すと在庫を30分仮押さえし、Stripeの決済ページへ移動します。支払いが完了した時点で在庫が確定で減ります。</p>
+          <div class="buy-confirm" id="buyConfirm" hidden>
+            <p id="buyConfirmText"></p>
+            <div class="row">
+              <button type="button" class="go" id="buyGoBtn">決済へ進む</button>
+              <button type="button" class="stop" id="buyStopBtn">やめる</button>
+            </div>
+          </div>
+          <p class="note" style="margin-top:8px" id="buyNote">一点物です。決済はStripeのページで行います（クレジットカード等）。ご注文から7日以内に発送します。</p>
         </div>
         <p class="shop-note"><a class="back-link" href="#" id="backBtn">← SHOPへ戻る</a></p>
         
@@ -315,7 +366,7 @@ nav.main a:last-child{border-bottom:none}
             <tr><th>商品代金以外の必要料金</th><td>送料（小物300円／80サイズの作品は地域別1,230円〜2,200円。商品ページでお届け先を選ぶと表示）</td></tr>
             <tr><th>支払い方法</th><td>クレジットカード（Stripe決済）</td></tr>
             <tr><th>支払い時期</th><td>ご注文時に決済</td></tr>
-            <tr><th>引渡し時期</th><td>在庫品はご注文確認後7日以内に発送。受注制作品はご注文確認後3週間以内に発送</td></tr>
+            <tr><th>引渡し時期</th><td>在庫品はご注文確認後10日以内に発送。受注制作品はご注文確認後3週間以内に発送</td></tr>
             <tr><th>返品・交換</th><td>不良品・誤送の場合のみ、到着後7日以内にご連絡いただければ交換・返金対応。お客様都合の返品はお受けしていません</td></tr>
             <tr><th>インボイス</th><td>適格請求書発行事業者ではありません</td></tr>
           </table>
@@ -331,36 +382,65 @@ nav.main a:last-child{border-bottom:none}
    写真は data/minshushugi-ihai-*.jpg。
    本番の在庫は Cloudflare D1（backend/ 参照）。在庫はD1、決済はStripe Checkout（/api/checkout）。 */
 var ITEMS = [
-  { t:"《民主主義の位牌》(2026)", p:31000, main:true }
+  { t:"《民主主義の位牌》(2026)", p:31000, main:true, pid:"minshushugi-ihai", available:1 },
+  { t:"HOTELインターネット ルームキー", p:2970, href:"/shop/293/", photo:"/data/hotel-internet-1.jpg", pids:["hotel-internet-403","hotel-internet-417","hotel-internet-503"], available:29 },
+  { t:"マウスカーソル_mini_shaker_01.cur", p:33000, href:"/shop/274/", photo:"/data/mouse-cursor-mini-shaker-01-1.jpg", pid:"mouse-cursor-mini-shaker-01", available:1 },
+  { t:"マウスカーソル_mini_shaker_02.cur", p:33000, href:"/shop/273/", photo:"/data/mouse-cursor-mini-shaker-02-1.jpg", pid:"mouse-cursor-mini-shaker-02", available:1 },
+  { t:"マウスカーソル_mini_shaker_03.cur", p:33000, href:"/shop/272/", photo:"/data/mouse-cursor-mini-shaker-03-1.jpg", pid:"mouse-cursor-mini-shaker-03", available:1 },
+  { t:"マウスカーソル_mini_shaker_04.cur", p:33000, href:"/shop/271/", photo:"/data/mouse-cursor-mini-shaker-04-1.jpg", pid:"mouse-cursor-mini-shaker-04", available:1 }
 ];
 function yen(p){ return "¥" + Number(p).toLocaleString("ja-JP"); }
+function stockLabel(n){ return n <= 1 ? '1点のみ' : (n <= 3 ? '残りわずか' : '在庫あり'); }
+/* 販売開始日時（sale_start_at: epoch秒、NULLなら即販売中）。表示は日本時間。 */
+function notOnSale(ts){ return !!ts && Date.now() < ts * 1000; }
+function saleStartLabel(ts){
+  if (!ts) return '';
+  var parts = new Intl.DateTimeFormat('ja-JP', { timeZone:'Asia/Tokyo', month:'numeric',
+    day:'numeric', hour:'numeric', minute:'2-digit', hourCycle:'h23' }).formatToParts(new Date(ts * 1000));
+  var m = {}; parts.forEach(function(x){ m[x.type] = x.value; });
+  return m.month + '月' + m.day + '日 ' + m.hour + ':' + m.minute + ' 販売開始';
+}
+var saleTimers = {};
+function scheduleSaleRefresh(key, ts, fn){
+  if (saleTimers[key]) { clearTimeout(saleTimers[key]); saleTimers[key] = null; }
+  if (notOnSale(ts)) {
+    var ms = ts * 1000 - Date.now() + 600;
+    if (ms < 2147483647) saleTimers[key] = setTimeout(fn, ms);
+  }
+}
+
 function $(id){ return document.getElementById(id); }
 
 var HOLD_MIN = 30;
-var state = 'available'; // available | soldout（/api/stockで判定）
+var state = 'available'; // available | held（購入手続き中） | soldout（/api/stockで判定）
+var mainAvailable = 1;
+var mainSaleStartAt = null;
 var timer = null, remainSec = HOLD_MIN * 60;
 
 function statusText(){
-  return state === 'soldout' ? '完売' : '販売中';
+  if (notOnSale(mainSaleStartAt)) return saleStartLabel(mainSaleStartAt);
+  return state === 'soldout' ? '完売' : (state === 'held' ? '購入手続き中' : stockLabel(mainAvailable));
 }
 function itemCard(it){
-  var sold = it.sold || (it.main && state === 'soldout');
-  var st = it.main ? statusText() : (it.sold ? '完売' : '販売中');
+  var sold = it.sold || (it.main && state === 'soldout') || it.state === 'soldout';
+  var held = (it.main && state === 'held') || it.state === 'held';
+  var st = it.main ? statusText() : (notOnSale(it.saleStartAt) ? saleStartLabel(it.saleStartAt) : (sold ? '完売' : (held ? '購入手続き中' : stockLabel(it.available))));
   var photo = it.main
     ? '<img src="/data/minshushugi-ihai-1.jpg" alt="' + it.t + '" loading="lazy">'
-    : '<span class="jp2">写真準備中</span><span class="np">NO PHOTO</span>';
+    : (it.photo ? '<img src="' + it.photo + '" alt="' + it.t + '" loading="lazy">'
+    : '<span class="jp2">写真準備中</span><span class="np">NO PHOTO</span>');
   var inner =
-      '<span class="ph' + (it.main ? ' has-photo' : '') + '">' + (sold ? '<span class="soldband">SOLD OUT</span>' : '')
+      '<span class="ph' + ((it.main || it.photo) ? ' has-photo' : '') + '">' + (sold ? '<span class="soldband">SOLD OUT</span>' : (held ? '<span class="soldband">購入手続き中</span>' : ''))
     + photo + '</span>'
     + '<h4>' + it.t + '</h4>'
     + '<div class="price">' + yen(it.p) + '</div>'
     + '<div class="st"' + (it.main ? ' data-main-status' : '') + '>' + st + '</div>';
   var el;
-  if (it.main) {
+  if (it.main || it.href) {
     el = document.createElement('button');
     el.type = 'button';
     el.setAttribute('aria-label', it.t + ' の詳細を開く');
-    el.addEventListener('click', function(){ showView('item'); });
+    el.addEventListener('click', function(){ location.href = it.href || '/shop/292/'; });
   } else {
     el = document.createElement('div');
     el.setAttribute('aria-hidden', 'true');
@@ -387,39 +467,129 @@ $('backBtn').addEventListener('click', function(e){ e.preventDefault(); showView
 
 function render(){
   var soldout = state === 'soldout';
+  var held = state === 'held';
   renderGrid();
-  $('detailStatus').textContent = soldout ? '完売' : '販売中';
+  $('detailStatus').textContent = statusText();
   var ph = $('detailPh'), band = ph.querySelector('.soldband');
-  if (soldout && !band) ph.insertAdjacentHTML('afterbegin', '<span class="soldband">SOLD OUT</span>');
-  if (!soldout && band) band.remove();
+  var bandText = soldout ? 'SOLD OUT' : (held ? '購入手続き中' : '');
+  if (bandText && !band) ph.insertAdjacentHTML('afterbegin', '<span class="soldband">' + bandText + '</span>');
+  else if (bandText && band) band.textContent = bandText;
+  else if (!bandText && band) band.remove();
   var buy = $('buyBtn');
-  buy.disabled = soldout;
-  buy.textContent = soldout ? 'SOLD OUT' : '購入する';
+  var pre = notOnSale(mainSaleStartAt);
+  if (soldout || held || pre) { $('buyConfirm').hidden = true; buy.hidden = false; }
+  buy.disabled = soldout || held || pre;
+  buy.textContent = pre ? saleStartLabel(mainSaleStartAt)
+    : (soldout ? 'SOLD OUT' : (held ? '購入手続き中' : '購入する'));
 }
 
-$('buyBtn').addEventListener('click', async function(){
-  if (state !== 'available') return;
-  var buy = $('buyBtn'); buy.disabled = true; buy.textContent = '決済ページへ移動中…';
+function confirmText(){
+  var sel = $('shipRegion');
+  var s = Number(sel.options[sel.selectedIndex].getAttribute('data-amount'));
+  var regionName = sel.options[sel.selectedIndex].text.split(' ¥')[0];
+  return '《民主主義の位牌》(2026)\n合計 ' + yen(31000 + s) + '（税込・送料 ' + yen(s) + '／' + regionName + '）\n「決済へ進む」を押すと、30分間在庫を押さえてStripeの決済ページへ移動します。';
+}
+$('buyBtn').addEventListener('click', function(){
+  if (state !== 'available' || notOnSale(mainSaleStartAt)) return;
+  $('buyConfirmText').style.whiteSpace = 'pre-line';
+  $('buyConfirmText').textContent = confirmText();
+  $('buyConfirm').hidden = false;
+  $('buyBtn').hidden = true;
+  $('buyGoBtn').focus();
+});
+$('buyStopBtn').addEventListener('click', function(){
+  $('buyConfirm').hidden = true;
+  $('buyBtn').hidden = false;
+});
+$('buyGoBtn').addEventListener('click', async function(){
+  if (state !== 'available' || notOnSale(mainSaleStartAt)) return;
+  var buy = $('buyGoBtn'); buy.disabled = true; buy.textContent = '決済ページへ移動中…';
   try {
     var res = await fetch('/api/checkout', { method:'POST',
       headers:{'content-type':'application/json'},
       body: JSON.stringify({ product_id:'minshushugi-ihai', qty:1,
                              region: $('shipRegion').value }) });
     var data = await res.json().catch(function(){ return {}; });
-    if (res.ok && data.url) { location.href = data.url; return; }
-    if (res.status === 409) { state = 'soldout'; render(); return; }
+    if (res.ok && data.url) {
+      try { sessionStorage.setItem('shop_reservation_id', data.reservation_id || ''); } catch(e) {}
+      location.href = data.url; return;
+    }
+    if (res.status === 409) {
+      if (data.error === 'not_on_sale') {
+        mainSaleStartAt = data.sale_start_at || mainSaleStartAt;
+        scheduleSaleRefresh('main', mainSaleStartAt, refreshStock);
+        render();
+        $('buyNote').textContent = saleStartLabel(mainSaleStartAt) + 'です。販売開始までお待ちください。';
+        buy.disabled = false; buy.textContent = '決済へ進む';
+        return;
+      }
+      state = (data.error === 'sold_out' || data.sold_out) ? 'soldout' : 'held';
+      render();
+      if (state === 'held') $('buyNote').textContent = '現在、他の方が購入手続き中です。決済が完了しなければ在庫は戻ります。少し時間をおいて再度ご確認ください。';
+      return;
+    }
     $('buyNote').textContent = '決済ページを開けませんでした（' + (data.error || res.status) + '）。時間をおいて再度お試しください。';
   } catch(e) {
     $('buyNote').textContent = '通信エラーが発生しました。時間をおいて再度お試しください。';
   }
-  buy.disabled = false; buy.textContent = '購入する';
+  buy.disabled = false; buy.textContent = '決済へ進む';
 });
 
-/* 在庫状態を実APIから反映 */
-fetch('/api/stock?product_id=minshushugi-ihai')
-  .then(function(r){ return r.json(); })
-  .then(function(d){ if (d && d.sold_out) { state = 'soldout'; render(); } })
-  .catch(function(){});
+/* 一覧カードの在庫表示（1点のみ／残りわずか／在庫あり）を実APIから反映 */
+function refreshItemStocks(){
+  ITEMS.forEach(function(it){
+    if (it.main) return;
+    var ids = it.pids || (it.pid ? [it.pid] : []);
+    if (!ids.length) return;
+    Promise.all(ids.map(function(id){
+      return fetch('/api/stock?product_id=' + id)
+        .then(function(r){ return r.json(); })
+        .catch(function(){ return null; });
+    })).then(function(ds){
+      ds = ds.filter(function(d){ return d && !d.error; });
+      if (!ds.length) return;
+      it.available = ds.reduce(function(s,d){ return s + Math.max(0, d.available); }, 0);
+      it.state = ds.every(function(d){ return d.sold_out; }) ? 'soldout'
+        : (it.available <= 0 && ds.some(function(d){ return d.held; }) ? 'held' : 'available');
+      // 全種類が販売開始前なら、最も早い開始日時をカードに出す
+      var future = ds.filter(function(d){ return notOnSale(d.sale_start_at); });
+      it.saleStartAt = (future.length === ds.length)
+        ? Math.min.apply(null, future.map(function(d){ return d.sale_start_at; })) : null;
+      scheduleSaleRefresh('item:' + ids.join(','), it.saleStartAt, refreshItemStocks);
+      renderGrid();
+    });
+  });
+}
+function refreshStock(){
+  refreshItemStocks();
+  return fetch('/api/stock?product_id=minshushugi-ihai')
+    .then(function(r){ return r.json(); })
+    .then(function(d){
+      if (!d) return;
+      state = d.sold_out ? 'soldout' : (d.held ? 'held' : 'available');
+      mainAvailable = Math.max(0, d.available);
+      mainSaleStartAt = d.sale_start_at || null;
+      scheduleSaleRefresh('main', mainSaleStartAt, refreshStock);
+      render();
+    })
+    .catch(function(){});
+}
+/* Stripe決済画面からキャンセルで戻ってきたら、自分の仮押さえを早めに解く */
+(function(){
+  var params = new URLSearchParams(location.search);
+  var rid = '';
+  try { rid = sessionStorage.getItem('shop_reservation_id') || ''; } catch(e) {}
+  if (params.get('cancel') === '1' && rid) {
+    try { sessionStorage.removeItem('shop_reservation_id'); } catch(e) {}
+    fetch('/api/release', { method:'POST', headers:{'content-type':'application/json'},
+      body: JSON.stringify({ reservation_id: rid }) })
+      .then(function(){ refreshStock(); })
+      .catch(function(){ refreshStock(); });
+  } else {
+    if (params.get('thanks') === '1') { try { sessionStorage.removeItem('shop_reservation_id'); } catch(e) {} }
+    refreshStock();
+  }
+})();
 
 /* 詳細写真サムネイル切替（切らず全体表示） */
 document.querySelectorAll('#detailThumbs button').forEach(function(b){
@@ -452,6 +622,7 @@ if (shipSel) shipSel.addEventListener('change', function(){
   var s = Number(shipSel.options[shipSel.selectedIndex].getAttribute('data-amount'));
   var name = shipSel.options[shipSel.selectedIndex].text.split(' ¥')[0];
   $('shipNote').textContent = '税込／送料 ' + yen(s) + '（' + name + '）／合計 ' + yen(31000 + s);
+  if (!$('buyConfirm').hidden) $('buyConfirmText').textContent = confirmText();
 });
 
 </script>
