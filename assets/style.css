@@ -7,6 +7,7 @@
     --panel:#EAF3F8;
     --panel-grad:#EAF3F8;
     --panel2:#ffffff;
+    --paper:#FDFEFE;
     --ink:#2E3D47;
     --ink-dim:#5C6F7B;
     --grid:rgba(143,166,179,.20);
@@ -34,6 +35,7 @@
       --panel:#334653;
       --panel-grad:#334653;
       --panel2:#3A4F5E;
+      --paper:#334653;
       --ink:#EAF3F8;
       --ink-dim:#C9D6DE;
       --grid:rgba(234,243,248,.12);
@@ -1983,3 +1985,33 @@
   .md-thumb.zoomable{cursor:zoom-in}
   .md-thumb.zoomable:hover{box-shadow:4px 4px 0 #8FA6B3,4px 4px 0 2px var(--line)}
   .md-thumb.zoomable:focus-visible{outline:2px solid var(--line);outline-offset:2px}
+
+/* ---------- nav: hamburger at all widths (2026-12-24) ---------- */
+.head-in{position:relative;align-items:center}
+.menu-btn{
+  display:inline-flex;align-items:center;gap:9px;margin-left:auto;
+  background:transparent;border:1.5px solid var(--line);color:var(--ink);
+  font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.14em;
+  padding:8px 12px;min-height:44px;cursor:pointer;
+}
+.menu-btn .bars{display:inline-flex;flex-direction:column;gap:4px}
+.menu-btn .bars i{display:block;width:16px;height:2px;background:var(--ink);transition:transform .18s ease,opacity .18s ease}
+.site-head.nav-open .menu-btn .bars i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.site-head.nav-open .menu-btn .bars i:nth-child(2){opacity:0}
+.site-head.nav-open .menu-btn .bars i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+nav.main{
+  display:none;position:absolute;top:100%;right:16px;margin-left:0;
+  flex-direction:column;align-items:stretch;min-width:230px;
+  background:var(--paper);border:1.5px solid var(--line);
+  box-shadow:0 18px 40px rgba(11,28,44,.16);z-index:60;
+}
+.site-head.nav-open nav.main{display:flex}
+nav.main a{
+  border-left:none;border-bottom:1px solid var(--line-soft);
+  padding:0 16px;font-size:13px;min-height:52px;letter-spacing:.14em;
+}
+nav.main a:last-child{border-bottom:none}
+.head-clock{margin-left:12px}
+@media (max-width:700px){
+  nav.main{right:12px;left:12px;width:auto;min-width:0}
+}

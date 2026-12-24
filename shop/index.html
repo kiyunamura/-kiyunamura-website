@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="南村杞憂 公式サイト SHOP。作品の販売。">
+<link rel="canonical" href="https://kiyunamura.pages.dev/shop/">
+<title>SHOP | 南村杞憂 公式サイト</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Silkscreen:wght@400;700&family=Zen+Kaku+Gothic+New:wght@500;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* SHOPページ = ミニマル（本人が選択）。
+   枠線なし・余白多めの2列一覧、詳細は縦長写真枠＋細い購入ボタン。
+   目録感（罫線表・番号列・目録見出し・spec表）と可愛い装飾（印・窓）は入れない。
+   ヘッダー/ナビ/配色/フォントは公式サイト assets/style.css 準拠。
+   在庫はCloudflare D1、決済はStripe Checkout。 */
+:root{
+  --font-display:"DotGothic16","Zen Kaku Gothic New","Hiragino Kaku Gothic ProN",sans-serif;
+  --font-display-en:"Silkscreen","DotGothic16","IBM Plex Mono",monospace;
+  --bg:#F4F9FC; --bg2:#DDEEF8; --panel:#EAF3F8; --panel2:#ffffff; --paper:#FDFEFE;
+  --ink:#2E3D47; --ink-dim:#5C6F7B; --grid:rgba(143,166,179,.20);
+  --blue:#6B8A9B; --silver:#B6C5CE; --silver-grad:#C9D6DE;
+  --line:#8FA6B3; --line-soft:rgba(143,166,179,.45);
+  --head-bg:rgba(244,249,252,.96);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#2B3A44; --bg2:#354A57; --panel:#334653; --panel2:#3A4F5E; --paper:#334653;
+    --ink:#EAF3F8; --ink-dim:#C9D6DE; --grid:rgba(234,243,248,.12);
+    --blue:#A8BECB; --silver:#5A6F7D; --silver-grad:#5A6F7D;
+    --line:#8FA6B3; --line-soft:rgba(201,214,222,.40);
+    --head-bg:rgba(43,58,68,.96);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN",sans-serif;
+  font-size:16px;line-height:1.8;
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:72px 72px;background-position:center top;
+}
+.mono{font-family:"IBM Plex Mono",monospace}
+a{color:inherit}
+button,summary{min-height:2rem}
+::selection{background:var(--blue);color:#fff}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+
+/* ---------- header（公式サイト流用） ---------- */
+.site-head{position:sticky;top:0;z-index:50;background:var(--head-bg);backdrop-filter:blur(8px);
+  border-bottom:2px solid var(--line);box-shadow:0 1px 0 rgba(255,255,255,.65) inset,0 10px 28px rgba(11,28,44,.08)}
+.head-in{max-width:1280px;margin:0 auto;padding:0 16px;display:flex;align-items:stretch;min-height:56px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;padding:8px 14px 8px 2px;border-right:1px solid var(--line-soft)}
+.eyes{display:inline-flex;gap:5px;align-items:center}
+.eyes i{width:7px;height:7px;border-radius:50%;background:var(--ink);display:block}
+.brand b{font-family:var(--font-display);font-weight:400;font-size:18px;letter-spacing:.08em;white-space:nowrap}
+.brand span{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;color:var(--ink-dim);white-space:nowrap}
+nav.main{display:flex;align-items:stretch;margin-left:auto}
+nav.main a{display:flex;align-items:center;padding:0 14px;min-height:48px;
+  font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:.12em;
+  text-decoration:none;border-left:1px solid var(--line-soft);white-space:nowrap}
+@media (max-width:1180px){nav.main a{padding:0 10px;font-size:12px;letter-spacing:.1em}.head-test{display:none}}
+@media (max-width:1020px){nav.main a{padding:0 7px;font-size:11.5px;letter-spacing:.06em}.brand>span:not(.eyes){display:none}}
+@media (max-width:860px){.head-in{padding:0 12px}.brand{padding-right:8px}nav.main a{padding:0 5px;font-size:11px;letter-spacing:.03em}}
+nav.main a:hover{background:var(--silver-grad);color:#2E3D47}
+nav.main a.cur{background:var(--silver-grad);color:#2E3D47}
+.head-test{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--ink-dim);
+  display:flex;align-items:center;gap:7px;padding-left:12px;letter-spacing:.05em;white-space:nowrap}
+.menu-btn{display:none}
+@media (max-width:700px){
+  .head-in{flex-wrap:wrap;min-height:56px;align-items:center}
+  .brand{border-right:none;padding-right:4px}
+  .brand>span:not(.eyes){display:none}
+  .head-test{display:none}
+  .menu-btn{display:inline-flex;align-items:center;gap:9px;margin-left:auto;background:transparent;
+    border:1.5px solid var(--line);color:var(--ink);font-family:"IBM Plex Mono",monospace;
+    font-size:11.5px;letter-spacing:.14em;padding:8px 12px;min-height:44px;cursor:pointer}
+  .menu-btn .bars{display:inline-flex;flex-direction:column;gap:4px}
+  .menu-btn .bars i{display:block;width:16px;height:2px;background:var(--ink);transition:transform .18s ease,opacity .18s ease}
+  .site-head.nav-open .menu-btn .bars i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+  .site-head.nav-open .menu-btn .bars i:nth-child(2){opacity:0}
+  .site-head.nav-open .menu-btn .bars i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+  nav.main{display:none;order:3;width:100%;margin-left:0;flex-direction:column;align-items:stretch;border-top:1px solid var(--line-soft)}
+  .site-head.nav-open nav.main{display:flex}
+  nav.main a{border-left:none;border-bottom:1px solid var(--line-soft);padding:0 6px;font-size:13px;min-height:52px;letter-spacing:.14em}
+  nav.main a:last-child{border-bottom:none}
+}
+
+/* ---------- layout ---------- */
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+.view{display:none}.view.active{display:block}
+.shop-body{padding:34px 0 8px}
+.shophead{display:flex;align-items:baseline;gap:10px;margin-bottom:14px}
+.shopdesc{font-size:13.5px;line-height:1.9;color:var(--ink-dim);margin:0 0 34px}
+.shophead .silk{font-family:var(--font-display-en);font-size:clamp(24px,3.2vw,34px);font-weight:700;letter-spacing:.03em;line-height:1.25}
+.shophead .jp{font-size:13px;color:var(--ink-dim)}
+.shophead .cnt{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--ink-dim)}
+.page-head{padding:26px 0 0}
+.back-link{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.08em;color:var(--ink-dim);text-decoration:none}
+.back-link:hover{text-decoration:underline;text-underline-offset:3px}
+.shop-note{font-size:11.5px;color:var(--ink-dim);line-height:1.9;margin:26px 0}
+.note{font-size:11.5px;color:var(--ink-dim);line-height:1.8}
+.dummy{opacity:.55}
+.price{font-family:"IBM Plex Mono",monospace;font-weight:600}
+
+/* ---------- 写真枠（枠線なし） ---------- */
+.ph{background-color:var(--panel);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:36px 36px;border:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:4px;color:var(--ink-dim);position:relative;overflow:hidden;text-align:center;width:100%}
+.ph .np{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.18em}
+.ph .jp2{font-family:var(--font-display);font-size:16px;color:var(--ink)}
+.ph::before,.ph::after{content:"";position:absolute;background:var(--line-soft)}
+.ph::before{left:50%;top:0;width:1px;height:100%}
+.ph::after{top:50%;left:0;height:1px;width:100%}
+.ph.has-photo{background-image:none}
+.ph.has-photo::before,.ph.has-photo::after{display:none}
+.ph img{width:100%;height:100%;object-fit:contain;display:block}
+.thumbs{display:flex;gap:8px;margin-top:8px}
+.thumbs button{flex:0 0 56px;width:56px;height:56px;padding:0;border:1px solid transparent;background:var(--panel);cursor:pointer;overflow:hidden}
+.thumbs button img{width:100%;height:100%;object-fit:contain;display:block}
+.thumbs button.on{border-color:var(--line)}
+.soldband{position:absolute;left:-32px;top:16px;transform:rotate(-18deg);background:var(--ink);color:var(--bg);
+  font-family:var(--font-display-en);font-size:12px;padding:3px 38px;z-index:2}
+
+/* ---------- 一覧: ミニマル2列 ---------- */
+.shop-body{max-width:520px;margin:0 auto}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:34px 22px}
+.mitem{min-width:0}
+button.mitem{display:block;width:100%;background:none;border:0;padding:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.mitem .ph{aspect-ratio:3/4}
+.mitem h4{font-size:14px;font-weight:500;margin:12px 0 0;line-height:1.6}
+.mitem .price{font-size:13.5px;color:var(--ink-dim);font-weight:500}
+.mitem .st{font-size:11px;color:var(--ink-dim)}
+
+/* ---------- 詳細: 縦長写真＋細い購入ボタン ---------- */
+.mdt{max-width:300px;margin:0 auto;padding-top:18px}
+.mdt .ph{aspect-ratio:3/4}
+.mdt h4{font-size:21px;font-weight:500;margin:34px 0 0;line-height:1.5}
+.mdt .desc{color:var(--ink-dim);font-size:14px;margin:10px 0 26px}
+.priceline{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.priceline .big{font-size:19px;font-weight:500}
+.mdt .buy{display:block;width:100%;border:1.5px solid var(--ink);background:transparent;color:var(--ink);
+  font-family:inherit;font-size:15px;padding:14px;cursor:pointer;margin-top:22px}
+.mdt .buy:hover:not(:disabled){background:var(--panel)}
+.mdt .buy[disabled]{border-color:var(--line-soft);color:var(--ink-dim);cursor:not-allowed}
+
+/* ---------- 特商法表示（折りたたみ・地味） ---------- */
+details.testpanel{margin:0 0 30px;border-top:1px solid var(--line-soft);padding-top:8px}
+details.testpanel summary{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.08em;
+  color:var(--ink-dim);cursor:pointer;padding:6px 0;list-style:none}
+details.testpanel summary::-webkit-details-marker{display:none}
+details.testpanel summary::before{content:"+ ";color:var(--blue)}
+details.testpanel[open] summary::before{content:"− "}
+details.testpanel summary:hover{color:var(--ink)}
+.testpanel p{font-size:12px;color:var(--ink-dim);margin:6px 0 10px;line-height:1.8}
+.testpanel .btns{display:flex;flex-wrap:wrap;gap:8px}
+.tbtn{background:var(--panel2);border:1.5px solid var(--line);color:var(--ink);font-size:12.5px;font-weight:700;
+  padding:7px 11px;min-height:38px;cursor:pointer;font-family:inherit}
+.tbtn:hover:not(:disabled){background:var(--bg2)}
+.tbtn:disabled{opacity:.4;cursor:not-allowed}
+.testpanel .log{font-family:"IBM Plex Mono",monospace;font-size:12px;background:var(--panel2);
+  border:1px solid var(--line-soft);padding:10px 12px;margin-top:10px;white-space:pre-wrap;
+  word-break:break-all;min-height:42px;line-height:1.7}
+
+/* ---------- footer / 特商法（下に小さく地味なリンク1行） ---------- */
+footer{padding:26px 0 40px}
+.foot-in{display:flex;flex-wrap:wrap;gap:18px;align-items:flex-end;justify-content:space-between}
+footer .mono{font-size:12px;color:var(--ink-dim);letter-spacing:.06em;line-height:1.9}
+details.tokusho summary{font-size:11.5px;color:var(--ink-dim);cursor:pointer;list-style:none;
+  text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--line-soft);padding:4px 0}
+details.tokusho summary::-webkit-details-marker{display:none}
+details.tokusho summary:hover{color:var(--ink)}
+.tokusho-body{margin-top:8px}
+.tokusho-body table{width:100%;max-width:640px;border-collapse:collapse;font-size:12px;line-height:1.8}
+.tokusho-body th,.tokusho-body td{border-top:1px solid var(--line-soft);padding:6px 8px 6px 0;
+  text-align:left;vertical-align:top;color:var(--ink-dim)}
+.tokusho-body th{width:34%;font-weight:700;white-space:nowrap}
+@media (max-width:700px){.tokusho-body th{white-space:normal}}
+#selftest{display:none}
+/* ---------- nav: hamburger at all widths (2026-12-24) ---------- */
+.head-in{position:relative;align-items:center}
+.menu-btn{
+  display:inline-flex;align-items:center;gap:9px;margin-left:auto;
+  background:transparent;border:1.5px solid var(--line);color:var(--ink);
+  font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.14em;
+  padding:8px 12px;min-height:44px;cursor:pointer;
+}
+.menu-btn .bars{display:inline-flex;flex-direction:column;gap:4px}
+.menu-btn .bars i{display:block;width:16px;height:2px;background:var(--ink);transition:transform .18s ease,opacity .18s ease}
+.site-head.nav-open .menu-btn .bars i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.site-head.nav-open .menu-btn .bars i:nth-child(2){opacity:0}
+.site-head.nav-open .menu-btn .bars i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+nav.main{
+  display:none;position:absolute;top:100%;right:16px;margin-left:0;
+  flex-direction:column;align-items:stretch;min-width:230px;
+  background:var(--paper);border:1.5px solid var(--line);
+  box-shadow:0 18px 40px rgba(11,28,44,.16);z-index:60;
+}
+.site-head.nav-open nav.main{display:flex}
+nav.main a{
+  border-left:none;border-bottom:1px solid var(--line-soft);
+  padding:0 16px;font-size:13px;min-height:52px;letter-spacing:.14em;
+}
+nav.main a:last-child{border-bottom:none}
+.head-clock{margin-left:12px}
+@media (max-width:700px){
+  nav.main{right:12px;left:12px;width:auto;min-width:0}
+}
+
+</style>
+</head>
+<body>
+
+<header class="site-head" id="siteHead">
+  <div class="head-in">
+    <a class="brand" href="/" aria-label="南村杞憂 トップへ">
+      <span class="eyes" aria-hidden="true"><i></i><i></i></span>
+      <b>南村杞憂</b><span>Kiyu Namura</span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="メインナビゲーション">
+      <a href="/#profile">PROFILE</a>
+      <a href="/#now">NOW</a>
+      <a href="/#/works">WORKS</a>
+      <a href="/shop/" class="cur" aria-current="page">SHOP</a>
+      <a href="/#/exhibitions">EXHIBITION</a>
+      <a href="/#/client-work">CLIENT WORK</a>
+      <a href="/#/graphic">GRAPHIC</a>
+      <a href="/#/media">MEDIA</a>
+      <a href="/#/viral">VIRAL</a>
+      <a href="/#links">LINKS</a>
+      <a href="/#contact">CONTACT</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="メニューを開く">
+      <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span aria-hidden="true">MENU</span>
+    </button>
+    
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ SHOP一覧: ミニマル2列 ============ -->
+  <div class="view active" id="view-shop">
+    <div class="wrap">
+      <div class="shop-body">
+        <div class="shophead"><span class="silk">SHOP</span><span class="cnt">1点</span></div>
+        <p class="shopdesc">南村杞憂の作品を販売しています。<br>一点物が中心です。売り切れたら終わりです。</p>
+        <div class="grid2" id="itemGrid"></div>
+        <p class="shop-note">※ 送料は地域別（80サイズ・ヤマト宅急便）。</p>
+        
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ 商品詳細: 縦長写真＋細い購入ボタン ============ -->
+  <div class="view" id="view-item">
+    <div class="wrap">
+      <div class="page-head">
+        <a class="back-link" href="#" id="backLink">← SHOPへ戻る</a>
+      </div>
+      <div class="shop-body">
+        <div class="mdt">
+          <div class="ph has-photo" id="detailPh"><img id="detailImg" src="/data/minshushugi-ihai-1.jpg" alt="民主主義の位牌"></div>
+          <div class="thumbs" id="detailThumbs" role="group" aria-label="商品写真">
+            <button type="button" class="on" data-src="/data/minshushugi-ihai-1.jpg" aria-label="写真1"><img src="/data/minshushugi-ihai-1.jpg" alt=""></button>
+            <button type="button" data-src="/data/minshushugi-ihai-2.jpg" aria-label="写真2"><img src="/data/minshushugi-ihai-2.jpg" alt=""></button>
+            <button type="button" data-src="/data/minshushugi-ihai-3.jpg" aria-label="写真3"><img src="/data/minshushugi-ihai-3.jpg" alt=""></button>
+          </div>
+          <h4>《民主主義の位牌》(2026)</h4>
+          <p class="desc">議員定数削減に反対して作った、透明アクリルの位牌。</p>
+          <div class="priceline">
+            <span class="price big">¥31,000</span>
+            <span class="note" id="shipNote">税込／送料 ¥1,230（関西）／合計 ¥32,230</span>
+            <span class="note" id="detailStatus">販売中</span>
+          </div>
+          <p class="note">在庫1点</p>
+          <p class="note"><label>お届け先
+            <select id="shipRegion" aria-label="お届け先地域">
+              <option value="kansai_chugoku_shikoku_hokuriku_chubu" data-amount="1230" selected>関西・中国・四国・北陸・中部 ¥1,230</option>
+              <option value="kanto_shinetsu_kyushu" data-amount="1350">関東・信越・九州 ¥1,350</option>
+              <option value="south_tohoku" data-amount="1480">南東北（宮城・山形・福島） ¥1,480</option>
+              <option value="north_tohoku" data-amount="1610">北東北（青森・秋田・岩手） ¥1,610</option>
+              <option value="okinawa" data-amount="2070">沖縄 ¥2,070</option>
+              <option value="hokkaido" data-amount="2200">北海道 ¥2,200</option>
+            </select></label></p>
+          <button type="button" class="buy" id="buyBtn">購入する</button>
+          <p class="note" style="margin-top:8px" id="buyNote">押すと在庫を30分仮押さえし、Stripeの決済ページへ移動します。支払いが完了した時点で在庫が確定で減ります。</p>
+        </div>
+        <p class="shop-note"><a class="back-link" href="#" id="backBtn">← SHOPへ戻る</a></p>
+        
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <div class="mono">
+      © 2026 Kiyu Namura — ALL RIGHTS RESERVED<br>
+    </div>
+    <div>
+      <details class="tokusho" id="tokusho">
+        <summary>特定商取引法に基づく表示</summary>
+        <div class="tokusho-body">
+          <table>
+            <tr><th>販売事業者</th><td>南村杞憂</td></tr>
+            <tr><th>運営責任者</th><td>木村友南</td></tr>
+            <tr><th>所在地・電話番号</th><td>請求があった場合、遅滞なく開示いたします</td></tr>
+            <tr><th>メールアドレス</th><td>kiyunamura@gmail.com</td></tr>
+            <tr><th>販売価格</th><td>各商品ページに税込価格を表示</td></tr>
+            <tr><th>商品代金以外の必要料金</th><td>送料（小物300円／80サイズの作品は地域別1,230円〜2,200円。商品ページでお届け先を選ぶと表示）</td></tr>
+            <tr><th>支払い方法</th><td>クレジットカード（Stripe決済）</td></tr>
+            <tr><th>支払い時期</th><td>ご注文時に決済</td></tr>
+            <tr><th>引渡し時期</th><td>在庫品はご注文確認後7日以内に発送。受注制作品はご注文確認後3週間以内に発送</td></tr>
+            <tr><th>返品・交換</th><td>不良品・誤送の場合のみ、到着後7日以内にご連絡いただければ交換・返金対応。お客様都合の返品はお受けしていません</td></tr>
+            <tr><th>インボイス</th><td>適格請求書発行事業者ではありません</td></tr>
+          </table>
+        </div>
+      </details>
+    </div>
+  </div>
+</footer>
+
+
+<script>
+/* 商品データ: 本商品1点。
+   写真は data/minshushugi-ihai-*.jpg。
+   本番の在庫は Cloudflare D1（backend/ 参照）。在庫はD1、決済はStripe Checkout（/api/checkout）。 */
+var ITEMS = [
+  { t:"《民主主義の位牌》(2026)", p:31000, main:true }
+];
+function yen(p){ return "¥" + Number(p).toLocaleString("ja-JP"); }
+function $(id){ return document.getElementById(id); }
+
+var HOLD_MIN = 30;
+var state = 'available'; // available | soldout（/api/stockで判定）
+var timer = null, remainSec = HOLD_MIN * 60;
+
+function statusText(){
+  return state === 'soldout' ? '完売' : '販売中';
+}
+function itemCard(it){
+  var sold = it.sold || (it.main && state === 'soldout');
+  var st = it.main ? statusText() : (it.sold ? '完売' : '販売中');
+  var photo = it.main
+    ? '<img src="/data/minshushugi-ihai-1.jpg" alt="' + it.t + '" loading="lazy">'
+    : '<span class="jp2">写真準備中</span><span class="np">NO PHOTO</span>';
+  var inner =
+      '<span class="ph' + (it.main ? ' has-photo' : '') + '">' + (sold ? '<span class="soldband">SOLD OUT</span>' : '')
+    + photo + '</span>'
+    + '<h4>' + it.t + '</h4>'
+    + '<div class="price">' + yen(it.p) + '</div>'
+    + '<div class="st"' + (it.main ? ' data-main-status' : '') + '>' + st + '</div>';
+  var el;
+  if (it.main) {
+    el = document.createElement('button');
+    el.type = 'button';
+    el.setAttribute('aria-label', it.t + ' の詳細を開く');
+    el.addEventListener('click', function(){ showView('item'); });
+  } else {
+    el = document.createElement('div');
+    el.setAttribute('aria-hidden', 'true');
+  }
+  el.className = 'mitem' + (it.dummy ? ' dummy' : '');
+  if (it.main) el.setAttribute('data-main-item', '');
+  el.innerHTML = inner;
+  return el;
+}
+function renderGrid(){
+  var box = $('itemGrid');
+  box.innerHTML = '';
+  ITEMS.forEach(function(it){ box.appendChild(itemCard(it)); });
+}
+
+function showView(v){
+  $('view-shop').classList.toggle('active', v === 'shop');
+  $('view-item').classList.toggle('active', v === 'item');
+  window.scrollTo(0, 0);
+}
+$('backLink').addEventListener('click', function(e){ e.preventDefault(); showView('shop'); });
+$('backBtn').addEventListener('click', function(e){ e.preventDefault(); showView('shop'); });
+
+
+function render(){
+  var soldout = state === 'soldout';
+  renderGrid();
+  $('detailStatus').textContent = soldout ? '完売' : '販売中';
+  var ph = $('detailPh'), band = ph.querySelector('.soldband');
+  if (soldout && !band) ph.insertAdjacentHTML('afterbegin', '<span class="soldband">SOLD OUT</span>');
+  if (!soldout && band) band.remove();
+  var buy = $('buyBtn');
+  buy.disabled = soldout;
+  buy.textContent = soldout ? 'SOLD OUT' : '購入する';
+}
+
+$('buyBtn').addEventListener('click', async function(){
+  if (state !== 'available') return;
+  var buy = $('buyBtn'); buy.disabled = true; buy.textContent = '決済ページへ移動中…';
+  try {
+    var res = await fetch('/api/checkout', { method:'POST',
+      headers:{'content-type':'application/json'},
+      body: JSON.stringify({ product_id:'minshushugi-ihai', qty:1,
+                             region: $('shipRegion').value }) });
+    var data = await res.json().catch(function(){ return {}; });
+    if (res.ok && data.url) { location.href = data.url; return; }
+    if (res.status === 409) { state = 'soldout'; render(); return; }
+    $('buyNote').textContent = '決済ページを開けませんでした（' + (data.error || res.status) + '）。時間をおいて再度お試しください。';
+  } catch(e) {
+    $('buyNote').textContent = '通信エラーが発生しました。時間をおいて再度お試しください。';
+  }
+  buy.disabled = false; buy.textContent = '購入する';
+});
+
+/* 在庫状態を実APIから反映 */
+fetch('/api/stock?product_id=minshushugi-ihai')
+  .then(function(r){ return r.json(); })
+  .then(function(d){ if (d && d.sold_out) { state = 'soldout'; render(); } })
+  .catch(function(){});
+
+/* 詳細写真サムネイル切替（切らず全体表示） */
+document.querySelectorAll('#detailThumbs button').forEach(function(b){
+  b.addEventListener('click', function(){
+    $('detailImg').src = b.getAttribute('data-src');
+    document.querySelectorAll('#detailThumbs button').forEach(function(x){ x.classList.toggle('on', x === b); });
+  });
+});
+
+/* ヘッダーのメニュー開閉（公式サイトと同じ挙動） */
+$('menuBtn').addEventListener('click', function(){
+  var open = $('siteHead').classList.toggle('nav-open');
+  this.setAttribute('aria-expanded', open ? 'true' : 'false');
+  this.setAttribute('aria-label', open ? 'メニューを閉じる' : 'メニューを開く');
+});
+
+/* スクリーンショット確認用: ?view=item / ?state=held|soldout / ?tokusho=open */
+var params = new URLSearchParams(location.search);
+render();
+if (params.get('view') === 'item') showView('item');
+if (params.get('thanks') === '1') {
+  showView('item');
+  $('buyNote').textContent = 'ご注文ありがとうございました。決済が完了しました。発送まで今しばらくお待ちください。';
+}
+if (params.get('tokusho') === 'open') $('tokusho').open = true;
+
+/* 送料: お届け先地域で変わる（80サイズ・ヤマト宅急便、関西発） */
+var shipSel = $('shipRegion');
+if (shipSel) shipSel.addEventListener('change', function(){
+  var s = Number(shipSel.options[shipSel.selectedIndex].getAttribute('data-amount'));
+  var name = shipSel.options[shipSel.selectedIndex].text.split(' ¥')[0];
+  $('shipNote').textContent = '税込／送料 ' + yen(s) + '（' + name + '）／合計 ' + yen(31000 + s);
+});
+
+</script>
+</body>
+</html>
