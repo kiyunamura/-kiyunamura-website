@@ -440,7 +440,7 @@ WS_FLYERS: buildWsFlyers(dwJ),
 SOLO_VISUALS: buildSoloVisuals(exJ, visuals)
 };
 var s = document.createElement("script");
-s.src = "assets/app.js?v=20261224b";
+s.src = "assets/app.js?v=20261224c";
 document.body.appendChild(s);
 }).catch(function (err) {
 console.error("data load failed", err);
