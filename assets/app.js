@@ -1546,6 +1546,20 @@
     if(h==="#/graphic"){ showView("view-graphic"); window.scrollTo(0,0); return; }
     if(h==="#/media"){ showView("view-media"); window.scrollTo(0,0); return; }
     if(h==="#/viral"){ showView("view-viral"); window.scrollTo(0,0); return; }
+    /* Dedicated work-request URL (#contact-work, also reached via the
+       /contact-work redirect): home view, CONTACT section, form in
+       work mode. Plain #contact opens the same section in normal
+       mode. setMode lives in the contact-form block below, which
+       runs after this router's first pass, so on initial load that
+       block applies the mode from the hash itself; here we only
+       call it when it already exists (later navigations). The CTA
+       buttons link to #contact-work, so they route through here. */
+    if(h==="#contact-work"||h==="#contact"){
+      showView("view-home");
+      if(window.__setContactMode) window.__setContactMode(h==="#contact-work");
+      var tc=document.getElementById("contact");
+      if(tc){ setTimeout(function(){ tc.scrollIntoView(); },30); return; }
+    }
     /* in-page anchors whose target lives inside a view (e.g. the
        GRAPHIC section index chips, #gd-01…#gd-05): show that view and
        scroll to the target instead of falling back to the home view. */
@@ -1692,6 +1706,11 @@
     if(subject) subject.value=work?"【お仕事のご依頼】公式サイトから":"【お問い合わせ】公式サイトから";
     if(formType) formType.value=work?"お仕事のご依頼":"通常のお問い合わせ";
   }
+  /* Let the router switch modes on #contact / #contact-work
+     navigation, and apply the mode for the initial page load
+     (the router's first pass ran before this block). */
+  window.__setContactMode=setMode;
+  if(location.hash==="#contact-work") setMode(true);
   if(tNormal) tNormal.addEventListener("click",function(){ setMode(false); });
   if(tWork) tWork.addEventListener("click",function(){ setMode(true); });
   /* CTA buttons on CLIENT WORK / GRAPHIC pages open the work form */
