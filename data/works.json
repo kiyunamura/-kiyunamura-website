@@ -2,7 +2,7 @@
   "version": 2,
   "note": "作品アーカイブ v2（2026-12-03構築）。BASE全商品クロール（289件取得）＋tagboat 49点＋ポートフォリオ2025（9点）＋CAMPFIREリターン作品3点をタイトル正規化で統合。BASE作品タイトルの《題名》(年)表記から年を抽出。不明な項目はnull（捏造なし）。imagesは出典ページで確認できた画像URL。photo_candidatesはXアーカイブの本人の投稿写真のうちツイート文に作品名が明記されたもので、未確定候補として分離してある。 2026-12-03重複監査：404位牌のカラーバリエーション2件を1件に統合、お気持ちソックスの再出品2件を1件に統合（委託商品3件は別途 work-history へ移動済み）。",
   "generated_at": "2026-12-03",
-  "count": 289,
+  "count": 290,
   "works": [
     {
       "id": 282,
@@ -12467,6 +12467,42 @@
       "note": "2026-12-24追加（本人の指示）。X初出2026-12-24 0:20。価格¥31,000。SHOPは非公開テスト中のため購入リンクなし、価格表示のみ。画像はX投稿の実物写真3枚。",
       "sort_date": "2026-12-24",
       "sort_date_basis": "tweet_url"
+    },
+    {
+      "id": 293,
+      "title": "HOTELインターネット ルームキー",
+      "year": 2026,
+      "description": "性の6時間をインターネットでお過ごしの皆様へ、お部屋をご用意いたしました。「HOTELインターネット」のルームキーを作りました。403号室 Forbidden（クリア）／417号室 Expectation Failed（ピンク）／503号室 Service Unavailable（ブルー）。全室お一人様でご利用いただけます。",
+      "material": "アクリル",
+      "size": null,
+      "price": 2970,
+      "sold_out": false,
+      "images": [
+        "data/hotel-internet-1.jpg",
+        "data/hotel-internet-2.jpg",
+        "data/hotel-internet-3.jpg"
+      ],
+      "sources": [],
+      "source": null,
+      "source_url": null,
+      "tweet_url": null,
+      "base_item_id": null,
+      "tagboat_product_id": null,
+      "tagboat_url": null,
+      "campfire_url": null,
+      "series": null,
+      "photo_candidates": [],
+      "form": "グッズ",
+      "title_en": "HOTEL Internet Room Key",
+      "title_zh": "HOTEL互联网房卡钥匙",
+      "description_en": "For those spending the six hours of sex on the internet, we have prepared a room for you. Room keys for \"HOTEL Internet\": Room 403 Forbidden (clear) / Room 417 Expectation Failed (pink) / Room 503 Service Unavailable (blue). All rooms are for single occupancy.",
+      "description_zh": "为在互联网上度过性之六小时的各位，我们准备了房间。制作了「HOTEL互联网」的房卡钥匙。403号房 Forbidden（透明）／417号房 Expectation Failed（粉色）／503号房 Service Unavailable（蓝色）。所有房间均为单人入住。",
+      "material_en": "Acrylic",
+      "material_zh": "亚克力",
+      "shop_url": "/shop/293/",
+      "note": "2026-12-24追加（本人の指示）。価格¥2,970、送料¥300（クリックポスト／ネコポス）。サイト内SHOP（/shop/293/）で販売、号室プルダウンで種類選択、各在庫10点。画像は本人提供の実物写真3枚。",
+      "sort_date": "2026-12-24",
+      "sort_date_basis": "manual"
     }
   ]
 }

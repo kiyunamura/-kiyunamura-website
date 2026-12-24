@@ -30,7 +30,7 @@ if (n &&!seen[n]) { seen[n] = 1; out.push(n);}
 return out;
 }
 function fetchJson(path) {
-return fetch(path).then(function (r) {
+return fetch(path, {cache: "no-cache"}).then(function (r) {
 if (!r.ok) throw new Error(path + ": " + r.status);
 return r.json();
 });
@@ -440,7 +440,7 @@ WS_FLYERS: buildWsFlyers(dwJ),
 SOLO_VISUALS: buildSoloVisuals(exJ, visuals)
 };
 var s = document.createElement("script");
-s.src = "assets/app.js";
+s.src = "assets/app.js?v=20261224b";
 document.body.appendChild(s);
 }).catch(function (err) {
 console.error("data load failed", err);
