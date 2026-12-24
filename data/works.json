@@ -2,7 +2,7 @@
   "version": 2,
   "note": "作品アーカイブ v2（2026-12-03構築）。BASE全商品クロール（289件取得）＋tagboat 49点＋ポートフォリオ2025（9点）＋CAMPFIREリターン作品3点をタイトル正規化で統合。BASE作品タイトルの《題名》(年)表記から年を抽出。不明な項目はnull（捏造なし）。imagesは出典ページで確認できた画像URL。photo_candidatesはXアーカイブの本人の投稿写真のうちツイート文に作品名が明記されたもので、未確定候補として分離してある。 2026-12-03重複監査：404位牌のカラーバリエーション2件を1件に統合、お気持ちソックスの再出品2件を1件に統合（委託商品3件は別途 work-history へ移動済み）。",
   "generated_at": "2026-12-03",
-  "count": 288,
+  "count": 289,
   "works": [
     {
       "id": 282,
@@ -12432,6 +12432,41 @@
       "note": "2026-12-18追加（本人の指示）。個展「kiyunamura_kyt.zip」作品リストよりサルベージ。価格は同リストの税込価格、画像は同リストPDFから抽出。",
       "sort_date": "2022-09-25",
       "sort_date_basis": "id_estimate"
+    },
+    {
+      "id": 292,
+      "title": "民主主義の位牌",
+      "year": 2026,
+      "description": "議員定数削減に反対して作った、透明アクリルの位牌。",
+      "material": "アクリル",
+      "size": null,
+      "price": 31000,
+      "sold_out": false,
+      "images": [
+        "data/minshushugi-ihai-1.jpg",
+        "data/minshushugi-ihai-2.jpg",
+        "data/minshushugi-ihai-3.jpg"
+      ],
+      "sources": [],
+      "source": null,
+      "source_url": null,
+      "tweet_url": "https://x.com/kiyunamura/status/2135757541753938251",
+      "base_item_id": null,
+      "tagboat_product_id": null,
+      "tagboat_url": null,
+      "campfire_url": null,
+      "series": null,
+      "photo_candidates": [],
+      "form": "作品",
+      "title_en": "Memorial Tablet for Democracy",
+      "title_zh": "民主主义牌位",
+      "description_en": "A transparent acrylic memorial tablet made in opposition to the reduction of Diet seats.",
+      "description_zh": "为反对削减国会议席而制作的透明亚克力牌位。",
+      "material_en": "Acrylic",
+      "material_zh": "亚克力",
+      "note": "2026-12-24追加（本人の指示）。X初出2026-12-24 0:20。価格¥31,000。SHOPは非公開テスト中のため購入リンクなし、価格表示のみ。画像はX投稿の実物写真3枚。",
+      "sort_date": "2026-12-24",
+      "sort_date_basis": "tweet_url"
     }
   ]
 }
