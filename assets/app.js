@@ -504,8 +504,21 @@
   function srcList(w){ return (w.src||[]).map(srcLabel).join(" / "); }
   function yearLabel(w){ return w.y ? String(w.y) : T("year_unknown"); }
 
+  /* NEW badge: shown for one month from the work's sort_date
+     (the date it was released / first appeared), then gone. */
+  function isNewWork(w){
+    if(!w.sd) return false;
+    var m=String(w.sd).match(/^(\d{4})-(\d{2})-(\d{2})$/);
+    if(!m) return false;
+    var released=new Date(+m[1],+m[2]-1,+m[3]);
+    var today=new Date(); today.setHours(0,0,0,0);
+    var cutoff=new Date(today); cutoff.setMonth(cutoff.getMonth()-1);
+    return released>=cutoff && released<=today;
+  }
+  function newBadge(w){ return isNewWork(w)?'<span class="new">NEW</span>':''; }
+
   /* works: card factory (click = open the work's detail page) */
-  function workCard(w){
+  function workCard(w,opts){
     var card=document.createElement("button");
     card.type="button";
     card.className="work";
@@ -513,19 +526,23 @@
     var head;
     if(w.im && w.im.length){
       head='<span class="ph"><img src="'+w.im[0]+'" alt="'+esc(Tf("work_photo_of", {t: DT(w)}))+'" loading="lazy" decoding="async">'
+        +newBadge(w)
         +(w.so===1?'<span class="sold">SOLD OUT</span>':'')
         +'</span>';
     }else{
       head='<span class="ph pending"><span class="pending-in"><span class="pending-tt">'+esc(T("photo_prep"))+'</span>'
         +'<span class="mono">NO PHOTO — IMAGE IN PREPARATION</span></span>'
+        +newBadge(w)
         +(w.so===1?'<span class="sold">SOLD OUT</span>':'')
         +'</span>';
     }
-    var meta=(w.col?'<span class="coltag">'+esc(T("collab"))+(w.colby?' × '+esc(colbyLabel(w.colby)):'')+'</span><br>':'')
-      +'<b>'+yearLabel(w)+'</b>'+(w.form?' <span class="formtag">'+esc(formLabel(w.form))+'</span>':'')
+    var meta=(opts&&opts.recent&&w.sd)
+      ? '<b>'+esc(String(w.sd).replace(/-/g,"."))+'</b>'
+      : (w.col?'<span class="coltag">'+esc(T("collab"))+(w.colby?' × '+esc(colbyLabel(w.colby)):'')+'</span><br>':'')
+      +((opts&&opts.recent&&w.sd)?'':'<b>'+yearLabel(w)+'</b>'+(w.form?' <span class="formtag">'+esc(formLabel(w.form))+'</span>':'')
       +(w.pl?'<br>'+esc(w.pl):(w.p!=null?'<br>'+yen(w.p)+(w.so===1?'（SOLD OUT）':(w.so===0?T("on_sale"):'')):''))
       +(w.m?'<br>'+esc(w.m):'')
-      +(w.vars&&w.vars.length?'<br>'+Tf("vars_meta", {n: w.vars.length}):'');
+      +(w.vars&&w.vars.length?'<br>'+Tf("vars_meta", {n: w.vars.length}):''));
     card.innerHTML=head+'<span class="cap"><h3>'+esc(DT(w))+'</h3><span class="meta">'+meta+'</span></span>';
     card.addEventListener("click",function(){ go("#/work/"+w.id); });
     return card;
@@ -544,6 +561,18 @@
     WORKS_ALL.forEach(function(w){ if(picked.length<8 && w.im && picked.indexOf(w)<0) picked.push(w); });
   }
   picked.slice(0,8).forEach(function(w){ homeGrid.appendChild(workCard(w)); });
+
+  /* INFO: recent works, newest first by sort_date (ties: larger id first) */
+  var recentGrid=document.getElementById("recentGrid");
+  if(recentGrid){
+    WORKS_ALL.filter(function(w){ return !!w.sd; })
+      .sort(function(a,b){
+        if(a.sd!==b.sd) return a.sd<b.sd?1:-1;
+        return (parseInt(b.id,10)||0)-(parseInt(a.id,10)||0);
+      })
+      .slice(0,4)
+      .forEach(function(w){ recentGrid.appendChild(workCard(w,{recent:true})); });
+  }
 
   /* archive page: year + form + kind filters + search + full grid (263 entries) */
   var curYear="all", curForm="all", curKind="all", curQuery="";
@@ -1372,7 +1401,7 @@
       actions+='<a class="btn primary" href="'+w.yt+'" target="_blank" rel="noopener">'+esc(T("btn_youtube"))+'</a>';
     }
     if(w.ln){
-      w.ln.forEach(function(l,i){ actions+='<a class="btn'+((i===0 && l[2]!==0)?' primary':'')+'" href="'+l[1]+'" target="_blank" rel="noopener">'+esc(l[0])+'</a>'; });
+      w.ln.forEach(function(l,i){ var ext = l[1].charAt(0)!=="/"; actions+='<a class="btn'+((i===0 && l[2]!==0)?' primary':'')+'" href="'+l[1]+'"'+(ext?' target="_blank" rel="noopener"':'')+'>'+esc(l[0])+'</a>'; });
     }
     if(w.so===0){
       if(w.u && (w.src||[]).indexOf("base")>=0) actions+='<a class="btn primary" href="'+w.u+'" target="_blank" rel="noopener">'+esc(T("btn_base"))+'</a>';
