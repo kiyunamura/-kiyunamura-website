@@ -577,9 +577,10 @@
   }
 
   /* archive page: year + form + kind filters + search + full grid (263 entries) */
-  var curYear="all", curForm="all", curKind="all", curQuery="";
+  var curYear="all", curForm="all", curSale="all", curKind="all", curQuery="";
   var yearSel=document.getElementById("arcYear");
   var formSel=document.getElementById("arcForm");
+  var saleSel=document.getElementById("arcSale");
   var kindSel=document.getElementById("arcKind");
   var arcGrid=document.getElementById("arcGrid");
   var arcCount=document.getElementById("arcCount");
@@ -588,9 +589,10 @@
     var list=WORKS_ALL.filter(function(w){
       var okY = curYear==="all" || (curYear==="unknown" ? !w.y : String(w.y)===curYear);
       var okF = curForm==="all" || w.form===curForm;
+      var okS = curSale==="all" || (curSale==="sale" ? w.so===0 : w.so===1);
       var okK = curKind==="all" || (curKind==="collab" && !!w.col);
       var okQ = !curQuery || (w.t+" "+DT(w)+" "+(w.m||"")+" "+(w.s||"")+" "+(w.colby||"")+" "+yearLabel(w)+" "+(w.form||"")+" "+(w.vars?w.vars.map(function(v){return v.n+" "+(v.nj||"");}).join(" "):"")).toLowerCase().indexOf(curQuery)>=0;
-      return okY&&okF&&okK&&okQ;
+      return okY&&okF&&okS&&okK&&okQ;
     });
     /* default order (2026-12-20): newest first by each work's
        sort_date (data/*.json) — the best-estimate date the work
@@ -651,6 +653,7 @@
   }
   if(yearSel) yearSel.addEventListener("change",function(e){ curYear=e.target.value; renderArc(); });
   if(formSel) formSel.addEventListener("change",function(e){ curForm=e.target.value; renderArc(); });
+  if(saleSel) saleSel.addEventListener("change",function(e){ curSale=e.target.value; renderArc(); });
   if(kindSel) kindSel.addEventListener("change",function(e){ curKind=e.target.value; renderArc(); });
   document.getElementById("arcSearch").addEventListener("input",function(e){
     curQuery=e.target.value.trim().toLowerCase(); renderArc();
