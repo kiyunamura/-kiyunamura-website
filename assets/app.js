@@ -589,7 +589,7 @@
     var list=WORKS_ALL.filter(function(w){
       var okY = curYear==="all" || (curYear==="unknown" ? !w.y : String(w.y)===curYear);
       var okF = curForm==="all" || w.form===curForm;
-      var okS = curSale==="all" || (curSale==="sale" ? w.so===0 : w.so===1);
+      var okS = curSale==="all" || (curSale==="sale" ? w.so===0 : curSale==="sold" ? w.so===1 : !!(w.pl&&w.pl.ja==="応相談"));
       var okK = curKind==="all" || (curKind==="collab" && !!w.col);
       var okQ = !curQuery || (w.t+" "+DT(w)+" "+(w.m||"")+" "+(w.s||"")+" "+(w.colby||"")+" "+yearLabel(w)+" "+(w.form||"")+" "+(w.vars?w.vars.map(function(v){return v.n+" "+(v.nj||"");}).join(" "):"")).toLowerCase().indexOf(curQuery)>=0;
       return okY&&okF&&okS&&okK&&okQ;
