@@ -19,9 +19,24 @@ function saleStartLabel(ts) {
   return m.month + '月' + m.day + '日 ' + m.hour + ':' + m.minute + ' 販売開始';
 }
 
+/* 値引きセール表示: 通常価格（取り消し線）＋セール価格＋SALE（％OFFは出さない、うるさくしない） */
+function priceHtml(regular, sale) {
+  if (sale && sale.active) {
+    return '<span class="reg">' + yen(regular) + '</span>' + yen(sale.price)
+      + '<span class="sale-tag">SALE</span>';
+  }
+  return yen(regular);
+}
+function saleOf(list) {
+  var act = list.filter(function (x) { return x.sale_active; });
+  if (!act.length) return null;
+  return { active: true, price: Math.min.apply(null, act.map(function (x) { return x.sale_price_jpy; })) };
+}
+
 var state = 'available'; // available | held | soldout（メイン商品）
 var mainAvailable = 1;
 var mainSaleStartAt = null;
+var mainSale = null; // {active, price} セール中のみ
 
 function statusText() {
   if (notOnSale(mainSaleStartAt)) return saleStartLabel(mainSaleStartAt);
@@ -38,7 +53,7 @@ function itemCard(it) {
   el.addEventListener('click', function () { location.href = it.href; });
   el.innerHTML = '<span class="ph has-photo">' + (sold ? '<span class="soldband">SOLD OUT</span>' : (held ? '<span class="soldband">購入手続き中</span>' : ''))
     + '<img src="' + it.photo + '" alt="' + it.t.replace(/"/g, '&quot;') + '" loading="lazy"></span>'
-    + '<h4>' + it.t + '</h4><div class="price">' + (it.priceLabel || yen(it.p)) + '</div><div class="st">' + st + '</div>';
+    + '<h4>' + it.t + '</h4><div class="price">' + (it.priceLabel || priceHtml(it.p, it.sale)) + '</div><div class="st">' + st + '</div>';
   return el;
 }
 function renderGrid() {
@@ -49,6 +64,10 @@ function renderGrid() {
 }
 function renderDetail() {
   if (!MAIN) return;
+  var priceEl = document.querySelector('.priceline .price.big');
+  if (priceEl) priceEl.innerHTML = priceHtml(MAIN.price, mainSale);
+  var sn = $('shipNote');
+  if (sn) sn.textContent = sn.textContent.replace(/合計 ¥[\d,]+/, '合計 ' + yen(effPrice() + shippingAmount()));
   var ds = $('detailStatus');
   if (ds) ds.textContent = statusText();
   var ph = $('detailPh');
@@ -87,6 +106,7 @@ function refreshStock() {
         it.available = list.reduce(function (s, x) { return s + Math.max(0, x.available); }, 0);
         it.state = list.every(function (x) { return x.sold_out; }) ? 'soldout'
           : (it.available <= 0 && list.some(function (x) { return x.held; }) ? 'held' : 'available');
+        it.sale = saleOf(list);
         var future = list.filter(function (x) { return notOnSale(x.sale_start_at); });
         it.saleStartAt = (future.length === list.length)
           ? Math.min.apply(null, future.map(function (x) { return x.sale_start_at; })) : null;
@@ -96,6 +116,7 @@ function refreshStock() {
         state = m.sold_out ? 'soldout' : (m.held ? 'held' : 'available');
         mainAvailable = Math.max(0, m.available);
         mainSaleStartAt = m.sale_start_at || null;
+        mainSale = m.sale_active ? { active: true, price: m.sale_price_jpy } : null;
       }
       render();
     })
@@ -109,6 +130,7 @@ function shippingAmount() {
   }
   return Number(MAIN.shipping);
 }
+function effPrice() { return mainSale ? mainSale.price : MAIN.price; }
 function confirmText() {
   var s = shippingAmount();
   var regionName = '';
@@ -116,7 +138,7 @@ function confirmText() {
     var sel = $('shipRegion');
     regionName = '／' + sel.options[sel.selectedIndex].text.split(' ¥')[0];
   }
-  return MAIN.title + '\n合計 ' + yen(MAIN.price + s) + '（税込・送料 ' + yen(s) + regionName + '）\n「決済へ進む」を押すと、30分間在庫を押さえてStripeの決済ページへ移動します。';
+  return MAIN.title + '\n合計 ' + yen(effPrice() + s) + '（税込・送料 ' + yen(s) + regionName + '）\n「決済へ進む」を押すと、30分間在庫を押さえてStripeの決済ページへ移動します。';
 }
 
 if (MAIN) {
@@ -170,7 +192,7 @@ if (MAIN) {
   if (shipSel) shipSel.addEventListener('change', function () {
     var s = shippingAmount();
     var name = shipSel.options[shipSel.selectedIndex].text.split(' ¥')[0];
-    $('shipNote').textContent = '税込／送料 ' + yen(s) + '（' + name + '）／合計 ' + yen(MAIN.price + s);
+    $('shipNote').textContent = '税込／送料 ' + yen(s) + '（' + name + '）／合計 ' + yen(effPrice() + s);
     if (!$('buyConfirm').hidden) $('buyConfirmText').textContent = confirmText();
   });
   /* 詳細写真サムネイル切替（切らず全体表示） */

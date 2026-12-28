@@ -32,15 +32,46 @@ export function shippingForRegion(region, size = 80) {
   return v;
 }
 
+
+// 値引きセール判定（2026-12-28追加）。sale_start_at は「販売開始日時」なので、
+// セール期間は sale_period_start_at / sale_period_end_at（epoch秒）で持つ。
+// セール価格が通常価格未満で、期間内（開始・終了どちらかNULLなら無期限側）なら有効。
+export function saleState(product, now) {
+  const regular = product.price_jpy;
+  const salePrice = product.sale_price_jpy;
+  const startsAt = product.sale_period_start_at ?? null;
+  const endsAt = product.sale_period_end_at ?? null;
+  const active = Number.isInteger(salePrice) && salePrice > 0 && salePrice < regular
+    && (!startsAt || now >= startsAt) && (!endsAt || now < endsAt);
+  return {
+    active,
+    regular_price_jpy: regular,
+    sale_price_jpy: active ? salePrice : null,
+    effective_price_jpy: active ? salePrice : regular,
+    percent_off: active ? Math.round((1 - salePrice / regular) * 100) : null,
+    sale_period_start_at: startsAt,
+    sale_period_end_at: endsAt,
+  };
+}
+
 // Checkoutセッション作成パラメータ（application/x-www-form-urlencoded 用の平坦なキー）
 // 送料は固定額レートとして付け、配送先住所（日本国内）を収集する。
 export function buildCheckoutParams({ priceId, qty = 1, shippingJpy = 300,
                                       reservationId, productTitle, variant,
                                       successUrl, cancelUrl, expiresAt,
-                                      noShipping = false }) {
+                                      noShipping = false, salePriceJpy = null }) {
+  // セール中は既存price（通常価格）を使わず、セール価格でprice_dataを動的に作る。
+  const lineItem = salePriceJpy
+    ? {
+        'line_items[0][price_data][currency]': 'jpy',
+        'line_items[0][price_data][unit_amount]': String(salePriceJpy),
+        'line_items[0][price_data][product_data][name]':
+          (productTitle || '商品') + (variant ? ' ' + variant : ''),
+      }
+    : { 'line_items[0][price]': priceId };
   return {
     mode: 'payment',
-    'line_items[0][price]': priceId,
+    ...lineItem,
     'line_items[0][quantity]': String(qty),
     // tip等の物が届かない商品は住所収集・送料なし
     ...(noShipping ? {} : {
@@ -55,6 +86,8 @@ export function buildCheckoutParams({ priceId, qty = 1, shippingJpy = 300,
     'payment_intent_data[metadata][reservation_id]': reservationId,
     ...(productTitle ? { 'metadata[product_title]': productTitle,
                          'payment_intent_data[metadata][product_title]': productTitle } : {}),
+    ...(salePriceJpy ? { 'metadata[sale_price_jpy]': String(salePriceJpy),
+                         'payment_intent_data[metadata][sale_price_jpy]': String(salePriceJpy) } : {}),
     ...(variant ? { 'metadata[variant]': variant,
                     'payment_intent_data[metadata][variant]': variant,
                     'custom_text[submit][message]': 'ご注文の種類: ' + variant } : {}),

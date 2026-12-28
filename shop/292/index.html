@@ -256,6 +256,9 @@ nav.main a:last-child{border-bottom:none}
 .mdt select:hover{border-color:var(--ink-dim)}
 .mdt select:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 .mdt select:disabled{color:var(--ink-dim);cursor:not-allowed}
+.price .reg{text-decoration:line-through;opacity:.55;margin-right:6px}
+.price .sale-tag{font-size:10px;letter-spacing:.12em;border:1px solid currentColor;padding:1px 5px;margin-left:7px;vertical-align:2px}
+.priceline .big .reg{font-size:14px}
 </style>
 </head>
 <body>
@@ -392,6 +395,17 @@ var ITEMS = [
   { t:"tip", p:500, priceLabel:"¥500〜", href:"/shop/tip/", photo:"/data/portrait.jpg", tip:true, available:999999 }
 ];
 function yen(p){ return "¥" + Number(p).toLocaleString("ja-JP"); }
+/* 値引きセール表示（2026-12-28）: 通常価格（取り消し線）＋セール価格＋SALE */
+function priceHtml(regular, sale){
+  if (sale && sale.active) return '<span class="reg">' + yen(regular) + '</span>' + yen(sale.price) + '<span class="sale-tag">SALE</span>';
+  return yen(regular);
+}
+function saleOfDs(ds){
+  var act = ds.filter(function(d){ return d.sale_active; });
+  if (!act.length) return null;
+  return { active:true, price: Math.min.apply(null, act.map(function(d){ return d.sale_price_jpy; })) };
+}
+
 function stockLabel(n){ return n <= 1 ? '1点のみ' : (n <= 3 ? '残りわずか' : '在庫あり'); }
 /* 販売開始日時（sale_start_at: epoch秒、NULLなら即販売中）。表示は日本時間。 */
 function notOnSale(ts){ return !!ts && Date.now() < ts * 1000; }
@@ -435,7 +449,7 @@ function itemCard(it){
       '<span class="ph' + ((it.main || it.photo) ? ' has-photo' : '') + '">' + (sold ? '<span class="soldband">SOLD OUT</span>' : (held ? '<span class="soldband">購入手続き中</span>' : ''))
     + photo + '</span>'
     + '<h4>' + it.t + '</h4>'
-    + '<div class="price">' + yen(it.p) + '</div>'
+    + '<div class="price">' + (it.priceLabel || priceHtml(it.p, it.sale)) + '</div>'
     + '<div class="st"' + (it.main ? ' data-main-status' : '') + '>' + st + '</div>';
   var el;
   if (it.main || it.href) {
@@ -485,11 +499,20 @@ function render(){
     : (soldout ? 'SOLD OUT' : (held ? '購入手続き中' : '購入する'));
 }
 
+var effPrice = 31000, mainSale = null;
+function applySale(d){
+  effPrice = d.effective_price_jpy || 31000;
+  mainSale = d.sale_active ? { active:true, price:d.sale_price_jpy } : null;
+  document.querySelector('.priceline .price.big').innerHTML = priceHtml(31000, mainSale);
+  ITEMS.forEach(function(it){ if (it.main) it.sale = mainSale; }); renderGrid();
+  var sel = $('shipRegion'); var s = Number(sel.options[sel.selectedIndex].getAttribute('data-amount'));
+  $('shipNote').textContent = '税込／送料 ' + yen(s) + '（' + $('shipRegion').options[$('shipRegion').selectedIndex].text.split(' ¥')[0] + '）／合計 ' + yen(effPrice + s);
+}
 function confirmText(){
   var sel = $('shipRegion');
   var s = Number(sel.options[sel.selectedIndex].getAttribute('data-amount'));
   var regionName = sel.options[sel.selectedIndex].text.split(' ¥')[0];
-  return '《民主主義の位牌》(2026)\n合計 ' + yen(31000 + s) + '（税込・送料 ' + yen(s) + '／' + regionName + '）\n「決済へ進む」を押すと、30分間在庫を押さえてStripeの決済ページへ移動します。';
+  return '《民主主義の位牌》(2026)\n合計 ' + yen(effPrice + s) + '（税込・送料 ' + yen(s) + '／' + regionName + '）\n「決済へ進む」を押すと、30分間在庫を押さえてStripeの決済ページへ移動します。';
 }
 $('buyBtn').addEventListener('click', function(){
   if (state !== 'available' || notOnSale(mainSaleStartAt)) return;
@@ -557,6 +580,7 @@ function refreshItemStocks(){
       var future = ds.filter(function(d){ return notOnSale(d.sale_start_at); });
       it.saleStartAt = (future.length === ds.length)
         ? Math.min.apply(null, future.map(function(d){ return d.sale_start_at; })) : null;
+      it.sale = saleOfDs(ds);
       scheduleSaleRefresh('item:' + ids.join(','), it.saleStartAt, refreshItemStocks);
       renderGrid();
     });
@@ -572,6 +596,7 @@ function refreshStock(){
       state = d.sold_out ? 'soldout' : (d.held ? 'held' : 'available');
       mainAvailable = Math.max(0, d.available);
       mainSaleStartAt = d.sale_start_at || null;
+      applySale(d);
       scheduleSaleRefresh('main', mainSaleStartAt, refreshStock);
       render();
     })
@@ -624,7 +649,7 @@ var shipSel = $('shipRegion');
 if (shipSel) shipSel.addEventListener('change', function(){
   var s = Number(shipSel.options[shipSel.selectedIndex].getAttribute('data-amount'));
   var name = shipSel.options[shipSel.selectedIndex].text.split(' ¥')[0];
-  $('shipNote').textContent = '税込／送料 ' + yen(s) + '（' + name + '）／合計 ' + yen(31000 + s);
+  $('shipNote').textContent = '税込／送料 ' + yen(s) + '（' + name + '）／合計 ' + yen(effPrice + s);
   if (!$('buyConfirm').hidden) $('buyConfirmText').textContent = confirmText();
 });
 

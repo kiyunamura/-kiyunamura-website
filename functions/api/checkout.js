@@ -10,7 +10,7 @@
 //   DB                 … D1データベース
 import { HOLD_SECONDS, SQL_AVAILABLE, SQL_RESERVE, SQL_ATTACH_SESSION,
          SQL_RELEASE, SQL_EXPIRE_SWEEP } from '../lib/sql.mjs';
-import { buildCheckoutParams, shippingForRegion, SHIPPING_SIZE_BY_WORK } from '../lib/stripe.mjs';
+import { buildCheckoutParams, shippingForRegion, SHIPPING_SIZE_BY_WORK, saleState } from '../lib/stripe.mjs';
 
 const json = (obj, status = 200) =>
   new Response(JSON.stringify(obj), {
@@ -55,12 +55,15 @@ export async function onRequestPost({ request, env }) {
     return json({ error: soldOut ? 'sold_out' : 'held', sold_out: soldOut, held: !soldOut }, 409);
   }
 
+  // 値引きセール中はセール価格で決済（サーバー側で期間判定、表示と一致させる）
+  const sale = saleState(product, now);
   const origin = env.SITE_ORIGIN || new URL(request.url).origin;
   const params = buildCheckoutParams({
     priceId: product.stripe_price_id,
     qty,
     shippingJpy,
     noShipping: product.work_id === 'tip',
+    salePriceJpy: sale.active ? sale.sale_price_jpy : null,
     reservationId,
     productTitle: product.title,
     variant: variant || undefined,

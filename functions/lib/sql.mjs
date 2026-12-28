@@ -11,7 +11,8 @@ SELECT p.stock_total - p.stock_sold - COALESCE((
          WHERE r.product_id = p.id AND r.status = 'held' AND r.expires_at > ?
        ), 0) AS available,
        p.stock_total, p.stock_sold, p.price_jpy, p.shipping_jpy,
-       p.stripe_price_id, p.title, p.active, p.work_id, p.sale_start_at
+       p.stripe_price_id, p.title, p.active, p.work_id, p.sale_start_at,
+       p.sale_price_jpy, p.sale_period_start_at, p.sale_period_end_at
 FROM products p WHERE p.id = ?`;
 
 // 仮押さえを作成する。在庫が足りる場合だけ INSERT される（単一文なので原子的）。

@@ -232,3 +232,7 @@ nav.main a:last-child{border-bottom:none}
 .mdt select:hover{border-color:var(--ink-dim)}
 .mdt select:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 .mdt select:disabled{color:var(--ink-dim);cursor:not-allowed}
+/* 値引きセール表示（2026-12-28）: 通常価格に取り消し線＋セール価格＋SALE */
+.price .reg{text-decoration:line-through;opacity:.55;margin-right:6px}
+.price .sale-tag{font-size:10px;letter-spacing:.12em;border:1px solid currentColor;padding:1px 5px;margin-left:7px;vertical-align:2px}
+.priceline .big .reg{font-size:14px}

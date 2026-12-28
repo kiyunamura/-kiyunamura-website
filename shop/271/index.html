@@ -256,6 +256,9 @@ nav.main a:last-child{border-bottom:none}
 .mdt select:hover{border-color:var(--ink-dim)}
 .mdt select:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 .mdt select:disabled{color:var(--ink-dim);cursor:not-allowed}
+.price .reg{text-decoration:line-through;opacity:.55;margin-right:6px}
+.price .sale-tag{font-size:10px;letter-spacing:.12em;border:1px solid currentColor;padding:1px 5px;margin-left:7px;vertical-align:2px}
+.priceline .big .reg{font-size:14px}
 </style>
 </head>
 <body>
@@ -385,6 +388,17 @@ var state = 'available';
 var available = 1;
 var saleStartAt = null;
 function yen(p){ return "¥" + Number(p).toLocaleString("ja-JP"); }
+/* 値引きセール表示（2026-12-28）: 通常価格（取り消し線）＋セール価格＋SALE */
+function priceHtml(regular, sale){
+  if (sale && sale.active) return '<span class="reg">' + yen(regular) + '</span>' + yen(sale.price) + '<span class="sale-tag">SALE</span>';
+  return yen(regular);
+}
+function saleOfDs(ds){
+  var act = ds.filter(function(d){ return d.sale_active; });
+  if (!act.length) return null;
+  return { active:true, price: Math.min.apply(null, act.map(function(d){ return d.sale_price_jpy; })) };
+}
+
 function stockLabel(n){ return n <= 1 ? '1点のみ' : (n <= 3 ? '残りわずか' : '在庫あり'); }
 /* 販売開始日時（sale_start_at: epoch秒、NULLなら即販売中）。表示は日本時間。 */
 function notOnSale(ts){ return !!ts && Date.now() < ts * 1000; }
@@ -445,8 +459,15 @@ function render(){
   buy.textContent = pre ? saleStartLabel(saleStartAt)
     : (soldout ? 'SOLD OUT' : (held ? '購入手続き中' : '購入する'));
 }
+var effPrice = 33000, mainSale = null;
+function applySale(d){
+  effPrice = d.effective_price_jpy || 33000;
+  mainSale = d.sale_active ? { active:true, price:d.sale_price_jpy } : null;
+  document.querySelector('.priceline .price.big').innerHTML = priceHtml(33000, mainSale);
+  $('shipNote').textContent = '税込／送料 ¥700／合計 ' + yen(effPrice + 700);
+}
 function confirmText(){
-  return 'マウスカーソル_mini_shaker_04.cur\n合計 ' + yen(33700) + '（税込・送料 ' + yen(700) + '）'
+  return 'マウスカーソル_mini_shaker_04.cur\n合計 ' + yen(effPrice + 700) + '（税込・送料 ' + yen(700) + '）'
     + '\n「決済へ進む」を押すと、30分間在庫を押さえてStripeの決済ページへ移動します。';
 }
 $('buyBtn').addEventListener('click', function(){
@@ -514,6 +535,7 @@ function refreshItemStocks(){
       var future = ds.filter(function(d){ return notOnSale(d.sale_start_at); });
       it.saleStartAt = (future.length === ds.length)
         ? Math.min.apply(null, future.map(function(d){ return d.sale_start_at; })) : null;
+      it.sale = saleOfDs(ds);
       scheduleSaleRefresh('item:' + ids.join(','), it.saleStartAt, refreshItemStocks);
       renderGrid();
     });
@@ -528,6 +550,7 @@ function refreshStock(){
       state = d.sold_out ? 'soldout' : (d.held ? 'held' : 'available');
       available = Math.max(0, d.available);
       saleStartAt = d.sale_start_at || null;
+      applySale(d);
       scheduleSaleRefresh('main', saleStartAt, refreshStock);
       render();
     }).catch(function(){});

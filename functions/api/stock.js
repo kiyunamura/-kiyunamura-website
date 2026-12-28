@@ -2,9 +2,11 @@
 // GET /api/stock?product_ids=a,b,c  … 一括照会（SHOP一覧57点用、2026-12-28追加）
 // SHOPページが SOLD OUT 表示を切り替えるための在庫照会。
 import { SQL_AVAILABLE, SQL_EXPIRE_SWEEP } from '../lib/sql.mjs';
+import { saleState } from '../lib/stripe.mjs';
 
 function shape(productId, p, now) {
   const soldOut = p.stock_sold >= p.stock_total;
+  const sale = saleState(p, now);
   const heldQty = Math.max(0, p.stock_total - p.stock_sold - p.available);
   return {
     product_id: productId,
@@ -14,6 +16,13 @@ function shape(productId, p, now) {
     held: !soldOut && p.available <= 0 && heldQty > 0,
     held_qty: heldQty,
     price_jpy: p.price_jpy,
+    // 値引きセール（期間内だけ sale_active=true、effective_price_jpy が実売価格）
+    sale_active: sale.active,
+    sale_price_jpy: sale.sale_price_jpy,
+    effective_price_jpy: sale.effective_price_jpy,
+    percent_off: sale.percent_off,
+    sale_period_start_at: sale.sale_period_start_at,
+    sale_period_end_at: sale.sale_period_end_at,
     shipping_jpy: p.shipping_jpy,
     // 販売開始日時（epoch秒、NULLなら即販売中）。開始前は on_sale=false。
     sale_start_at: p.sale_start_at ?? null,
