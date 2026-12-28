@@ -1682,8 +1682,8 @@
   tick(); setInterval(tick,1000);
 })();
 
-/* contact form: submit to /api/contact (Pages Function; sends the
-   owner notification and an autoresponse) via fetch and swap to the
+/* contact form: submit to Web3Forms via fetch and swap to the
+   (自動返信API /api/contact はResend設定後に切り替える)
    completion message in-page (no page transition). If the access key
    is still the placeholder, or the request fails, an error note is
    shown and the form stays usable. */
@@ -1722,7 +1722,7 @@
     e.preventDefault();
     status.textContent=window.__t ? window.__t("form_sending") : "送信中…";
     btn.disabled=true;
-    fetch("/api/contact",{method:"POST",body:new FormData(form)})
+    fetch("https://api.web3forms.com/submit",{method:"POST",body:new FormData(form)})
       .then(function(r){ return r.json(); })
       .then(function(d){
         if(d && d.success){
@@ -1730,7 +1730,7 @@
           done.hidden=false;
           done.focus();
         }else{
-          throw new Error("contact submission rejected");
+          throw new Error("web3forms rejected the submission");
         }
       })
       .catch(function(){
