@@ -11047,7 +11047,7 @@
       "material": null,
       "size": null,
       "price": null,
-      "sold_out": false,
+      "sold_out": null,
       "images": [],
       "sources": [
         "sangatsu"
@@ -11338,7 +11338,7 @@
       "material": "鏡、額、UVプリント",
       "size": "約500×500mm",
       "price": null,
-      "sold_out": false,
+      "sold_out": null,
       "images": [
         "data/work-awase-kagami-1.jpg",
         "data/work-awase-kagami-2.jpg",
@@ -11799,7 +11799,7 @@
       "material": "塩ビシート、プレパラート、UVプリント、糸、ハトメ",
       "size": null,
       "price": null,
-      "sold_out": false,
+      "sold_out": null,
       "images": [
         "data/work-saishu-shiryo-1.jpg",
         "data/work-saishu-shiryo-2.jpg",
@@ -11880,7 +11880,7 @@
       "material": "アクリル材、アクリル絵の具、譛ｨ譚第挙逵",
       "size": null,
       "price": null,
-      "sold_out": false,
+      "sold_out": null,
       "images": [
         "data/work-anta-nanka-1.jpg",
         "data/work-anta-nanka-2.jpg"
@@ -12322,7 +12322,7 @@
       "material": "アクリル材",
       "size": null,
       "price": 33000,
-      "sold_out": false,
+      "sold_out": null,
       "images": [
         "data/work-cursor-0.jpg"
       ],
@@ -12342,9 +12342,10 @@
       "description_zh": "材料：亚克力材",
       "material_en": "Acrylic",
       "material_zh": "亚克力材",
-      "note": "2026-12-18追加（本人の指示）。個展「kiyunamura_kyt.zip」作品リストよりサルベージ。価格は同リストの税込価格、画像は同リストPDFから抽出。",
+      "note": "2026-12-18追加（本人の指示）。個展「kiyunamura_kyt.zip」作品リストよりサルベージ。価格は同リストの税込価格、画像は同リストPDFから抽出。 2026-12-28、本人の指示で応相談表示に変更し販売中フィルターから除外。価格¥33,000は内部記録。",
       "sort_date": "2022-09-25",
-      "sort_date_basis": "x_title_first"
+      "sort_date_basis": "x_title_first",
+      "price_label": "応相談"
     },
     {
       "id": 289,
@@ -12374,9 +12375,10 @@
       "description_zh": "材料：亚克力材",
       "material_en": "Acrylic",
       "material_zh": "亚克力材",
-      "note": "2026-12-18追加（本人の指示）。個展「kiyunamura_kyt.zip」作品リストよりサルベージ。価格は同リストの税込価格、画像は同リストPDFから抽出。",
+      "note": "2026-12-18追加（本人の指示）。個展「kiyunamura_kyt.zip」作品リストよりサルベージ。価格は同リストの税込価格、画像は同リストPDFから抽出。 2026-12-28、No.107と同一作品の重複のため非表示化。",
       "sort_date": "2022-09-25",
-      "sort_date_basis": "id_estimate"
+      "sort_date_basis": "id_estimate",
+      "hidden": true
     },
     {
       "id": 290,
