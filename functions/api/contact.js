@@ -98,9 +98,17 @@ async function sendViaWeb3Forms(env, s) {
   if (s.deadline) form.set('deadline', s.deadline);
   if (s.referenceUrl) form.set('reference_url', s.referenceUrl);
   form.set('message', s.message);
-  const res = await fetch('https://api.web3forms.com/submit', { method: 'POST', body: form });
-  const data = await res.json().catch(() => null);
-  if (!res.ok || !data || !data.success) throw new Error(`web3forms ${res.status}`);
+  const res = await fetch('https://api.web3forms.com/submit', {
+    method: 'POST',
+    body: form,
+    headers: { origin: 'https://kiyunamura.com', referer: 'https://kiyunamura.com/' },
+  });
+  const text = await res.text().catch(() => '');
+  let data = null;
+  try { data = JSON.parse(text); } catch { /* 非JSON応答 */ }
+  if (!res.ok || !data || !data.success) {
+    throw new Error(`web3forms ${res.status}: ${text.slice(0, 120)}`);
+  }
 }
 
 export async function onRequestPost(context) {
@@ -165,6 +173,6 @@ async function handlePost({ request, env }) {
     await sendViaWeb3Forms(env, s);
     return json({ success: true, autoresponse: false });
   } catch (e) {
-    return json({ error: 'send_failed', detail: String(e && e.message || e).slice(0, 200) }, 502);
+    return json({ error: 'send_failed', detail: String(e && e.message || e).slice(0, 200) }, 500);
   }
 }
