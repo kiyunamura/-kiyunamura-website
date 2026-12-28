@@ -6129,8 +6129,8 @@
       "description": "使い捨てられるはずのエラーメッセージを、纏える作品として残しました。\nスクリーンの中でしか現れない警告を、布に刻んだ一枚です。\n南村杞憂によるオリジナル作品をモチーフに、シルクスクリーン印刷で一点ずつ手作業で仕上げています。\nすべてのスウェットには作家直筆のサインを添え、量産では得られない固有の存在感を宿しています。\n\nシステムのエラーを、日常のレイヤーに重ねてください。\n\nサイズ:\nM（身丈：67 身幅：55 肩幅：48 袖丈：59）\nL（身丈：71 身幅：58 肩幅：52 袖丈：60）\nXL（身丈：76 身幅：63 肩幅：55 袖丈：61）\n素材:\t綿 100％ 裏パイル\nカラー: アシッドブルー／ホワイト＆シルバーインク\n原産国\t中国＆ベトナム＆ミャンマー",
       "material": "綿 100％ 裏パイル",
       "size": null,
-      "price": 22000,
-      "sold_out": true,
+      "price": 13200,
+      "sold_out": false,
       "images": [
         "https://baseec-img-mng.akamaized.net/images/item/origin/bd1d212dcd0eb5b3252b1045eed84cb0.jpg",
         "https://baseec-img-mng.akamaized.net/images/item/origin/46329eaa88042fc93efc4656d7a4a2ff.jpg",
@@ -6150,7 +6150,7 @@
       "campfire_url": null,
       "series": null,
       "photo_candidates": [],
-      "note": "旧題：「【在庫限り】SECURITY ERROR スウェット」（BASE掲載時の表記）",
+      "note": "旧題：「【在庫限り】SECURITY ERROR スウェット」（BASE掲載時の表記） 2026-12-28、BASEで在庫1・公開を確認し販売中に戻した。",
       "form": "グッズ",
       "title_en": "SECURITY ERROR Sweatshirt",
       "title_zh": "SECURITY ERROR 卫衣",
@@ -6169,7 +6169,7 @@
       "material": null,
       "size": null,
       "price": 8800,
-      "sold_out": true,
+      "sold_out": false,
       "images": [
         "https://baseec-img-mng.akamaized.net/images/item/origin/2897d6c0225211b6bab17d13935a2919.jpg"
       ],
@@ -6184,7 +6184,7 @@
       "campfire_url": null,
       "series": null,
       "photo_candidates": [],
-      "note": "旧題：「【在庫限り】アプデスウェット」（BASE掲載時の表記）",
+      "note": "旧題：「【在庫限り】アプデスウェット」（BASE掲載時の表記） 2026-12-28、BASEで在庫1・公開を確認し販売中に戻した。",
       "form": "グッズ",
       "title_en": "Update Sweatshirt",
       "title_zh": "更新卫衣",
