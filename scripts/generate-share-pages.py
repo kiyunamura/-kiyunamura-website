@@ -101,7 +101,7 @@ def collect_works():
                 continue
             works.append({
                 "id": w["id"], "title": w["title"], "year": w.get("year"),
-                "material": w.get("material"), "price": w.get("price"),
+                "material": w.get("material"), "size": w.get("size"), "price": w.get("price"),
                 "sold_out": w.get("sold_out"),
                 "desc_raw": w.get("description"),
                 "image": main_image(w),
@@ -110,7 +110,7 @@ def collect_works():
         for a in json.load(f)["additions"]:
             works.append({
                 "id": a["id"], "title": a["title"], "year": a.get("year"),
-                "material": a.get("material") or a.get("medium"),
+                "material": a.get("material") or a.get("medium"), "size": a.get("size"),
                 "price": None, "sold_out": None,
                 "desc_raw": a.get("description"),
                 "image": main_image(a),
@@ -122,12 +122,54 @@ def collect_works():
             works.append({
                 "id": p["id"],
                 "title": "【This_is_an_ex-xxxxfire】" + p["title"],
-                "year": p.get("year"), "material": p.get("type"),
+                "year": p.get("year"), "material": p.get("type"), "size": None,
                 "price": None, "sold_out": None,
                 "desc_raw": p.get("conceptSummary"),
                 "image": imgs[0] if imgs else None,
             })
     return works
+
+
+
+def static_body(w, desc, image, target):
+    """JS-free readable work info inside <noscript>; display/redirect unchanged."""
+    e = lambda s: html.escape(str(s), quote=True)
+    rows = []
+    if w.get("year"):
+        rows.append(f"<dt>制作年</dt><dd>{e(w['year'])}年</dd>")
+    if (w.get("material") or "").strip():
+        rows.append(f"<dt>素材</dt><dd>{e(w['material'].strip())}</dd>")
+    if (w.get("size") or "").strip() if isinstance(w.get("size"), str) else w.get("size"):
+        rows.append(f"<dt>サイズ</dt><dd>{e(w['size'])}</dd>")
+    if w.get("price") is not None:
+        price = f"¥{w['price']:,}" if isinstance(w["price"], (int, float)) else str(w["price"])
+        if w.get("sold_out") is True:
+            price += "（売約済み）"
+        rows.append(f"<dt>価格</dt><dd>{e(price)}</dd>")
+    raw = (w.get("desc_raw") or "").replace("\\n", "\n").strip()
+    paras = []
+    if raw:
+        for block in re.split(r"\n\s*\n", raw):
+            block = block.strip()
+            if block:
+                paras.append("<p>" + e(block).replace("\n", "<br />") + "</p>")
+    elif desc:
+        paras.append(f"<p>{e(desc)}</p>")
+    alt = f"南村杞憂《{w['title']}》"
+    if w.get("year"):
+        alt += f"（{w['year']}）"
+    parts = [
+        "<article>",
+        f"<h1>{e(w['title'])}</h1>",
+        "<p>南村杞憂（なむらきゆう、Kiyu Namura）の作品です。</p>",
+        f'<p><img src="{e(image)}" alt="{e(alt)}" /></p>',
+    ]
+    if rows:
+        parts.append("<dl>" + "".join(rows) + "</dl>")
+    parts += paras
+    parts.append(f'<p><a href="{e(target)}">作品ページを見る</a>／<a href="{BASE}/">南村杞憂 公式サイト</a></p>')
+    parts.append("</article>")
+    return "\n".join(parts)
 
 
 def page_html(w):
@@ -191,6 +233,9 @@ def page_html(w):
 </head>
 <body>
 <p><a href="{e(target)}">{e(w['title'])} | 南村杞憂 公式サイト</a></p>
+<noscript>
+{static_body(w, desc, image, target)}
+</noscript>
 </body>
 </html>
 """
@@ -208,6 +253,25 @@ def write_sitemap(works):
         "    <priority>1.0</priority>",
         "  </url>",
     ]
+    for loc, freq, prio in [
+        (f"{BASE}/shop/", "weekly", "0.8"),
+        (f"{BASE}/shop/271/", "weekly", "0.7"),
+        (f"{BASE}/shop/272/", "weekly", "0.7"),
+        (f"{BASE}/shop/273/", "weekly", "0.7"),
+        (f"{BASE}/shop/274/", "weekly", "0.7"),
+        (f"{BASE}/shop/292/", "weekly", "0.7"),
+        (f"{BASE}/shop/293/", "weekly", "0.7"),
+        (f"{BASE}/shop/tip/", "monthly", "0.5"),
+        (f"{BASE}/contact-work", "monthly", "0.8"),
+    ]:
+        lines += [
+            "  <url>",
+            f"    <loc>{loc}</loc>",
+            f"    <lastmod>{today}</lastmod>",
+            f"    <changefreq>{freq}</changefreq>",
+            f"    <priority>{prio}</priority>",
+            "  </url>",
+        ]
     for w in sorted(works, key=lambda x: x["id"]):
         lines += [
             "  <url>",
@@ -220,7 +284,7 @@ def write_sitemap(works):
     lines.append("</urlset>")
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
-    return len(works) + 1
+    return len(works) + 1 + 9
 
 
 def main():
