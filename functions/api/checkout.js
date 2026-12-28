@@ -60,6 +60,7 @@ export async function onRequestPost({ request, env }) {
     priceId: product.stripe_price_id,
     qty,
     shippingJpy,
+    noShipping: product.work_id === 'tip',
     reservationId,
     productTitle: product.title,
     variant: variant || undefined,

@@ -292,7 +292,7 @@ nav.main a:last-child{border-bottom:none}
   <div class="view" id="view-shop">
     <div class="wrap">
       <div class="shop-body">
-        <div class="shophead"><span class="silk">SHOP</span><span class="cnt">6点</span></div>
+        <div class="shophead"><span class="silk">SHOP</span><span class="cnt">7点</span></div>
         <p class="shopdesc">南村杞憂の作品を販売しています。<br>試験的に実装中です。不具合がございましたら、CONTACTまでお問い合わせください。</p>
         <div class="grid2" id="itemGrid"></div>
         <p class="shop-note">※ 送料は商品ごとに表示（小物¥300／80サイズの作品は地域別）。</p>
@@ -354,11 +354,11 @@ nav.main a:last-child{border-bottom:none}
             <tr><th>所在地・電話番号</th><td>請求があった場合、遅滞なく開示いたします</td></tr>
             <tr><th>メールアドレス</th><td>kiyunamura@gmail.com</td></tr>
             <tr><th>販売価格</th><td>各商品ページに税込価格を表示</td></tr>
-            <tr><th>商品代金以外の必要料金</th><td>送料（小物300円／80サイズの作品は地域別1,230円〜2,200円。商品ページでお届け先を選ぶと表示）</td></tr>
+            <tr><th>商品代金以外の必要料金</th><td>送料（小物300円／80サイズの作品は地域別1,230円〜2,200円。商品ページでお届け先を選ぶと表示）。tipは送料なし</td></tr>
             <tr><th>支払い方法</th><td>クレジットカード（Stripe決済）</td></tr>
             <tr><th>支払い時期</th><td>ご注文時に決済</td></tr>
-            <tr><th>引渡し時期</th><td>在庫品はご注文確認後10日以内に発送。受注制作品はご注文確認後3週間以内に発送</td></tr>
-            <tr><th>返品・交換</th><td>不良品・誤送の場合のみ、到着後7日以内にご連絡いただければ交換・返金対応。お客様都合の返品はお受けしていません</td></tr>
+            <tr><th>引渡し時期</th><td>在庫品はご注文確認後10日以内に発送。受注制作品はご注文確認後3週間以内に発送。tipは物の発送はありません</td></tr>
+            <tr><th>返品・交換</th><td>不良品・誤送の場合のみ、到着後7日以内にご連絡いただければ交換・返金対応。お客様都合の返品はお受けしていません。tipは返品・返金不可</td></tr>
             <tr><th>インボイス</th><td>適格請求書発行事業者ではありません</td></tr>
           </table>
         </div>
@@ -377,7 +377,8 @@ var ITEMS = [
   { t:"マウスカーソル_mini_shaker_01.cur", p:33000, href:"/shop/274/", photo:"/data/mouse-cursor-mini-shaker-01-1.jpg", pid:"mouse-cursor-mini-shaker-01", available:1 },
   { t:"マウスカーソル_mini_shaker_02.cur", p:33000, href:"/shop/273/", photo:"/data/mouse-cursor-mini-shaker-02-1.jpg", pid:"mouse-cursor-mini-shaker-02", available:1 },
   { t:"マウスカーソル_mini_shaker_03.cur", p:33000, href:"/shop/272/", photo:"/data/mouse-cursor-mini-shaker-03-1.jpg", pid:"mouse-cursor-mini-shaker-03", available:1 },
-  { t:"マウスカーソル_mini_shaker_04.cur", p:33000, href:"/shop/271/", photo:"/data/mouse-cursor-mini-shaker-04-1.jpg", pid:"mouse-cursor-mini-shaker-04", available:1 }
+  { t:"マウスカーソル_mini_shaker_04.cur", p:33000, href:"/shop/271/", photo:"/data/mouse-cursor-mini-shaker-04-1.jpg", pid:"mouse-cursor-mini-shaker-04", available:1 },
+  { t:"tip", p:500, priceLabel:"¥500〜", href:"/shop/tip/", photo:"/data/portrait.jpg", tip:true, available:999999 }
 ];
 var PRODUCT_ID = 'mouse-cursor-mini-shaker-02';
 var state = 'available';

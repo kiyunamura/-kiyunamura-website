@@ -20,16 +20,20 @@ export function shippingForRegion(region) {
 // 送料は固定額レートとして付け、配送先住所（日本国内）を収集する。
 export function buildCheckoutParams({ priceId, qty = 1, shippingJpy = 300,
                                       reservationId, productTitle, variant,
-                                      successUrl, cancelUrl, expiresAt }) {
+                                      successUrl, cancelUrl, expiresAt,
+                                      noShipping = false }) {
   return {
     mode: 'payment',
     'line_items[0][price]': priceId,
     'line_items[0][quantity]': String(qty),
+    // tip等の物が届かない商品は住所収集・送料なし
+    ...(noShipping ? {} : {
     'shipping_address_collection[allowed_countries][0]': 'JP',
     'shipping_options[0][shipping_rate_data][type]': 'fixed_amount',
     'shipping_options[0][shipping_rate_data][fixed_amount][amount]': String(shippingJpy),
     'shipping_options[0][shipping_rate_data][fixed_amount][currency]': 'jpy',
     'shipping_options[0][shipping_rate_data][display_name]': '送料',
+    }),
     // webhookで仮押さえを特定するためのメタデータ
     'metadata[reservation_id]': reservationId,
     'payment_intent_data[metadata][reservation_id]': reservationId,
