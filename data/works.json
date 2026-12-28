@@ -129,14 +129,15 @@
       "campfire_url": null,
       "series": null,
       "photo_candidates": [],
-      "note": "出典：BASE「杞憂代理店」出品ページ（2026-12-08確認、item 161869225）。価格¥33,000、在庫あり、サイズ210x300x20mm。素材・説明文は出品ページに記載なしのためnull。2026-12-08にサイトへ追加。",
+      "note": "出典：BASE「杞憂代理店」出品ページ（2026-12-08確認、item 161869225）。価格¥33,000、在庫あり、サイズ210x300x20mm。素材・説明文は出品ページに記載なしのためnull。2026-12-08にサイトへ追加。 2026-12-28、公式サイトSHOP（/shop/280/）でも販売開始（1点、¥33,000、送料地域別）。",
       "form": "作品",
       "title_en": "Sea Urchin, Please_01",
       "title_zh": "海胆拜托了_01",
       "size_en": "210x300x20mm",
       "size_zh": "210x300x20mm",
       "sort_date": "2026-09-03",
-      "sort_date_basis": "tweet_url"
+      "sort_date_basis": "tweet_url",
+      "shop_url": "/shop/280/"
     },
     {
       "id": 279,
@@ -170,9 +171,10 @@
       "description_zh": "尺寸：228x317x33mm",
       "size_en": "228x317x33mm",
       "size_zh": "228x317x33mm",
-      "note": "Artas Galleryにも出品（¥33,000）があるが、価格・購入リンクは優先順位BASE＞Artas＞tagboat（2026-12-08）によりBASE（items/163117146、¥33,000、在庫あり）を表示。 サイズはArtas Gallery表記（22.8×31.7×3.3cm）に統一（2026-12-08本人指示）。",
+      "note": "Artas Galleryにも出品（¥33,000）があるが、価格・購入リンクは優先順位BASE＞Artas＞tagboat（2026-12-08）によりBASE（items/163117146、¥33,000、在庫あり）を表示。 サイズはArtas Gallery表記（22.8×31.7×3.3cm）に統一（2026-12-08本人指示）。 2026-12-28、公式サイトSHOP（/shop/279/）でも販売開始（1点、¥33,000、送料地域別）。",
       "sort_date": "2026-10-10",
-      "sort_date_basis": "base_id_estimate"
+      "sort_date_basis": "base_id_estimate",
+      "shop_url": "/shop/279/"
     },
     {
       "id": 278,
@@ -208,10 +210,11 @@
       "material_zh": "亚克力材、涂料（戒名部分以银色填墨）、螺丝",
       "size_en": "213×100×63mm",
       "size_zh": "213×100×63mm",
-      "note": "Artas Galleryにも出品（¥44,000）があるが、価格・購入リンクはBASE優先ルール（2026-12-08）によりBASE（¥55,000）を表示。 サイズはArtas Gallery表記（21.3×10×6.3cm）に統一（2026-12-08本人指示）。",
+      "note": "Artas Galleryにも出品（¥44,000）があるが、価格・購入リンクはBASE優先ルール（2026-12-08）によりBASE（¥55,000）を表示。 サイズはArtas Gallery表記（21.3×10×6.3cm）に統一（2026-12-08本人指示）。 2026-12-28、公式サイトSHOP（/shop/278/）でも販売開始（1点、¥55,000、送料¥700）。",
       "sort_date": "2026-10-11",
       "sort_date_basis": "base_id_estimate",
-      "order_url": "https://kiyunamura.thebase.in/items/158341611"
+      "order_url": "https://kiyunamura.thebase.in/items/158341611",
+      "shop_url": "/shop/278/"
     },
     {
       "id": 277,
@@ -245,10 +248,11 @@
       "material_zh": "亚克力材、涂料（戒名部分以银色填墨）、螺丝",
       "size_en": "215×100×55mm",
       "size_zh": "215×100×55mm",
-      "note": "Artas Galleryにも出品（¥44,000）があるが、価格・購入リンクはBASE優先ルール（2026-12-08）によりBASE（¥55,000）を表示。 サイズはArtas Gallery表記（21.5×10×5.5cm）に統一（2026-12-08本人指示）。",
+      "note": "Artas Galleryにも出品（¥44,000）があるが、価格・購入リンクはBASE優先ルール（2026-12-08）によりBASE（¥55,000）を表示。 サイズはArtas Gallery表記（21.5×10×5.5cm）に統一（2026-12-08本人指示）。 2026-12-28、公式サイトSHOP（/shop/277/）でも販売開始（1点、¥55,000、送料¥700）。",
       "sort_date": "2026-09-12",
       "sort_date_basis": "base_id_estimate",
-      "order_url": "https://kiyunamura.thebase.in/items/158341461"
+      "order_url": "https://kiyunamura.thebase.in/items/158341461",
+      "shop_url": "/shop/277/"
     },
     {
       "id": 276,
@@ -284,10 +288,11 @@
       "material_zh": "亚克力材、涂料（戒名部分以银色填墨）、螺丝",
       "size_en": "210×100×59mm",
       "size_zh": "210×100×59mm",
-      "note": "Artas Galleryにも出品（¥44,000）があるが、価格・購入リンクはBASE優先ルール（2026-12-08）によりBASE（¥55,000）を表示。 サイズはArtas Gallery表記（21×10×5.9cm）に統一（2026-12-08本人指示）。",
+      "note": "Artas Galleryにも出品（¥44,000）があるが、価格・購入リンクはBASE優先ルール（2026-12-08）によりBASE（¥55,000）を表示。 サイズはArtas Gallery表記（21×10×5.9cm）に統一（2026-12-08本人指示）。 2026-12-28、公式サイトSHOP（/shop/276/）でも販売開始（1点、¥55,000、送料¥700）。",
       "sort_date": "2026-10-11",
       "sort_date_basis": "base_id_estimate",
-      "order_url": "https://kiyunamura.thebase.in/items/158341461"
+      "order_url": "https://kiyunamura.thebase.in/items/158341461",
+      "shop_url": "/shop/276/"
     },
     {
       "id": 275,
@@ -323,9 +328,10 @@
       "material_zh": "亚克力材、涂料",
       "size_en": "140x280x40mm",
       "size_zh": "140x280x40mm",
-      "note": "サイズはArtas Gallery表記（14×28×4cm）に統一（2026-12-08本人指示）。",
+      "note": "サイズはArtas Gallery表記（14×28×4cm）に統一（2026-12-08本人指示）。 2026-12-28、公式サイトSHOP（/shop/275/）でも販売開始（1点、¥38,500、送料地域別）。",
       "sort_date": "2026-09-16",
-      "sort_date_basis": "base_id_estimate"
+      "sort_date_basis": "base_id_estimate",
+      "shop_url": "/shop/275/"
     },
     {
       "id": 274,
@@ -509,9 +515,10 @@
       "material_zh": "布、棉、线",
       "size_en": "W365×H220×D405mm",
       "size_zh": "W365×H220×D405mm",
-      "note": "サイズはArtas Gallery表記（22×36.5×40.5cm）に統一（2026-12-08本人指示）。年末展会期中（〜2026-12-27）はアトリエ三月通販のみ表示していたが、会期終了後2026-12-28に本人が売れていないと確認し、購入リンクをBASE（主）とtagboatに戻した。アトリエ三月通販: https://sangatsu.shopselect.net/items/168816636",
+      "note": "サイズはArtas Gallery表記（22×36.5×40.5cm）に統一（2026-12-08本人指示）。年末展会期中（〜2026-12-27）はアトリエ三月通販のみ表示していたが、会期終了後2026-12-28に本人が売れていないと確認し、購入リンクをBASE（主）とtagboatに戻した。アトリエ三月通販: https://sangatsu.shopselect.net/items/168816636 2026-12-28、公式サイトSHOP（/shop/270/）でも販売開始（1点、¥44,000、送料地域別）。",
       "sort_date": "2026-10-02",
-      "sort_date_basis": "tweet_url"
+      "sort_date_basis": "tweet_url",
+      "shop_url": "/shop/270/"
     },
     {
       "id": 269,
@@ -533,7 +540,7 @@
       "base_item_id": 161885147,
       "tagboat_product_id": 80732,
       "tagboat_url": null,
-      "note": "tagboat購入ボタンは非表示（2026-12-20本人指示。サイト表示価格¥16,500とtagboat価格¥23,980が食い違うため）。tagboat: https://www.tagboat.com/products/detail.php?product_id=80732",
+      "note": "tagboat購入ボタンは非表示（2026-12-20本人指示。サイト表示価格¥16,500とtagboat価格¥23,980が食い違うため）。tagboat: https://www.tagboat.com/products/detail.php?product_id=80732 2026-12-28、公式サイトSHOP（/shop/269/）でも販売開始（1点、¥16,500、送料¥700）。",
       "campfire_url": null,
       "series": null,
       "photo_candidates": [],
@@ -543,7 +550,8 @@
       "size_en": "W100×H80×D20mm",
       "size_zh": "W100×H80×D20mm",
       "sort_date": "2026-05-22",
-      "sort_date_basis": "tweet_url"
+      "sort_date_basis": "tweet_url",
+      "shop_url": "/shop/269/"
     },
     {
       "id": 239,
@@ -612,9 +620,10 @@
       "material_zh": "亚克力材、涂料",
       "size_en": "W330×H470×D50mm",
       "size_zh": "W330×H470×D50mm",
-      "note": "サイズはArtas Gallery表記（47×33×5cm）に統一（2026-12-08本人指示）。",
+      "note": "サイズはArtas Gallery表記（47×33×5cm）に統一（2026-12-08本人指示）。 2026-12-28、公式サイトSHOP（/shop/238/）でも販売開始（1点、¥77,000、送料地域別）。",
       "sort_date": "2025-09-28",
-      "sort_date_basis": "base_id_estimate"
+      "sort_date_basis": "base_id_estimate",
+      "shop_url": "/shop/238/"
     },
     {
       "id": 237,
@@ -650,9 +659,10 @@
       "material_zh": "亚克力材、涂料",
       "size_en": "W370×H575×D55mm",
       "size_zh": "W370×H575×D55mm",
-      "note": "サイズはArtas Gallery表記（57.5×37×5.5cm）に統一（2026-12-08本人指示）。",
+      "note": "サイズはArtas Gallery表記（57.5×37×5.5cm）に統一（2026-12-08本人指示）。 2026-12-28、公式サイトSHOP（/shop/237/）でも販売開始（1点、¥88,000、送料地域別）。",
       "sort_date": "2025-10-27",
-      "sort_date_basis": "base_id_estimate"
+      "sort_date_basis": "base_id_estimate",
+      "shop_url": "/shop/237/"
     },
     {
       "id": 236,
@@ -688,7 +698,9 @@
       "size_en": "Approx. 150x150x30mm",
       "size_zh": "约150x150x30mm",
       "sort_date": "2025-04-24",
-      "sort_date_basis": "tweet_url"
+      "sort_date_basis": "tweet_url",
+      "shop_url": "/shop/236/",
+      "note": "2026-12-28、公式サイトSHOP（/shop/236/）でも販売開始（1点、¥44,000、送料¥700）。"
     },
     {
       "id": 235,
@@ -756,7 +768,9 @@
       "material_en": "Fabric, cotton, thread",
       "material_zh": "布、棉、线",
       "sort_date": "2025-10-01",
-      "sort_date_basis": "base_id_estimate"
+      "sort_date_basis": "base_id_estimate",
+      "shop_url": "/shop/234/",
+      "note": "2026-12-28、公式サイトSHOP（/shop/234/）でも販売開始（1点、¥16,500、送料¥700）。"
     },
     {
       "id": 233,
@@ -832,9 +846,10 @@
       "material_zh": "亚克力材、螺丝",
       "size_en": "W102×H217×D65mm",
       "size_zh": "W102×H217×D65mm",
-      "note": "サイズはArtas Gallery表記（21.7×10.2×6.5cm）に統一（2026-12-08本人指示）。",
+      "note": "サイズはArtas Gallery表記（21.7×10.2×6.5cm）に統一（2026-12-08本人指示）。 2026-12-28、公式サイトSHOP（/shop/232/）でも販売開始（1点、¥66,000、送料¥700）。",
       "sort_date": "2025-05-15",
-      "sort_date_basis": "x_title_first"
+      "sort_date_basis": "x_title_first",
+      "shop_url": "/shop/232/"
     },
     {
       "id": 231,
@@ -898,7 +913,7 @@
       "photo_candidates": [],
       "collaboration": true,
       "collaborator": "1:09",
-      "note": "404チャイナ展（2024-04-30〜、日暮里・元映画館）出品の1:09とのコラボ作品。",
+      "note": "404チャイナ展（2024-04-30〜、日暮里・元映画館）出品の1:09とのコラボ作品。 2026-12-28、公式サイトSHOP（/shop/194/）でも販売開始（1点、¥55,000、送料地域別）。",
       "form": "作品",
       "title_en": "404 China Exhibition_Kiyu Namura × 1:09 Collaboration eye_blue",
       "title_zh": "404チャイナ展_南村杞忧×1:09合作eye_blue",
@@ -907,7 +922,8 @@
       "material_en": "Acrylic",
       "material_zh": "亚克力材",
       "sort_date": "2024-09-17",
-      "sort_date_basis": "base_id_estimate"
+      "sort_date_basis": "base_id_estimate",
+      "shop_url": "/shop/194/"
     },
     {
       "id": 193,
@@ -1535,7 +1551,9 @@
       "size_en": "Approx. 160x500x30mm",
       "size_zh": "约160x500x30mm",
       "sort_date": "2023-01-13",
-      "sort_date_basis": "tweet_url"
+      "sort_date_basis": "tweet_url",
+      "shop_url": "/shop/158/",
+      "note": "2026-12-28、公式サイトSHOP（/shop/158/）でも販売開始（1点、¥44,000、送料地域別）。"
     },
     {
       "id": 157,
@@ -2157,7 +2175,9 @@
       "size_en": "W450×H110×D30mm",
       "size_zh": "W450×H110×D30mm",
       "sort_date": "2023-01-23",
-      "sort_date_basis": "tweet_url"
+      "sort_date_basis": "tweet_url",
+      "shop_url": "/shop/141/",
+      "note": "2026-12-28、公式サイトSHOP（/shop/141/）でも販売開始（1点、¥33,000、送料地域別）。"
     },
     {
       "id": 140,
@@ -2269,7 +2289,9 @@
       "size_en": "W800×H500×D150mm",
       "size_zh": "W800×H500×D150mm",
       "sort_date": "2023-04-10",
-      "sort_date_basis": "id_estimate"
+      "sort_date_basis": "id_estimate",
+      "shop_url": "/shop/139/",
+      "note": "2026-12-28、公式サイトSHOP（/shop/139/）でも販売開始（1点、¥124,960、送料地域別）。"
     },
     {
       "id": 118,
@@ -2732,7 +2754,9 @@
       "size_en": "Approx. 300x400x20mm",
       "size_zh": "约300x400x20mm",
       "sort_date": "2022-08-15",
-      "sort_date_basis": "base_id_estimate"
+      "sort_date_basis": "base_id_estimate",
+      "shop_url": "/shop/107/",
+      "note": "2026-12-28、公式サイトSHOP（/shop/107/）でも販売開始（1点、¥44,000、送料地域別）。"
     },
     {
       "id": 75,
@@ -3149,7 +3173,9 @@
       "size_en": "Approx. 310×270×13mm",
       "size_zh": "约310×270×13mm",
       "sort_date": "2021-06-05",
-      "sort_date_basis": "tweet_url"
+      "sort_date_basis": "tweet_url",
+      "shop_url": "/shop/65/",
+      "note": "2026-12-28、公式サイトSHOP（/shop/65/）でも販売開始（1点、¥57,577、送料地域別）。"
     },
     {
       "id": 64,
@@ -3495,7 +3521,7 @@
       "title": "乱痴気ゲバルト梅毒インターネット",
       "year": 2019,
       "description": "渋谷の裏路地のデジタルコラージュ作品。",
-      "note": "説明文と制作年はインターネット葬配布冊子（2020年個展、投げ銭配布）に基づく（2026-12-08更新、年は2020→2019に修正）。 2026-12-08、本人の決定により題名末尾の年表記を削除（制作年は2019のまま、yearフィールドに記録）。",
+      "note": "説明文と制作年はインターネット葬配布冊子（2020年個展、投げ銭配布）に基づく（2026-12-08更新、年は2020→2019に修正）。 2026-12-08、本人の決定により題名末尾の年表記を削除（制作年は2019のまま、yearフィールドに記録）。 2026-12-28、公式サイトSHOP（/shop/10/）でも販売開始（1点、¥16,500、送料地域別）。",
       "material": "アクリル材、UVプリント",
       "size": "A4程度",
       "price": 16500,
@@ -3525,7 +3551,8 @@
       "size_en": "About A4",
       "size_zh": "A4左右",
       "sort_date": "2019-09-07",
-      "sort_date_basis": "base_id_estimate"
+      "sort_date_basis": "base_id_estimate",
+      "shop_url": "/shop/10/"
     },
     {
       "id": 32,
@@ -3632,7 +3659,7 @@
       "aliases": [
         "16220-2575141式透過機関銃"
       ],
-      "note": "CAMPFIRE「南村杞憂制作生活支援」のリターン「16220-2575141式透過機関銃」と同一作品（本人が同一と確認 2026-12-03）。CAMPFIREリターン分は完売だが、BASE販売分は在庫あり（本人確認 2026-12-05）。",
+      "note": "CAMPFIRE「南村杞憂制作生活支援」のリターン「16220-2575141式透過機関銃」と同一作品（本人が同一と確認 2026-12-03）。CAMPFIREリターン分は完売だが、BASE販売分は在庫あり（本人確認 2026-12-05）。 2026-12-28、公式サイトSHOP（/shop/30/）でも販売開始（1点、¥38,500、送料地域別）。",
       "form": "作品",
       "title_en": "Transparent Machine Gun",
       "title_zh": "透明机关枪",
@@ -3641,7 +3668,8 @@
       "material_en": "Acrylic, screws",
       "material_zh": "亚克力材料、螺丝",
       "sort_date": "2020-11-05",
-      "sort_date_basis": "tweet_url"
+      "sort_date_basis": "tweet_url",
+      "shop_url": "/shop/30/"
     },
     {
       "id": 29,
@@ -3752,7 +3780,9 @@
       "size_en": "Pretty big, about 100cm tall",
       "size_zh": "相当大，纵向约100cm左右",
       "sort_date": "2019-09-06",
-      "sort_date_basis": "tweet_url"
+      "sort_date_basis": "tweet_url",
+      "shop_url": "/shop/8/",
+      "note": "2026-12-28、公式サイトSHOP（/shop/8/）でも販売開始（1点、¥27,500、送料地域別）。"
     },
     {
       "id": 2,
@@ -4018,9 +4048,10 @@
       "title_zh": "A Shape of Violence That Is Mine Alone",
       "size_en": "W290×H202×D50mm",
       "size_zh": "W290×H202×D50mm",
-      "note": "価格・購入リンク表示は優先順位BASE「杞憂代理店」＞Artas Gallery＞tagboat（2026-12-08ユーザー指示）による。BASE出品なし（base-items.json 289件で確認）のためArtas（¥220,000、https://artasgallery.base.shop/items/165329849）を表示。tagboatでも出品あり（¥221,980、https://www.tagboat.com/products/detail.php?product_id=80744）。 サイズはArtas Gallery表記（20.2×29×5cm）に統一（2026-12-08本人指示）。",
+      "note": "価格・購入リンク表示は優先順位BASE「杞憂代理店」＞Artas Gallery＞tagboat（2026-12-08ユーザー指示）による。BASE出品なし（base-items.json 289件で確認）のためArtas（¥220,000、https://artasgallery.base.shop/items/165329849）を表示。tagboatでも出品あり（¥221,980、https://www.tagboat.com/products/detail.php?product_id=80744）。 サイズはArtas Gallery表記（20.2×29×5cm）に統一（2026-12-08本人指示）。 2026-12-28、公式サイトSHOP（/shop/267/）でも販売開始（1点、¥220,000、送料地域別）。",
       "sort_date": "2026-09-28",
-      "sort_date_basis": "user_specified"
+      "sort_date_basis": "user_specified",
+      "shop_url": "/shop/267/"
     },
     {
       "id": 138,
@@ -4048,7 +4079,7 @@
       "campfire_url": null,
       "series": null,
       "photo_candidates": [],
-      "note": "tagboat掲載時は価格¥49,720・サイズ表記W100×H60×D200mm。BASE（杞憂代理店）では¥44,000で販売（2026-12-03公開確認）。 サイズはArtas Gallery表記（21.3×9.5×5cm）に統一（2026-12-08本人指示）。",
+      "note": "tagboat掲載時は価格¥49,720・サイズ表記W100×H60×D200mm。BASE（杞憂代理店）では¥44,000で販売（2026-12-03公開確認）。 サイズはArtas Gallery表記（21.3×9.5×5cm）に統一（2026-12-08本人指示）。 2026-12-28、公式サイトSHOP（/shop/138/）でも販売開始（1点、¥44,000、送料¥700）。",
       "form": "作品",
       "title_en": "Memorial Tablet for ADSL",
       "title_zh": "ADSL的位牌",
@@ -4059,7 +4090,8 @@
       "size_en": "213x95x50mm",
       "size_zh": "213x95x50mm",
       "sort_date": "2024-05-19",
-      "sort_date_basis": "tweet_url"
+      "sort_date_basis": "tweet_url",
+      "shop_url": "/shop/138/"
     },
     {
       "id": 228,
@@ -4118,7 +4150,7 @@
       "campfire_url": null,
       "series": null,
       "photo_candidates": [],
-      "note": "tagboat掲載時の価格は¥51,876。BASE（杞憂代理店）では¥44,000で販売（2026-12-03公開確認）。 サイズはArtas Gallery表記（19×21.5×5.5cm）に統一（2026-12-08本人指示）。",
+      "note": "tagboat掲載時の価格は¥51,876。BASE（杞憂代理店）では¥44,000で販売（2026-12-03公開確認）。 サイズはArtas Gallery表記（19×21.5×5.5cm）に統一（2026-12-08本人指示）。 2026-12-28、公式サイトSHOP（/shop/227/）でも販売開始（1点、¥44,000、送料地域別）。",
       "form": "作品",
       "title_en": "BSoD_04",
       "title_zh": "BSoD_04",
@@ -4129,7 +4161,8 @@
       "size_en": "W215×H190×D55mm",
       "size_zh": "W215×H190×D55mm",
       "sort_date": "2025-05-13",
-      "sort_date_basis": "base_id_estimate"
+      "sort_date_basis": "base_id_estimate",
+      "shop_url": "/shop/227/"
     },
     {
       "id": 226,
@@ -4156,7 +4189,7 @@
       "campfire_url": null,
       "series": null,
       "photo_candidates": [],
-      "note": "tagboat掲載時の価格は¥51,876。BASE（杞憂代理店）では¥44,000で販売（2026-12-03公開確認）。 サイズはArtas Gallery表記（27.5×40×5.5cm）に統一（2026-12-08本人指示）。",
+      "note": "tagboat掲載時の価格は¥51,876。BASE（杞憂代理店）では¥44,000で販売（2026-12-03公開確認）。 サイズはArtas Gallery表記（27.5×40×5.5cm）に統一（2026-12-08本人指示）。 2026-12-28、公式サイトSHOP（/shop/226/）でも販売開始（1点、¥44,000、送料地域別）。",
       "form": "作品",
       "title_en": "BSoD_05",
       "title_zh": "BSoD_05",
@@ -4167,7 +4200,8 @@
       "size_en": "W400×H275×D55mm",
       "size_zh": "W400×H275×D55mm",
       "sort_date": "2025-05-13",
-      "sort_date_basis": "base_id_estimate"
+      "sort_date_basis": "base_id_estimate",
+      "shop_url": "/shop/226/"
     },
     {
       "id": 266,
@@ -4361,9 +4395,10 @@
       "size_zh": "W430×H300×D83mm",
       "material_en": "Acrylic, paint",
       "material_zh": "亚克力材、涂料",
-      "note": "価格・購入リンク表示は優先順位BASE「杞憂代理店」＞Artas Gallery＞tagboat（2026-12-08ユーザー指示）による。BASE出品なし（base-items.json 289件で確認）のためArtas（¥44,000、https://artasgallery.base.shop/items/165331667）を表示。tagboatでも出品あり（¥46,376、https://www.tagboat.com/products/detail.php?product_id=80730）。 サイズはArtas Gallery表記（30×43×8.3cm）に統一（2026-12-08本人指示）。",
+      "note": "価格・購入リンク表示は優先順位BASE「杞憂代理店」＞Artas Gallery＞tagboat（2026-12-08ユーザー指示）による。BASE出品なし（base-items.json 289件で確認）のためArtas（¥44,000、https://artasgallery.base.shop/items/165331667）を表示。tagboatでも出品あり（¥46,376、https://www.tagboat.com/products/detail.php?product_id=80730）。 サイズはArtas Gallery表記（30×43×8.3cm）に統一（2026-12-08本人指示）。 2026-12-28、公式サイトSHOP（/shop/264/）でも販売開始（1点、¥44,000、送料地域別）。",
       "sort_date": "2026-05-19",
-      "sort_date_basis": "tweet_url"
+      "sort_date_basis": "tweet_url",
+      "shop_url": "/shop/264/"
     },
     {
       "id": 181,
@@ -6546,7 +6581,9 @@
       "size_en": "W700×H500×D150mm",
       "size_zh": "W700×H500×D150mm",
       "sort_date": "2023-07-31",
-      "sort_date_basis": "id_estimate"
+      "sort_date_basis": "id_estimate",
+      "shop_url": "/shop/134/",
+      "note": "2026-12-28、公式サイトSHOP（/shop/134/）でも販売開始（1点、¥124,960、送料地域別）。"
     },
     {
       "id": 180,
@@ -7378,7 +7415,9 @@
       "size_en": "W850×H600×D150mm",
       "size_zh": "W850×H600×D150mm",
       "sort_date": "2025-04-03",
-      "sort_date_basis": "id_estimate"
+      "sort_date_basis": "id_estimate",
+      "shop_url": "/shop/217/",
+      "note": "2026-12-28、公式サイトSHOP（/shop/217/）でも販売開始（1点、¥191,620、送料地域別）。"
     },
     {
       "id": 259,
@@ -7628,9 +7667,10 @@
       "title_zh": "弹窗_win_03",
       "size_en": "W768×H450×D65mm",
       "size_zh": "W768×H450×D65mm",
-      "note": "価格・購入リンク表示は優先順位BASE「杞憂代理店」＞Artas Gallery＞tagboat（2026-12-08ユーザー指示）による。BASE出品なし（base-items.json 289件で確認）のためArtas（¥110,000、https://artasgallery.base.shop/items/165331618）を表示。tagboatでも出品あり（¥149,160、https://www.tagboat.com/products/detail.php?product_id=72508）。 サイズはArtas Gallery表記（45×76.8×6.5cm）に統一（2026-12-08本人指示）。",
+      "note": "価格・購入リンク表示は優先順位BASE「杞憂代理店」＞Artas Gallery＞tagboat（2026-12-08ユーザー指示）による。BASE出品なし（base-items.json 289件で確認）のためArtas（¥110,000、https://artasgallery.base.shop/items/165331618）を表示。tagboatでも出品あり（¥149,160、https://www.tagboat.com/products/detail.php?product_id=72508）。 サイズはArtas Gallery表記（45×76.8×6.5cm）に統一（2026-12-08本人指示）。 2026-12-28、公式サイトSHOP（/shop/177/）でも販売開始（1点、¥110,000、送料地域別）。",
       "sort_date": "2024-04-30",
-      "sort_date_basis": "id_estimate"
+      "sort_date_basis": "id_estimate",
+      "shop_url": "/shop/177/"
     },
     {
       "id": 176,
@@ -7688,7 +7728,7 @@
       "campfire_url": null,
       "series": null,
       "photo_candidates": [],
-      "note": "tagboat掲載時の価格は¥56,980。BASE（杞憂代理店）では¥44,000で販売（2026-12-03公開確認）。",
+      "note": "tagboat掲載時の価格は¥56,980。BASE（杞憂代理店）では¥44,000で販売（2026-12-03公開確認）。 2026-12-28、公式サイトSHOP（/shop/215/）でも販売開始（1点、¥44,000、送料地域別）。",
       "form": "作品",
       "title_en": "Pop-up_win_10 (Upcycle_02)",
       "title_zh": "弹窗_win_10(Upcycle_02)",
@@ -7699,7 +7739,8 @@
       "size_en": "W300×H150×D100mm",
       "size_zh": "W300×H150×D100mm",
       "sort_date": "2025-10-23",
-      "sort_date_basis": "base_id_estimate"
+      "sort_date_basis": "base_id_estimate",
+      "shop_url": "/shop/215/"
     },
     {
       "id": 94,
@@ -7726,7 +7767,7 @@
       "campfire_url": null,
       "series": null,
       "photo_candidates": [],
-      "note": "BASE（杞憂代理店）では「マウスカーソル_prototype02.cur」の名称で販売（¥22,000）。tagboatの「マウスカーソル_mini_prototype02.cur」と同一作品として統合（本人承認 2026-12-03）。tagboat価格は¥29,480。",
+      "note": "BASE（杞憂代理店）では「マウスカーソル_prototype02.cur」の名称で販売（¥22,000）。tagboatの「マウスカーソル_mini_prototype02.cur」と同一作品として統合（本人承認 2026-12-03）。tagboat価格は¥29,480。 2026-12-28、公式サイトSHOP（/shop/94/）でも販売開始（1点、¥22,000、送料¥700）。",
       "form": "作品",
       "title_en": "Mouse Cursor_mini_prototype02.cur",
       "title_zh": "鼠标光标_mini_prototype02.cur",
@@ -7737,7 +7778,8 @@
       "size_en": "W100×H150×D30mm",
       "size_zh": "W100×H150×D30mm",
       "sort_date": "2022-09-26",
-      "sort_date_basis": "base_id_estimate"
+      "sort_date_basis": "base_id_estimate",
+      "shop_url": "/shop/94/"
     },
     {
       "id": 93,
@@ -7764,7 +7806,7 @@
       "campfire_url": null,
       "series": null,
       "photo_candidates": [],
-      "note": "BASE（杞憂代理店）では「マウスカーソル_prototype04.cur」の名称で販売（¥22,000）。tagboatの「マウスカーソル_mini_prototype04.cur」と同一作品として統合（本人承認 2026-12-03）。tagboat価格は¥29,480。",
+      "note": "BASE（杞憂代理店）では「マウスカーソル_prototype04.cur」の名称で販売（¥22,000）。tagboatの「マウスカーソル_mini_prototype04.cur」と同一作品として統合（本人承認 2026-12-03）。tagboat価格は¥29,480。 2026-12-28、公式サイトSHOP（/shop/93/）でも販売開始（1点、¥22,000、送料¥700）。",
       "form": "作品",
       "title_en": "Mouse Cursor_mini_prototype04.cur",
       "title_zh": "鼠标光标_mini_prototype04.cur",
@@ -7775,7 +7817,8 @@
       "size_en": "W100×H150×D30mm",
       "size_zh": "W100×H150×D30mm",
       "sort_date": "2022-09-26",
-      "sort_date_basis": "base_id_estimate"
+      "sort_date_basis": "base_id_estimate",
+      "shop_url": "/shop/93/"
     },
     {
       "id": 131,
@@ -8373,7 +8416,9 @@
       "size_en": "W30×H300×D30mm",
       "size_zh": "W30×H300×D30mm",
       "sort_date": "2025-07-21",
-      "sort_date_basis": "id_estimate"
+      "sort_date_basis": "id_estimate",
+      "shop_url": "/shop/211/",
+      "note": "2026-12-28、公式サイトSHOP（/shop/211/）でも販売開始（1点、¥18,480、送料¥700）。"
     },
     {
       "id": 50,
@@ -8698,7 +8743,9 @@
       "size_en": "W150×H300×D100mm",
       "size_zh": "W150×H300×D100mm",
       "sort_date": "2026-06-30",
-      "sort_date_basis": "id_estimate"
+      "sort_date_basis": "id_estimate",
+      "shop_url": "/shop/254/",
+      "note": "2026-12-28、公式サイトSHOP（/shop/254/）でも販売開始（1点、¥45,980、送料地域別）。"
     },
     {
       "id": 127,
@@ -8770,7 +8817,7 @@
       "campfire_url": null,
       "series": null,
       "photo_candidates": [],
-      "note": "BASE（杞憂代理店）では「強制終了コマンドクッションセット」の名称で販売（¥55,000）。tagboatの「強制終了コマンドコマンドクッションセット」と同一作品として統合（本人承認 2026-12-03）。tagboat価格は¥69,036。 サイズはArtas Gallery表記（44×44×15cm×3個）に統一（2026-12-08本人指示）。個展「kiyunamura_kyt.zip」リストの《強制終了セット》（旧No.290、素材クッション・布・刺繍糸、同リスト価格¥22,000）と同一作品として2026-12-20統合、画像も合体。旧No.290は非表示化。",
+      "note": "BASE（杞憂代理店）では「強制終了コマンドクッションセット」の名称で販売（¥55,000）。tagboatの「強制終了コマンドコマンドクッションセット」と同一作品として統合（本人承認 2026-12-03）。tagboat価格は¥69,036。 サイズはArtas Gallery表記（44×44×15cm×3個）に統一（2026-12-08本人指示）。個展「kiyunamura_kyt.zip」リストの《強制終了セット》（旧No.290、素材クッション・布・刺繍糸、同リスト価格¥22,000）と同一作品として2026-12-20統合、画像も合体。旧No.290は非表示化。 2026-12-28、公式サイトSHOP（/shop/173/）でも販売開始（1点、¥55,000、送料地域別）。",
       "form": "作品",
       "title_en": "Force Quit Command Command Cushion Set",
       "title_zh": "强制退出命令命令抱枕套装",
@@ -8781,7 +8828,8 @@
       "size_en": "W440×H440×D150mm×3個",
       "size_zh": "W440×H440×D150mm×3個",
       "sort_date": "2024-11-16",
-      "sort_date_basis": "tweet_url"
+      "sort_date_basis": "tweet_url",
+      "shop_url": "/shop/173/"
     },
     {
       "id": 90,
@@ -10313,7 +10361,8 @@
       "size_zh": "约5×9×21cm",
       "sort_date": "2026-09-20",
       "sort_date_basis": "base_id_estimate",
-      "note": " 2026-12-28、本人の指示で作品分類へ。"
+      "note": "2026-12-28、本人の指示で作品分類へ。 2026-12-28、公式サイトSHOP（/shop/36/）でも販売開始（1点、¥22,000、送料¥700）。",
+      "shop_url": "/shop/36/"
     },
     {
       "id": 35,
@@ -10934,7 +10983,7 @@
       "campfire_url": null,
       "series": null,
       "photo_candidates": [],
-      "note": "「仕事用ペンライト」とは別作品（本人確認 2026-12-03）。 BASE（杞憂代理店）でも販売（¥5,500、2026-12-03公開確認）。",
+      "note": "「仕事用ペンライト」とは別作品（本人確認 2026-12-03）。 BASE（杞憂代理店）でも販売（¥5,500、2026-12-03公開確認）。 2026-12-28、公式サイトSHOP（/shop/205/）でも販売開始（1点、¥5,500、送料¥700）。",
       "image_local": "data/work-sangatsu-penlight-sakka.jpg",
       "image_source": "アトリエ三月通販の商品ページ（https://www.sangatsu.net/items/127186952）掲載の商品写真。CDN原寸が削除されていたため、同一ファイルのWayback Machine保存コピー（2026-01-24カテゴリページスナップショット経由）から取得",
       "form": "作品",
@@ -10945,7 +10994,8 @@
       "material_en": "Acrylic, paint, penlight",
       "material_zh": "亚克力材料、涂料、荧光棒",
       "sort_date": "2025-09-29",
-      "sort_date_basis": "tweet_url"
+      "sort_date_basis": "tweet_url",
+      "shop_url": "/shop/205/"
     },
     {
       "id": 204,
@@ -10976,7 +11026,9 @@
       "title_en": "Today's Penlight_20250927",
       "title_zh": "今天的荧光棒_20250927",
       "sort_date": "2025-09-27",
-      "sort_date_basis": "tweet_url"
+      "sort_date_basis": "tweet_url",
+      "shop_url": "/shop/204/",
+      "note": "2026-12-28、公式サイトSHOP（/shop/204/）でも販売開始（1点、¥5,500、送料¥700）。"
     },
     {
       "id": 203,
@@ -11041,7 +11093,9 @@
       "size_en": "Diameter 80mm, height 110mm",
       "size_zh": "直径80mm、高110mm",
       "sort_date": "2024-07-15",
-      "sort_date_basis": "id_estimate"
+      "sort_date_basis": "id_estimate",
+      "shop_url": "/shop/169/",
+      "note": "2026-12-28、公式サイトSHOP（/shop/169/）でも販売開始（1点、¥11,000、送料¥700）。"
     },
     {
       "id": 202,
@@ -11233,9 +11287,10 @@
         "透明烟灰（售罄）",
         "透明蓝（售罄）"
       ],
-      "note": "ガラスカラーはArtas Galleryにも出品（items/165331771、¥44,000）。2026-12-08に本人が「ガラスカラーのみ販売中、他色は完売」と確認。重複していたArtas単独項目《エラーで表示されない位牌_glasscolor(404 Not Found)》は削除し、その写真を本項目に追加。価格・購入リンクはBASE優先（¥44,000、BASE items/117797553）。 Artas Galleryのglasscolor単体出品サイズは21×10×4.5cm（2026-12-08確認）。 サイズはArtas Galleryのglasscolor表記21×10×4.5cmに統一（2026-12-08本人指示）。旧表示サイズは約60x100x220mm。",
+      "note": "ガラスカラーはArtas Galleryにも出品（items/165331771、¥44,000）。2026-12-08に本人が「ガラスカラーのみ販売中、他色は完売」と確認。重複していたArtas単独項目《エラーで表示されない位牌_glasscolor(404 Not Found)》は削除し、その写真を本項目に追加。価格・購入リンクはBASE優先（¥44,000、BASE items/117797553）。 Artas Galleryのglasscolor単体出品サイズは21×10×4.5cm（2026-12-08確認）。 サイズはArtas Galleryのglasscolor表記21×10×4.5cmに統一（2026-12-08本人指示）。旧表示サイズは約60x100x220mm。 2026-12-28、公式サイトSHOP（/shop/200/）でも販売開始（1点、¥44,000、送料¥700）。",
       "sort_date": "2025-05-15",
-      "sort_date_basis": "x_title_first"
+      "sort_date_basis": "x_title_first",
+      "shop_url": "/shop/200/"
     },
     {
       "id": 22,
@@ -11649,9 +11704,10 @@
       "material_zh": "切割垫、UV打印",
       "size_en": "359×272×7mm",
       "size_zh": "359×272×7mm",
-      "note": "サイズはArtas Gallery表記（35.9×27.2×0.7cm）に統一（2026-12-08本人指示）。",
+      "note": "サイズはArtas Gallery表記（35.9×27.2×0.7cm）に統一（2026-12-08本人指示）。 2026-12-28、公式サイトSHOP（/shop/19/）でも販売開始（1点、¥37,564、送料地域別）。",
       "sort_date": "2021-04-26",
-      "sort_date_basis": "tweet_url"
+      "sort_date_basis": "tweet_url",
+      "shop_url": "/shop/19/"
     },
     {
       "id": 18,
@@ -11939,7 +11995,7 @@
       "campfire_url": null,
       "series": null,
       "photo_candidates": [],
-      "note": "出典：Artas Gallery通販（2026-12-08確認、item 165315291）。価格・素材・サイズは出品ページ表記。在庫あり。2026-12-08にサイトへ追加。",
+      "note": "出典：Artas Gallery通販（2026-12-08確認、item 165315291）。価格・素材・サイズは出品ページ表記。在庫あり。2026-12-08にサイトへ追加。 2026-12-28、公式サイトSHOP（/shop/196/）でも販売開始（1点、¥44,000、送料¥700）。",
       "form": "作品",
       "title_en": "Pop-up_win_11 (Upcycle_02)",
       "title_zh": "弹窗_win_11(Upcycle_02)",
@@ -11948,7 +12004,8 @@
       "size_en": "135×157×70mm",
       "size_zh": "135×157×70mm",
       "sort_date": "2025-03-22",
-      "sort_date_basis": "id_estimate"
+      "sort_date_basis": "id_estimate",
+      "shop_url": "/shop/196/"
     },
     {
       "id": 243,
@@ -11974,14 +12031,15 @@
       "campfire_url": null,
       "series": null,
       "photo_candidates": [],
-      "note": "出典：Artas Gallery通販（2026-12-08確認、item 163800113）。価格・素材・サイズは出品ページ表記。出品ページのサイズ欄が空欄のためsizeはnull。在庫あり。2026-12-08にサイトへ追加。",
+      "note": "出典：Artas Gallery通販（2026-12-08確認、item 163800113）。価格・素材・サイズは出品ページ表記。出品ページのサイズ欄が空欄のためsizeはnull。在庫あり。2026-12-08にサイトへ追加。 2026-12-28、公式サイトSHOP（/shop/243/）でも販売開始（1点、¥38,500、送料地域別）。",
       "form": "作品",
       "title_en": "BSoD_06",
       "title_zh": "BSoD_06",
       "material_en": "Acrylic, paint",
       "material_zh": "亚克力材、涂料",
       "sort_date": "2026-07-18",
-      "sort_date_basis": "id_estimate"
+      "sort_date_basis": "id_estimate",
+      "shop_url": "/shop/243/"
     },
     {
       "id": 168,
@@ -12007,7 +12065,7 @@
       "campfire_url": null,
       "series": null,
       "photo_candidates": [],
-      "note": "出典：Artas Gallery通販（2026-12-08確認、item 165332882）。価格・素材・サイズは出品ページ表記。在庫あり。本人のXアーカイブに作品説明の投稿は見つからなかったため説明文はnull。2026-12-08にサイトへ追加。",
+      "note": "出典：Artas Gallery通販（2026-12-08確認、item 165332882）。価格・素材・サイズは出品ページ表記。在庫あり。本人のXアーカイブに作品説明の投稿は見つからなかったため説明文はnull。2026-12-08にサイトへ追加。 2026-12-28、公式サイトSHOP（/shop/168/）でも販売開始（1点、¥33,000、送料¥700）。",
       "form": "作品",
       "title_en": "BLOCK DATA_prototype01",
       "title_zh": "BLOCK DATA_prototype01",
@@ -12016,7 +12074,8 @@
       "size_en": "90×70×70mm",
       "size_zh": "90×70×70mm",
       "sort_date": "2024-11-20",
-      "sort_date_basis": "tweet_url"
+      "sort_date_basis": "tweet_url",
+      "shop_url": "/shop/168/"
     },
     {
       "id": 167,
@@ -12075,7 +12134,7 @@
       "campfire_url": null,
       "series": null,
       "photo_candidates": [],
-      "note": "出典：Artas Gallery通販（2026-12-08確認、item 165890390）。価格・素材・サイズは出品ページ表記。在庫あり。2026-12-08にサイトへ追加。",
+      "note": "出典：Artas Gallery通販（2026-12-08確認、item 165890390）。価格・素材・サイズは出品ページ表記。在庫あり。2026-12-08にサイトへ追加。 2026-12-28、公式サイトSHOP（/shop/242/）でも販売開始（1点、¥44,000、送料地域別）。",
       "form": "作品",
       "title_en": "anarchy-flag_transparent_02.png",
       "title_zh": "anarchy-flag_transparent_02.png",
@@ -12084,7 +12143,8 @@
       "size_en": "W430×H300×D83mm",
       "size_zh": "W430×H300×D83mm",
       "sort_date": "2026-05-15",
-      "sort_date_basis": "id_estimate"
+      "sort_date_basis": "id_estimate",
+      "shop_url": "/shop/242/"
     },
     {
       "id": 241,
@@ -12143,7 +12203,7 @@
       "campfire_url": null,
       "series": null,
       "photo_candidates": [],
-      "note": "出典：Artas Gallery通販（2026-12-08確認、item 165331790）。価格・素材・サイズは出品ページ表記。在庫あり。グッズ版「透過位牌2.0」とは別作品。2026-12-08にサイトへ追加。",
+      "note": "出典：Artas Gallery通販（2026-12-08確認、item 165331790）。価格・素材・サイズは出品ページ表記。在庫あり。グッズ版「透過位牌2.0」とは別作品。2026-12-08にサイトへ追加。 2026-12-28、公式サイトSHOP（/shop/240/）でも販売開始（1点、¥38,500、送料¥700）。",
       "form": "作品",
       "title_en": "Transparent Memorial Tablet 2.0_2026",
       "title_zh": "透过位牌2.0_2026",
@@ -12152,7 +12212,8 @@
       "size_en": "210×100×62mm",
       "size_zh": "210×100×62mm",
       "sort_date": "2026-01-06",
-      "sort_date_basis": "id_estimate"
+      "sort_date_basis": "id_estimate",
+      "shop_url": "/shop/240/"
     },
     {
       "id": 283,
@@ -12182,9 +12243,10 @@
       "description_zh": "材料：亚克力材、涂料",
       "material_en": "Acrylic, paint",
       "material_zh": "亚克力材、涂料",
-      "note": "2026-12-18追加（本人の指示）。個展「kiyunamura_yrgkt.zip」作品リスト（本人のスプレッドシート）より。価格は同リストの税込価格。",
+      "note": "2026-12-18追加（本人の指示）。個展「kiyunamura_yrgkt.zip」作品リスト（本人のスプレッドシート）より。価格は同リストの税込価格。 2026-12-28、公式サイトSHOP（/shop/283/）でも販売開始（1点、¥110,000、送料地域別）。",
       "sort_date": "2024-01-01",
-      "sort_date_basis": "id_estimate"
+      "sort_date_basis": "id_estimate",
+      "shop_url": "/shop/283/"
     },
     {
       "id": 284,
@@ -12248,11 +12310,12 @@
       "description_zh": "材料：亚克力材、螺丝、PVC片、软盘、UV印刷\n尺寸：约160x150x10mm",
       "material_en": "Acrylic, screws, PVC sheet, floppy disk, UV print",
       "material_zh": "亚克力材、螺丝、PVC片、软盘、UV印刷",
-      "note": "2026-12-18追加（本人の指示）。個展「kiyunamura_yrgkt.zip」作品リスト（本人のスプレッドシート）より。価格は同リストの税込価格。",
+      "note": "2026-12-18追加（本人の指示）。個展「kiyunamura_yrgkt.zip」作品リスト（本人のスプレッドシート）より。価格は同リストの税込価格。 2026-12-28、公式サイトSHOP（/shop/285/）でも販売開始（1点、¥27,500、送料¥700）。",
       "size_en": "約160x150x10mm",
       "size_zh": "約160x150x10mm",
       "sort_date": "2023-01-01",
-      "sort_date_basis": "id_estimate"
+      "sort_date_basis": "id_estimate",
+      "shop_url": "/shop/285/"
     },
     {
       "id": 286,
@@ -12314,9 +12377,10 @@
       "description_zh": "材料：亚克力材、涂料",
       "material_en": "Acrylic, paint",
       "material_zh": "亚克力材、涂料",
-      "note": "2026-12-18追加（本人の指示）。個展「kiyunamura_kyt.zip」作品リストよりサルベージ。価格は同リストの税込価格、画像は同リストPDFから抽出。",
+      "note": "2026-12-18追加（本人の指示）。個展「kiyunamura_kyt.zip」作品リストよりサルベージ。価格は同リストの税込価格、画像は同リストPDFから抽出。 2026-12-28、公式サイトSHOP（/shop/287/）でも販売開始（1点、¥38,500、送料地域別）。",
       "sort_date": "2024-01-01",
-      "sort_date_basis": "id_estimate"
+      "sort_date_basis": "id_estimate",
+      "shop_url": "/shop/287/"
     },
     {
       "id": 288,

@@ -125,6 +125,7 @@ def collect_works():
                 "sold_out": w.get("sold_out"), "form": w.get("form"),
                 "desc_raw": w.get("description"),
                 "image": main_image(w),
+                "shop_url": w.get("shop_url"),
             })
     with open(os.path.join(ROOT, "data/works-additions.json"), encoding="utf-8") as f:
         for a in json.load(f)["additions"]:
@@ -410,8 +411,10 @@ def write_sitemap(works):
     entries = [(f"{BASE}/", "weekly", "1.0"),
                (f"{BASE}/contact-work", "monthly", "0.8"),
                (f"{BASE}/shop/", "weekly", "0.8")]
-    entries += [(f"{BASE}/shop/{i}/", "weekly", "0.7")
-                for i in (271, 272, 273, 274, 292, 293)]
+    # SHOP商品ページは works.json の shop_url から拾う（2026-12-28、販売中作品の全点追加）
+    entries += [(f"{BASE}/shop/{w['id']}/", "weekly", "0.7")
+                for w in sorted(works, key=lambda x: x["id"])
+                if w.get("shop_url")]
     entries.append((f"{BASE}/shop/tip/", "monthly", "0.5"))
     entries += [(f"{BASE}/work/{w['id']}", "monthly", "0.6")
                 for w in sorted(works, key=lambda x: x["id"])]
