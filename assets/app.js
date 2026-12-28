@@ -519,8 +519,11 @@
 
   /* works: card factory (click = open the work's detail page) */
   function workCard(w,opts){
-    var card=document.createElement("button");
-    card.type="button";
+    /* Real link to the canonical /work/<id> page (crawlable, and
+       ctrl/cmd-click opens a new tab); a plain click is intercepted
+       by the router below and keeps the in-app transition. */
+    var card=document.createElement("a");
+    card.href="/work/"+w.id;
     card.className="work";
     card.setAttribute("aria-label", Tf("work_open_aria", {t: DT(w)}));
     var head;
@@ -544,7 +547,6 @@
       +(w.m?'<br>'+esc(w.m):'')
       +(w.vars&&w.vars.length?'<br>'+Tf("vars_meta", {n: w.vars.length}):''));
     card.innerHTML=head+'<span class="cap"><h3>'+esc(DT(w))+'</h3><span class="meta">'+meta+'</span></span>';
-    card.addEventListener("click",function(){ go("#/work/"+w.id); });
     return card;
   }
 
@@ -1435,7 +1437,7 @@
     if(w.rel && w.rel.length){
       var relLinks=[];
       w.rel.forEach(function(rt){
-        for(var i=0;i<WORKS_ALL.length;i++){ if(WORKS_ALL[i].t===rt){ relLinks.push('<a href="#/work/'+WORKS_ALL[i].id+'">'+esc(DT(WORKS_ALL[i]))+' →</a>'); break; } }
+        for(var i=0;i<WORKS_ALL.length;i++){ if(WORKS_ALL[i].t===rt){ relLinks.push('<a href="/work/'+WORKS_ALL[i].id+'">'+esc(DT(WORKS_ALL[i]))+' →</a>'); break; } }
       });
       if(relLinks.length) relHtml='<p class="dt-refs">'+esc(T("related_works"))+'： '+relLinks.join("　／　")+'</p>';
     }
@@ -1477,8 +1479,8 @@
     }
     var prev=WORKS_ALL[idx-1], next=WORKS_ALL[idx+1];
     document.getElementById("workPager").innerHTML =
-      (prev? '<a href="#/work/'+prev.id+'"><span class="mono">← PREV</span>'+esc(DT(prev))+'</a>' : '<a class="off" aria-hidden="true"></a>')
-      +(next? '<a class="nx" href="#/work/'+next.id+'"><span class="mono">NEXT →</span>'+esc(DT(next))+'</a>' : '<a class="off" aria-hidden="true"></a>');
+      (prev? '<a href="/work/'+prev.id+'"><span class="mono">← PREV</span>'+esc(DT(prev))+'</a>' : '<a class="off" aria-hidden="true"></a>')
+      +(next? '<a class="nx" href="/work/'+next.id+'"><span class="mono">NEXT →</span>'+esc(DT(next))+'</a>' : '<a class="off" aria-hidden="true"></a>');
     document.title = DT(w)+T("work_title_suffix");
   }
 
@@ -1505,7 +1507,7 @@
       var ph=p.im?'<div class="v-ph"><img src="'+p.im+'" alt="'+esc(text.slice(0,40))+' の投稿写真" loading="lazy" decoding="async"></div>':"";
       var wid=p.w?workId(p.w):null;
       var links='<a class="btn" href="'+p.u+'" target="_blank" rel="noopener">'+esc(T("viral_on_x"))+'</a>'
-        +(wid?'<a class="btn primary" href="#/work/'+wid+'">'+esc(T("viral_related"))+esc(DTitle(p.w))+' →</a>':"");
+        +(wid?'<a class="btn primary" href="/work/'+wid+'">'+esc(T("viral_related"))+esc(DTitle(p.w))+' →</a>':"");
       card.innerHTML=ph+'<div class="viral-body">'
         +'<div class="viral-top"><span>'+p.d+'</span><span class="viral-cat">'+esc(p.c === "作品" ? T("cat_work") : p.c === "テキスト" ? T("cat_text") : p.c)+'</span></div>'
         +'<p class="viral-text">'+esc(text)+'</p>'
@@ -1546,15 +1548,16 @@
     if(h==="#/graphic"){ showView("view-graphic"); window.scrollTo(0,0); return; }
     if(h==="#/media"){ showView("view-media"); window.scrollTo(0,0); return; }
     if(h==="#/viral"){ showView("view-viral"); window.scrollTo(0,0); return; }
-    /* Dedicated work-request URL (#contact-work, also reached via the
-       /contact-work redirect): home view, CONTACT section, form in
-       work mode. Plain #contact opens the same section in normal
-       mode. setMode lives in the contact-form block below, which
-       runs after this router's first pass, so on initial load that
-       block applies the mode from the hash itself; here we only
-       call it when it already exists (later navigations). The CTA
-       buttons link to #contact-work, so they route through here. */
+    /* Dedicated work-request page (/contact-work, a static page with
+       its own title/canonical; #contact-work is the in-app route to
+       it): home view, CONTACT section, form in work mode. Plain
+       #contact opens the same section in normal mode. setMode lives
+       in the contact-form block below, which runs after this
+       router's first pass, so on initial load that block applies
+       the mode from the URL itself; here we only call it when it
+       already exists (later navigations). */
     if(h==="#contact-work"||h==="#contact"){
+      if(h==="#contact-work") document.title=T("contact_work_title");
       showView("view-home");
       if(window.__setContactMode) window.__setContactMode(h==="#contact-work");
       var tc=document.getElementById("contact");
@@ -1575,13 +1578,13 @@
     }
     window.scrollTo(0,0);
   }
-  /* Work detail URLs: the address bar shows /work/<id> — a static
-     page carrying that work's own OGP thumbnail, so copying the URL
-     from the address bar shares the right image — while in-app
-     routing still uses the hash form #/work/<id>, which keeps
-     working for old links. go() pushes /work/<id> for detail pages;
-     arriving via a hash link (or via the static page's redirect to
-     the hash form) rewrites that history entry in place
+  /* Work detail URLs: /work/<id> is a static page carrying that
+     work's own title/OGP/body, and /contact-work is the static
+     work-request page; both render this same app at that URL with
+     no redirect. In-app routing still uses the hash forms
+     (#/work/<id>, #contact-work), which keep working for old
+     links. go() pushes the canonical path for those pages;
+     arriving via a hash link rewrites that history entry in place
      (replaceState), so Back does not bounce through the hash form
      and closing the detail returns to the previous path. */
   function workIdOf(hash){
@@ -1591,7 +1594,8 @@
   function urlForHash(hash){
     var wid=workIdOf(hash);
     if(wid) return "/work/"+wid;
-    var base=/^\/work\/[0-9]+$/.test(location.pathname)?"/":location.pathname;
+    if(hash==="#contact-work") return "/contact-work";
+    var base=/^(\/work\/[0-9]+|\/contact-work\/?)$/.test(location.pathname)?"/":location.pathname;
     return base+hash;
   }
   function syncUrl(hash,replace){
@@ -1601,8 +1605,10 @@
     catch(e){ if(!replace){ try{ history.replaceState(null,"",url); }catch(e2){} } }
   }
   function routeFromLocation(replace){
-    var m=/^\/work\/([0-9]+)$/.exec(location.pathname);
-    var hash=(m && !location.hash) ? "#/work/"+m[1] : (location.hash||"");
+    var m=/^\/work\/([0-9]+)\/?$/.exec(location.pathname);
+    var hash=location.hash||"";
+    if(!hash && m) hash="#/work/"+m[1];
+    else if(!hash && /^\/contact-work\/?$/.test(location.pathname)) hash="#contact-work";
     route(hash);
     if(replace) syncUrl(hash,true);
   }
@@ -1642,10 +1648,17 @@
     syncUrl(hash,false);
   }
   document.addEventListener("click",function(e){
-    var a=(e.target&&e.target.closest)?e.target.closest('a[href^="#"]'):null;
+    var a=(e.target&&e.target.closest)?e.target.closest('a[href^="#"],a[href^="/work/"],a[href="/contact-work"]'):null;
     if(!a) return;
     var href=a.getAttribute("href");
     if(!href||href==="#") return;
+    /* Let the browser handle new-tab/window clicks and downloads;
+       those load the static /work/<id> or /contact-work page. */
+    if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0) return;
+    if(a.target && a.target!=="_self") return;
+    var wm=/^\/work\/([0-9]+)\/?$/.exec(href);
+    if(wm) href="#/work/"+wm[1];
+    else if(href==="/contact-work") href="#contact-work";
     e.preventDefault();
     go(href);
   },true);
@@ -1711,7 +1724,7 @@
      navigation, and apply the mode for the initial page load
      (the router's first pass ran before this block). */
   window.__setContactMode=setMode;
-  if(location.hash==="#contact-work") setMode(true);
+  if(location.hash==="#contact-work"||/^\/contact-work\/?$/.test(location.pathname)) setMode(true);
   if(tNormal) tNormal.addEventListener("click",function(){ setMode(false); });
   if(tWork) tWork.addEventListener("click",function(){ setMode(true); });
   /* CTA buttons on CLIENT WORK / GRAPHIC pages open the work form */
