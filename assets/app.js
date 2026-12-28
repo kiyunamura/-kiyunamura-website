@@ -478,7 +478,7 @@
       curs.forEach(function(cur){ parts.push(T("marquee_now")+"『"+DT(cur)+"』："+cur.dt+" ／ "+cur.v+(cur.ci?"（"+cur.ci+"）":"")); });
       ups.forEach(function(x){ parts.push(T("marquee_next")+"『"+DT(x)+"』："+x.dt+" ／ "+x.v+(x.ci?"（"+x.ci+"）":"")); });
     }
-    if(!parts.length) parts.push("アトリエ三月年末展2026");
+    if(!parts.length) parts.push(T("marquee_next")+"『Goodbye, World!』：2027.01.08 — 01.19 ／ "+T("src_sangatsu"));
     var seq = parts.map(function(n){return "<span>"+esc(n)+" <b>●</b></span>";}).join("");
     document.getElementById("marqueeTrack").innerHTML = seq + seq;
   })();
