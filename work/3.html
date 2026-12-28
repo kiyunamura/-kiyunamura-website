@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Silkscreen:wght@400;700&family=Zen+Kaku+Gothic+New:wght@500;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="assets/style.css?v=20261224f" />
-<script src="assets/i18n.js?v=20261228seo"></script>
+<script src="assets/i18n.js?v=20261228sale"></script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -353,11 +353,11 @@
       <div class="sec-head">
         <span class="sec-no">SEC.03</span>
         <h2>WORKS</h2><span class="jp">作品</span>
-        <span class="right">8点 ― アーカイブには284点を収録</span>
+        <span class="right">8点 ― アーカイブには285点を収録</span>
       </div>
       <div class="works-grid" id="worksGrid"></div>
       <div class="more-row">
-        <a class="btn" href="#/works">作品アーカイブ（284点収録）→</a>
+        <a class="btn" href="#/works">作品アーカイブ（285点収録）→</a>
       </div>
     </div>
   </section>
@@ -439,6 +439,7 @@
               <li>グッズの企画・監修・制作協力</li>
               <li>プロダクトデザイン・製作（トロフィー・記念品・オリジナルプロダクト等）</li>
               <li>企業との共創・広告企画（新規プロダクトのアイデア出し・監修、展示用一点制作、取材・SNS告知等）</li>
+              <li>作品貸出・美術協力（映画・テレビドラマ・CM・MV・広告・雑誌・ファッション撮影・イベント等への既存作品の貸出、撮影用小道具・オブジェの特注制作、画像・映像等の使用許諾）</li>
               <li>一点物のオーダーメイド製作</li>
               <li>DM・フライヤー・表紙・装丁・ジャケット等のグラフィックデザイン</li>
               <li>イベント出演・登壇（トークイベント、対談、座談会、ゲスト出演等）</li>
@@ -456,6 +457,7 @@
               <li>一点物のオーダーメイド製作 44,000円〜</li>
               <li>店舗備品／グッズの企画・監修・制作協力 個別見積もり</li>
               <li>企業との共創・広告企画 個別見積もり</li>
+              <li>作品貸出・美術協力（貸出料・制作費・使用料）個別見積もり</li>
               <li>グラフィックの短期納品（7日以内のデータ納品）別途11,000円〜</li>
               <li>展示への出展依頼／委託販売・作品販売のご相談 応相談</li>
               <li>イベント出演・登壇／講演・ワークショップ／執筆・寄稿／メディア出演・取材協力 応相談</li>
@@ -517,9 +519,9 @@
         <a class="back-link" href="#top">← TOP / トップへ</a>
         <div class="page-title-row">
           <h2>WORKS ARCHIVE</h2><span class="jp">作品アーカイブ</span>
-          <span class="right">全284点</span>
+          <span class="right">全285点</span>
         </div>
-        <p class="page-lead">インターネットの文化を題材にした作品とグッズ、全284点です。エラーダイアログや位牌、レシートなど、画面の中にあるはずのものを透明な素材で実物にしています。売り切れのものにはSOLD OUTと表示しています。</p>
+        <p class="page-lead">インターネットの文化を題材にした作品とグッズ、全285点です。エラーダイアログや位牌、レシートなど、画面の中にあるはずのものを透明な素材で実物にしています。売り切れのものにはSOLD OUTと表示しています。</p>
         <p class="stockists"><span class="st-label">STOCKISTS<span class="mono">取扱店・販売先</span></span><a href="https://matchingmole.shopselect.net/" target="_blank" rel="noopener">前衛喫茶マチモ（東京・高円寺）</a><span class="st-sep">／</span><a href="https://83s.shop/" target="_blank" rel="noopener">はちみせ（東京・桜上水）</a><span class="st-sep">／</span><a href="https://sangatsu.shopselect.net/" target="_blank" rel="noopener">アトリエ三月（大阪・中崎町）</a><span class="st-sep">／</span><a href="https://www.tagboat.com/products/list.php?name=%E5%8D%97%E6%9D%91%E6%9D%9E%E6%86%82" target="_blank" rel="noopener">tagboat</a><br /><span class="st-own">自家通販</span><a href="https://kiyunamura.thebase.in/" target="_blank" rel="noopener">BASE「杞憂代理店」</a><span class="st-sep">／</span><a href="https://suzuri.jp/kiyunamura" target="_blank" rel="noopener">SUZURI</a></p>
       </div>
       
@@ -544,6 +546,12 @@
           <option value="グッズ">グッズ</option>
           <option value="動画">動画</option>
           <option value="その他">その他</option>
+        </select>
+        <select id="arcSale" aria-label="販売状態で絞り込む">
+          <option value="all">販売状態：すべて</option>
+          <option value="sale">販売中</option>
+          <option value="ask">応相談</option>
+          <option value="sold">SOLD OUT</option>
         </select>
         <select id="arcKind" aria-label="種別で絞り込む">
           <option value="all">種別：すべて</option>
@@ -1040,7 +1048,7 @@
   </div>
 </dialog>
 
-<script src="assets/loader.js?v=20261228seo"></script>
+<script src="assets/loader.js?v=20261228sale"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4db32ef8bcb7485e81943a40b2daff65"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
