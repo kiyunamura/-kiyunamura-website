@@ -10,7 +10,7 @@
 //   DB                 … D1データベース
 import { HOLD_SECONDS, SQL_AVAILABLE, SQL_RESERVE, SQL_ATTACH_SESSION,
          SQL_RELEASE, SQL_EXPIRE_SWEEP } from '../lib/sql.mjs';
-import { buildCheckoutParams, shippingForRegion } from '../lib/stripe.mjs';
+import { buildCheckoutParams, shippingForRegion, SHIPPING_SIZE_BY_WORK } from '../lib/stripe.mjs';
 
 const json = (obj, status = 200) =>
   new Response(JSON.stringify(obj), {
@@ -38,10 +38,10 @@ export async function onRequestPost({ request, env }) {
     return json({ error: 'not_on_sale', sale_start_at: product.sale_start_at }, 409);
   }
   if (!product.stripe_price_id) return json({ error: 'price_not_configured' }, 500);
-  // 送料: region指定があれば地域別（80サイズ）、無ければ商品ごとの一律送料（小物300円等）
+  // 送料: region指定があれば地域別（作品サイズ区分）、無ければ商品ごとの一律送料（小物300円等）
   let shippingJpy = product.shipping_jpy;
   if (body.region) {
-    try { shippingJpy = shippingForRegion(String(body.region)); }
+    try { shippingJpy = shippingForRegion(String(body.region), SHIPPING_SIZE_BY_WORK[String(product.work_id)] || 80); }
     catch { return json({ error: 'region_required' }, 400); }
   }
 

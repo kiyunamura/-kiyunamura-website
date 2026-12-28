@@ -1,17 +1,33 @@
 // Stripe連携の純粋関数（ネットワークなし・ローカル検証可能）
 // 秘密鍵はここには書かない。Functions側で env.STRIPE_SECRET_KEY を渡す。
 
-// 送料（地域別）: ヤマト宅急便80サイズ・関西発の実費。小物は300円。
-export const SHIPPING_80 = {
-  kansai_chugoku_shikoku_hokuriku_chubu: 1230,
-  kanto_shinetsu_kyushu: 1350,
-  south_tohoku: 1480,
-  north_tohoku: 1610,
-  okinawa: 2070,
-  hokkaido: 2200,
+// 送料（地域別）: ヤマト宅急便・関西発の実費（公式運賃表、税込）。小物は300円。
+const R = (a,b,c,d,oki,hok) => ({
+  kansai_chugoku_shikoku_hokuriku_chubu: a,
+  kanto_shinetsu_kyushu: b,
+  south_tohoku: c,
+  north_tohoku: d,
+  okinawa: oki,
+  hokkaido: hok,
+});
+export const SHIPPING_BY_SIZE = {
+  80: R(1230, 1350, 1480, 1610, 2070, 2200),
+  100: R(1530, 1650, 1790, 1920, 2710, 2510),
+  120: R(1850, 1970, 2110, 2240, 3360, 2830),
+  140: R(2190, 2310, 2450, 2580, 4030, 3170),
+  160: R(2510, 2630, 2770, 2900, 4680, 3490),
 };
-export function shippingForRegion(region) {
-  const v = SHIPPING_80[region];
+export const SHIPPING_80 = SHIPPING_BY_SIZE[80];
+// 大型作品のサイズ区分（work_id → 宅急便サイズ。梱包込みで判定、2026-12-28）
+export const SHIPPING_SIZE_BY_WORK = {
+  '270': 100, '238': 100, '264': 100,
+  '237': 120,
+  '134': 140, '177': 140, '173': 140,
+  '139': 160, '217': 160, '8': 160,
+};
+export function shippingForRegion(region, size = 80) {
+  const table = SHIPPING_BY_SIZE[size] || SHIPPING_80;
+  const v = table[region];
   if (!v) throw new Error('unknown shipping region: ' + region);
   return v;
 }
