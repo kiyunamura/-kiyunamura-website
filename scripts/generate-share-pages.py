@@ -40,6 +40,8 @@ OVERRIDES = {
           "image": "data/hotel-internet-og.jpg"},
 }
 GENERIC_DESC = "現代美術家・南村杞憂（なむらきゆう）の作品。公式サイトの作品アーカイブに掲載しています。"
+CREATOR = {"@type": "Person", "name": "南村杞憂", "alternateName": "Kiyu Namura",
+           "url": BASE + "/"}
 
 
 def norm(u):
@@ -68,14 +70,27 @@ def main_image(entry):
     return out[0] if out else None
 
 
-def clean_desc(text):
+def clean_desc(text, limit=140):
     if not text:
         return ""
-    text = text.replace("\\n", " ").replace("\n", " ")
-    text = re.sub(r"\s+", " ", text).strip()
-    if len(text) > 140:
-        text = text[:139].rstrip() + "…"
+    # Drop leading 素材：/サイズ： spec lines; material is added separately.
+    lines = [ln.strip() for ln in str(text).replace("\\n", "\n").split("\n")]
+    while lines and re.match(r"^(素材|サイズ)\s*[:：]", lines[0]):
+        lines.pop(0)
+    text = re.sub(r"\s+", " ", " ".join(lines)).strip()
+    if len(text) > limit:
+        text = text[:limit - 1].rstrip() + "…"
     return text
+
+
+def build_desc(w):
+    """Factual meta/OG description: title, year, material, then description."""
+    title, year, material = w["title"], w.get("year"), (w.get("material") or "").strip()
+    head = f"南村杞憂の作品《{title}》({year})。" if year else f"南村杞憂の作品《{title}》。"
+    if material:
+        head += f"素材：{material}。"
+    body = clean_desc(w.get("desc_raw"), limit=max(40, 170 - len(head)))
+    return head + body if body else head
 
 
 def collect_works():
@@ -85,15 +100,19 @@ def collect_works():
             if w.get("hidden"):
                 continue
             works.append({
-                "id": w["id"], "title": w["title"],
-                "desc": clean_desc(w.get("description")),
+                "id": w["id"], "title": w["title"], "year": w.get("year"),
+                "material": w.get("material"), "price": w.get("price"),
+                "sold_out": w.get("sold_out"),
+                "desc_raw": w.get("description"),
                 "image": main_image(w),
             })
     with open(os.path.join(ROOT, "data/works-additions.json"), encoding="utf-8") as f:
         for a in json.load(f)["additions"]:
             works.append({
-                "id": a["id"], "title": a["title"],
-                "desc": clean_desc(a.get("description")),
+                "id": a["id"], "title": a["title"], "year": a.get("year"),
+                "material": a.get("material") or a.get("medium"),
+                "price": None, "sold_out": None,
+                "desc_raw": a.get("description"),
                 "image": main_image(a),
             })
     with open(os.path.join(ROOT, "data/projects.json"), encoding="utf-8") as f:
@@ -103,7 +122,9 @@ def collect_works():
             works.append({
                 "id": p["id"],
                 "title": "【This_is_an_ex-xxxxfire】" + p["title"],
-                "desc": clean_desc(p.get("conceptSummary")),
+                "year": p.get("year"), "material": p.get("type"),
+                "price": None, "sold_out": None,
+                "desc_raw": p.get("conceptSummary"),
                 "image": imgs[0] if imgs else None,
             })
     return works
@@ -116,11 +137,33 @@ def page_html(w):
     target = f"{BASE}/#/work/{wid}"
     title = f"{w['title']} | 南村杞憂 公式サイト"
     ov = OVERRIDES.get(wid, {})
-    desc = ov.get("desc") or w["desc"] or GENERIC_DESC
+    desc = ov.get("desc") or build_desc(w) or GENERIC_DESC
     image = ov.get("image") or w["image"] or "data/hero-scene.jpg"
     if not image.startswith("http"):
         image = f"{BASE}/{image}"
     e = lambda s: html.escape(s, quote=True)
+    ld = {
+        "@context": "https://schema.org",
+        "@type": "VisualArtwork",
+        "name": w["title"],
+        "creator": CREATOR,
+        "description": desc,
+        "image": image,
+        "url": share_url,
+    }
+    if w.get("year"):
+        ld["dateCreated"] = str(w["year"])
+    if (w.get("material") or "").strip():
+        ld["artMedium"] = w["material"].strip()
+    if w.get("price") is not None:
+        offer = {"@type": "Offer", "price": w["price"],
+                 "priceCurrency": "JPY", "url": share_url}
+        if w.get("sold_out") is True:
+            offer["availability"] = "https://schema.org/SoldOut"
+        elif w.get("sold_out") is False:
+            offer["availability"] = "https://schema.org/InStock"
+        ld["offers"] = offer
+    ld_json = json.dumps(ld, ensure_ascii=False, indent=1).replace("</", "<\\/")
     return f"""<!doctype html>
 <html lang="ja">
 <head>
@@ -140,6 +183,9 @@ def page_html(w):
 <meta name="twitter:title" content="{e(title)}" />
 <meta name="twitter:description" content="{e(desc)}" />
 <meta name="twitter:image" content="{e(image)}" />
+<script type="application/ld+json">
+{ld_json}
+</script>
 <meta http-equiv="refresh" content="0; url={e(target)}" />
 <script>location.replace({json.dumps(target)});</script>
 </head>
