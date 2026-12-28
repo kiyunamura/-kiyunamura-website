@@ -12584,6 +12584,40 @@
       "note": "2026-12-24追加（本人の指示）。価格¥2,970、送料¥300（クリックポスト／ネコポス）。サイト内SHOP（/shop/293/）で販売、号室プルダウンで種類選択、各在庫10点。画像は本人提供の実物写真3枚。",
       "sort_date": "2026-12-24",
       "sort_date_basis": "manual"
+    },
+    {
+      "id": 294,
+      "title": "アプデTシャツ",
+      "year": 2025,
+      "form": "グッズ",
+      "price": 6600,
+      "sold_out": false,
+      "base_item_id": 161882668,
+      "source_url": "https://kiyunamura.thebase.in/items/161882668",
+      "images": [
+        "https://baseec-img-mng.akamaized.net/images/item/origin/53dbd5f7614515da72f26a8084d75d6e.jpg"
+      ],
+      "material": "綿100%",
+      "size": "L／XL",
+      "description": "南村杞憂によるオリジナル作品をモチーフに、シルクスクリーン印刷で一点ずつ手作業で仕上げています。",
+      "note": "2026-12-28、BASE在庫（L2・XL3）確認のうえ追加。"
+    },
+    {
+      "id": 295,
+      "title": "SECURITY ERROR Tシャツ",
+      "year": 2024,
+      "form": "グッズ",
+      "price": 16500,
+      "sold_out": false,
+      "base_item_id": 117795120,
+      "source_url": "https://kiyunamura.thebase.in/items/117795120",
+      "images": [
+        "https://baseec-img-mng.akamaized.net/images/item/origin/c663ee08b3f7d6c0c2ba1f2a6d2c6c1a.jpg"
+      ],
+      "material": "綿100%",
+      "size": "M／L／XL",
+      "description": "使い捨てられるはずのエラーメッセージを、纏える作品として残しました。",
+      "note": "2026-12-28、BASE在庫（M1）確認のうえ追加。"
     }
   ]
 }
