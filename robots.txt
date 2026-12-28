@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kiyunamura.pages.dev/sitemap.xml
+Sitemap: https://kiyunamura.com/sitemap.xml

@@ -5,7 +5,7 @@
 //
 // 必要な環境変数（Cloudflare Pages の Settings > Environment variables）:
 //   STRIPE_SECRET_KEY  … sk_test_...（テスト）/ sk_live_...（本番）
-//   SITE_ORIGIN        … 例 https://kiyunamura.pages.dev
+//   SITE_ORIGIN        … 例 https://kiyunamura.com
 // 必要なバインディング:
 //   DB                 … D1データベース
 import { HOLD_SECONDS, SQL_AVAILABLE, SQL_RESERVE, SQL_ATTACH_SESSION,

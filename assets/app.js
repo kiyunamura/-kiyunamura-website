@@ -1458,7 +1458,7 @@
       shareBtn.addEventListener("click",function(){
         /* /work/<id> is a static page carrying this work's own OGP
            image; the hash URL (#/work/<id>) does not */
-        var url=location.origin+"/work/"+w.id;
+        var url="https://kiyunamura.com/work/"+w.id;
         function done(){ shareBtn.textContent=T("share_copied"); setTimeout(function(){ shareBtn.textContent=T("share_copy"); },2000); }
         if(navigator.clipboard && navigator.clipboard.writeText){
           navigator.clipboard.writeText(url).then(done,function(){ window.prompt(T("share_copy"),url); });

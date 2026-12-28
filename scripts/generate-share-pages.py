@@ -29,8 +29,16 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE = "https://kiyunamura.pages.dev"
+BASE = "https://kiyunamura.com"
 OUT_DIRS = [os.path.join(ROOT, "work"), os.path.join(ROOT, "share", "work")]
+# Hand-adjusted OGP for works whose generated desc/image were tuned by hand
+# (short description / dedicated OG image). Keep in sync with work/<id>.html.
+OVERRIDES = {
+    292: {"desc": "議員定数削減に反対して作った、透明アクリルの位牌。",
+          "image": "data/minshushugi-ihai-1.jpg"},
+    293: {"desc": "「HOTELインターネット」のルームキー。403号室 Forbidden／417号室 Expectation Failed／503号室 Service Unavailable。全室お一人様でご利用いただけます。",
+          "image": "data/hotel-internet-og.jpg"},
+}
 GENERIC_DESC = "現代美術家・南村杞憂（なむらきゆう）の作品。公式サイトの作品アーカイブに掲載しています。"
 
 
@@ -107,8 +115,9 @@ def page_html(w):
     share_url = f"{BASE}/work/{wid}"
     target = f"{BASE}/#/work/{wid}"
     title = f"{w['title']} | 南村杞憂 公式サイト"
-    desc = w["desc"] or GENERIC_DESC
-    image = w["image"] or "data/hero-scene.jpg"
+    ov = OVERRIDES.get(wid, {})
+    desc = ov.get("desc") or w["desc"] or GENERIC_DESC
+    image = ov.get("image") or w["image"] or "data/hero-scene.jpg"
     if not image.startswith("http"):
         image = f"{BASE}/{image}"
     e = lambda s: html.escape(s, quote=True)
