@@ -103,7 +103,15 @@ async function sendViaWeb3Forms(env, s) {
   if (!res.ok || !data || !data.success) throw new Error(`web3forms ${res.status}`);
 }
 
-export async function onRequestPost({ request, env }) {
+export async function onRequestPost(context) {
+  try {
+    return await handlePost(context);
+  } catch (e) {
+    return json({ error: 'internal', detail: String(e && e.message || e).slice(0, 200) }, 500);
+  }
+}
+
+async function handlePost({ request, env }) {
   // 自サイト以外からの直接POSTを弾く（Origin が無い場合は通す）
   const origin = request.headers.get('origin');
   if (origin) {
@@ -156,7 +164,7 @@ export async function onRequestPost({ request, env }) {
   try {
     await sendViaWeb3Forms(env, s);
     return json({ success: true, autoresponse: false });
-  } catch {
-    return json({ error: 'send_failed' }, 502);
+  } catch (e) {
+    return json({ error: 'send_failed', detail: String(e && e.message || e).slice(0, 200) }, 502);
   }
 }
