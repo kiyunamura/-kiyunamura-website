@@ -1651,7 +1651,7 @@
     syncUrl(hash,false);
   }
   document.addEventListener("click",function(e){
-    var a=(e.target&&e.target.closest)?e.target.closest('a[href^="#"],a[href^="/work/"],a[href="/contact-work"]'):null;
+    var a=(e.target&&e.target.closest)?e.target.closest('a[href^="#"],a[href^="/work/"],a[href^="/contact-work"],a.brand[href="/"]'):null;
     if(!a) return;
     var href=a.getAttribute("href");
     if(!href||href==="#") return;
@@ -1663,6 +1663,16 @@
     if(wm) href="#/work/"+wm[1];
     else if(href==="/contact-work") href="#contact-work";
     e.preventDefault();
+    if(href==="/"){
+      /* Brand logo: href="/" so every page links to the top page for
+         crawlers; in-app it just shows the home view at the top and
+         normalizes the URL to / without a reload. */
+      route("#top");
+      if(location.pathname+location.hash!=="/"){
+        try{ history.pushState(null,"","/"); }catch(err){}
+      }
+      return;
+    }
     go(href);
   },true);
 
