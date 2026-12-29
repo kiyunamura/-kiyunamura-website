@@ -78,14 +78,6 @@ window.SHOP_ITEMS = [
   "available": 1
  },
  {
-  "t": "毒パソコン",
-  "p": 44000,
-  "href": "/shop/270/",
-  "photo": "/data/doku-pasokon-2026.jpg",
-  "pid": "work-270",
-  "available": 1
- },
- {
   "t": "A Shape of Violence That Is Mine Alone",
   "p": 220000,
   "href": "/shop/267/",
@@ -142,14 +134,6 @@ window.SHOP_ITEMS = [
   "available": 1
  },
  {
-  "t": "しなやかフォルダ",
-  "p": 16500,
-  "href": "/shop/269/",
-  "photo": "/data/shinayaka-folder-2026.jpg",
-  "pid": "work-269",
-  "available": 1
- },
- {
   "t": "anarchy-flag_transparent_01.png",
   "p": 44000,
   "href": "/shop/264/",
@@ -171,14 +155,6 @@ window.SHOP_ITEMS = [
   "href": "/shop/240/",
   "photo": "/data/work-toka-ihai-2-0-2026-1.png",
   "pid": "work-240",
-  "available": 1
- },
- {
-  "t": "Paint_02",
-  "p": 88000,
-  "href": "/shop/237/",
-  "photo": "https://baseec-img-mng.akamaized.net/images/item/origin/58dd84e583140772ca943debf30baece.jpg",
-  "pid": "work-237",
   "available": 1
  },
  {
@@ -251,14 +227,6 @@ window.SHOP_ITEMS = [
   "href": "/shop/227/",
   "photo": "/data/work-bsod-04-base-1.jpg",
   "pid": "work-227",
-  "available": 1
- },
- {
-  "t": "BSoD_05",
-  "p": 44000,
-  "href": "/shop/226/",
-  "photo": "/data/work-bsod-05-base-1.jpg",
-  "pid": "work-226",
   "available": 1
  },
  {
@@ -371,14 +339,6 @@ window.SHOP_ITEMS = [
   "href": "/shop/141/",
   "photo": "https://baseec-img-mng.akamaized.net/images/item/origin/73d0527d6f6ff7ec423a9150895a4ba1.jpg",
   "pid": "work-141",
-  "available": 1
- },
- {
-  "t": "くぁwせdrftgyふじこlp",
-  "p": 44000,
-  "href": "/shop/158/",
-  "photo": "https://baseec-img-mng.akamaized.net/images/item/origin/e80df8f90e3c9bb17fa4ce358f338d51.jpg",
-  "pid": "work-158",
   "available": 1
  },
  {

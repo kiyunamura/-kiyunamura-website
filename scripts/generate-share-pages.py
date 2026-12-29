@@ -123,6 +123,7 @@ def collect_works():
                 "price": w.get("price"), "price_label": w.get("price_label"),
                 "hide_status": bool(w.get("hide_status")),
                 "sold_out": w.get("sold_out"), "form": w.get("form"),
+                "loan_reserved": bool(w.get("loan_reserved")),
                 "desc_raw": w.get("description"),
                 "image": main_image(w),
                 "shop_url": w.get("shop_url"),
@@ -188,7 +189,9 @@ def visual_artwork_ld(w, meta):
     if w.get("price") is not None:
         offer = {"@type": "Offer", "price": w["price"],
                  "priceCurrency": "JPY", "url": meta["url"]}
-        if w.get("sold_out") is True:
+        if w.get("loan_reserved"):
+            pass  # 貸出予約中は販売中として出さない
+        elif w.get("sold_out") is True:
             offer["availability"] = "https://schema.org/SoldOut"
         elif w.get("sold_out") is False:
             offer["availability"] = "https://schema.org/InStock"
@@ -269,7 +272,9 @@ def static_detail(w, meta):
     elif w.get("price") is not None:
         spec.append(f"<tr><th>PRICE</th><td>¥{w['price']:,}</td></tr>")
     if not w.get("hide_status"):
-        if w.get("price_label"):
+        if w.get("loan_reserved"):
+            status = "貸出予約中"
+        elif w.get("price_label"):
             status = e(w["price_label"])
         elif w.get("sold_out") is True:
             status = '<span class="sold-tag">SOLD OUT</span>'

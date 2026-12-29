@@ -75,7 +75,9 @@ if (w.sort_date) o.sd = w.sort_date;
 if (w.price!= null) o.p = w.price;
 if (w.price_label) o.pl = LZ(w.price_label, w.price_label_en, w.price_label_zh);
 if (w.hide_status) o.hs = 1;
-if (w.sold_out!= null) o.so = w.sold_out? 1: 0;
+/* loan_reserved: 貸出予約中。販売中・SOLD OUTのどちらにも入れず、購入リンクも出さない */
+if (w.loan_reserved) o.loan = 1;
+else if (w.sold_out!= null) o.so = w.sold_out? 1: 0;
 var d = LZ(w.description || "", w.description_en, w.description_zh);
 if (w.variants && w.variants.length) {
 var vlist = LZ(w.variants.join("／"),
@@ -92,15 +94,15 @@ if (w.image_local) imgs.push(norm(w.image_local));
 imgs = normAll(imgs.concat(w.images || []));
 if (imgs.length) o.im = imgs;
 o.src = w.sources || [];
-if (w.source_url) o.u = w.source_url;
-if (w.tagboat_url) o.tb = w.tagboat_url;
+if (w.source_url && !w.loan_reserved) o.u = w.source_url;
+if (w.tagboat_url && !w.loan_reserved) o.tb = w.tagboat_url;
 if (w.collaboration) { o.col = 1; if (w.collaborator) o.colby = w.collaborator;}
 if (w.campfire_url) o.cf = w.campfire_url;
 if (w.note_url) { o.ln = o.ln || []; o.ln.push([LT("note_read"), w.note_url, 0]); }
 if (w.site_url) { o.ln = o.ln || []; o.ln.push([LT("site_view"), w.site_url, 1]); }
-if (w.order_url) { o.ln = o.ln || []; o.ln.push([LT("btn_order"), w.order_url, 1]); }
-if (w.shop_url) { o.ln = o.ln || []; o.ln.push([LZ("SHOPで購入する", "Buy in the SHOP", "在SHOP购买"), w.shop_url, 1]); }
-if (w.order_links) { o.ln = o.ln || []; w.order_links.forEach(function(l){ o.ln.push([LZ(l.label, l.label_en, l.label_zh), l.url, 1]); }); }
+if (w.order_url && !w.loan_reserved) { o.ln = o.ln || []; o.ln.push([LT("btn_order"), w.order_url, 1]); }
+if (w.shop_url && !w.loan_reserved) { o.ln = o.ln || []; o.ln.push([LZ("SHOPで購入する", "Buy in the SHOP", "在SHOP购买"), w.shop_url, 1]); }
+if (w.order_links && !w.loan_reserved) { o.ln = o.ln || []; w.order_links.forEach(function(l){ o.ln.push([LZ(l.label, l.label_en, l.label_zh), l.url, 1]); }); }
 if (w.tweet_urls && w.tweet_urls.length) o.tw = w.tweet_urls; else if (w.tweet_url) o.tw = w.tweet_url;
 if (w.article_urls && w.article_urls.length) o.ar = w.article_urls;
 if (w.related) o.rel = w.related;
@@ -441,7 +443,7 @@ WS_FLYERS: buildWsFlyers(dwJ),
 SOLO_VISUALS: buildSoloVisuals(exJ, visuals)
 };
 var s = document.createElement("script");
-s.src = "assets/app.js?v=20261229seo";
+s.src = "assets/app.js?v=20261229loan";
 document.body.appendChild(s);
 }).catch(function (err) {
 console.error("data load failed", err);

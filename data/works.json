@@ -488,6 +488,7 @@
       "size": "W365×H220×D405mm",
       "price": 44000,
       "sold_out": false,
+      "loan_reserved": true,
       "images": [
         "data/doku-pasokon-2026.jpg",
         "https://baseec-img-mng.akamaized.net/images/item/origin/7da66de2f6562ea82214dbe7d6ebe57b.jpg",
@@ -529,6 +530,7 @@
       "size": "W100×H80×D20mm",
       "price": 16500,
       "sold_out": false,
+      "loan_reserved": true,
       "images": [
         "data/shinayaka-folder-2026.jpg",
         "https://www.tagboat.com/upload/save_image/09101459_6aa24727e89d7.jpg"
@@ -634,6 +636,7 @@
       "size": "W370×H575×D55mm",
       "price": 88000,
       "sold_out": false,
+      "loan_reserved": true,
       "images": [
         "https://baseec-img-mng.akamaized.net/images/item/origin/58dd84e583140772ca943debf30baece.jpg",
         "https://www.tagboat.com/upload/save_image/04021634_69ce1c04dc24b.jpg"
@@ -1524,6 +1527,7 @@
       "size": "約160x500x30mm",
       "price": 44000,
       "sold_out": false,
+      "loan_reserved": true,
       "images": [
         "https://baseec-img-mng.akamaized.net/images/item/origin/e80df8f90e3c9bb17fa4ce358f338d51.jpg",
         "https://www.tagboat.com/upload/save_image/02221044_67b92c02a5350.jpg"
@@ -4173,6 +4177,7 @@
       "size": "W400×H275×D55mm",
       "price": 44000,
       "sold_out": false,
+      "loan_reserved": true,
       "images": [
         "data/work-bsod-05-base-1.jpg",
         "https://www.tagboat.com/upload/save_image/04021659_69ce21ea658c5.jpg"
@@ -6090,6 +6095,7 @@
       "size": "約120×120mm",
       "price": 3300,
       "sold_out": false,
+      "loan_reserved": true,
       "images": [
         "https://baseec-img-mng.akamaized.net/images/item/origin/f033cbf7f070aeb348d52965d32b5add.jpg",
         "https://baseec-img-mng.akamaized.net/images/item/origin/92ef76ecddae6fc9d54db9df9b89e7b2.jpg",

@@ -10,6 +10,8 @@ function shape(productId, p, now) {
   const heldQty = Math.max(0, p.stock_total - p.stock_sold - p.available);
   return {
     product_id: productId,
+    // active=false は販売停止（貸出予約中等）。checkoutもサーバー側で拒否する
+    active: !!p.active,
     available: Math.max(0, p.available),
     // 実際に売れたときだけ sold_out。仮押さえ中は held で区別する（決済前は完売ではない）。
     sold_out: soldOut,

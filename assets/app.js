@@ -543,7 +543,7 @@
       ? '<b>'+esc(String(w.sd).replace(/-/g,"."))+'</b>'
       : (w.col?'<span class="coltag">'+esc(T("collab"))+(w.colby?' × '+esc(colbyLabel(w.colby)):'')+'</span><br>':'')
       +((opts&&opts.recent&&w.sd)?'':'<b>'+yearLabel(w)+'</b>'+(w.form?' <span class="formtag">'+esc(formLabel(w.form))+'</span>':'')
-      +(w.pl?'<br>'+esc(w.pl):(w.p!=null?'<br>'+yen(w.p)+(w.so===1?'（SOLD OUT）':(w.so===0?T("on_sale"):'')):''))
+      +(w.pl?'<br>'+esc(w.pl):(w.p!=null?'<br>'+yen(w.p)+(w.loan?T("on_loan_reserved"):(w.so===1?'（SOLD OUT）':(w.so===0?T("on_sale"):''))):(w.loan?'<br>'+esc(T("status_loan_reserved")):'')))
       +(w.m?'<br>'+esc(w.m):'')
       +(w.vars&&w.vars.length?'<br>'+Tf("vars_meta", {n: w.vars.length}):''));
     card.innerHTML=head+'<span class="cap"><h3>'+esc(DT(w))+'</h3><span class="meta">'+meta+'</span></span>';
@@ -589,7 +589,7 @@
     var list=WORKS_ALL.filter(function(w){
       var okY = curYear==="all" || (curYear==="unknown" ? !w.y : String(w.y)===curYear);
       var okF = curForm==="all" || w.form===curForm;
-      var okS = curSale==="all" || (curSale==="sale" ? w.so===0 : curSale==="sold" ? w.so===1 : w.pl==="応相談");
+      var okS = curSale==="all" || (curSale==="sale" ? w.so===0 : curSale==="sold" ? w.so===1 : curSale==="loan" ? !!w.loan : w.pl==="応相談");
       var okK = curKind==="all" || (curKind==="collab" && !!w.col);
       var okQ = !curQuery || (w.t+" "+DT(w)+" "+(w.m||"")+" "+(w.s||"")+" "+(w.colby||"")+" "+yearLabel(w)+" "+(w.form||"")+" "+(w.vars?w.vars.map(function(v){return v.n+" "+(v.nj||"");}).join(" "):"")).toLowerCase().indexOf(curQuery)>=0;
       return okY&&okF&&okS&&okK&&okQ;
@@ -1393,7 +1393,7 @@
     }else{
       ph='<div class="dt-ph"><div class="txtph"><span class="mono" style="font-size:12px;color:var(--ink-dim)">'+esc(T("prep_head"))+'</span><span class="nophoto-badge">'+esc(T("prep_badge"))+'</span><br><br><span style="font-family:var(--font-display);font-size:24px;line-height:1.55">'+esc(DT(w))+'</span><br><br><span class="mono" style="font-size:12px;color:var(--ink-dim)">'+esc(T("prep_body"))+'</span></div></div>';
     }
-    var status = w.pl ? esc(w.pl) : (w.so===1 ? '<span class="sold-tag">SOLD OUT</span>' : (w.so===0 ? esc(T("status_on_sale")) : "―"));
+    var status = w.loan ? esc(T("status_loan_reserved")) : (w.pl ? esc(w.pl) : (w.so===1 ? '<span class="sold-tag">SOLD OUT</span>' : (w.so===0 ? esc(T("status_on_sale")) : "―")));
     var spec = '<tr><th>YEAR</th><td>'+yearLabel(w)+'</td></tr>'
       +(w.form?'<tr><th>FORM</th><td>'+esc(formLabel(w.form))+'</td></tr>':'')
       +(w.m?'<tr><th>MATERIAL</th><td>'+esc(w.m)+'</td></tr>':'')

@@ -33,12 +33,13 @@ function saleOf(list) {
   return { active: true, price: Math.min.apply(null, act.map(function (x) { return x.sale_price_jpy; })) };
 }
 
-var state = 'available'; // available | held | soldout（メイン商品）
+var state = 'available'; // available | held | soldout | loan（メイン商品、loan=貸出予約中で販売停止）
 var mainAvailable = 1;
 var mainSaleStartAt = null;
 var mainSale = null; // {active, price} セール中のみ
 
 function statusText() {
+  if (state === 'loan') return '貸出予約中';
   if (notOnSale(mainSaleStartAt)) return saleStartLabel(mainSaleStartAt);
   return state === 'soldout' ? '完売' : (state === 'held' ? '購入手続き中' : stockLabel(mainAvailable));
 }
@@ -73,7 +74,7 @@ function renderDetail() {
   var ph = $('detailPh');
   if (ph) {
     var band = ph.querySelector('.soldband');
-    var bandText = state === 'soldout' ? 'SOLD OUT' : (state === 'held' ? '購入手続き中' : '');
+    var bandText = state === 'soldout' ? 'SOLD OUT' : (state === 'held' ? '購入手続き中' : (state === 'loan' ? '貸出予約中' : ''));
     if (bandText && !band) ph.insertAdjacentHTML('afterbegin', '<span class="soldband">' + bandText + '</span>');
     else if (bandText && band) band.textContent = bandText;
     else if (!bandText && band) band.remove();
@@ -83,10 +84,15 @@ function renderDetail() {
   var pre = notOnSale(mainSaleStartAt);
   if (state !== 'available' || pre) { var c = $('buyConfirm'); if (c) c.hidden = true; buy.hidden = false; }
   buy.disabled = state !== 'available' || pre;
-  buy.textContent = pre ? saleStartLabel(mainSaleStartAt)
-    : (state === 'soldout' ? 'SOLD OUT' : (state === 'held' ? '購入手続き中' : '購入する'));
+  buy.textContent = state === 'loan' ? '貸出予約中'
+    : (pre ? saleStartLabel(mainSaleStartAt)
+    : (state === 'soldout' ? 'SOLD OUT' : (state === 'held' ? '購入手続き中' : '購入する')));
 }
-function render() { renderGrid(); renderDetail(); }
+function render() {
+  var cnt = document.querySelector('.shophead .cnt');
+  if (cnt && ITEMS.length) cnt.textContent = ITEMS.length + '点';
+  renderGrid(); renderDetail();
+}
 
 /* 在庫を一括照会して一覧カードと詳細表示へ反映 */
 function refreshStock() {
@@ -113,7 +119,7 @@ function refreshStock() {
       });
       if (MAIN && map[MAIN.pid]) {
         var m = map[MAIN.pid];
-        state = m.sold_out ? 'soldout' : (m.held ? 'held' : 'available');
+        state = m.active === false ? 'loan' : (m.sold_out ? 'soldout' : (m.held ? 'held' : 'available'));
         mainAvailable = Math.max(0, m.available);
         mainSaleStartAt = m.sale_start_at || null;
         mainSale = m.sale_active ? { active: true, price: m.sale_price_jpy } : null;
