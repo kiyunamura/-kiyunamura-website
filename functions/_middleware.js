@@ -1,10 +1,9 @@
 // Canonical host redirect: kiyunamura.pages.dev / www.kiyunamura.com
 //   -> https://kiyunamura.com (same path + query), 301.
 //
-// /api/* is never redirected: the Stripe webhook still posts to the
-// pages.dev address until its endpoint is moved, and a 301 on a POST
-// would break stock confirmation. Checkout/stock/release calls are
-// same-origin relative fetches, so they keep working on either host.
+// /api/* is redirected too: the Stripe webhook endpoint has moved to
+// https://kiyunamura.com/api/webhook, so pages.dev must not remain a
+// direct route around the canonical host's rate limiting.
 //
 // The redirect only fires once https://kiyunamura.com actually serves
 // this site (checked with a cached HEAD request, fail-open). Until the
@@ -34,11 +33,7 @@ async function canonicalIsLive() {
 
 export async function onRequest(context) {
   const url = new URL(context.request.url);
-  if (
-    REDIRECT_HOSTS.has(url.hostname) &&
-    !url.pathname.startsWith("/api/") &&
-    (await canonicalIsLive())
-  ) {
+  if (REDIRECT_HOSTS.has(url.hostname) && (await canonicalIsLive())) {
     url.protocol = "https:";
     url.hostname = CANONICAL_HOST;
     url.port = "";
