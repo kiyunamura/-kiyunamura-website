@@ -3,3 +3,8 @@
 /work/289 /work/107 301
 /work/289.html /work/107 301
 /share/work/289 /work/107 301
+/blog /#/works 301
+/blog/* /#/works 301
+/post/* /#/works 301
+/about /#profile 301
+/about/* /#profile 301
