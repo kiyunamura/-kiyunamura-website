@@ -1562,7 +1562,7 @@
     if(h==="#contact-work"||h==="#contact"){
       if(h==="#contact-work") document.title=T("contact_work_title");
       showView("view-home");
-      if(window.__setContactMode) window.__setContactMode(h==="#contact-work");
+      if(window.__setContactMode) window.__setContactMode(true);
       var tc=document.getElementById("contact");
       if(tc){ setTimeout(function(){ tc.scrollIntoView(); },30); return; }
     }
@@ -1736,7 +1736,7 @@
      navigation, and apply the mode for the initial page load
      (the router's first pass ran before this block). */
   window.__setContactMode=setMode;
-  if(location.hash==="#contact-work"||/^\/contact-work\/?$/.test(location.pathname)) setMode(true);
+  setMode(true);
   if(tNormal) tNormal.addEventListener("click",function(){ setMode(false); });
   if(tWork) tWork.addEventListener("click",function(){ setMode(true); });
   /* CTA buttons on CLIENT WORK / GRAPHIC pages open the work form */
